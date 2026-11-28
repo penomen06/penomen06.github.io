@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:01:06.221034+00:00",
+ "updated": "2026-11-28T22:31:06.950481+00:00",
  "items": [
   {
    "id": "6949ac11",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-28T22:00:00+00:00",
+   "date": "2026-11-28T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6949ac11/"
+  },
+  {
+   "id": "dfb65896",
+   "title": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
+   "summary": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi/4141727",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T22:17:33+00:00",
+   "url": "/haber/iran-ordusu-hurmuz-bogazi-nda-bir-petrol-tankeri-mayina-carparak-alev-dfb65896/"
   },
   {
    "id": "f3807108",
@@ -297,17 +308,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T18:51:29+00:00",
    "url": "/haber/tesla-fsd-v15-in-en-buyuk-ozelligi-avrupa-da-yasaklanabilir-4075bd21/"
-  },
-  {
-   "id": "17d46f86",
-   "title": "Belçika'da 120'den fazla belediye siber saldırıdan etkilenmiş olabilir",
-   "summary": "Belçika'nın Flaman Bölgesi'nde kişisel verilerin çalındığı siber saldırıdan 120'den fazla belediyenin etkilenmiş olabileceği belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/belcikada-120den-fazla-belediye-siber-saldiridan-etkilenmis-olabilir/4141638",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T18:47:16+00:00",
-   "url": "/haber/belcika-da-120-den-fazla-belediye-siber-saldiridan-etkilenmis-olabilir-17d46f86/"
   },
   {
    "id": "6bbaafc2",
