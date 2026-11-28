@@ -1,6 +1,39 @@
 {
- "updated": "2026-11-28T15:01:06.829172+00:00",
+ "updated": "2026-11-28T15:30:58.914581+00:00",
  "items": [
+  {
+   "id": "9b061ebb",
+   "title": "The Economist yazdı: İnsansı robotlar ekonomiyi değiştirebilir",
+   "summary": "Yapay zekadaki ilerlemeler insansı robotların yaygınlaşmasını hızlandırıyor. Evlerden fabrikalara uzanacak bu dönüşüm, birçok mesleği ve küresel ekonomiyi değiştirebilir.",
+   "link": "https://www.donanimhaber.com/the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir--213511",
+   "image": "https://www.donanimhaber.com/images/images/haber/213511/1200x675the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-11-28T15:30:00+00:00",
+   "url": "/haber/the-economist-yazdi-insansi-robotlar-ekonomiyi-degistirebilir-9b061ebb/"
+  },
+  {
+   "id": "144f192e",
+   "title": "Bolu'da 10 kız çocuğu bulundu | İşte öğrencilerin mahsur kaldığı araç ve bölgedeki son durum",
+   "summary": "Günübirlik gezi için gittikleri Bolu'da kaybolan 10 kız çocuğu ve 3 personelin aracını gün ışığında görüntülendi. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, teftiş başlatıldığını açıkladı",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-boluda-10-kiz-cocugu-bulundu-iste-ogrencilerin-mahsur-kaldigi-arac-ve-bolgedeki-son-durum-1752999",
+   "image": "https://images.ntv.com.tr/images/ntv-son-798476.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-28T15:25:39+00:00",
+   "url": "/haber/bolu-da-10-kiz-cocugu-bulundu-iste-ogrencilerin-mahsur-kaldigi-arac-ve-144f192e/"
+  },
+  {
+   "id": "dd6f29d9",
+   "title": "Irak'ın sınır kapıları kararına İran'dan yanıt: 'Trump'ın politikalarını uygulamanın aygıtına dönüşmeyin'",
+   "summary": "İran dini liderinin danışmanı Muhammed Muhbir, Irak'ın iki ülke arasındaki sınır geçişlerine yönelik kısıtlamalar getirmesinin ardından, Bağdat yönetimini ABD Başkanı Donald Trump'ın politikalarını izlememesi konusunda…",
+   "link": "https://www.bbc.com/turkce/articles/ckvg2q1ql703o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d819/live/45dcf630-eb3c-11f1-afdd-5502a8be8b17.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-28T15:24:27+00:00",
+   "url": "/haber/irak-in-sinir-kapilari-kararina-iran-dan-yanit-trump-in-politikalarini-dd6f29d9/"
+  },
   {
    "id": "fd60396e",
    "title": "Realme 17 Ultra'nın muhtemel özellikleri ortaya çıktı",
@@ -123,6 +156,17 @@
    "url": "/haber/kosta-rika-ya-girisinde-havalimaninda-bekletilen-bm-ozel-raportoru-alb-fb1d561a/"
   },
   {
+   "id": "a0977dc6",
+   "title": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulasi ile bir araya geldi",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Dolmabahçe Ofisi'nde Yunanistan Cumhurbaşkanı Konstantinos Tasulas ile bir araya geldi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulasi-ile-bir-araya-geldi-964751.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/recep-tayyip-erdogan-2507028.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-11-28T14:10:00+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulasi-ile-bir-araya-a0977dc6/"
+  },
+  {
    "id": "19c6a40f",
    "title": "60 saniyede bugün (28 Kasım 2026)",
    "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
@@ -154,6 +198,17 @@
    "category": "teknoloji",
    "date": "2026-11-28T13:58:49+00:00",
    "url": "/haber/x-e-android-de-gonderi-zamanlama-geldi-f8cdef66/"
+  },
+  {
+   "id": "ec7ab81b",
+   "title": "Samsunspor, Gençlerbirliği'ni sahasında 3-1 mağlup etti",
+   "summary": "Samsunspor, Trendyol Süper Lig'in 13. haftasında sahasında Gençlerbirliği'ni 3-1 yendi.",
+   "link": "https://www.aa.com.tr/tr/spor/samsunspor-genclerbirligini-sahasinda-3-1-maglup-etti/4141449",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T13:56:56+00:00",
+   "url": "/haber/samsunspor-genclerbirligi-ni-sahasinda-3-1-maglup-etti-ec7ab81b/"
   },
   {
    "id": "248a4d15",
@@ -220,17 +275,6 @@
    "category": "gundem",
    "date": "2026-11-28T13:28:53+00:00",
    "url": "/haber/sarigul-sorusturmasi-ozgur-ozel-dahil-bes-isim-icin-fezleke-istemi-38ee5124/"
-  },
-  {
-   "id": "03bb42ea",
-   "title": "7. Yumurta Zirvesi'nde \"Her yönüyle yumurta\" oturumu yapıldı",
-   "summary": "Türkiye Yumurta Üreticileri Merkez Birliği (YUM-BİR) tarafından Antalya'da düzenlenen 7. Yumurta Zirvesi kapsamında \"Her yönüyle yumurta\" başlıklı oturum gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/7-yumurta-zirvesinde-her-yonuyle-yumurta-oturumu-yapildi/4141424",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T13:27:57+00:00",
-   "url": "/haber/7-yumurta-zirvesi-nde-her-yonuyle-yumurta-oturumu-yapildi-03bb42ea/"
   },
   {
    "id": "88c0d071",
@@ -418,17 +462,6 @@
    "category": "gundem",
    "date": "2026-11-28T11:52:42+00:00",
    "url": "/haber/luks-sitelerin-ortasindaki-10-milyar-liralik-arazide-tarim-yapiyor-a0abd7ca/"
-  },
-  {
-   "id": "144f192e",
-   "title": "Bolu'da 10 kız çocuğu bulundu | İşte öğrencilerin mahsur kaldığı araç ve bölgedeki son durum",
-   "summary": "Günübirlik gezi için gittikleri Bolu'da kaybolan 10 kız çocuğu ve 3 personelin aracını gün ışığında görüntülendi. Minibüsün balçığın içine girip çamura bulandığı görüldü.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-boluda-10-kiz-cocugu-bulundu-iste-ogrencilerin-mahsur-kaldigi-arac-ve-bolgedeki-son-durum-1752999",
-   "image": "https://images.ntv.com.tr/images/ntv-son-798476.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T11:48:38+00:00",
-   "url": "/haber/bolu-da-10-kiz-cocugu-bulundu-iste-ogrencilerin-mahsur-kaldigi-arac-ve-144f192e/"
   },
   {
    "id": "ca5f758b",
@@ -803,17 +836,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T07:30:51+00:00",
    "url": "/haber/web-siteniz-artik-ilk-durak-degil-5ac6c19b/"
-  },
-  {
-   "id": "75e10894",
-   "title": "Xbox'ta bu hafta: Kısa süreliğine 2 oyun ücretsiz",
-   "summary": "Xbox Free Play Days kapsamında bu hafta ücretsiz olacak oyunlar açıklandı. Game Pass ve Xbox kullanıcıları bu hafta da birçok oyunlara ücretsiz olarak erişebilecek.",
-   "link": "https://www.donanimhaber.com/xbox-ta-bu-hafta-kisa-sureligine-2-oyun-ucretsiz--213498",
-   "image": "https://www.donanimhaber.com/images/images/haber/213498/1200x675xbox-ta-bu-hafta-kisa-sureligine-2-oyun-ucretsiz.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-28T07:30:00+00:00",
-   "url": "/haber/xbox-ta-bu-hafta-kisa-sureligine-2-oyun-ucretsiz-75e10894/"
   },
   {
    "id": "54414aa0",
@@ -1201,17 +1223,6 @@
    "url": "/haber/turkiye-deki-suriyelilerle-ilgili-tablo-nasil-degisti-bundan-sonra-ne-6c4e6b2f/"
   },
   {
-   "id": "51a2621c",
-   "title": "Hafta sonu hava nasıl olacak?",
-   "summary": "Meteoroloji Genel Müdürlüğü'ne (MGM) göre, hafta sonu yurdun birçok bölgesinde yağış beklenmezken Edirne, Kırklareli ve Tekirdağ çevrelerinde sağanak etkili olacak. Pazar günü yağışlar yurdun geniş kesimlerine…",
-   "link": "https://www.trthaber.com/haber/turkiye/hafta-sonu-hava-nasil-olacak-964605.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1834000/hava-durumu-kolaj-1835004.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-27T03:10:00+00:00",
-   "url": "/haber/hafta-sonu-hava-nasil-olacak-51a2621c/"
-  },
-  {
    "id": "375b7dd3",
    "title": "DEHB ve otizm teşhisinden memnun olmayanlar: Yeniden muayene talep edenlerin sayısı artıyor",
    "summary": "Pek çok insan DEHB veya otizm teşhisini kendilerini doğrulayan ve onlara yardımcı bir süreç olarak görürken İsveç'te devlet destekli bir klinik, bu teşhisin kendilerini yansıtmadığını düşünen kişileri yeniden muayene…",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-11-26T16:09:00+00:00",
    "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-fon-tasfiye-sureci-tamamlaniyor-d88cb4e0/"
-  },
-  {
-   "id": "f17d72e0",
-   "title": "Abdullah Öcalan'dan Özgür Özel'e İzleme Komisyonu mesajı",
-   "summary": "PKK lideri Abdullah Öcalan Yeni Parti Genel Başkanı Özgür Özel'i partisinin 1. Olağan Kurultayı'nda genel başkan seçilmesi nedeniyle kutladı. Öcalan'ın DEM Parti İmralı Heyeti aracılığıyla Yeni Parti'nin İzleme…",
-   "link": "https://www.bbc.com/turkce/articles/ckn902gn0d8eo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/117c/live/c9946fa0-e9a5-11f1-99a1-253766e7ad8b.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-26T15:05:06+00:00",
-   "url": "/haber/abdullah-ocalan-dan-ozgur-ozel-e-izleme-komisyonu-mesaji-f17d72e0/"
   },
   {
    "id": "08df01be",
