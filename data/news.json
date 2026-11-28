@@ -1,6 +1,83 @@
 {
- "updated": "2026-11-28T17:01:02.994676+00:00",
+ "updated": "2026-11-28T17:30:55.448136+00:00",
  "items": [
+  {
+   "id": "fed195e9",
+   "title": "Ukrayna, Rus jet motorlu İHA'sını ilk kez lazer silahıyla düşürdü",
+   "summary": "Ukrayna, 4 kW gücündeki Blysk lazer sistemiyle Rusya'ya ait jet motorlu Shahed İHA'sını ilk kez düşürdü. Sistem, Ukrayna’nın düşük maliyetli hava savunmasında yeni bir seçenek olabilir.",
+   "link": "https://www.donanimhaber.com/ukrayna-rus-jet-motorlu-iha-sini-ilk-kez-lazer-silahiyla-dusurdu--213509",
+   "image": "https://www.donanimhaber.com/images/images/haber/213509/1200x675ukrayna-rus-jet-motorlu-iha-sini-ilk-kez-lazer-silahiyla-dusurdu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-11-28T17:30:00+00:00",
+   "url": "/haber/ukrayna-rus-jet-motorlu-iha-sini-ilk-kez-lazer-silahiyla-dusurdu-fed195e9/"
+  },
+  {
+   "id": "87793524",
+   "title": "Ankara merkezli yasa dışı bahis soruşturmasında 20 şüpheli tutuklandı",
+   "summary": "Ankara'da yasa dışı bahis soruşturması kapsamında gözaltına alınan 23 şüpheliden 20'si tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankara-merkezli-yasa-disi-bahis-sorusturmasinda-20-supheli-tutuklandi/4141602",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T17:23:45+00:00",
+   "url": "/haber/ankara-merkezli-yasa-disi-bahis-sorusturmasinda-20-supheli-tutuklandi-87793524/"
+  },
+  {
+   "id": "c770f350",
+   "title": "Bolu'da gezi dönüşü mahsur kaldıktan sonra ulaşılan çocuklarla ilgili yanıltıcı paylaşımlara soruşturma",
+   "summary": "İstanbul Cumhuriyet Başsavcılığı, Bolu Yedigöller'de mahsur kaldıktan sonra ulaşılan çocuklarla ilgili gerçeğe aykırı bilgi ve iddialar ile arama kurtarma çalışmalarını olumsuz etkileyebilecek içerikler paylaşanlar…",
+   "link": "https://www.aa.com.tr/tr/gundem/boluda-gezi-donusu-mahsur-kaldiktan-sonra-ulasilan-cocuklarla-ilgili-yaniltici-paylasimlara-sorusturma/4141601",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T17:19:07+00:00",
+   "url": "/haber/bolu-da-gezi-donusu-mahsur-kaldiktan-sonra-ulasilan-cocuklarla-ilgili-c770f350/"
+  },
+  {
+   "id": "d430cee9",
+   "title": "Bolu'da çocukların kaybolmasıyla ilgili sosyal medya paylaşımlarına soruşturma",
+   "summary": "Bolu'da devlet korumasındaki çocuklardan haber alınamamasıyla ilgili sosyal medyada yapılan paylaşımlar hakkında İstanbul Cumhuriyet Başsavcılığı tarafından soruşturma başlatıldı.",
+   "link": "https://www.bbc.com/turkce/articles/cmx289847rl5o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a40/live/c48d3280-eaa4-11f1-9541-edfa153772c7.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-28T17:14:27+00:00",
+   "url": "/haber/bolu-da-cocuklarin-kaybolmasiyla-ilgili-sosyal-medya-paylasimlarina-so-d430cee9/"
+  },
+  {
+   "id": "1bc634b0",
+   "title": "Netanyahu, muhalefeti ortak hükümet kurmaya ikna etmek için ilk kez \"başbakanlık\" ısrarından vazgeçti",
+   "summary": "İsrail geçici Başbakanı Binyamin Netanyahu, \"ulusal birlik hükümeti\" kurulması çağrısını yineleyerek dönüşümlü başbakanlığı ilk olarak Gadi Eisenkot'un yapmasına razı olduğunu duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahu-muhalefeti-ortak-hukumet-kurmaya-ikna-etmek-icin-ilk-kez-basbakanlik-israrindan-vazgecti/4141597",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T17:04:30+00:00",
+   "url": "/haber/netanyahu-muhalefeti-ortak-hukumet-kurmaya-ikna-etmek-icin-ilk-kez-bas-1bc634b0/"
+  },
+  {
+   "id": "b9058451",
+   "title": "Google CEO'su Pichai'den Türkiye mesajı",
+   "summary": "Sundar Pichai, Google Türkiye'nin 20. yıl etkinliğine gönderdiği video mesajda yapay zekanın Türkiye ekonomisine 10 yılda 100 milyar dolar katkı sağlayabileceğini söyledi.",
+   "link": "https://shiftdelete.net/sundar-pichai-turkiye-yapay-zeka-100-milyar-dolar-gemini",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sundar-pichai-turkiye-mesaji-kapak-2811.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-28T17:03:47+00:00",
+   "url": "/haber/google-ceo-su-pichai-den-turkiye-mesaji-b9058451/"
+  },
+  {
+   "id": "7c09af4b",
+   "title": "MÜSİAD Avrupa Genel İdari Kurulu programında yeni küresel yatırım düzeni konuşuldu",
+   "summary": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Dağlıoğlu, Türkiye'nin son derece istikrarlı bir iş ortamı vadettiğini ve böylesi bir küresel konjonktürde yatırımcılara geniş bir pazar erişimi imkanı sağladığını…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/musiad-avrupa-genel-idari-kurulu-programinda-yeni-kuresel-yatirim-duzeni-konusuldu/4141594",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T17:00:53+00:00",
+   "url": "/haber/musiad-avrupa-genel-idari-kurulu-programinda-yeni-kuresel-yatirim-duze-7c09af4b/"
+  },
   {
    "id": "287ef9b9",
    "title": "YouTube, yeni tasarımıyla ana sayfada beğeni dönemini başlatıyor",
@@ -15,7 +92,7 @@
   {
    "id": "99de9382",
    "title": "İçişleri Bakanı Çiftçi: Bu sene 841 kişinin, 45 ülkeden iadelerini sağladık",
-   "summary": "Bakan Çiftçi \"Bu sene içerisinde toplamda 841 kişinin 45 ülkeden, yurt dışından iadelerini sağladık. Kaçmışlardı, Türkiye'ye getirdik, adaletin önüne çıkardık. 2021-2025 yıllarında ortalamalara baktığımız zaman sayı…",
+   "summary": "Bakan Çiftçi, \"Bu sene içerisinde 841 kişinin 45 ülkeden, yurt dışından iadelerini sağladık. Kaçmışlardı, Türkiye'ye getirdik, adaletin önüne çıkardık. 2021-2025 yıllarında ortalamalara baktığımız zaman sayı 143, bu…",
    "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-bu-sene-841-kisinin-45-ulkeden-iadelerini-sagladik/4141579",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
@@ -288,17 +365,6 @@
    "url": "/haber/linux-45-yillik-surucuyu-kaldiriyor-4ccf1d1a/"
   },
   {
-   "id": "1ee48618",
-   "title": "MÜSİAD Genel Başkanı Özdemir, Avrupa Genel İdare Kurulu'nda değerlendirmelerde bulundu",
-   "summary": "MÜSİAD Genel Başkanı Özdemir, İngiltere'ye bu yılın başında Serbest Ticaret Anlaşması için geldiklerinde konulan toplam ticaret hacmi hedefinin 40 milyar dolar olduğunu belirterek \"Bunun birkaç sene içerisinde…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/musiad-genel-baskani-ozdemir-avrupa-genel-idare-kurulunda-degerlendirmelerde-bulundu/4141478",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T14:26:48+00:00",
-   "url": "/haber/musiad-genel-baskani-ozdemir-avrupa-genel-idare-kurulu-nda-degerlendir-1ee48618/"
-  },
-  {
    "id": "34716760",
    "title": "Cumhurbaşkanı Erdoğan: Ege ve Doğu Akdeniz istikrar ve refah havzası olmalı",
    "summary": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulas ile görüşmesinde, Türkiye ile Yunanistan arasındaki ilişkilerin her alanda ciddi potansiyeli bulunduğunu, olumlu gündemleri ilerletmek için gayret gösterdiklerini…",
@@ -310,17 +376,6 @@
    "url": "/haber/cumhurbaskani-erdogan-ege-ve-dogu-akdeniz-istikrar-ve-refah-havzasi-ol-34716760/"
   },
   {
-   "id": "fb1d561a",
-   "title": "Kosta Rika'ya girişinde havalimanında bekletilen BM Özel Raportörü Albanese, Meksika'ya geçiyor",
-   "summary": "İtalya Dışişleri Bakanlığı, BM Özel Raportörü Albanese'nin Kosta Rika'daki İtalyan Büyükelçiliğinin çabaları ve Kosta Rika Yüksek Mahkemesinin olumlu kararı sayesinde önce bu ülkedeki otele geçtiğini, daha sonra…",
-   "link": "https://www.aa.com.tr/tr/dunya/kosta-rikaya-girisinde-havalimaninda-bekletilen-bm-ozel-raportoru-albanese-meksikaya-geciyor/4141468",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T14:18:01+00:00",
-   "url": "/haber/kosta-rika-ya-girisinde-havalimaninda-bekletilen-bm-ozel-raportoru-alb-fb1d561a/"
-  },
-  {
    "id": "a0977dc6",
    "title": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulasi ile bir araya geldi",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Dolmabahçe Ofisi'nde Yunanistan Cumhurbaşkanı Konstantinos Tasulas ile bir araya geldi.",
@@ -330,17 +385,6 @@
    "category": "gundem",
    "date": "2026-11-28T14:10:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulasi-ile-bir-araya-a0977dc6/"
-  },
-  {
-   "id": "19c6a40f",
-   "title": "60 saniyede bugün (28 Kasım 2026)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-28-kasim-2026/4141462",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T14:07:49+00:00",
-   "url": "/haber/60-saniyede-bugun-28-kasim-2026-19c6a40f/"
   },
   {
    "id": "e31882b9",
@@ -385,17 +429,6 @@
    "category": "gundem",
    "date": "2026-11-28T13:56:56+00:00",
    "url": "/haber/samsunspor-genclerbirligi-ni-sahasinda-3-1-maglup-etti-ec7ab81b/"
-  },
-  {
-   "id": "248a4d15",
-   "title": "Milli para halterci Çağdaş Kaya, dünya ikincisi oldu",
-   "summary": "Milli sporcu Çağdaş Kaya, Bahreyn'de düzenlenen Dünya Para Halter Şampiyonası'nda gümüş madalya kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-para-halterci-cagdas-kaya-dunya-ikincisi-oldu/4141448",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T13:56:49+00:00",
-   "url": "/haber/milli-para-halterci-cagdas-kaya-dunya-ikincisi-oldu-248a4d15/"
   },
   {
    "id": "b2898090",
@@ -684,28 +717,6 @@
    "url": "/haber/gta-6-nin-satislari-ilk-haftada-53-milyon-kopyayi-asti-d2a1bfad/"
   },
   {
-   "id": "70fa1253",
-   "title": "BİM marketler GTA 6 şerefine PlayStation 5 ve dev akıllı televizyon satacak",
-   "summary": "2 Aralık BİM aktüel teknoloji ürünleri arasında Sony PlayStation 5 dijital sürüm konsol ve TCL markasına ait 75 inçlik akıllı televizyon modeli yer alıyor.",
-   "link": "https://www.donanimhaber.com/2-aralik-bim-aktuel-katalogunda-neler-var--213502",
-   "image": "https://www.donanimhaber.com/images/images/haber/213502/1200x6752-aralik-bim-aktuel-katalogunda-neler-var.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-28T09:30:00+00:00",
-   "url": "/haber/bim-marketler-gta-6-serefine-playstation-5-ve-dev-akilli-televizyon-sa-70fa1253/"
-  },
-  {
-   "id": "d430cee9",
-   "title": "Bolu Yedigöller'de gezi sırasında kaybolan on çocuk ve üç personel bulundu",
-   "summary": "Kocaeli Çocuk Evleri Sitesi Müdürlüğü'nden günübirlik gezi için Bolu Yedigöller'e giden ve uzun saatler haber alınamayan 14-17 yaş aralığındaki on kız çocuğu ve üç görevli personel sağ olarak bulundu.",
-   "link": "https://www.bbc.com/turkce/articles/cmx289847rl5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a40/live/c48d3280-eaa4-11f1-9541-edfa153772c7.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-28T09:23:29+00:00",
-   "url": "/haber/bolu-yedigoller-de-gezi-sirasinda-kaybolan-on-cocuk-ve-uc-personel-bul-d430cee9/"
-  },
-  {
    "id": "85d7d041",
    "title": "Turistik ErzurumKars Bölgesel Treni için bilet satışları başladı",
    "summary": "Turistik Erzurum-Kars Bölgesel Treni'nin yeni sezon biletleri TCDD Taşımacılık e-bilet sistemi üzerinden satışa sunuldu.",
@@ -814,17 +825,6 @@
    "category": "gundem",
    "date": "2026-11-28T08:26:07+00:00",
    "url": "/haber/kuresel-konut-krizi-yasadiginiz-yerde-ev-satin-alabiliyor-musunuz-d5acea46/"
-  },
-  {
-   "id": "913b9829",
-   "title": "Şili, Apple'ın App Store kurallarına savaş açtı",
-   "summary": "Şili'nin rekabet kurumu FNE, Apple'ı iOS'ta hakim konumunu kötüye kullanmakla suçlayarak dava açtı. Kurum 80 milyon dolar cezanın yanında iPhone'a dışarıdan uygulama yüklenmesine ve alternatif ödeme sistemlerine izin…",
-   "link": "https://shiftdelete.net/app-store-davasi-sili-apple-80-milyon-dolar-ceza",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/app-store-iptal-teklifi-kapak.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-28T08:13:58+00:00",
-   "url": "/haber/sili-apple-in-app-store-kurallarina-savas-acti-913b9829/"
   },
   {
    "id": "09427c91",
