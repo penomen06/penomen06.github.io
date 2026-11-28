@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-28T19:30:54.479683+00:00",
+ "updated": "2026-11-28T20:01:03.411432+00:00",
  "items": [
+  {
+   "id": "0b596f8f",
+   "title": "Atatürk büstünü çaldılar, satamayınca ormana attılar",
+   "summary": "Zonguldak'ta okul bahçesindeki Atatürk büstünü çalan 2 şüpheli, büstü hurdacıya satmayınca ormanlık alana attı. Jandarmanın 10 günlük çalışması sonucu yakalanan şüpheliler tutuklandı.",
+   "link": "https://www.ntv.com.tr/turkiye/ataturk-bustunu-caldilar-satamayinca-ormana-attilar-1753047",
+   "image": "https://images.ntv.com.tr/images/AW842445_01-534237.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-28T19:53:01+00:00",
+   "url": "/haber/ataturk-bustunu-caldilar-satamayinca-ormana-attilar-0b596f8f/"
+  },
+  {
+   "id": "7aa31f12",
+   "title": "Fransa'da polis Marsilya, Nancy ve Lyon kentlerinde göstericilere biber gazıyla müdahale etti",
+   "summary": "Farklı derneklerin ve Sarı Yelekliler'in çağrısıyla gösterilerin düzenlendiği Fransa'da polis Marsilya, Nancy ve Lyon kentlerinde göstericilere biber gazıyla müdahalede bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-polis-marsilya-nancy-ve-lyon-kentlerinde-gostericilere-biber-gaziyla-mudahale-etti/4141674",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T19:51:47+00:00",
+   "url": "/haber/fransa-da-polis-marsilya-nancy-ve-lyon-kentlerinde-gostericilere-biber-7aa31f12/"
+  },
+  {
+   "id": "05cef639",
+   "title": "Fizik tedavi için gitti, ameliyatlık oldu: Aile suç duyurusunda bulundu",
+   "summary": "Bel ağrısı şikayetiyle fizik tedavi görmek için hastaneye başvuran Şiyar Altundağ'ın, tedavi sürecinde belinde yaralar oluştuğu ve enfeksiyon nedeniyle acil ameliyata alındığı iddia edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/fizik-tedavi-icin-gitti-ameliyatlik-oldu-aile-suc-duyurusunda-bulundu-1753046",
+   "image": "https://images.ntv.com.tr/images/AW842446_02-773828.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-28T19:47:19+00:00",
+   "url": "/haber/fizik-tedavi-icin-gitti-ameliyatlik-oldu-aile-suc-duyurusunda-bulundu-05cef639/"
+  },
+  {
+   "id": "aef6ea47",
+   "title": "İletişim Başkanı Duran: Dünyanın gözü önünde İsrail eliyle gerçekleştirilen bir soykırımı her platformda anlatıyoruz",
+   "summary": "İletişim Başkanı Duran \"Bu çağda dünyanın gözü önünde İsrail eliyle gerçekleştirilen ve 3 yılı aşkın süredir devam eden bir soykırımı her platformda anlatıyoruz. Tüm bu mesajlar tek bir amaca matuftur, insanlığın lehine…",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-dunyanin-gozu-onunde-israil-eliyle-gerceklestirilen-bir-soykirimi-her-platformda-anlatiyoruz/4141668",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T19:35:35+00:00",
+   "url": "/haber/iletisim-baskani-duran-dunyanin-gozu-onunde-israil-eliyle-gerceklestir-aef6ea47/"
+  },
   {
    "id": "82d97263",
    "title": "Tramvay durağında bekleyen kadına koşarak saldırdı",
@@ -77,6 +121,17 @@
    "category": "teknoloji",
    "date": "2026-11-28T18:32:01+00:00",
    "url": "/haber/crime-101-amazon-un-bu-yil-en-cok-izlenen-filmi-oldu-6bbaafc2/"
+  },
+  {
+   "id": "298255fa",
+   "title": "Ankara'ya kar geliyor",
+   "summary": "Ankara'da hava sıcaklıkları hissedilir derecede azalacak. Hafta ortasından itibaren başkentte sıcaklıklar sıfırın altında 2 dereceye kadar düşecek. Kentin özellikle yüksek kesimlerinde salı gününden sonra karla karışık…",
+   "link": "https://www.trthaber.com/haber/turkiye/ankaraya-kar-geliyor-964759.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1812000/ankara-kar-manzara-aa-1812999.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-11-28T18:31:00+00:00",
+   "url": "/haber/ankara-ya-kar-geliyor-298255fa/"
   },
   {
    "id": "1cf04ff5",
@@ -277,17 +332,6 @@
    "url": "/haber/youtube-yeni-tasarimiyla-ana-sayfada-begeni-donemini-baslatiyor-287ef9b9/"
   },
   {
-   "id": "99de9382",
-   "title": "İçişleri Bakanı Çiftçi: Bu sene 841 kişinin, 45 ülkeden iadelerini sağladık",
-   "summary": "Bakan Çiftçi, \"Bu sene içerisinde 841 kişinin 45 ülkeden, yurt dışından iadelerini sağladık. Kaçmışlardı, Türkiye'ye getirdik, adaletin önüne çıkardık. 2021-2025 yıllarında ortalamalara baktığımız zaman sayı 143, bu…",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-bu-sene-841-kisinin-45-ulkeden-iadelerini-sagladik/4141579",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T16:45:04+00:00",
-   "url": "/haber/icisleri-bakani-ciftci-bu-sene-841-kisinin-45-ulkeden-iadelerini-sagla-99de9382/"
-  },
-  {
    "id": "da1db225",
    "title": "Mansur Yavaş'tan adaylık açıklaması: 'Bilgim yok'",
    "summary": "Yeni Parti Genel Başkanı Özgür Özel'in cumhurbaşkanı adaylığı konusunda yakında bir açıklama yapacağını söylemesinin ardından Ankara Belediye Başkanı Mansur Yavaş'a aday olma ihtimali soruldu.",
@@ -418,17 +462,6 @@
    "category": "gundem",
    "date": "2026-11-28T15:24:27+00:00",
    "url": "/haber/irak-in-sinir-kapilari-kararina-iran-dan-yanit-trump-in-politikalarini-dd6f29d9/"
-  },
-  {
-   "id": "d03196af",
-   "title": "Bakan Fidan, Filistin'e Destek Platformu tarafından düzenlenen STK çalıştayında katılımcılara hitap etti",
-   "summary": "Dışişleri Bakanı Hakan Fidan, İstanbul'da Filistin'e Destek Platformu tarafından düzenlenen Sivil Toplum Kuruluşları (STK) çalıştayında hitapta bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-filistine-destek-platformu-tarafindan-duzenlenen-stk-calistayinda-katilimcilara-hitap-etti/4141498",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T15:00:03+00:00",
-   "url": "/haber/bakan-fidan-filistin-e-destek-platformu-tarafindan-duzenlenen-stk-cali-d03196af/"
   },
   {
    "id": "fd60396e",
@@ -662,17 +695,6 @@
    "url": "/haber/diyarbakir-da-tahir-elci-icin-anma-toreni-d03e1d2b/"
   },
   {
-   "id": "02da2f2d",
-   "title": "Çinli iş insanına İstanbul'da bombalı kargo davasında karar",
-   "summary": "İstanbul'da Çinli bir iş insanına bombalı kargo paketi gönderilmesine ilişkin davada karar verildi. Davanın sanıklarından Muhammet Kartal, 16 yıl 8 ay hapis cezasına çarptırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-cinli-is-insanina-istanbulda-bombali-kargo-davasinda-karar-1753000",
-   "image": "https://images.ntv.com.tr/images/ZEYTINBURNUNDA-BOMBALI-KARGO-PAKETI-DAV_1629743_484507-517788.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T11:54:14+00:00",
-   "url": "/haber/cinli-is-insanina-istanbul-da-bombali-kargo-davasinda-karar-02da2f2d/"
-  },
-  {
    "id": "10427820",
    "title": "Galaxy S25 ABD'de yasaklanabilir",
    "summary": "Galaxy S25 ABD yasağı kapıda olabilir. ABD Uluslararası Ticaret Komisyonu, Samsung'un Maxell'e ait bir kamera patentini ihlal ettiğine hükmetti.",
@@ -715,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T11:22:07+00:00",
    "url": "/haber/iyi-sogutan-oyun-laptopu-hangisi-casper-excalibur-g915-cce87485/"
-  },
-  {
-   "id": "f5ea7011",
-   "title": "Kurtulmuş'tan Yeni Parti'ye İzleme Komisyonu çağrısı",
-   "summary": "Numan Kurtulmuş, İzleme Komisyonu için Yeni Parti'ye \"Gelin rapordaki adımların takipçisi olalım.\" diyerek çağrıda bulundu. Kurtulmuş, \"Katılmazlarsa kendi emeklerini inkar etmiş olurlar.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/kurtulmustan-yeni-partiye-izleme-komisyonu-cagrisi-1752976",
-   "image": "https://images.ntv.com.tr/images/numan-kurtulmuş-845075.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T11:07:55+00:00",
-   "url": "/haber/kurtulmus-tan-yeni-parti-ye-izleme-komisyonu-cagrisi-f5ea7011/"
   },
   {
    "id": "1841417d",
@@ -1056,17 +1067,6 @@
    "category": "teknoloji",
    "date": "2026-11-27T12:34:45+00:00",
    "url": "/haber/oyun-anahtari-mi-hesap-mi-dijital-oyun-satin-alma-yontemleri-karsilast-10a9e5e7/"
-  },
-  {
-   "id": "f8289046",
-   "title": "Türk heyeti İslamabad'da ortak savunma toplantısına katılacak",
-   "summary": "Dışişleri Bakanı Hakan Fidan, Milli Savunma Bakanı Yaşar Güler ve Genelkurmay Başkanı Orgeneral Selçuk Bayraktaroğlu, Mekke Ortak Savunma Anlaşması kapsamında tesis edilen Stratejik Siyasi ve Savunma Komitesi'nin bugün…",
-   "link": "https://www.trthaber.com/haber/gundem/turk-heyeti-islamabadda-ortak-savunma-toplantisina-katilacak-964662.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/mekke-anlasmasi-2486731.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-27T12:34:00+00:00",
-   "url": "/haber/turk-heyeti-islamabad-da-ortak-savunma-toplantisina-katilacak-f8289046/"
   },
   {
    "id": "5400d83b",
