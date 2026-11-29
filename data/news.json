@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:01:06.340043+00:00",
+ "updated": "2026-11-29T00:30:54.838122+00:00",
  "items": [
   {
    "id": "6949ac11",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T00:00:00+00:00",
+   "date": "2026-11-29T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6949ac11/"
+  },
+  {
+   "id": "7cd8a16b",
+   "title": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı",
+   "summary": "Türkiye'de önümüzdeki hafta soğuk hava dalgası etkili oluyor. İstanbul'da bugün şiddetlenen rüzgar, çarşamba gününe kadar hissedilen sıcaklıkları düşerecek.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058",
+   "image": "https://images.ntv.com.tr/images/AA-20261014-42753888-42753886-ISTANBULDA_SAGANAK_ETKILI_OLDU-449783.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T00:18:13+00:00",
+   "url": "/haber/kisliklari-cikartin-istanbul-da-hava-buz-kesecek-tum-ilcelere-sari-kod-7cd8a16b/"
   },
   {
    "id": "dfb65896",
@@ -649,17 +660,6 @@
    "category": "gundem",
    "date": "2026-11-28T13:22:00+00:00",
    "url": "/haber/tel-orgulerden-atlayip-sahaya-girmisti-cesme-belediye-baskani-lal-deni-5a06410e/"
-  },
-  {
-   "id": "1d06d76e",
-   "title": "Samsun'da eğitim uçağı kaza kırıma uğradı",
-   "summary": "Samsun'da bir eğitim uçağı iniş sırasında pist dışına çıkarak kaza kırıma uğradı. Uçuşu gerçekleştiren öğrenci pilotun durumu iyi.",
-   "link": "https://www.ntv.com.tr/turkiye/samsunda-egitim-ucagi-kaza-kirima-ugradi-1753017",
-   "image": "https://images.ntv.com.tr/images/AW842318_04-789936(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T13:15:29+00:00",
-   "url": "/haber/samsun-da-egitim-ucagi-kaza-kirima-ugradi-1d06d76e/"
   },
   {
    "id": "43e9f9dc",
