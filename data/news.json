@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:30:54.838122+00:00",
+ "updated": "2026-11-29T01:01:09.621799+00:00",
  "items": [
   {
    "id": "6949ac11",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T00:30:00+00:00",
+   "date": "2026-11-29T01:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6949ac11/"
   },
   {
@@ -99,6 +99,17 @@
    "category": "gundem",
    "date": "2026-11-28T21:25:03+00:00",
    "url": "/haber/sirket-yazismalarindaki-riskli-ifadeleri-yapay-zekayla-analiz-eden-yaz-971c3d00/"
+  },
+  {
+   "id": "782b5049",
+   "title": "MÜSİAD Avrupa GİK toplantısının ardından gala yemeği programı gerçekleştirildi",
+   "summary": "Cumhurbaşkanlığı Yatırım ve Finans Ofisi Başkanı Ahmet Burak Dağlıoğlu, Türkiye'nin iş dünyası, turizm ve diplomasi gibi pek çok alanda gerçek bir bölgesel merkez haline geldiğini belirterek, \"Küresel bir ekonomik güç…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/musiad-avrupa-gik-toplantisinin-ardindan-gala-yemegi-programi-gerceklestirildi/4141717",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-28T21:24:15+00:00",
+   "url": "/haber/musiad-avrupa-gik-toplantisinin-ardindan-gala-yemegi-programi-gercekle-782b5049/"
   },
   {
    "id": "7769b34e",
@@ -297,17 +308,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T19:00:00+00:00",
    "url": "/haber/akilli-telefon-pazarinda-satislar-dustu-android-kan-kaybediyor-466fc580/"
-  },
-  {
-   "id": "283f8373",
-   "title": "ABD'nin California açıklarında 5 büyüklüğünde deprem oldu",
-   "summary": "ABD'nin California eyaleti açıklarında 5 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-california-aciklarinda-5-buyuklugunde-deprem-oldu/4141643",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T18:55:02+00:00",
-   "url": "/haber/abd-nin-california-aciklarinda-5-buyuklugunde-deprem-oldu-283f8373/"
   },
   {
    "id": "4075bd21",
