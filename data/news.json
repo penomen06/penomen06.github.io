@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:01:05.371366+00:00",
+ "updated": "2026-11-29T22:30:54.090402+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T22:00:00+00:00",
+   "date": "2026-11-29T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
+  },
+  {
+   "id": "5d3c4f3c",
+   "title": "İspanya'da merkez sağdaki Halk Partisi seçim zaferini ilan etti",
+   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Merkez sağdaki Halk Partisi seçim zaferi ilan etti. Sosyalist Pedro Sanchez'in, Alberto Nunez Feijoo'u arayarak tebrik ettiği bildiriliyor.",
+   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/12cc/live/c1664350-ec41-11f1-adcd-6304d2de02a9.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T22:21:05+00:00",
+   "url": "/haber/ispanya-da-merkez-sagdaki-halk-partisi-secim-zaferini-ilan-etti-5d3c4f3c/"
   },
   {
    "id": "d2417184",
@@ -24,15 +35,15 @@
    "url": "/haber/yunanistan-fiba-2027-dunya-kupasi-na-katilamayacak-d2417184/"
   },
   {
-   "id": "5d3c4f3c",
-   "title": "İspanya seçimleri: Merkez sağdaki Halk Partisi zafer ilan etti",
-   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Seçime katılım yüzde 78.60 oranında gerçekleşti. İlk sonuçlar, sağ bloku önde olduğunu gösteriyor.",
-   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d9a/live/f2533140-ec3b-11f1-be29-e31c0c0834eb.jpg",
-   "source": "BBC Turkish",
+   "id": "41d35ac7",
+   "title": "Asgari ücret maratonu başlıyor",
+   "summary": "Milyonlarca çalışanı ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonu-basliyor-964824.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2422000/asgari-ucret-2422212.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-11-29T21:30:51+00:00",
-   "url": "/haber/ispanya-secimleri-merkez-sagdaki-halk-partisi-zafer-ilan-etti-5d3c4f3c/"
+   "date": "2026-11-29T21:40:00+00:00",
+   "url": "/haber/asgari-ucret-maratonu-basliyor-41d35ac7/"
   },
   {
    "id": "e640d448",
@@ -79,15 +90,15 @@
    "url": "/haber/ispanya-secimleri-asiri-sagdaki-vox-neyi-savunuyor-7ccd687e/"
   },
   {
-   "id": "9973f90d",
-   "title": "İspanya'da açılan sandıklarda sağ blok seçimleri önde götürüyor",
-   "summary": "İspanya'da dün yapılan genel seçimlerde açılan sandıkların yüzde 20'sine göre ana muhalefetteki sağ görüşlü Halk Partisinin (PP) seçimleri önde götürdüğü görüldü.",
-   "link": "https://www.aa.com.tr/tr/dunya/ispanyada-acilan-sandiklarda-sag-blok-secimleri-onde-goturuyor/4142373",
+   "id": "641953c1",
+   "title": "İspanyollar genel seçimlerde tercihlerini 8 yıl sonra sağ bloktan yana kullandı",
+   "summary": "İspanya'da yapılan erken genel seçimleri ana muhalefetteki sağ görüşlü Halk Partisi (PP) kazanırken, diğer sağ görüşlü parti Vox ile koalisyon hükümeti kurabilmek için yeterli meclis çoğunluğunu yakaladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi/4142373",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-11-29T20:48:36+00:00",
-   "url": "/haber/ispanya-da-acilan-sandiklarda-sag-blok-secimleri-onde-goturuyor-9973f90d/"
+   "url": "/haber/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-641953c1/"
   },
   {
    "id": "00d12ea7",
@@ -1100,17 +1111,6 @@
    "category": "gundem",
    "date": "2026-11-28T08:26:07+00:00",
    "url": "/haber/kuresel-konut-krizi-yasadiginiz-yerde-ev-satin-alabiliyor-musunuz-d5acea46/"
-  },
-  {
-   "id": "d746349e",
-   "title": "Asgari ücret maratonu için geri sayım başladı",
-   "summary": "Milyonlarca çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, hükümet, işçi ve işveren tarafı görüşmelere aralık ayında başlayacak.",
-   "link": "https://www.trthaber.com/haber/gundem/asgari-ucret-maratonu-icin-geri-sayim-basladi-964724.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2424000/asgari-ucret-2425910.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-28T07:08:00+00:00",
-   "url": "/haber/asgari-ucret-maratonu-icin-geri-sayim-basladi-d746349e/"
   },
   {
    "id": "d998a572",
