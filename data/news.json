@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:01:05.164543+00:00",
+ "updated": "2026-11-29T06:30:51.339071+00:00",
  "items": [
   {
    "id": "6949ac11",
@@ -9,8 +9,85 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T06:00:00+00:00",
+   "date": "2026-11-29T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6949ac11/"
+  },
+  {
+   "id": "9a21a8df",
+   "title": "Popüler Windows araçları zararlı yazılım dağıttı",
+   "summary": "Q-Dir zararlı yazılım dağıtımında kullanıldı. Q-Dir ve DesktopOK'un resmi kurulum ve güncelleme dosyalarına Python tabanlı bir uzaktan erişim truva atı eklendi.",
+   "link": "https://shiftdelete.net/q-dir-desktopok-zararli-yazilim-python-rat",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/q-dir-dosya-yoneticisi-kapak-2911.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-29T06:26:41+00:00",
+   "url": "/haber/populer-windows-araclari-zararli-yazilim-dagitti-9a21a8df/"
+  },
+  {
+   "id": "47ee679e",
+   "title": "İran'ın ABD güçlerine yönelik operasyonlarında Starlink'ten yararlandığı iddia edildi",
+   "summary": "İran'ın ABD güçlerine yönelik askeri operasyonlarında ABD'li iş insanı Elon Musk'ın sahibi olduğu SpaceX'in uydu internet sistemi Starlink'ten yararlandığı öne sürüldü.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/iranin-abd-guclerine-yonelik-operasyonlarinda-starlinkten-yararlandigi-iddia-edildi/4141769",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T06:22:42+00:00",
+   "url": "/haber/iran-in-abd-guclerine-yonelik-operasyonlarinda-starlink-ten-yararlandi-47ee679e/"
+  },
+  {
+   "id": "7cd193c6",
+   "title": "Beşiktaş, Süper Lig'de yarın Galatasaray'ı ağırlayacak",
+   "summary": "Beşiktaş, Trendyol Süper Lig'in 13. haftasındaki derbide yarın Galatasaray'ı konuk edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-super-ligde-yarin-galatasarayi-agirlayacak/4141767",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T06:21:53+00:00",
+   "url": "/haber/besiktas-super-lig-de-yarin-galatasaray-i-agirlayacak-7cd193c6/"
+  },
+  {
+   "id": "f5e41dd6",
+   "title": "Motosiklete tekme atan otomobil sürücüsüne 185 bin TL ceza",
+   "summary": "Güngören'de trafikte tartıştığı kadın sürücünün motosikletine tekme atan otomobil sürücüsü Ö.F.A.(22) yakalanarak gözaltına alındı. Sürücüye 185 bin 662 TL ceza uygulandı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-motosiklete-tekme-atan-otomobil-surucusune-185-bin-tl-ceza-1753080",
+   "image": "https://images.ntv.com.tr/images/GUNGORENDE-MOTOSIKLETE-TEKME-ATAN-OTOMO_1631795_485234-324010(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T06:20:26+00:00",
+   "url": "/haber/motosiklete-tekme-atan-otomobil-surucusune-185-bin-tl-ceza-f5e41dd6/"
+  },
+  {
+   "id": "1a36fa29",
+   "title": "Musk, Google'ın yapay zeka modelleri için SpaceX'ten daha fazla işlem kapasitesi kiralayabileceğini belirtti",
+   "summary": "SpaceX'in Üst Yöneticisi (CEO) Elon Musk, Google'ın yapay zeka modelleri için SpaceX'ten daha fazla işlem kapasitesi kiralayabileceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/musk-googlein-yapay-zeka-modelleri-icin-spacexten-daha-fazla-islem-kapasitesi-kiralayabilecegini-belirtti/4141764",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T06:19:54+00:00",
+   "url": "/haber/musk-google-in-yapay-zeka-modelleri-icin-spacex-ten-daha-fazla-islem-k-1a36fa29/"
+  },
+  {
+   "id": "44cef741",
+   "title": "İran ordusu: ABD, Hürmüzgan'da balıkçı teknesine İHA saldırısı düzenledi",
+   "summary": "İran ordusu, Hürmüzgan eyaletine bağlı Sirik kentinde bir balıkçı teknesinin ABD tarafından insansız hava aracıyla (İHA) hedef alındığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-abd-hurmuzganda-balikci-teknesine-iha-saldirisi-duzenledi/4141763",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T06:18:26+00:00",
+   "url": "/haber/iran-ordusu-abd-hurmuzgan-da-balikci-teknesine-iha-saldirisi-duzenledi-44cef741/"
+  },
+  {
+   "id": "350fe7ca",
+   "title": "Moldova'ya bağlı Gagauz Özerk Yeri'nde halk, başkanını seçmek için ikinci kez sandık başında",
+   "summary": "Seçimde Moldova Parlamentosu Milletvekili Aleksandr Stoyanoglo ve parlamentodaki Sosyalistler Partisinin aday gösterdiği Fiodor Gagauz yarışıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/moldovaya-bagli-gagauz-ozerk-yerinde-halk-baskanini-secmek-icin-ikinci-kez-sandik-basinda/4141762",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T06:13:23+00:00",
+   "url": "/haber/moldova-ya-bagli-gagauz-ozerk-yeri-nde-halk-baskanini-secmek-icin-ikin-350fe7ca/"
   },
   {
    "id": "bd13606a",
@@ -123,15 +200,15 @@
    "url": "/haber/iran-ordusu-hurmuz-bogazi-nda-bir-petrol-tankeri-mayina-carparak-alev-dfb65896/"
   },
   {
-   "id": "6a59eee8",
-   "title": "Eisenkot ile Netanyahu ulusal birlik hükümeti ihtimalini pazar müzakere etme konusunda anlaştı",
-   "summary": "Yashar Partisi lideri Gadi Eisenkot, dönüşümlü başbakanlığı ilk olarak kendisinin üstlenmesi şartından vazgeçtiğini açıklayan geçici Başbakan Binyamin Netanyahu ile pazar günü “ulusal birlik hükümeti” müzakeresi…",
-   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-ile-netanyahu-ulusal-birlik-hukumeti-ihtimalini-pazar-muzakere-etme-konusunda-anlasti/4141725",
+   "id": "b285f87b",
+   "title": "Eisenkot ile Netanyahu ulusal birlik hükümeti ihtimalini müzakere etme konusunda anlaştı",
+   "summary": "Yashar Partisi lideri Gadi Eisenkot, dönüşümlü başbakanlığı ilk olarak kendisinin üstlenmesi şartından vazgeçtiğini açıklayan geçici Başbakan Binyamin Netanyahu ile “ulusal birlik hükümeti” müzakeresi gerçekleştirme…",
+   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-ile-netanyahu-ulusal-birlik-hukumeti-ihtimalini-muzakere-etme-konusunda-anlasti/4141725",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-11-28T21:49:18+00:00",
-   "url": "/haber/eisenkot-ile-netanyahu-ulusal-birlik-hukumeti-ihtimalini-pazar-muzaker-6a59eee8/"
+   "url": "/haber/eisenkot-ile-netanyahu-ulusal-birlik-hukumeti-ihtimalini-muzakere-etme-b285f87b/"
   },
   {
    "id": "9f74f467",
@@ -233,28 +310,6 @@
    "url": "/haber/abd-baskani-trump-medyanin-super-zeka-yerine-yapay-zeka-ifadesini-kull-1a78b243/"
   },
   {
-   "id": "6d1d2886",
-   "title": "Ankara Cumhuriyet Başsavcılığı Soğuksu Milli Parkı'nda 2 boz ayının vurulmasına ilişkin soruşturma başlattı",
-   "summary": "Ankara Cumhuriyet Başsavcılığı, Kızılcahamam'daki Soğuksu Milli Parkı'nda 2 boz ayının vurulmasına ilişkin soruşturma başlattı.",
-   "link": "https://www.aa.com.tr/tr/gundem/ankara-cumhuriyet-bassavciligi-soguksu-milli-parkinda-2-boz-ayinin-vurulmasina-iliskin-sorusturma-baslatti/4141705",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T20:53:59+00:00",
-   "url": "/haber/ankara-cumhuriyet-bassavciligi-soguksu-milli-parki-nda-2-boz-ayinin-vu-6d1d2886/"
-  },
-  {
-   "id": "4691e86d",
-   "title": "Formula 1 Katar Grand Prix'sinde pole pozisyonu Russell'ın",
-   "summary": "Formula 1 Dünya Şampiyonası'nda sezonun 22. etabı Katar Grand Prix'sine, Mercedes'in Britanyalı pilotu George Russell ilk sıradan başlayacak.",
-   "link": "https://www.aa.com.tr/tr/spor/formula-1-katar-grand-prixsinde-pole-pozisyonu-russellin/4141701",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T20:38:25+00:00",
-   "url": "/haber/formula-1-katar-grand-prix-sinde-pole-pozisyonu-russell-in-4691e86d/"
-  },
-  {
    "id": "a04e0b86",
    "title": "Ünlü yönetmen, yeni filmini yapay zekâ aracı Seedance 2.0 ile yapıyor",
    "summary": "Yapay zekâ araçları artık ünlü yönetmenlerin bile film yapacağı seviyeye ulaşmış durumda. Nitekim bu hafta bir yönetmen daha yeni filmini yapay zekâ ile yapacağını duyurdu.",
@@ -277,17 +332,6 @@
    "url": "/haber/openai-apple-i-sabotajla-sucladi-7f2927d0/"
   },
   {
-   "id": "9146af81",
-   "title": "ABD'de \"Efsane Cuma\"da çevrim içi harcamalar 13 milyar doları aştı",
-   "summary": "ABD'de çevrim içi harcamalar, indirimli alışveriş kampanyalarının yoğunlaştığı \"Efsane Cuma\" gününde geçen yılın aynı dönemine göre yüzde 11 artarak 13,1 milyar dolara ulaştı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-efsane-cumada-cevrim-ici-harcamalar-13-milyar-dolari-asti/4141681",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T19:58:33+00:00",
-   "url": "/haber/abd-de-efsane-cuma-da-cevrim-ici-harcamalar-13-milyar-dolari-asti-9146af81/"
-  },
-  {
    "id": "0b596f8f",
    "title": "Atatürk büstünü çaldılar, satamayınca ormana attılar",
    "summary": "Zonguldak'ta okul bahçesindeki Atatürk büstünü çalan 2 şüpheli, büstü hurdacıya satmayınca ormanlık alana attı. Jandarmanın 10 günlük çalışması sonucu yakalanan şüpheliler tutuklandı.",
@@ -297,17 +341,6 @@
    "category": "gundem",
    "date": "2026-11-28T19:53:01+00:00",
    "url": "/haber/ataturk-bustunu-caldilar-satamayinca-ormana-attilar-0b596f8f/"
-  },
-  {
-   "id": "7aa31f12",
-   "title": "Fransa'da polis Marsilya, Nancy ve Lyon kentlerinde göstericilere biber gazıyla müdahale etti",
-   "summary": "Farklı derneklerin ve Sarı Yelekliler'in çağrısıyla gösterilerin düzenlendiği Fransa'da polis Marsilya, Nancy ve Lyon kentlerinde göstericilere biber gazıyla müdahalede bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/fransada-polis-marsilya-nancy-ve-lyon-kentlerinde-gostericilere-biber-gaziyla-mudahale-etti/4141674",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T19:51:47+00:00",
-   "url": "/haber/fransa-da-polis-marsilya-nancy-ve-lyon-kentlerinde-gostericilere-biber-7aa31f12/"
   },
   {
    "id": "9f215922",
@@ -330,17 +363,6 @@
    "category": "gundem",
    "date": "2026-11-28T19:47:19+00:00",
    "url": "/haber/fizik-tedavi-icin-gitti-ameliyatlik-oldu-aile-suc-duyurusunda-bulundu-05cef639/"
-  },
-  {
-   "id": "20af95a8",
-   "title": "Selçuk Bayraktar, Baykar'ın teknoloji geliştirme hızını anlattı",
-   "summary": "Baykar Yönetim Kurulu Başkanı Bayraktar, \"Bütün Avrupa'nın bir yılda yaptığı yeniliği ve testi bir günde yapıyoruz Baykar'da. Her gün yeni bir mühimmat, yeni bir elektronik harp sistemi, yeni bir yazılım, yeni bir…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/selcuk-bayraktar-baykarin-teknoloji-gelistirme-hizini-anlatti/4141671",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T19:41:37+00:00",
-   "url": "/haber/selcuk-bayraktar-baykar-in-teknoloji-gelistirme-hizini-anlatti-20af95a8/"
   },
   {
    "id": "82d97263",
@@ -519,17 +541,6 @@
    "url": "/haber/dikey-tarimda-gunes-enerjisi-potansiyeli-ortaya-cikti-yuzde-37-lik-kat-7ed29de1/"
   },
   {
-   "id": "37d82143",
-   "title": "Bolu'da 10 kız çocuğu bulundu. Bakan Göktaş: Teftiş başlatıldı",
-   "summary": "Bolu'da kaybolan 10 kız çocuğu ile 3 görevlinin bulunmasına ilişkin, Aile ve Sosyal Hizmetler Bakanlığı tarafından teftiş başlatıldı. Sosyal medya paylaşımlarına ilişkin de soruşturma başlatıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/boluda-10-kiz-cocugu-bulundu-bakan-goktas-teftis-baslatildi-1753033",
-   "image": "https://images.ntv.com.tr/images/AA-20261128-43207122-43207120-YEDIGOLLER_BOLGESINDE_MAHSUR_KALDIKTAN_SONRA_ULASILAN_ARACIN_GUZERGAHI_GORUNTULENDI-535074.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T16:28:04+00:00",
-   "url": "/haber/bolu-da-10-kiz-cocugu-bulundu-bakan-goktas-teftis-baslatildi-37d82143/"
-  },
-  {
    "id": "4d630d79",
    "title": "Gençlere Ücretsiz Yazılım Eğitimi! Tarihi Şeker Han Yazılım Okulu Oldu, Bakan Kacır ile konuştuk",
    "summary": "Tarihi Şeker Han, gençlere ücretsiz yazılım okulu ve girişim ofisi oldu! Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır ile merak edilenleri konuştuk.",
@@ -693,17 +704,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T13:30:00+00:00",
    "url": "/haber/yeni-apple-product-red-urunleri-haftaya-geliyor-b2898090/"
-  },
-  {
-   "id": "88c0d071",
-   "title": "OnePlus'tan yeni tablet geliyor",
-   "summary": "OnePlus Pad Go 2R adlı yeni bir tabletin hazırlandığı iddia edildi. Sızıntıya göre cihaz 9 Aralık'ta Hindistan'da tanıtılacak.",
-   "link": "https://shiftdelete.net/oneplus-pad-go-2r-tablet-hindistan-cikis-tarihi",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/oneplus-pad-go-2r-kapak-2811.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-28T13:26:33+00:00",
-   "url": "/haber/oneplus-tan-yeni-tablet-geliyor-88c0d071/"
   },
   {
    "id": "43e9f9dc",
