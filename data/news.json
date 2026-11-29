@@ -1,6 +1,72 @@
 {
- "updated": "2026-11-29T15:01:04.243292+00:00",
+ "updated": "2026-11-29T15:30:55.569838+00:00",
  "items": [
+  {
+   "id": "0a5a6607",
+   "title": "ABD Hava Kuvvetleri’nin en kritik bilgi işlem platformu hacklendi",
+   "summary": "ABD Hava Kuvvetleri'nin en büyük bulut bilişim platformlarından Cloud One siber saldırıya uğradı. Askeri operasyonlar, personel ve lojistik bilgiler başta olmak üzere kritik sistemler tehlikede.",
+   "link": "https://www.donanimhaber.com/abd-hava-kuvvetleri-nin-en-kritik-bilgi-islem-platformu-hacklendi--213526",
+   "image": "https://www.donanimhaber.com/images/images/haber/213526/1200x675abd-hava-kuvvetleri-nin-en-kritik-bilgi-islem-platformu-hacklendi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-11-29T15:30:00+00:00",
+   "url": "/haber/abd-hava-kuvvetleri-nin-en-kritik-bilgi-islem-platformu-hacklendi-0a5a6607/"
+  },
+  {
+   "id": "5d3c4f3c",
+   "title": "İspanya'da genel seçim: İspanyollar kritik seçimde sandık başında, katılım yüksek",
+   "summary": "İspanya'da erken genel seçimde oy verme işlemi devam ediyor. Sosyalist Başbakan Pedro Sanchez, milletvekillerinin ülkenin konut yasalarında planlanan değişiklikleri reddetmesinin ardından genel seçimin sekiz ay erken…",
+   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T15:21:50+00:00",
+   "url": "/haber/ispanya-da-genel-secim-ispanyollar-kritik-secimde-sandik-basinda-katil-5d3c4f3c/"
+  },
+  {
+   "id": "7ffd6087",
+   "title": "İstanbul'da 'ekmek ve özgürlük' mitingine binlerce kişi katıldı",
+   "summary": "İstanbul'un Kartal ilçesinde 130'dan fazla kurum ve oluşumun çağrısıyla \"Yoksulluğa, yolsuzluğa ve emperyalist savaşa karşı adalet, ekmek ve özgürlük\" mitingi apıldı. Yoğun yağışa karşın, alanda binlerce kişi toplandı.",
+   "link": "https://www.bbc.com/turkce/articles/ckpqr5qznvpno?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4972/live/07df1530-ec08-11f1-a094-5fdc692f3e33.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T15:19:15+00:00",
+   "url": "/haber/istanbul-da-ekmek-ve-ozgurluk-mitingine-binlerce-kisi-katildi-7ffd6087/"
+  },
+  {
+   "id": "30a2e6b4",
+   "title": "MotoGP'de Valencia Grand Prix'sini Raul Fernandez kazandı",
+   "summary": "MotoGP Dünya Şampiyonası'nda sezonun 22. ve son yarışı Valencia Grand Prix'sini, SuperFile Trackhouse takımından İspanyol Raul Fernandez kazandı.",
+   "link": "https://www.aa.com.tr/tr/spor/motogpde-valencia-grand-prixsini-raul-fernandez-kazandi/4142184",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T15:15:09+00:00",
+   "url": "/haber/motogp-de-valencia-grand-prix-sini-raul-fernandez-kazandi-30a2e6b4/"
+  },
+  {
+   "id": "3efbec7b",
+   "title": "Telnet, Windows'tan tamamen kaldırılıyor",
+   "summary": "Microsoft, Windows Telnet istemcisini kullanımdan kaldırılan özellikler listesine ekledi. Kökeni 1969'a dayanan araç, gelecekteki bir sürümde tamamen çıkarılacak.",
+   "link": "https://shiftdelete.net/windows-telnet-istemcisi-kaldiriliyor",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/windows-telnet-istemcisi-kaldiriliyor-kapak-2911.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-29T15:07:19+00:00",
+   "url": "/haber/telnet-windows-tan-tamamen-kaldiriliyor-3efbec7b/"
+  },
+  {
+   "id": "eadb0232",
+   "title": "Hem 'sihirli' hem de öldüren ilk mantarı keşfeden öğrenci",
+   "summary": "Bir öğrencinin sıradan küçük kahverengi bir mantara duyduğu merak, bilim insanlarının mantarlar hakkındaki bilgilerini değiştiren bir keşfi beraberinde getirdi.",
+   "link": "https://www.bbc.com/turkce/articles/cmvg2j2893ydo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0db6/live/b16cbba0-ea5c-11f1-99b6-a35a62fa4264.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T15:04:24+00:00",
+   "url": "/haber/hem-sihirli-hem-de-olduren-ilk-mantari-kesfeden-ogrenci-eadb0232/"
+  },
   {
    "id": "7a130ccf",
    "title": "Telegram'dan iPhone kullanıcılarına kritik bir güvenlik uyarısı",
@@ -46,6 +112,28 @@
    "url": "/haber/antalya-da-bir-kadini-darbeden-kurye-tutuklandi-b19ba5bc/"
   },
   {
+   "id": "4a831f5c",
+   "title": "Başakşehir, deplasmandan 3 puanla ayrıldı",
+   "summary": "Trendyol Süper Lig'in 13. haftasında İstanbul Başakşehir, deplasmanda Eyüpspor'u 5-1 mağlup etti.",
+   "link": "https://www.aa.com.tr/tr/spor/basaksehir-deplasmandan-3-puanla-ayrildi/4142161",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T14:44:46+00:00",
+   "url": "/haber/basaksehir-deplasmandan-3-puanla-ayrildi-4a831f5c/"
+  },
+  {
+   "id": "3c0ef837",
+   "title": "BM'nin taksim kararının üzerinden 79 yıl geçmesine rağmen Filistin Devleti hala kurulamadı",
+   "summary": "Filistinlilerin 1947'de tarihi topraklarının yüzde 43'üne yetinmeye zorlanmasından 1967 sınırlarında devlet kurma mücadelesine uzanan süreç, İsrail'in işgal ve yasa dışı yerleşim politikalarıyla toprakların giderek…",
+   "link": "https://www.aa.com.tr/tr/dunya/bmnin-taksim-kararinin-uzerinden-79-yil-gecmesine-ragmen-filistin-devleti-hala-kurulamadi/4142159",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T14:43:35+00:00",
+   "url": "/haber/bm-nin-taksim-kararinin-uzerinden-79-yil-gecmesine-ragmen-filistin-dev-3c0ef837/"
+  },
+  {
    "id": "904476f5",
    "title": "Hugging Face'teki modellerde Windows zararlısı",
    "summary": "Hugging Face'te zararlı yapay zeka modelleri ortaya çıktı. İçine Windows zararlısı gizlenen beş GGUF model 2.428 kez indirildi.",
@@ -79,17 +167,6 @@
    "url": "/haber/jailbreak-li-ps5-pro-da-gta-vi-hiz-rekoru-100fps-ustune-cikildi-4cba57bf/"
   },
   {
-   "id": "5d3c4f3c",
-   "title": "İspanya'da genel seçim: İspanyollar kritik seçimde sandık başında",
-   "summary": "İspanya'da erken genel seçimde oy verme işlemi devam ediyor. Sosyalist Başbakan Pedro Sanchez, milletvekillerinin ülkenin konut yasalarında planlanan değişiklikleri reddetmesinin ardından genel seçimin sekiz ay erken…",
-   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-29T14:19:40+00:00",
-   "url": "/haber/ispanya-da-genel-secim-ispanyollar-kritik-secimde-sandik-basinda-5d3c4f3c/"
-  },
-  {
    "id": "76f61e50",
    "title": "Rize'de çay bahçesine insansız hava aracı düştü",
    "summary": "Rize'nin Çayeli ilçesindeki bir çay bahçesine insansız hava aracı düştü.",
@@ -99,6 +176,17 @@
    "category": "gundem",
    "date": "2026-11-29T14:13:44+00:00",
    "url": "/haber/rize-de-cay-bahcesine-insansiz-hava-araci-dustu-76f61e50/"
+  },
+  {
+   "id": "ffa3b02d",
+   "title": "TRT ortak yapımı \"Nils ve Uçan Kaz Bulutların Ötesinde\" filminin galası yapıldı",
+   "summary": "TRT ortak yapımı animasyon sinema filmi \"Nils ve Uçan Kaz Bulutların Ötesinde\"nin galası Biletinial Torun Center Sinemaları'nda gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-nils-ve-ucan-kaz-bulutlarin-otesinde-filminin-galasi-yapildi/4142134",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T14:12:04+00:00",
+   "url": "/haber/trt-ortak-yapimi-nils-ve-ucan-kaz-bulutlarin-otesinde-filminin-galasi-ffa3b02d/"
   },
   {
    "id": "9cfd4198",
@@ -277,17 +365,6 @@
    "url": "/haber/xiaomi-den-ipad-mini-ye-rakip-tablet-iddiasi-01222897/"
   },
   {
-   "id": "57b6551d",
-   "title": "Filistin, İsrail'in engelleri kaldırması halinde seçim tarihini öne almaya hazır olduğunu bildirdi",
-   "summary": "Filistin yönetimi, İsrail'in engellerini kaldırması ve gerekli koşulların sağlanması halinde Eylül 2027'de yapılması planlanan yasama ve devlet başkanlığı seçimlerini 2027'nin ilk yarısına çekmeye hazır olduğunu…",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-israilin-engelleri-kaldirmasi-halinde-secim-tarihini-one-almaya-hazir-oldugunu-bildirdi/4142091",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T13:04:18+00:00",
-   "url": "/haber/filistin-israil-in-engelleri-kaldirmasi-halinde-secim-tarihini-one-alm-57b6551d/"
-  },
-  {
    "id": "d50ef18f",
    "title": "Samsung Galaxy S27 Ultra'nın gece çekim performansı önemli ölçüde iyileşecek",
    "summary": "Samsung, Galaxy S27 Ultra ile gece fotoğrafçılığında çıtayı yükseltmeye hazırlanıyor. Yeni kamera sisteminin düşük ışık performansını önemli ölçüde iyileştireceği iddia ediliyor.",
@@ -299,17 +376,6 @@
    "url": "/haber/samsung-galaxy-s27-ultra-nin-gece-cekim-performansi-onemli-olcude-iyil-d50ef18f/"
   },
   {
-   "id": "54e04898",
-   "title": "Gazze Sağlık Bakanlığından İsrail'in MSF kliniğine düzenlediği saldırı için \"uluslararası soruşturma\" talebi",
-   "summary": "Gazze'deki Sağlık Bakanlığı, İsrail ordusunun Gazze kentinde Sınır Tanımayan Doktorlar (MSF) kliniğine düzenlediği saldırıyla ilgili bağımsız uluslararası soruşturma komisyonu kurulmasını ve sorumluların uluslararası…",
-   "link": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligindan-israilin-msf-klinigine-duzenledigi-saldiri-icin-uluslararasi-sorusturma-talebi/4142082",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T12:46:23+00:00",
-   "url": "/haber/gazze-saglik-bakanligindan-israil-in-msf-klinigine-duzenledigi-saldiri-54e04898/"
-  },
-  {
    "id": "05a989b0",
    "title": "İstanbul'u sağanak ve fırtına vurdu. Vali Gül: 32 hemşehrimiz şimdiye kadar kurtarıldı",
    "summary": "İstanbul Valisi Davut Gül, selin meydana geldiği Çatalca'da incelemelerde bulundu. Burada konuşan Vali Gül, \"32 hemşehrimiz şimdiye kadar kurtarıldı, bu bölgede mahsur kalan kimse kalmadı.\" dedi",
@@ -319,28 +385,6 @@
    "category": "gundem",
    "date": "2026-11-29T12:45:44+00:00",
    "url": "/haber/istanbul-u-saganak-ve-firtina-vurdu-vali-gul-32-hemsehrimiz-simdiye-ka-05a989b0/"
-  },
-  {
-   "id": "ffe7949d",
-   "title": "Futbol yayın ihalesi yarın gerçekleştirilecek",
-   "summary": "Türkiye Futbol Federasyonu (TFF), yarın gerçekleştirilecek yayın ihalesinin Türk futbolunun geleceğini şekillendireceğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/spor/futbol-yayin-ihalesi-yarin-gerceklestirilecek/4142079",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T12:43:38+00:00",
-   "url": "/haber/futbol-yayin-ihalesi-yarin-gerceklestirilecek-ffe7949d/"
-  },
-  {
-   "id": "f34cbb5c",
-   "title": "Dışişleri Bakanlığından \"Filistin Halkıyla Uluslararası Dayanışma Günü\" paylaşımı",
-   "summary": "Dışişleri Bakanlığı, bağımsız ve egemen bir Filistin Devleti kuruluncaya kadar Türkiye'nin dost ve kardeş Filistin halkının kutsal ve haklı davasında her daim yanında olacağını vurguladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-filistin-halkiyla-uluslararasi-dayanisma-gunu-paylasimi/4142078",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T12:42:06+00:00",
-   "url": "/haber/disisleri-bakanligindan-filistin-halkiyla-uluslararasi-dayanisma-gunu-f34cbb5c/"
   },
   {
    "id": "e12000ab",
@@ -871,17 +915,6 @@
    "url": "/haber/bayraktar-20-yillik-iha-hikayesini-anlatti-9b2ef851/"
   },
   {
-   "id": "caccb165",
-   "title": "Epic Games'in yeni ücretsiz oyunları belli oldu: İşte bu haftanın oyunları",
-   "summary": "Epic Games Store'un yeni ücretsiz oyunları belli oldu. 3 Aralık 10 Aralık tarihleri arasında bir oyun ücretsiz olarak kütüphaneye eklenebilecek. İşte detaylar.",
-   "link": "https://www.donanimhaber.com/epic-games-in-yeni-ucretsiz-oyunlari-belli-oldu-bu-hafta-ne-var--213515",
-   "image": "https://www.donanimhaber.com/images/images/haber/213515/1200x675epic-games-in-yeni-ucretsiz-oyunlari-belli-oldu-bu-hafta-ne-var.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-29T06:30:00+00:00",
-   "url": "/haber/epic-games-in-yeni-ucretsiz-oyunlari-belli-oldu-iste-bu-haftanin-oyunl-caccb165/"
-  },
-  {
    "id": "9a21a8df",
    "title": "Popüler Windows araçları zararlı yazılım dağıttı",
    "summary": "Q-Dir zararlı yazılım dağıtımında kullanıldı. Q-Dir ve DesktopOK'un resmi kurulum ve güncelleme dosyalarına Python tabanlı bir uzaktan erişim truva atı eklendi.",
@@ -926,17 +959,6 @@
    "url": "/haber/nurol-makina-dan-macaristan-da-yeni-adim-bd13606a/"
   },
   {
-   "id": "7605ae3e",
-   "title": "Anthropic'ten Claude sabotaj iddiasına yanıt",
-   "summary": "Claude sabotaj iddiası hafta sonu büyüdü. Anthropic suçlamaları reddetti, ancak Fable 5'in ilk iki gününde yapay zeka araştırması yanıtlarını düşürdüğünü kabul etti.",
-   "link": "https://shiftdelete.net/claude-sabotaj-iddiasi-anthropic-yanit",
-   "image": "https://ares.shiftdelete.net/2026/03/claude-code-kodlari-sizdirildi-anthropicin-2-5-milyar-dolarlik-sirri.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T05:17:36+00:00",
-   "url": "/haber/anthropic-ten-claude-sabotaj-iddiasina-yanit-7605ae3e/"
-  },
-  {
    "id": "298255fa",
    "title": "Ankara'ya kar geliyor",
    "summary": "Ankara'da hava sıcaklıkları hissedilir derecede azalacak. Hafta ortasından itibaren başkentte sıcaklıklar sıfırın altında 2 dereceye kadar düşecek. Kentin özellikle yüksek kesimlerinde salı gününden sonra karla karışık…",
@@ -948,17 +970,6 @@
    "url": "/haber/ankara-ya-kar-geliyor-298255fa/"
   },
   {
-   "id": "d430cee9",
-   "title": "Bolu'da çocukların kaybolmasıyla ilgili sosyal medya paylaşımlarına soruşturma",
-   "summary": "Bolu'da devlet korumasındaki çocuklardan haber alınamamasıyla ilgili sosyal medyada yapılan paylaşımlar hakkında İstanbul Cumhuriyet Başsavcılığı tarafından soruşturma başlatıldı.",
-   "link": "https://www.bbc.com/turkce/articles/cmx289847rl5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a40/live/c48d3280-eaa4-11f1-9541-edfa153772c7.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-28T17:14:27+00:00",
-   "url": "/haber/bolu-da-cocuklarin-kaybolmasiyla-ilgili-sosyal-medya-paylasimlarina-so-d430cee9/"
-  },
-  {
    "id": "da1db225",
    "title": "Mansur Yavaş'tan adaylık açıklaması: 'Bilgim yok'",
    "summary": "Yeni Parti Genel Başkanı Özgür Özel'in cumhurbaşkanı adaylığı konusunda yakında bir açıklama yapacağını söylemesinin ardından Ankara Belediye Başkanı Mansur Yavaş'a aday olma ihtimali soruldu.",
@@ -968,17 +979,6 @@
    "category": "gundem",
    "date": "2026-11-28T16:42:55+00:00",
    "url": "/haber/mansur-yavas-tan-adaylik-aciklamasi-bilgim-yok-da1db225/"
-  },
-  {
-   "id": "dd6f29d9",
-   "title": "Irak'ın sınır kapıları kararına İran'dan yanıt: 'Trump'ın politikalarını uygulamanın aygıtına dönüşmeyin'",
-   "summary": "İran dini liderinin danışmanı Muhammed Muhbir, Irak'ın iki ülke arasındaki sınır geçişlerine yönelik kısıtlamalar getirmesinin ardından, Bağdat yönetimini ABD Başkanı Donald Trump'ın politikalarını izlememesi konusunda…",
-   "link": "https://www.bbc.com/turkce/articles/ckvg2q1ql703o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d819/live/45dcf630-eb3c-11f1-afdd-5502a8be8b17.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-28T15:24:27+00:00",
-   "url": "/haber/irak-in-sinir-kapilari-kararina-iran-dan-yanit-trump-in-politikalarini-dd6f29d9/"
   },
   {
    "id": "a0977dc6",
