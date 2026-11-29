@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:30:54.282694+00:00",
+ "updated": "2026-11-29T06:01:05.164543+00:00",
  "items": [
   {
    "id": "6949ac11",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T05:30:00+00:00",
+   "date": "2026-11-29T06:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6949ac11/"
+  },
+  {
+   "id": "bd13606a",
+   "title": "Nurol Makina'dan Macaristan'da yeni adım",
+   "summary": "Nurol Makina Macaristan'daki varlığını büyütüyor. Macar Savunma Bakanı'nın ziyaretinde HMEI ile ortak girişim kurulması için Mutabakat Muhtırası imzalandı.",
+   "link": "https://shiftdelete.net/nurol-makina-macaristan-hmei-ortak-girisim",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/nurol-makina-macaristan-heyeti-kapak-2911.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-29T05:52:14+00:00",
+   "url": "/haber/nurol-makina-dan-macaristan-da-yeni-adim-bd13606a/"
+  },
+  {
+   "id": "20e3600a",
+   "title": "Cumhurbaşkanı Erdoğan, KADEM ekibiyle bir araya geldi",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kadın ve Demokrasi Vakfı (KADEM) ekibi ile bir araya geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1753062",
+   "image": "https://images.ntv.com.tr/images/ErdoğanKADEM-447989.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T05:50:09+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-20e3600a/"
+  },
+  {
+   "id": "21181a20",
+   "title": "Binance Blokzincir Haftası'nın son gününde yapay zeka ajanları ve tahmin piyasaları konuşulacak",
+   "summary": "Kripto para borsası Binance'in bu yıl Tayland'da düzenlediği \"Binance Blokzincir Haftası\", yapay zeka ajanları ve tahmin piyasaları gibi alanlara yönelik panel ve söyleşilerle sona erecek.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/binance-blokzincir-haftasinin-son-gununde-yapay-zeka-ajanlari-ve-tahmin-piyasalari-konusulacak/4141757",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T05:43:09+00:00",
+   "url": "/haber/binance-blokzincir-haftasi-nin-son-gununde-yapay-zeka-ajanlari-ve-tahm-21181a20/"
+  },
+  {
+   "id": "4cd8b243",
+   "title": "Hyundai Motor Türkiye Genel Müdürü Berkel anlattı. İzmit fabrikası niye önemli, IONIQ 3 ne sunuyor?",
+   "summary": "Saffet Üçüncü otomotiv tutkunlarıyla bu kez Hyundai Motor Türkiye Genel Müdürü Murat Berkel ile birlikte buluşuyor.",
+   "link": "https://www.ntv.com.tr/turkiye/hyundai-motor-turkiye-genel-muduru-berkel-anlatti-izmit-fabrikasi-niye-onemli-ioniq-3-ne-sunuyor-1752924",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-11-28081746-161124.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T05:37:13+00:00",
+   "url": "/haber/hyundai-motor-turkiye-genel-muduru-berkel-anlatti-izmit-fabrikasi-niye-4cd8b243/"
   },
   {
    "id": "7605ae3e",
@@ -77,17 +121,6 @@
    "category": "gundem",
    "date": "2026-11-28T22:17:33+00:00",
    "url": "/haber/iran-ordusu-hurmuz-bogazi-nda-bir-petrol-tankeri-mayina-carparak-alev-dfb65896/"
-  },
-  {
-   "id": "f3807108",
-   "title": "Denizlerde fırtına alarmı. Marmara ve Ege'de bazı feribot seferleri iptal edildi",
-   "summary": "Marmara ve Ege'de beklenen olumsuz hava koşulları nedeniyle bazı feribot seferleri iptal edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/denizlerde-firtina-alarmi-marmara-ve-egede-bazi-feribot-seferleri-iptal-edildi-1753032",
-   "image": "https://images.ntv.com.tr/images/gestaşgökçeadabozcada-477041.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T21:49:45+00:00",
-   "url": "/haber/denizlerde-firtina-alarmi-marmara-ve-ege-de-bazi-feribot-seferleri-ipt-f3807108/"
   },
   {
    "id": "6a59eee8",
@@ -308,17 +341,6 @@
    "category": "gundem",
    "date": "2026-11-28T19:41:37+00:00",
    "url": "/haber/selcuk-bayraktar-baykar-in-teknoloji-gelistirme-hizini-anlatti-20af95a8/"
-  },
-  {
-   "id": "aef6ea47",
-   "title": "İletişim Başkanı Duran: Dünyanın gözü önünde İsrail eliyle gerçekleştirilen bir soykırımı her platformda anlatıyoruz",
-   "summary": "İletişim Başkanı Duran \"Bu çağda dünyanın gözü önünde İsrail eliyle gerçekleştirilen ve 3 yılı aşkın süredir devam eden bir soykırımı her platformda anlatıyoruz. Tüm bu mesajlar tek bir amaca matuftur, insanlığın lehine…",
-   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-dunyanin-gozu-onunde-israil-eliyle-gerceklestirilen-bir-soykirimi-her-platformda-anlatiyoruz/4141668",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T19:35:35+00:00",
-   "url": "/haber/iletisim-baskani-duran-dunyanin-gozu-onunde-israil-eliyle-gerceklestir-aef6ea47/"
   },
   {
    "id": "82d97263",
@@ -684,17 +706,6 @@
    "url": "/haber/oneplus-tan-yeni-tablet-geliyor-88c0d071/"
   },
   {
-   "id": "5a06410e",
-   "title": "Tel örgülerden atlayıp sahaya girmişti. Çeşme Belediye Başkanı Lal Denizli hakkında işlem başlatıldı",
-   "summary": "İmren Alaçatıspor ile Çeşme Belediyespor arasında oynanan karşılaşmada tel örgülerden atlayarak sahaya giren Çeşme Belediye Başkanı Lal Denizli hakkında işlem başlatıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tel-orgulerden-atlayip-sahaya-girmisti-cesme-belediye-baskani-lal-denizli-hakkinda-islem-baslatildi-1753011",
-   "image": "https://images.ntv.com.tr/images/Başlıksız-18Nisan202612.29.23-1-323135.jpeg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-28T13:22:00+00:00",
-   "url": "/haber/tel-orgulerden-atlayip-sahaya-girmisti-cesme-belediye-baskani-lal-deni-5a06410e/"
-  },
-  {
    "id": "43e9f9dc",
    "title": "İstanbul için kuvvetli yağış uyarısı",
    "summary": "İstanbul Valiliği, gece saatlerinden itibaren etkili olması beklenen sağanak nedeniyle vatandaşları dikkatli olmaları konusunda uyardı.",
@@ -726,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T13:00:00+00:00",
    "url": "/haber/rusya-dan-tarihi-basari-nukleer-yakit-artik-tekrar-tekrar-kullanilabil-19965e9c/"
-  },
-  {
-   "id": "83bf2db2",
-   "title": "CATL'den 99 saniyede değişen batarya",
-   "summary": "CATL batarya değişimi ağı için 100 kWh'lik 30# Çikolata bataryayı tanıttı. Batarya istasyonda 99 saniyede değiştirilebiliyor.",
-   "link": "https://shiftdelete.net/catl-batarya-degisimi-30-cikolata-batarya-100-kwh",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/e82c52e82abcb6084e02f5c874e81eb9ec1851fe.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-28T12:57:08+00:00",
-   "url": "/haber/catl-den-99-saniyede-degisen-batarya-83bf2db2/"
   },
   {
    "id": "b666a2cc",
