@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:30:56.122642+00:00",
+ "updated": "2026-11-29T22:01:05.371366+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T21:30:00+00:00",
+   "date": "2026-11-29T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
+  },
+  {
+   "id": "d2417184",
+   "title": "Yunanistan, FIBA 2027 Dünya Kupası'na katılamayacak",
+   "summary": "2027 FIBA Dünya Kupası Avrupa Elemeleri'nde deplasmanda İspanya'ya 83-74 yenilen Yunanistan, turnuvaya katılma şansını matematiksel olarak kaybetti.",
+   "link": "https://www.aa.com.tr/tr/spor/yunanistan-fiba-2027-dunya-kupasina-katilamayacak/4142394",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T21:58:15+00:00",
+   "url": "/haber/yunanistan-fiba-2027-dunya-kupasi-na-katilamayacak-d2417184/"
+  },
+  {
+   "id": "5d3c4f3c",
+   "title": "İspanya seçimleri: Merkez sağdaki Halk Partisi zafer ilan etti",
+   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Seçime katılım yüzde 78.60 oranında gerçekleşti. İlk sonuçlar, sağ bloku önde olduğunu gösteriyor.",
+   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d9a/live/f2533140-ec3b-11f1-be29-e31c0c0834eb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T21:30:51+00:00",
+   "url": "/haber/ispanya-secimleri-merkez-sagdaki-halk-partisi-zafer-ilan-etti-5d3c4f3c/"
   },
   {
    "id": "e640d448",
@@ -35,15 +57,15 @@
    "url": "/haber/ispanya-neden-erken-secime-gitti-09427c91/"
   },
   {
-   "id": "5d3c4f3c",
-   "title": "İspanya seçimlerinin ilk sonuçları, sağ partileri önde gösteriyor",
-   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Seçime katılım yüzde 78.60 oranında gerçekleşti. İlk sonuçlar, sağ bloku önde olduğunu gösteriyor.",
-   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/932c/live/d0be84b0-ec33-11f1-8af5-9744093ca9e9.jpg",
-   "source": "BBC Turkish",
+   "id": "6ac0c17f",
+   "title": "Libya'dan AP'nin TürkiyeLibya deniz yetki anlaşmasına ilişkin kararına tepki",
+   "summary": "Libya Ulusal Birlik Hükümeti Dışişleri Bakanlığı, Avrupa Parlamentosu (AP) Genel Kurulu'nda, Türkiye ile Libya arasında 2019'da imzalanan deniz yetki alanlarının sınırlandırılmasına ilişkin mutabakat muhtırası hakkında…",
+   "link": "https://www.trthaber.com/haber/dunya/libyadan-apnin-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki-964823.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2496000/libya-turkiye-deniz-yetki-alanlari-2497415.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-11-29T21:18:45+00:00",
-   "url": "/haber/ispanya-secimlerinin-ilk-sonuclari-sag-partileri-onde-gosteriyor-5d3c4f3c/"
+   "date": "2026-11-29T21:18:00+00:00",
+   "url": "/haber/libya-dan-ap-nin-turkiyelibya-deniz-yetki-anlasmasina-iliskin-kararina-6ac0c17f/"
   },
   {
    "id": "7ccd687e",
@@ -442,17 +464,6 @@
    "url": "/haber/yapay-zeka-destekli-dudak-okuma-teknolojisinde-yeni-bir-rekor-0c8c2e8d/"
   },
   {
-   "id": "707dbedc",
-   "title": "Rusya akaryakıt ithalatını artırmayı planlıyor",
-   "summary": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkenin iç piyasasındaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-akaryakit-ithalatini-artirmayi-planliyor/4142230",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T16:56:19+00:00",
-   "url": "/haber/rusya-akaryakit-ithalatini-artirmayi-planliyor-707dbedc/"
-  },
-  {
    "id": "9c9617e5",
    "title": "Milyarlarca liralık borca faiz indirimi geliyor araç muayenesinde o belge de istenmeyecek",
    "summary": "Hazine ve Maliye Bakanlığı, vergi borcu gibi kamu alacakları için yeniden yapılandırmaya gidiyor. Tebliğ yakında çıkacak. Araç muayene sırasında sorulan borç yazısı da düzenleme kapsamında.",
@@ -556,7 +567,7 @@
    "title": "iPhone Duo'nun ekranı canlı yayında kırıldı",
    "summary": "iPhone Duo ekranı kırıldı ve o an canlı yayında kayda geçti. Koreli bir yayıncı telefonu kamera önünde açınca iç ekranın kırık olduğunu fark etti.",
    "link": "https://shiftdelete.net/iphone-duo-ekrani-canli-yayinda-kirildi",
-   "image": "https://shiftdelete.net/static/img/content/26-11/07/iphone-duo-apps.jpg",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/2feb45f1e4febdaceefc6284ce88ed7c37172e69.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-11-29T15:37:41+00:00",
@@ -578,7 +589,7 @@
    "title": "Telnet, Windows'tan tamamen kaldırılıyor",
    "summary": "Microsoft, Windows Telnet istemcisini kullanımdan kaldırılan özellikler listesine ekledi. Kökeni 1969'a dayanan araç, gelecekteki bir sürümde tamamen çıkarılacak.",
    "link": "https://shiftdelete.net/windows-telnet-istemcisi-kaldiriliyor",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/windows-telnet-istemcisi-kaldiriliyor-kapak-2911.webp",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/microsoft-sign-telnet-kapak-3011.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-11-29T15:07:19+00:00",
@@ -1012,17 +1023,6 @@
    "category": "gundem",
    "date": "2026-11-28T14:10:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulasi-ile-bir-araya-a0977dc6/"
-  },
-  {
-   "id": "43e9f9dc",
-   "title": "İstanbul için kuvvetli yağış uyarısı",
-   "summary": "İstanbul Valiliği, gece saatlerinden itibaren etkili olması beklenen sağanak nedeniyle vatandaşları dikkatli olmaları konusunda uyardı.",
-   "link": "https://www.trthaber.com/haber/turkiye/istanbul-icin-kuvvetli-yagis-uyarisi-964749.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2402000/istanbul-saganak-yagis-aa-2402309.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-28T13:07:00+00:00",
-   "url": "/haber/istanbul-icin-kuvvetli-yagis-uyarisi-43e9f9dc/"
   },
   {
    "id": "b8d86074",
