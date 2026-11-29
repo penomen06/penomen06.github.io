@@ -1,6 +1,50 @@
 {
- "updated": "2026-11-29T19:01:02.509934+00:00",
+ "updated": "2026-11-29T19:30:53.277212+00:00",
  "items": [
+  {
+   "id": "5d3c4f3c",
+   "title": "İspanyollar kritik seçimde sandık başına gitti, katılım yüksek",
+   "summary": "İspanya'da erken genel seçimde oy verme işlemi tamamlandı. İspanya İçişleri Bakanlığı verilerine göre, seçime katılım oranı %68'i aştı.",
+   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T19:29:02+00:00",
+   "url": "/haber/ispanyollar-kritik-secimde-sandik-basina-gitti-katilim-yuksek-5d3c4f3c/"
+  },
+  {
+   "id": "ad7dbcdd",
+   "title": "Sinop'ta toprak kayması nedeniyle 5 katlı bina boşaltıldı",
+   "summary": "Sinop'un Ayancık ilçesinde meydana gelen toprak kayması nedeniyle 5 katlı apartman tedbiren boşaltıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/sinopta-toprak-kaymasi-nedeniyle-5-katli-bina-bosaltildi-1753189",
+   "image": "https://images.ntv.com.tr/images/AA-20261129-43218241-43218239-SINOPTA_TOPRAK_KAYMASI_NEDENIYLE_5_KATLI_APARTMAN_BOSALTILDI-965559.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T19:23:44+00:00",
+   "url": "/haber/sinop-ta-toprak-kaymasi-nedeniyle-5-katli-bina-bosaltildi-ad7dbcdd/"
+  },
+  {
+   "id": "7a96b07e",
+   "title": "Xbox Elite Series 3 yine sızdırıldı",
+   "summary": "Xbox Elite Series 3 bir Reddit kullanıcısının prototipiyle yeniden sızdı. Kumandada LED ekran, iki değiştirilebilir pil ve çıkarılabilir ön panel görünüyor.",
+   "link": "https://shiftdelete.net/xbox-elite-series-3-kumanda-sizinti-prototip",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/xbox-elite-series-3-sizinti-kapak-2911.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-29T19:16:09+00:00",
+   "url": "/haber/xbox-elite-series-3-yine-sizdirildi-7a96b07e/"
+  },
+  {
+   "id": "2d42f42a",
+   "title": "Husiler: Suudi Arabistan'da El-Osmaniye Gaz Tesisi ile Şedgum Gaz İstasyonu'nu hedef aldık",
+   "summary": "Husiler, Suudi Arabistan'da El-Ahsa'daki El-Osmaniye Gaz Tesisi ile Doğu Bölgesi'ndeki Şedgum Gaz İstasyonu'nu hedef aldıklarını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-el-osmaniye-gaz-tesisi-ile-sedgum-gaz-istasyonunu-hedef-aldik/4142311",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T19:09:19+00:00",
+   "url": "/haber/husiler-suudi-arabistan-da-el-osmaniye-gaz-tesisi-ile-sedgum-gaz-istas-2d42f42a/"
+  },
   {
    "id": "7bcb7803",
    "title": "HMD'den yapay zekalı ucuz Android telefon",
@@ -420,17 +464,6 @@
    "url": "/haber/abd-hava-kuvvetleri-nin-en-kritik-bilgi-islem-platformu-hacklendi-0a5a6607/"
   },
   {
-   "id": "5d3c4f3c",
-   "title": "İspanyollar kritik seçimde sandık başında, katılım yüksek",
-   "summary": "İspanya'da erken genel seçimde oy verme işlemi devam ediyor. Sosyalist Başbakan Pedro Sanchez, milletvekillerinin ülkenin konut yasalarında planlanan değişiklikleri reddetmesinin ardından genel seçimin sekiz ay erken…",
-   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-29T15:21:50+00:00",
-   "url": "/haber/ispanyollar-kritik-secimde-sandik-basinda-katilim-yuksek-5d3c4f3c/"
-  },
-  {
    "id": "7ffd6087",
    "title": "İstanbul'da 'ekmek ve özgürlük' mitingine binlerce kişi katıldı",
    "summary": "İstanbul'un Kartal ilçesinde 130'dan fazla kurum ve oluşumun çağrısıyla \"Yoksulluğa, yolsuzluğa ve emperyalist savaşa karşı adalet, ekmek ve özgürlük\" mitingi apıldı. Yoğun yağışa karşın, alanda binlerce kişi toplandı.",
@@ -440,17 +473,6 @@
    "category": "gundem",
    "date": "2026-11-29T15:19:15+00:00",
    "url": "/haber/istanbul-da-ekmek-ve-ozgurluk-mitingine-binlerce-kisi-katildi-7ffd6087/"
-  },
-  {
-   "id": "30a2e6b4",
-   "title": "MotoGP'de Valencia Grand Prix'sini Raul Fernandez kazandı",
-   "summary": "MotoGP Dünya Şampiyonası'nda sezonun 22. ve son yarışı Valencia Grand Prix'sini, SuperFile Trackhouse takımından İspanyol Raul Fernandez kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/motogpde-valencia-grand-prixsini-raul-fernandez-kazandi/4142184",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T15:15:09+00:00",
-   "url": "/haber/motogp-de-valencia-grand-prix-sini-raul-fernandez-kazandi-30a2e6b4/"
   },
   {
    "id": "3efbec7b",
@@ -695,17 +717,6 @@
    "url": "/haber/isgalci-israilliler-bati-seria-da-ispanyol-gazeteciye-saldirdi-915ac68c/"
   },
   {
-   "id": "7c395350",
-   "title": "HAVELSAN'dan NATO bilim havuzuna 2 uzman",
-   "summary": "HAVELSAN NATO Baş Bilim İnsanı Uzman Havuzuna iki uzman gönderiyor. Türkiye'den seçilen dokuz uzman arasında savunma şirketlerinden yalnız HAVELSAN yer aldı.",
-   "link": "https://shiftdelete.net/havelsan-nato-bas-bilim-insani-uzman-havuzu",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/havelsan-nato-uzman-havuzu-kapak-2911.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T11:37:23+00:00",
-   "url": "/haber/havelsan-dan-nato-bilim-havuzuna-2-uzman-7c395350/"
-  },
-  {
    "id": "4501b3ec",
    "title": "Casper Excalibur Gaming Laptop Rehberi: G920, G915, G870, G887 Karşılaştırması ve Fiyatları",
    "summary": "Casper Excalibur serisi 64.999 TL'den 307.755 TL'ye uzanıyor: bütçe için Excalibur G870, taşınabilirlik için Excalibur G915, büyük ekran için Excalibur G887, en yüksek performans için RTX 5090'lı Excalibur G920.",
@@ -924,17 +935,6 @@
    "category": "gundem",
    "date": "2026-11-29T08:17:36+00:00",
    "url": "/haber/ispanya-secimleri-sanchez-iktidarda-kalabilecek-mi-asiri-sagci-vox-kil-09427c91/"
-  },
-  {
-   "id": "eab4a205",
-   "title": "Emine Erdoğan'dan dünyaya Gazze çağrısı. \"Kalıcı ateşkes sağlanmalı\"",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, \"29 Kasım Filistin Halkıyla Uluslararası Dayanışma Günü\" dolayısıyla mesaj yayımladı.",
-   "link": "https://www.ntv.com.tr/turkiye/emine-erdogandan-dunyaya-gazze-cagrisi-kalici-ateskes-saglanmali-1753106",
-   "image": "https://images.ntv.com.tr/images/emineerdoğan-537471.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-29T07:57:55+00:00",
-   "url": "/haber/emine-erdogan-dan-dunyaya-gazze-cagrisi-kalici-ateskes-saglanmali-eab4a205/"
   },
   {
    "id": "9e8b51fa",
