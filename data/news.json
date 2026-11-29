@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:01:12.305509+00:00",
+ "updated": "2026-11-29T05:30:54.282694+00:00",
  "items": [
   {
    "id": "6949ac11",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T05:00:00+00:00",
+   "date": "2026-11-29T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6949ac11/"
+  },
+  {
+   "id": "7605ae3e",
+   "title": "Anthropic'ten Claude sabotaj iddiasına yanıt",
+   "summary": "Claude sabotaj iddiası hafta sonu büyüdü. Anthropic suçlamaları reddetti, ancak Fable 5'in ilk iki gününde yapay zeka araştırması yanıtlarını düşürdüğünü kabul etti.",
+   "link": "https://shiftdelete.net/claude-sabotaj-iddiasi-anthropic-yanit",
+   "image": "https://ares.shiftdelete.net/2026/03/claude-code-kodlari-sizdirildi-anthropicin-2-5-milyar-dolarlik-sirri.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-29T05:17:36+00:00",
+   "url": "/haber/anthropic-ten-claude-sabotaj-iddiasina-yanit-7605ae3e/"
+  },
+  {
+   "id": "dd9143ec",
+   "title": "Real Madrid'in 10 maçlık galibiyet serisine Alaves son verdi",
+   "summary": "İspanya Birinci Futbol Ligi'nin (LaLiga) 14. haftasında Real Madrid, sahasında Alaves'e 2-1 mağlup oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/real-madridin-10-maclik-galibiyet-serisine-alaves-son-verdi/4141742",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T05:10:38+00:00",
+   "url": "/haber/real-madrid-in-10-maclik-galibiyet-serisine-alaves-son-verdi-dd9143ec/"
+  },
+  {
+   "id": "7cd8a16b",
+   "title": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı",
+   "summary": "Türkiye'ye soğuk hava dalgası geliyor. İstanbul'da ise bugün şiddetlenen rüzgar, çarşamba gününe kadar hissedilen sıcaklıkları düşürecek.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058",
+   "image": "https://images.ntv.com.tr/images/AA-20261014-42753888-42753886-ISTANBULDA_SAGANAK_ETKILI_OLDU-449783.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T05:03:12+00:00",
+   "url": "/haber/kisliklari-cikartin-istanbul-da-hava-buz-kesecek-tum-ilcelere-sari-kod-7cd8a16b/"
   },
   {
    "id": "f8462ef0",
@@ -33,17 +66,6 @@
    "category": "teknoloji",
    "date": "2026-11-29T04:08:23+00:00",
    "url": "/haber/telegram-dan-iphone-kullanicilarina-uyari-89a7d0cf/"
-  },
-  {
-   "id": "7cd8a16b",
-   "title": "Kışlıkları çıkartın, İstanbul'da hava buz kesecek. Tüm ilçelere sarı kodlu uyarı yapıldı",
-   "summary": "Türkiye'de önümüzdeki hafta soğuk hava dalgası etkili oluyor. İstanbul'da bugün şiddetlenen rüzgar, çarşamba gününe kadar hissedilen sıcaklıkları düşerecek.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-kisliklari-cikartin-istanbulda-hava-buz-kesecek-tum-ilcelere-sari-kodlu-uyari-yapildi-1753058",
-   "image": "https://images.ntv.com.tr/images/AA-20261014-42753888-42753886-ISTANBULDA_SAGANAK_ETKILI_OLDU-449783.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-29T00:18:13+00:00",
-   "url": "/haber/kisliklari-cikartin-istanbul-da-hava-buz-kesecek-tum-ilcelere-sari-kod-7cd8a16b/"
   },
   {
    "id": "dfb65896",
@@ -363,17 +385,6 @@
    "category": "gundem",
    "date": "2026-11-28T18:31:00+00:00",
    "url": "/haber/ankara-ya-kar-geliyor-298255fa/"
-  },
-  {
-   "id": "1cf04ff5",
-   "title": "Kars'ta bir bozayı yavrularıyla mahallede yiyecek aradı",
-   "summary": "Kars'ın Sarıkamış ilçesinde bir bozayı, yavrularıyla geldiği mahallede çöp konteynerlerinde beslenmeye çalıştı.",
-   "link": "https://www.aa.com.tr/tr/gundem/karsta-bir-bozayi-yavrulariyla-mahallede-yiyecek-aradi/4141629",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-28T18:29:30+00:00",
-   "url": "/haber/kars-ta-bir-bozayi-yavrulariyla-mahallede-yiyecek-aradi-1cf04ff5/"
   },
   {
    "id": "f3429b24",
@@ -726,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-11-28T12:57:08+00:00",
    "url": "/haber/catl-den-99-saniyede-degisen-batarya-83bf2db2/"
-  },
-  {
-   "id": "72c50312",
-   "title": "TSMC A14 için tasarım dönemi başladı",
-   "summary": "TSMC A14 süreci müşterilerin çip tasarımına hazır hale geldi. 1,4 nm sınıfındaki süreçte üretim 2027'nin ikinci yarısında başlayacak.",
-   "link": "https://shiftdelete.net/tsmc-a14-1-4-nm-surec-cip-tasarimi-pdk",
-   "image": "https://ares.shiftdelete.net/2026/09/TSMC-1.4nm.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-28T12:24:41+00:00",
-   "url": "/haber/tsmc-a14-icin-tasarim-donemi-basladi-72c50312/"
   },
   {
    "id": "b666a2cc",
