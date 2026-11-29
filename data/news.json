@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:01:06.226669+00:00",
+ "updated": "2026-11-29T21:30:56.122642+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,19 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-29T21:00:00+00:00",
+   "date": "2026-11-29T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
   },
   {
+   "id": "e640d448",
+   "title": "Ambulansın camını kırıp sürücüsüne saldıran şüpheli gözaltına alındı",
+   "summary": "İzmir'de durdurduğu ambulansın camını kırıp, sürücüsünü darbeden R.A.Y., polis ekiplerince yakalanarak gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/ambulansin-camini-kirip-surucusune-saldiran-supheli-gozaltina-alindi-1753194",
+   "image": "https://images.ntv.com.tr/images/IZMIRDE-AMBULANSIN-CAMINI-KIRIP-SURUCUS_1633062_485563-167458.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-29T21:28:16+00:00",
+   "url": "/haber/ambulansin-camini-kirip-surucusune-saldiran-supheli-gozaltina-alindi-e640d448/"
+  },
+  {
+   "id": "09427c91",
+   "title": "İspanya neden erken seçime gitti?",
+   "summary": "İspanya'da sosyalist Başbakan Pedro Sanchez, milletvekillerinin İspanya'nın konut yasalarında planlanan değişiklikleri reddetmesinin ardından seçimi sekiz ay erkene aldı.",
+   "link": "https://www.bbc.com/turkce/articles/c6lywr2w8lrzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81cf/live/ee42c1d0-ec2a-11f1-b659-7b4e279c9af4.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T21:20:20+00:00",
+   "url": "/haber/ispanya-neden-erken-secime-gitti-09427c91/"
+  },
+  {
+   "id": "5d3c4f3c",
+   "title": "İspanya seçimlerinin ilk sonuçları, sağ partileri önde gösteriyor",
+   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Seçime katılım yüzde 78.60 oranında gerçekleşti. İlk sonuçlar, sağ bloku önde olduğunu gösteriyor.",
+   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/932c/live/d0be84b0-ec33-11f1-8af5-9744093ca9e9.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-29T21:18:45+00:00",
+   "url": "/haber/ispanya-secimlerinin-ilk-sonuclari-sag-partileri-onde-gosteriyor-5d3c4f3c/"
+  },
+  {
    "id": "7ccd687e",
-   "title": "İspanya seçimleri: Aşırı sağdaki VOX neyi savunuyordu?",
+   "title": "İspanya seçimleri: Aşırı sağdaki VOX neyi savunuyor?",
    "summary": "İspanya'da seçimin ilk sonuçları Feijóo'yı, İspanya'nın bir sonraki başbakanı olmaya en yakın isim olarak gösteriyor. Aşırı sağdaki İspanya'daki VOX partisinin lideri Santiago Abascal da ilk sonuçlara göre seçimin…",
    "link": "https://www.bbc.com/turkce/articles/c6gm3xv9vlxno?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffdc/live/60380830-ec36-11f1-a094-5fdc692f3e33.png",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-11-29T20:55:28+00:00",
-   "url": "/haber/ispanya-secimleri-asiri-sagdaki-vox-neyi-savunuyordu-7ccd687e/"
+   "url": "/haber/ispanya-secimleri-asiri-sagdaki-vox-neyi-savunuyor-7ccd687e/"
   },
   {
    "id": "9973f90d",
@@ -44,17 +77,6 @@
    "category": "gundem",
    "date": "2026-11-29T20:39:53+00:00",
    "url": "/haber/isitme-engelli-genc-guresciler-serbest-stilde-de-avrupa-sampiyonu-oldu-00d12ea7/"
-  },
-  {
-   "id": "5d3c4f3c",
-   "title": "İspanya'da yüksek katılımlı seçim: İlk sonuçlar sağı önde gösteriyor",
-   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Seçime katılım yüzde 78.60 oranında gerçekleşti. İlk sonuçlar, sağ bloku önde olduğunu gösteriyor.",
-   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/932c/live/d0be84b0-ec33-11f1-8af5-9744093ca9e9.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-29T20:33:36+00:00",
-   "url": "/haber/ispanya-da-yuksek-katilimli-secim-ilk-sonuclar-sagi-onde-gosteriyor-5d3c4f3c/"
   },
   {
    "id": "6b7f66bc",
@@ -90,15 +112,15 @@
    "url": "/haber/iran-devrim-muhafizlari-hurmuz-bogazi-nda-bugun-3-petrol-tankeri-mayin-aaf7dfa2/"
   },
   {
-   "id": "83d2d834",
-   "title": "İsrail güvenlik kabinesi, Trump'ın Gazze planına ilişkin ek adımları onaylamak için toplandı",
-   "summary": "İsrail güvenlik kabinesinin, ABD Başkanı Donald Trump yönetimi ve Gazze Barış Kurulu'ndan gelen baskıların ardından 20 maddelik Gazze planına ilişkin ek adımları onaylamak için toplandığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-guvenlik-kabinesi-trumpin-gazze-planina-iliskin-ek-adimlari-onaylamak-icin-toplandi/4142349",
+   "id": "0f667e5a",
+   "title": "İsrail, ABD baskısı sonucunda Uluslararası İstikrar Gücü'nün Gazze'ye girmesine izin verme kararı aldı",
+   "summary": "İsrail, uzun süredir ilerlemesine müsaade etmemesi nedeniyle baskı gördüğü ABD Başkanı Donald Trump'ın Gazze planı kapsamında, Uluslararası İstikrar Gücü'nün (ISF) ilk pilot grubunun Gazze'ye girmesine izin verme kararı…",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-abd-baskisi-sonucunda-uluslararasi-istikrar-gucunun-gazzeye-girmesine-izin-verme-karari-aldi/4142349",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-11-29T20:10:54+00:00",
-   "url": "/haber/israil-guvenlik-kabinesi-trump-in-gazze-planina-iliskin-ek-adimlari-on-83d2d834/"
+   "url": "/haber/israil-abd-baskisi-sonucunda-uluslararasi-istikrar-gucu-nun-gazze-ye-g-0f667e5a/"
   },
   {
    "id": "7ef95e67",
@@ -552,17 +574,6 @@
    "url": "/haber/abd-hava-kuvvetleri-nin-en-kritik-bilgi-islem-platformu-hacklendi-0a5a6607/"
   },
   {
-   "id": "7ffd6087",
-   "title": "İstanbul'da 'ekmek ve özgürlük' mitingine binlerce kişi katıldı",
-   "summary": "İstanbul'un Kartal ilçesinde 130'dan fazla kurum ve oluşumun çağrısıyla \"Yoksulluğa, yolsuzluğa ve emperyalist savaşa karşı adalet, ekmek ve özgürlük\" mitingi apıldı. Yoğun yağışa karşın, alanda binlerce kişi toplandı.",
-   "link": "https://www.bbc.com/turkce/articles/ckpqr5qznvpno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4972/live/07df1530-ec08-11f1-a094-5fdc692f3e33.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-29T15:19:15+00:00",
-   "url": "/haber/istanbul-da-ekmek-ve-ozgurluk-mitingine-binlerce-kisi-katildi-7ffd6087/"
-  },
-  {
    "id": "3efbec7b",
    "title": "Telnet, Windows'tan tamamen kaldırılıyor",
    "summary": "Microsoft, Windows Telnet istemcisini kullanımdan kaldırılan özellikler listesine ekledi. Kökeni 1969'a dayanan araç, gelecekteki bir sürümde tamamen çıkarılacak.",
@@ -858,17 +869,6 @@
    "category": "teknoloji",
    "date": "2026-11-29T09:31:08+00:00",
    "url": "/haber/gigabyte-in-sorunlar-nedeniyle-control-center-yazilimini-gelistiren-ek-0ae8a430/"
-  },
-  {
-   "id": "d361a652",
-   "title": "Dört çocuğunun annesini okul önünde katletti. \"Yaşananları torunlarımıza anlatmakta zorlanıyoruz\"",
-   "summary": "Bursa'da anaokuluna giden 5 yaşındaki kızlarını almaya gittiği okul önünde katledilen 4 çocuk annesi Filiz Yeşilyurt'un boşanma aşamasındaki eşiyle 16 yıl önce severek evlendiği öğrenildi.",
-   "link": "https://www.ntv.com.tr/turkiye/dort-cocugunun-annesini-okul-onunde-katletti-yasananlari-torunlarimiza-anlatmakta-zorlaniyoruz-1753123",
-   "image": "https://images.ntv.com.tr/images/okul-747466.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-29T09:25:38+00:00",
-   "url": "/haber/dort-cocugunun-annesini-okul-onunde-katletti-yasananlari-torunlarimiza-d361a652/"
   },
   {
    "id": "5467a5f3",
