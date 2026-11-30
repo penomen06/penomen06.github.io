@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:01:01.571710+00:00",
+ "updated": "2026-11-30T06:30:53.181822+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,8 +9,74 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T06:00:00+00:00",
+   "date": "2026-11-30T06:30:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
+  },
+  {
+   "id": "46ec7a7e",
+   "title": "Savunmada dev adım: MKE tesisinde sona gelindi",
+   "summary": "Kırıkkale'de inşa edilen MKE enerjik malzemeler fabrikası için geri sayım başladı. Çünkü bu dev proje, patlayıcı üretiminde dışa bağımlılığı ciddi oranda azaltacak.",
+   "link": "https://shiftdelete.net/mke-kirikkale-enerjik-malzemeler-fabrikasi-tnt-nitrik-asit",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/mke-kirikkale-enerjik-malzemeler-fabrikasi-kapak-3011.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-30T06:26:37+00:00",
+   "url": "/haber/savunmada-dev-adim-mke-tesisinde-sona-gelindi-46ec7a7e/"
+  },
+  {
+   "id": "5d3c4f3c",
+   "title": "İspanya seçimlerini sağ partiler kazandı, Başbakan Sanchez yenilgiyi kabul etti",
+   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Merkez sağdaki Halk Partisi seçim zaferi ilan etti.",
+   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a77f/live/b8202a70-ec84-11f1-b797-d5150bd7b577.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-30T06:19:38+00:00",
+   "url": "/haber/ispanya-secimlerini-sag-partiler-kazandi-basbakan-sanchez-yenilgiyi-ka-5d3c4f3c/"
+  },
+  {
+   "id": "0c063d50",
+   "title": "Renault Group Türkiye CEO’su Lionel Jaillet, Avrupa’nın “Made in EU” planı ve hibrit kotası hakkında konuştu",
+   "summary": "HaberTürk’ten Yiğitcan Yıldız tarafından aktarıldığı kadarıyla Renault Group Türkiye CEO’su Lionel Jaillet, halen belirsizliğin sürdüğü “Made in EU” konusunda, “Hepinize çok net bir mesaj verebilirim. Renault Grubu…",
+   "link": "https://www.log.com.tr/renault-group-turkiye-ceosu-lionel-jaillet-avrupanin-made-in-eu-plani-ve-hibrit-kotasi-hakkinda-konustu/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-30_09-15-44_GYOkv-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-11-30T06:18:25+00:00",
+   "url": "/haber/renault-group-turkiye-ceo-su-lionel-jaillet-avrupa-nin-made-in-eu-plan-0c063d50/"
+  },
+  {
+   "id": "dec6543c",
+   "title": "McLaren, S1’in “F1” benzerliği nedeniyle eski tasarımcısı Gordon Murray’e dava açtı",
+   "summary": "McLaren, efsanevi süper otomobili F1’i tasarlayan Gordon Murray’e, Monterey Car Week kapsamında görücüye çıkarılan S1 modeli nedeniyle sürpriz bir dava açtı. McLaren F1’in günümüze uyarlanmış versiyonu olarak ses…",
+   "link": "https://www.log.com.tr/mclaren-s1in-f1-benzerligi-nedeniyle-eski-tasarimcisi-gordon-murraye-dava-acti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-30_09-01-36_JNuPM-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-11-30T06:11:23+00:00",
+   "url": "/haber/mclaren-s1-in-f1-benzerligi-nedeniyle-eski-tasarimcisi-gordon-murray-e-dec6543c/"
+  },
+  {
+   "id": "a6ac89a6",
+   "title": "Gümrükler Muhafaza ekiplerinden Adana'da kaçak tütün mamulleri üreten iki fabrikaya operasyon",
+   "summary": "Ticaret Bakanlığı Gümrükler Muhafaza ekipleri, Adana'da kaçak tütün mamulleri üreten iki fabrikaya yönelik operasyonlarda 204 milyon 760 bin lira değerinde çok sayıda kaçak eşyaya el koydu.",
+   "link": "https://www.aa.com.tr/tr/gundem/gumrukler-muhafaza-ekiplerinden-adanada-kacak-tutun-mamulleri-ureten-iki-fabrikaya-operasyon/4142459",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T06:03:45+00:00",
+   "url": "/haber/gumrukler-muhafaza-ekiplerinden-adana-da-kacak-tutun-mamulleri-ureten-a6ac89a6/"
+  },
+  {
+   "id": "f26d1b86",
+   "title": "Küresel piyasalarda toparlanma eğilimi yeni haftada devam ediyor",
+   "summary": "Küresel piyasalar, ABD'de istihdam verilerinin ve yapay zeka alanında önemli gelişmelerin takip edileceği haftaya pozitif bir seyirle başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-toparlanma-egilimi-yeni-haftada-devam-ediyor/4142457",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T06:00:57+00:00",
+   "url": "/haber/kuresel-piyasalarda-toparlanma-egilimi-yeni-haftada-devam-ediyor-f26d1b86/"
   },
   {
    "id": "f3e04982",
@@ -22,6 +88,17 @@
    "category": "teknoloji",
    "date": "2026-11-30T05:59:27+00:00",
    "url": "/haber/telegram-ceo-sundan-iphone-kullanicilarina-hack-uyarisi-f3e04982/"
+  },
+  {
+   "id": "e894f062",
+   "title": "KKTC dijital tapu ve kadastro sistemine geçiyor",
+   "summary": "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Başbakanı Ünal Üstel, KKTC tapu ve kadastro sisteminin Türkiye'nin desteğiyle perşembe gününden itibaren dijital olarak hizmet vereceğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/kktc-dijital-tapu-ve-kadastro-sistemine-geciyor-/4142454",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T05:59:21+00:00",
+   "url": "/haber/kktc-dijital-tapu-ve-kadastro-sistemine-geciyor-e894f062/"
   },
   {
    "id": "b80582ed",
@@ -83,7 +160,7 @@
    "title": "Antigravity kullananlara Google hesap yasağı",
    "summary": "Yazılımcılar beklenmedik bir Google Antigravity hesap kapatma sorunu yaşıyor. Çünkü üçüncü taraf kodlama araçları kullananlar ciddi engellerle karşılaşıyor.",
    "link": "https://shiftdelete.net/google-antigravity-hesap-kapatma-gmail-drive",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/google-gemini-kapak-1711.webp",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/google-antigravity-logo-kapak-3011.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-11-30T04:23:41+00:00",
@@ -132,17 +209,6 @@
    "category": "gundem",
    "date": "2026-11-30T01:06:21+00:00",
    "url": "/haber/bir-ilcede-egitime-kar-engeli-c054d664/"
-  },
-  {
-   "id": "5d3c4f3c",
-   "title": "İspanya'da Halk Partisi lideri Alberto Nunez Feijoo seçim zaferini ilan etti",
-   "summary": "İspanya'da halk 1970'lerden bu yana en yüksek katılımla sandık başına gitti. Merkez sağdaki Halk Partisi seçim zaferi ilan etti. Alberto Nunez Feijoo'un Halk Partisi, oyların yüzde 32'sinden fazlasını almaya…",
-   "link": "https://www.bbc.com/turkce/articles/cmy5x0zx0ezvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e69c/live/1c76bc60-ec48-11f1-99a1-253766e7ad8b.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-29T23:03:35+00:00",
-   "url": "/haber/ispanya-da-halk-partisi-lideri-alberto-nunez-feijoo-secim-zaferini-ila-5d3c4f3c/"
   },
   {
    "id": "d2417184",
@@ -277,17 +343,6 @@
    "url": "/haber/israil-abd-baskisi-sonucunda-uluslararasi-istikrar-gucu-nun-gazze-ye-g-0f667e5a/"
   },
   {
-   "id": "7ef95e67",
-   "title": "Milli tenisçi İpek Öz, Arjantin'deki WTA 125 turnuvasında çiftler şampiyonu oldu",
-   "summary": "İpek Öz ile İtalyan Nuria Brancaccio, Arjantin Açık Kadınlar Tenis Turnuvası'nda çiftlerde şampiyonluğa ulaştı.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-arjantindeki-wta-125-turnuvasinda-ciftler-sampiyonu-oldu/4142341",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T20:00:23+00:00",
-   "url": "/haber/milli-tenisci-ipek-oz-arjantin-deki-wta-125-turnuvasinda-ciftler-sampi-7ef95e67/"
-  },
-  {
    "id": "6f6ed6e2",
    "title": "Isınmak için yaktıkları kamp ateşi patladı",
    "summary": "Batman’ın Kozluk ilçesinde kamp yapan 12 arkadaşın ısınmak için yaktığı ateşte patlama meydana geldi. Ateşin çevresindekiler olayı hafif sıyrıklarla atlatırken, patlama ve yaşanan panik anı kamerada.",
@@ -343,17 +398,6 @@
    "url": "/haber/xbox-elite-series-3-yine-sizdirildi-7a96b07e/"
   },
   {
-   "id": "61052f26",
-   "title": "Husiler: Suudi Arabistan'da gaz istasyonları da dahil 5 noktayı hedef aldık",
-   "summary": "Yemen'de İran destekli Husiler, Suudi Arabistan'ın El-Ahsa bölgesindeki El-Osmaniyye Gaz Tesisi ile Doğu Bölgesi'ndeki Şedgum Gaz İstasyonu'nun da aralarında bulunduğu hedeflere 5 saldırı düzenlediklerini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-gaz-istasyonlari-da-dahil-5-noktayi-hedef-aldik/4142311",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T19:09:19+00:00",
-   "url": "/haber/husiler-suudi-arabistan-da-gaz-istasyonlari-da-dahil-5-noktayi-hedef-a-61052f26/"
-  },
-  {
    "id": "7bcb7803",
    "title": "HMD'den yapay zekalı ucuz Android telefon",
    "summary": "HMD, 6.52 inç ekran, 5000 mAh batarya ve Android 16 Go Edition ile gelen yeni telefonunu piyasaya sürdü. Ucuz 4G akıllı telefon, 22 dili destekleyen yapay zeka asistanı sunuyor.",
@@ -398,17 +442,6 @@
    "url": "/haber/dune-3-kitaba-sadik-bir-uyarlama-gormek-isteyenleri-uzebilir-1be08130/"
   },
   {
-   "id": "9fa8a0ea",
-   "title": "İsrail'in ateşkese rağmen Lübnan'ın güneyine yönelik saldırıları sürüyor",
-   "summary": "İsrail ordusu ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki bölgelere topçu saldırıları düzenledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-lubnanin-guneyine-yonelik-saldirilari-suruyor/4142283",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T18:32:49+00:00",
-   "url": "/haber/israil-in-ateskese-ragmen-lubnan-in-guneyine-yonelik-saldirilari-suruy-9fa8a0ea/"
-  },
-  {
    "id": "485efee1",
    "title": "İsrail'de Netanyahu - Eisenkot görüşmesinden 'ulusal birlik hükümeti' çıkmadı",
    "summary": "Geçici Başbakan Benjamin Netanyahu, hükümeti kurmak için bir haftası olan Gadi Eisenkot ile görüştü. İsrail medyasındaki haberlerde, ciddi görüş ayrılıklarının devam ettiği ve müzakere ekipleri arasında başka görüşme…",
@@ -418,39 +451,6 @@
    "category": "gundem",
    "date": "2026-11-29T18:26:35+00:00",
    "url": "/haber/israil-de-netanyahu-eisenkot-gorusmesinden-ulusal-birlik-hukumeti-cikm-485efee1/"
-  },
-  {
-   "id": "cbf72ec9",
-   "title": "Formula 1 Katar Grand Prix'sini Kimi Antonelli kazandı",
-   "summary": "Formula 1 Dünya Şampiyonası'nda sezonun 22. yarışı Katar Grand Prix'sini, Mercedes'in İtalyan pilotu Kimi Antonelli kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/formula-1-katar-grand-prixsini-kimi-antonelli-kazandi/4142273",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T18:25:10+00:00",
-   "url": "/haber/formula-1-katar-grand-prix-sini-kimi-antonelli-kazandi-cbf72ec9/"
-  },
-  {
-   "id": "50e28dc4",
-   "title": "Yemen hükümeti, Husilerin Taiz'deki kuşatmasını kırma sözü verdi",
-   "summary": "Yemen Başkanlık Konseyi Başkanı Reşad el-Alimi, Husilerin ülkenin güneybatısındaki Taiz kentine yönelik kuşatmasını kıracaklarını taahhüt etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizdeki-kusatmasini-kirma-sozu-verdi/4142272",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T18:24:17+00:00",
-   "url": "/haber/yemen-hukumeti-husilerin-taiz-deki-kusatmasini-kirma-sozu-verdi-50e28dc4/"
-  },
-  {
-   "id": "adebf034",
-   "title": "Lille-Brüksel hattında meydana gelen kaza nedeniyle Eurostar'ın tren seferleri aksadı",
-   "summary": "Fransa’nın Lille şehri ile Belçika’nın başkenti Brüksel arasındaki hatta meydana gelen kaza nedeniyle yüksek hızlı tren hizmeti veren Eurostar’ın Avrupa genelindeki seferlerinde iptaller yaşandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/lille-bruksel-hattinda-meydana-gelen-kaza-nedeniyle-eurostarin-tren-seferleri-aksadi/4142271",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T18:21:18+00:00",
-   "url": "/haber/lille-bruksel-hattinda-meydana-gelen-kaza-nedeniyle-eurostar-in-tren-s-adebf034/"
   },
   {
    "id": "df254b3f",
@@ -594,6 +594,17 @@
    "category": "teknoloji",
    "date": "2026-11-29T16:38:17+00:00",
    "url": "/haber/200-yillik-cizim-gizemini-yapay-zeka-cozdu-62df72bf/"
+  },
+  {
+   "id": "4fb8873c",
+   "title": "TİKA Başkanı Eren, gençlerin kalkınma ve barışın tesisindeki rolüne dikkati çekti",
+   "summary": "Türk İşbirliği ve Koordinasyon Ajansı (TİKA) Başkanı Abdullah Eren, gençlerin TİKA'nın çalışmalarının merkezinde yer aldığını belirterek, \"Ortak mirasımızdan güç alarak kendi şekillendirdiğimiz bir geleceği birlikte…",
+   "link": "https://www.aa.com.tr/tr/gundem/tika-baskani-eren-genclerin-kalkinma-ve-barisin-tesisindeki-rolune-dikkati-cekti/4142222",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T16:33:04+00:00",
+   "url": "/haber/tika-baskani-eren-genclerin-kalkinma-ve-barisin-tesisindeki-rolune-dik-4fb8873c/"
   },
   {
    "id": "32afda5f",
@@ -827,17 +838,6 @@
    "url": "/haber/istanbul-u-saganak-ve-firtina-vurdu-vali-gul-32-hemsehrimiz-simdiye-ka-05a989b0/"
   },
   {
-   "id": "e12000ab",
-   "title": "Mercedes'ten çalışanlarına dev ayrılık primi",
-   "summary": "Mercedes-Benz ayrılık primi programıyla üretim dışındaki çalışanlarına gönüllü ayrılık karşılığında 422 bin euroya kadar ödeme önerecek.",
-   "link": "https://shiftdelete.net/mercedes-benz-abfindung-ayrilik-primi-422-bin-euro",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/mercedes-almanya-yatirim-durdurma-kapak-1311.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T12:36:17+00:00",
-   "url": "/haber/mercedes-ten-calisanlarina-dev-ayrilik-primi-e12000ab/"
-  },
-  {
    "id": "2e33e54c",
    "title": "Çatalca'da sel felaketi: Araçlar suya gömüldü, çok sayıda kişi botlarla kurtarıldı",
    "summary": "İstanbul Çatalca'da etkili olan sel nedeniyle bölgede bulunan dere taştı. Karamandere'de bulunan Karatepe Çıkmazı sokak ve çevresi su altında kaldı. Taşkın nedeniyle dereye yakın bir noktada park halinde bulunan araçlar…",
@@ -847,6 +847,17 @@
    "category": "gundem",
    "date": "2026-11-29T12:22:00+00:00",
    "url": "/haber/catalca-da-sel-felaketi-araclar-suya-gomuldu-cok-sayida-kisi-botlarla-2e33e54c/"
+  },
+  {
+   "id": "54da08a6",
+   "title": "Al Sharq Forum 2026'da \"Küresel Ekonomik Kriz ve Bölgesel Yansımaları\" paneli düzenlendi",
+   "summary": "İstanbul'da düzenlenen ve Anadolu Ajansının (AA) global iletişim ortağı olduğu Al Sharq Forum 2026 kapsamında \"Küresel Ekonomik Kriz ve Bölgesel Yansımaları\" paneli düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/al-sharq-forum-2026da-kuresel-ekonomik-kriz-ve-bolgesel-yansimalari-paneli-duzenlendi/4142057",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T12:14:25+00:00",
+   "url": "/haber/al-sharq-forum-2026-da-kuresel-ekonomik-kriz-ve-bolgesel-yansimalari-p-54da08a6/"
   },
   {
    "id": "915ac68c",
@@ -926,17 +937,6 @@
    "url": "/haber/iran-in-abd-ye-karsi-yuruttugu-askeri-operasyonlarda-starlink-i-kullan-f2d9ff73/"
   },
   {
-   "id": "0ae8a430",
-   "title": "Gigabyte’ın sorunlar nedeniyle Control Center yazılımını geliştiren ekibin tamamını kovduğu iddia ediliyor",
-   "summary": "Gigabyte Control Center (GCC) yazılımı bugün yine bir sıkıntıyla gündemde yer alıyor. Yapay zekadan yardım alınarak yapılan detaylı bir araştırma, GCC’nin Gigabyte’ın dahili ekrana ve RGB aydınlatmaya sahip bir GeForce…",
-   "link": "https://www.log.com.tr/gigabytein-sorunlar-nedeniyle-control-center-yazilimini-gelistiren-ekibin-tamamini-kovdugu-iddia-ediliyor/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-29_12-25-44_zpOZH-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-29T09:31:08+00:00",
-   "url": "/haber/gigabyte-in-sorunlar-nedeniyle-control-center-yazilimini-gelistiren-ek-0ae8a430/"
-  },
-  {
    "id": "5467a5f3",
    "title": "Vergi borçları için faiz indirimi",
    "summary": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesi için yeni bir adım atarken yapılandırmada tecil faiz oranı yıllık yüzde 29'dan yüzde 18'e düşürülüyor ve 72 aya kadar taksit imkanı…",
@@ -946,17 +946,6 @@
    "category": "gundem",
    "date": "2026-11-29T09:15:00+00:00",
    "url": "/haber/vergi-borclari-icin-faiz-indirimi-5467a5f3/"
-  },
-  {
-   "id": "68922707",
-   "title": "Samsung, ilk insansı robotunu CES 2027’de tanıtabilir",
-   "summary": "Yonhap News Agency’nin aktardığına göre Samsung, kendi bünyesinde geliştirdiği ilk insansı robotunu ocak ayında düzenlenecek CES 2027’de tanıtabilir. Güney Koreli teknoloji devinin katlanabilir telefonlarındaki…",
-   "link": "https://www.log.com.tr/samsung-ilk-insansi-robotunu-ces-2027de-tanitabilir/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-29_12-00-10_eYkKl-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-29T09:05:52+00:00",
-   "url": "/haber/samsung-ilk-insansi-robotunu-ces-2027-de-tanitabilir-68922707/"
   },
   {
    "id": "c18be148",
@@ -1034,6 +1023,17 @@
    "category": "gundem",
    "date": "2026-11-29T06:24:00+00:00",
    "url": "/haber/tbmm-de-yeni-haftada-yogun-mesai-782b18f3/"
+  },
+  {
+   "id": "dbcd9371",
+   "title": "Kadına yönelik şiddetle mücadeleye dikkat çekmek için Mogan Gölü'nde kürek çektiler",
+   "summary": "Kadınların Güçlendirilmesi Girişimi Derneği (IFWE), Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü dolayısıyla \"Kadına Yönelik Şiddeti Sona Erdirmek İçin Kürek Çekiyoruz\" etkinliği düzenledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kadina-yonelik-siddetle-mucadeleye-dikkat-cekmek-icin-mogan-golunde-kurek-cektiler/4141741",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-29T04:39:02+00:00",
+   "url": "/haber/kadina-yonelik-siddetle-mucadeleye-dikkat-cekmek-icin-mogan-golu-nde-k-dbcd9371/"
   },
   {
    "id": "298255fa",
