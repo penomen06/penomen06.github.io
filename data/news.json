@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:31:08.560775+00:00",
+ "updated": "2026-11-30T22:01:04.089772+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T21:30:00+00:00",
+   "date": "2026-11-30T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "4af5ca00",
+   "title": "Yargıtay hapis cezasını işe devamsızlık olarak görmedi, işçi tazminata hak kazandı",
+   "summary": "Yargıtay, hapishanede yatan işçiye kıdem tazminatı ödemeyen işvereni haksız buldu. Yüksek Mahkemeye göre, hapis cezası işe devamsızlık değil.",
+   "link": "https://www.ntv.com.tr/turkiye/yargitay-hapis-cezasini-ise-devamsizlik-olarak-gormedi-isci-tazminata-hak-kazandi-1753341",
+   "image": "https://images.ntv.com.tr/images/YargıtayBaşkanlığıb-198759.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-30T21:58:33+00:00",
+   "url": "/haber/yargitay-hapis-cezasini-ise-devamsizlik-olarak-gormedi-isci-tazminata-4af5ca00/"
+  },
+  {
+   "id": "2e690f07",
+   "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth ile Pentagon'da görüştü",
+   "summary": "ABD Savunma Bakanı Pete Hegseth ile Pentagon’da bir araya gelen Milli Savunma Bakanı Yaşar Güler, \"Türk-Amerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata sahibiz.\" diye konuştu.",
+   "link": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T21:27:25+00:00",
+   "url": "/haber/milli-savunma-bakani-guler-abd-li-mevkidasi-hegseth-ile-pentagon-da-go-2e690f07/"
   },
   {
    "id": "ce32712a",
@@ -396,17 +418,6 @@
    "category": "gundem",
    "date": "2026-11-30T17:36:40+00:00",
    "url": "/haber/100-milyar-euroluk-savunma-bankasi-kuruluyor-turkiye-de-kurucu-uye-2cd56c1b/"
-  },
-  {
-   "id": "9984deda",
-   "title": "BM: Dünyada 2,1 milyar kişi, hala güvenli şekilde yönetilen içme suyundan yoksun",
-   "summary": "Birleşmiş Milletler (BM), dünyada 2,1 milyar kişinin hala güvenli şekilde yönetilen içme suyundan yoksun olduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/bm-dunyada-2-1-milyar-kisi-hala-guvenli-sekilde-yonetilen-icme-suyundan-yoksun/4143189",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T17:25:39+00:00",
-   "url": "/haber/bm-dunyada-2-1-milyar-kisi-hala-guvenli-sekilde-yonetilen-icme-suyunda-9984deda/"
   },
   {
    "id": "cd7b65c8",
@@ -968,17 +979,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T12:23:32+00:00",
    "url": "/haber/porsche-den-teknoloji-harikasi-yeni-direksiyon-patenti-1dec8044/"
-  },
-  {
-   "id": "5082d26d",
-   "title": "Ekrem İmamoğlu'na ikinci diploma soruşturması",
-   "summary": "Ankara Cumhuriyet Başsavcılığı, Ekrem İmamoğlu'nun Belçika'dan sahte diploma aldığı iddiasına ilişkin soruşturma başlattı.",
-   "link": "https://www.ntv.com.tr/turkiye/ekrem-imamoglu-icin-yeni-diploma-sorusturmasi-1753284",
-   "image": "https://images.ntv.com.tr/images/ekremimamoğlu-592096.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-30T12:14:20+00:00",
-   "url": "/haber/ekrem-imamoglu-na-ikinci-diploma-sorusturmasi-5082d26d/"
   },
   {
    "id": "bc77e620",
