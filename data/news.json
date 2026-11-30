@@ -1,16 +1,93 @@
 {
- "updated": "2026-11-30T19:31:09.180139+00:00",
+ "updated": "2026-11-30T20:01:04.796680+00:00",
  "items": [
   {
-   "id": "d960ea06",
-   "title": "Arap Koalisyonu: Suudi Arabistan'ın Hamis el-Muşayt kentindeki gaz tesisi, Husilerin İHA'lı saldırısına maruz kaldı",
-   "summary": "",
-   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-hamis-el-musayt-kentindeki-gaz-tesisi-husilerin-ihali-saldirisina-maruz-kaldi/4143272",
+   "id": "c65022f0",
+   "title": "Cezaevleri Genel Müdürlüğü: İmamoğlu herhangi bir üniversiteye kayıt yaptırmadı",
+   "summary": "Ceza ve Tevkifevleri Genel Müdürlüğü, Brüksel'deki üniversiteden aldığı diploması kamuoyuna duyurulan Ekrem İmamoğlu'nun, tutuklu olduğu süre boyunca herhangi bir üniversiteye kayıt yaptırmadığı açıklamasını yaptı.",
+   "link": "https://www.bbc.com/turkce/articles/cqd014398859o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ffa3/live/d16054d0-ecf5-11f1-acab-11ae6ecdc5c2.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-11-30T19:59:06+00:00",
+   "url": "/haber/cezaevleri-genel-mudurlugu-imamoglu-herhangi-bir-universiteye-kayit-ya-c65022f0/"
+  },
+  {
+   "id": "963e40b7",
+   "title": "Qualcomm'un yeni amiral gemisi işlemcisi hüsrana neden olabilir",
+   "summary": "Snapdragon 8 Elite Extreme Gen 7’nin LPDDR6 desteğinden vazgeçerek yalnızca LPDDR5X bellekle geleceği iddia edildi. Değişiklik, bellek bant genişliğini yüzde 25 azaltabilir.",
+   "link": "https://www.donanimhaber.com/qualcomm-un-yeni-amiral-gemisi-islemcisi-husrana-neden-olabilir--213575",
+   "image": "https://www.donanimhaber.com/images/images/haber/213575/1200x675qualcomm-un-yeni-amiral-gemisi-islemcisi-husrana-neden-olabilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-11-30T19:58:00+00:00",
+   "url": "/haber/qualcomm-un-yeni-amiral-gemisi-islemcisi-husrana-neden-olabilir-963e40b7/"
+  },
+  {
+   "id": "440cd7d4",
+   "title": "CapCut ChatGPT eklentisi kullanıma açıldı",
+   "summary": "CapCut ChatGPT eklentisi ABD'de kullanıma açıldı. Kullanıcılar artık sohbet üzerinden yapay zekayla video üretip düzenleyebiliyor.",
+   "link": "https://shiftdelete.net/capcut-chatgpt-eklentisi-acildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-11/30/capcut-chatgpt-eklentisi-kapak-3011.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-30T19:45:52+00:00",
+   "url": "/haber/capcut-chatgpt-eklentisi-kullanima-acildi-440cd7d4/"
+  },
+  {
+   "id": "22a99f46",
+   "title": "Kırklareli'nin iki ilçesinde kar yağışı nedeniyle yarın eğitime bir gün ara verildi",
+   "summary": "Kırklareli'nin Kofçaz ve Vize ilçelerinde yoğun kar yağışı nedeniyle yarın eğitime ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kirklarelinin-iki-ilcesinde-kar-yagisi-nedeniyle-yarin-egitime-bir-gun-ara-verildi/4143287",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T19:42:19+00:00",
+   "url": "/haber/kirklareli-nin-iki-ilcesinde-kar-yagisi-nedeniyle-yarin-egitime-bir-gu-22a99f46/"
+  },
+  {
+   "id": "3cf44008",
+   "title": "Cezaevi ve Tevkif Müdürlüğü: İmamoğlu'na ders notu getirilmedi",
+   "summary": "Ceza ve Tevkifevleri Genel Müdürlüğü (CTE), Ekrem İmamoğlu'nun tutuklu bulunduğu cezaevinde herhangi bir eğitim programına kayıt yaptırmadığını ve sınava katılmadığını bildirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/cezaevi-ve-tevkif-mudurlugu-imamogluna-ders-notu-getirilmedi-1753335",
+   "image": "https://images.ntv.com.tr/images/ekrem-immao_C4_9Flu-379689-952440-791278-376635-525328.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-30T19:37:38+00:00",
+   "url": "/haber/cezaevi-ve-tevkif-mudurlugu-imamoglu-na-ders-notu-getirilmedi-3cf44008/"
+  },
+  {
+   "id": "ecd72f4e",
+   "title": "GTA 6'nın çıkışı Red Dead Redemption 2'ye yaradı: Oyuncu sayısında rekor artış",
+   "summary": "GTA 6 için bir süre daha beklemesi gereken PC oyuncuları, bu boşluğu Red Dead Redemption 2 ile dolduruyor. Rockstar Games'in western oyunu, GTA 6'nın çıkışıyla zirveyi gördü.",
+   "link": "https://www.donanimhaber.com/gta-6-nin-cikisi-red-dead-redemption-2-ye-yaradi--213576",
+   "image": "https://www.donanimhaber.com/images/images/haber/213576/1200x675gta-6-nin-cikisi-red-dead-redemption-2-ye-yaradi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-11-30T19:36:00+00:00",
+   "url": "/haber/gta-6-nin-cikisi-red-dead-redemption-2-ye-yaradi-oyuncu-sayisinda-reko-ecd72f4e/"
+  },
+  {
+   "id": "c64175e8",
+   "title": "Arap Koalisyonu: Suudi Arabistan'ın güneyindeki gaz tesisi, Husilerin İHA'lı saldırısına maruz kaldı",
+   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Suudi Arabistan'ın Hamis el-Muşayt kentindeki gaz tesisinin İran destekli Husilerin insansız hava aracı (İHA) saldırısına maruz…",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-guneyindeki-gaz-tesisi-husilerin-ihali-saldirisina-maruz-kaldi/4143272",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-11-30T19:24:32+00:00",
-   "url": "/haber/arap-koalisyonu-suudi-arabistan-in-hamis-el-musayt-kentindeki-gaz-tesi-d960ea06/"
+   "url": "/haber/arap-koalisyonu-suudi-arabistan-in-guneyindeki-gaz-tesisi-husilerin-ih-c64175e8/"
+  },
+  {
+   "id": "7deb89e9",
+   "title": "Ceza ve Tevkifevleri Genel Müdürlüğü'nden Ekrem İmamoğlu açıklaması",
+   "summary": "Ceza ve Tevkifevleri Genel Müdürlüğü, Ekrem İmamoğlu'nun tutuklu bulunduğu süre içerisinde herhangi bir eğitim ve öğretim programına kayıt yaptırmadığını, sınavlara veya diğer eğitim ve öğretim faaliyetlerine katılmak…",
+   "link": "https://www.trthaber.com/haber/gundem/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-964936.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1830000/cezaevi-aa-1830998.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-11-30T19:24:00+00:00",
+   "url": "/haber/ceza-ve-tevkifevleri-genel-mudurlugu-nden-ekrem-imamoglu-aciklamasi-7deb89e9/"
   },
   {
    "id": "0c51118a",
@@ -77,6 +154,17 @@
    "category": "gundem",
    "date": "2026-11-30T18:59:52+00:00",
    "url": "/haber/ingiliz-basbakan-burnham-calisma-bakanligi-siber-saldirisinda-yapay-ze-518f4eb6/"
+  },
+  {
+   "id": "0ce805df",
+   "title": "Beşiktaş-Galatasaray derbisinden galip çıkmadı",
+   "summary": "Trendyol Süper Lig'in 13. haftasındaki Beşiktaş-Galatasaray derbisi 1-1 sona erdi.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-galatasaray-derbisinden-galip-cikmadi/4143248",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T18:55:03+00:00",
+   "url": "/haber/besiktas-galatasaray-derbisinden-galip-cikmadi-0ce805df/"
   },
   {
    "id": "e12e7863",
@@ -321,17 +409,6 @@
    "url": "/haber/besiktas-galatasaray-maci-canli-izle-tod-yayin-25244b8d/"
   },
   {
-   "id": "96cba147",
-   "title": "Anthropic CEO'su Amodei, yapay zeka mevzuatına yönelik 5 ilke önerdi",
-   "summary": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yapay zeka mevzuatına ilişkin 5 ilke önerisini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodei-yapay-zeka-mevzuatina-yonelik-5-ilke-onerdi/4143174",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T16:43:02+00:00",
-   "url": "/haber/anthropic-ceo-su-amodei-yapay-zeka-mevzuatina-yonelik-5-ilke-onerdi-96cba147/"
-  },
-  {
    "id": "2fde4403",
    "title": "Anthropic modeli erteledi: Yeni güvenlik adımı",
    "summary": "Anthropic modeli erteledi ve bir sonraki yapay zeka sisteminin ön eğitimini en az 6 hafta ileri aldı. Şirketin CEO'su Dario Amodei, bu kararı 19 Kasım'daki halka arzından (IPO) yaklaşık 11 gün sonra duyurdu.",
@@ -442,28 +519,6 @@
    "url": "/haber/almanya-basbakani-ukrayna-ile-rusya-arasindaki-catismalarin-yayilmasin-9c8f420c/"
   },
   {
-   "id": "bd4fb37c",
-   "title": "Almanya güneş enerjisinde 100 TWh sınırını aştı: Türkiye ile fark dikkat çekici",
-   "summary": "Almanya, güneşten elektrik üretiminde ilk kez 100 TWh sınırını aşarak rekor kırdı. Düşük güneşlenme süresine rağmen Almanya, kurulu güç olarak Türkiye’nin büyük ölçüde önünde yer alıyor.",
-   "link": "https://www.donanimhaber.com/almanya-guneste-gaza-basti-turkiye-ile-fark-dikkat-cekici--213568",
-   "image": "https://www.donanimhaber.com/images/images/haber/213568/1200x675almanya-guneste-gaza-basti-turkiye-ile-fark-dikkat-cekici.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-30T16:00:00+00:00",
-   "url": "/haber/almanya-gunes-enerjisinde-100-twh-sinirini-asti-turkiye-ile-fark-dikka-bd4fb37c/"
-  },
-  {
-   "id": "2fdc54b0",
-   "title": "Araştırma: Baz istasyonlarından yayılan dalgalar güneş panellerinin performansını etkiliyor",
-   "summary": "Yeni bir araştırma, cep telefonu baz istasyonlarından yayılan elektromanyetik dalgaların güneş panellerinin performansı üzerinde beklenmedik etkiler oluşturabileceğini gösterdi.",
-   "link": "https://www.donanimhaber.com/baz-istasyonlari-gunes-panellerinin-performansini-etkiliyor--213561",
-   "image": "https://www.donanimhaber.com/images/images/haber/213561/1200x675baz-istasyonlari-gunes-panellerinin-performansini-etkiliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-30T15:39:00+00:00",
-   "url": "/haber/arastirma-baz-istasyonlarindan-yayilan-dalgalar-gunes-panellerinin-per-2fdc54b0/"
-  },
-  {
    "id": "23eab508",
    "title": "Meclis'te kurulacak İzleme Komisyonu için üyeler belirlendi",
    "summary": "TBMM bünyesinde kurulacak İzleme Komisyonu için partiler üyelerini belirledi. AKP komisyonda partiyi temsil edecek dokuz ismi açıkladı. Komisyonda yedi siyasi partinin meclisteki dağılımlarına göre temsil edilmesi…",
@@ -506,17 +561,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T15:13:37+00:00",
    "url": "/haber/spotify-wrapped-2026-ne-zaman-cikacak-fa495049/"
-  },
-  {
-   "id": "7629301f",
-   "title": "İsveç Parlamentosunda yapılan oylamada Kristersson yeniden başbakan seçildi",
-   "summary": "İsveç Parlamentosunda (Riksdag) yapılan başbakanlık oylamasında, Ilımlı Muhafazakar Parti lideri Ulf Kristersson bir kez daha başbakanlık görevine seçildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/isvec-parlamentosunda-yapilan-oylamada-kristersson-yeniden-basbakan-secildi/4143100",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T15:03:49+00:00",
-   "url": "/haber/isvec-parlamentosunda-yapilan-oylamada-kristersson-yeniden-basbakan-se-7629301f/"
   },
   {
    "id": "0360df7f",
@@ -915,17 +959,6 @@
    "url": "/haber/ekrem-imamoglu-na-ikinci-diploma-sorusturmasi-5082d26d/"
   },
   {
-   "id": "1b21848e",
-   "title": "Galaxy S27 Ultra ön kamerası ile sevindirecek",
-   "summary": "Samsung'un yeni amiral gemisi serisinin kamera donanımıyla ilgili yeni bir iddia gündemde. Özellikle Galaxy S27 Ultra selfie kamera tarafında beklenen değişiklik, bu kez yazılım kodunda iz bıraktı.",
-   "link": "https://shiftdelete.net/galaxy-s27-ultra-16-mp-selfie-kamera-one-ui-9-5",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-s26-serisi-kamera-kapak-1211.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T12:07:43+00:00",
-   "url": "/haber/galaxy-s27-ultra-on-kamerasi-ile-sevindirecek-1b21848e/"
-  },
-  {
    "id": "1a14c089",
    "title": "Kılıçdaroğlu'ndan Özgür Özel açıklaması. \"Dokunulmazlığının kaldırılmasını doğru bulmam\"",
    "summary": "Cumhuriyet Halk Partisi (CHP) Genel Başkanı Kemal Kılıçdaroğlu, Yeni Parti Genel Başkanı Özgür Özel hakkında hazırlanan fezlekeyi değerlendirdi.",
@@ -1058,28 +1091,6 @@
    "url": "/haber/ince-govdeli-akilli-saat-huawei-watch-air-yakinda-turkiye-de-satisa-su-0f9f75c9/"
   },
   {
-   "id": "853cd800",
-   "title": "Tekirdağ'da halıya sarılı ceset bulundu",
-   "summary": "Tekirdağ'ın Çorlu ilçesinde yol kenarında halıya sarılı halde ceset bulundu. Cansız bedenin, Türkmenistan uyruklu bir erkeğe ait olduğu belirlendi.",
-   "link": "https://www.ntv.com.tr/turkiye/tekirdagda-haliya-sarili-ceset-bulundu-1753272",
-   "image": "https://images.ntv.com.tr/dha/TEKIRDAGDA-HALIYA-SARILI-ERKEK-CESEDI-B_1633439_485667-989891.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-30T08:49:41+00:00",
-   "url": "/haber/tekirdag-da-haliya-sarili-ceset-bulundu-853cd800/"
-  },
-  {
-   "id": "09bb7c0b",
-   "title": "Milli Savunma Bakanı Yaşar Güler'in ABD ziyaretinden neler bekleniyor?",
-   "summary": "Milli Savunma Bakanı Yaşar Güler'in 3 Aralık'a kadar sürecek ABD ziyareti başlıyor. Güler bugün ABD Savunma Bakanı Pete Hegseth ile görüşecek.",
-   "link": "https://www.bbc.com/turkce/articles/cm7029xw17kwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b9bb/live/d4b020e0-ec99-11f1-b49d-d3d9eece4b14.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-30T08:44:23+00:00",
-   "url": "/haber/milli-savunma-bakani-yasar-guler-in-abd-ziyaretinden-neler-bekleniyor-09bb7c0b/"
-  },
-  {
    "id": "343a5d3a",
    "title": "Çözüm sürecinde teyit-tespit için hangi adımlar kaldı, Öcalan'ın da yer alacağı komisyon ne zaman kurulacak?",
    "summary": "İktidarın \"Terörsüz Türkiye\" olarak adlandırdığı süreçte, Milli Güvenlik Kurulu'nun (MGK) 26 Kasım'daki toplantısında PKK'nın silah bıraktığının teyit ve tespitine ilişkin karar çıkmadı. DEM Parti kulislerinde kararın…",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-11-29T13:58:00+00:00",
    "url": "/haber/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-fb7b1073/"
-  },
-  {
-   "id": "6bb5e5bd",
-   "title": "Mersin'de dev uyuşturucu operasyonu: 2,1 milyar TL'lik kokaine el konuldu",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, Mersin'de gerçekleştirilen son operasyonda 136 kilogram kokainin daha yakalandığını duyurdu. Eylül ayındaki 350 kilogramlık operasyonla birlikte uluslararası şebekelere 2,1 milyar TL…",
-   "link": "https://www.trthaber.com/haber/gundem/mersinde-dev-uyusturucu-operasyonu-21-milyar-tllik-kokaine-el-konuldu-964794.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/mersin-uyusturucu-operasyonu-2507130.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-29T10:17:00+00:00",
-   "url": "/haber/mersin-de-dev-uyusturucu-operasyonu-2-1-milyar-tl-lik-kokaine-el-konul-6bb5e5bd/"
   },
   {
    "id": "53c7b031",
