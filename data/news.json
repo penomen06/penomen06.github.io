@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:08:41.471251+00:00",
+ "updated": "2026-11-30T04:30:58.584706+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T04:00:00+00:00",
+   "date": "2026-11-30T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
+  },
+  {
+   "id": "c5c4dafb",
+   "title": "Antigravity kullananlara Google hesap yasağı",
+   "summary": "Yazılımcılar beklenmedik bir Google Antigravity hesap kapatma sorunu yaşıyor. Çünkü üçüncü taraf kodlama araçları kullananlar ciddi engellerle karşılaşıyor.",
+   "link": "https://shiftdelete.net/google-antigravity-hesap-kapatma-gmail-drive",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/google-gemini-kapak-1711.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-30T04:23:41+00:00",
+   "url": "/haber/antigravity-kullananlara-google-hesap-yasagi-c5c4dafb/"
   },
   {
    "id": "30ec46c9",
@@ -803,17 +814,6 @@
    "category": "gundem",
    "date": "2026-11-29T12:22:00+00:00",
    "url": "/haber/catalca-da-sel-felaketi-araclar-suya-gomuldu-cok-sayida-kisi-botlarla-2e33e54c/"
-  },
-  {
-   "id": "f630dd54",
-   "title": "WhatsApp'ta sesli çıkartma dönemi başladı",
-   "summary": "WhatsApp sesli çıkartma özelliği artık Android ve iOS'ta kullanıcılara açılıyor. Videodan hareketli çıkartma oluşturup ona ses ekleyebiliyorsunuz.",
-   "link": "https://shiftdelete.net/whatsapp-sesli-cikartma-android-ios-herkese",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/whatsapp-gizlilik-kapak-1211.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T12:08:41+00:00",
-   "url": "/haber/whatsapp-ta-sesli-cikartma-donemi-basladi-f630dd54/"
   },
   {
    "id": "915ac68c",
