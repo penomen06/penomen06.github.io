@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:01:03.663465+00:00",
+ "updated": "2026-11-30T21:31:08.560775+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T21:00:00+00:00",
+   "date": "2026-11-30T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "ce32712a",
+   "title": "ECB Başkanı Lagarde'dan enflasyon ve büyüme uyarısı",
+   "summary": "Avrupa Merkez Bankası (ECB) Başkanı Christine Lagarde, Avro Bölgesi ekonomisine ilişkin görünümün belirsizliğini koruduğunu belirterek, enflasyonda yukarı yönlü, ekonomik büyümede ise aşağı yönlü risklerin bulunduğunu…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ecb-baskani-lagardedan-enflasyon-ve-buyume-uyarisi/4143358",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T21:05:20+00:00",
+   "url": "/haber/ecb-baskani-lagarde-dan-enflasyon-ve-buyume-uyarisi-ce32712a/"
+  },
+  {
+   "id": "1ea49caa",
+   "title": "İşitme engelli milli güreşçilerden Avrupa şampiyonası rekoru",
+   "summary": "Avrupa İşitme Engelliler Güreş Şampiyonası'nda milli güreşçiler, yıldızlar, gençler ve büyükler kategorisinde 58 madalya kazanarak Rusya'ya ait şampiyona rekorunu kırdı.",
+   "link": "https://www.aa.com.tr/tr/spor/isitme-engelli-milli-gurescilerden-avrupa-sampiyonasi-rekoru/4143357",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T21:05:01+00:00",
+   "url": "/haber/isitme-engelli-milli-gurescilerden-avrupa-sampiyonasi-rekoru-1ea49caa/"
   },
   {
    "id": "e409d590",
@@ -22,6 +44,17 @@
    "category": "teknoloji",
    "date": "2026-11-30T20:59:00+00:00",
    "url": "/haber/honor-x90-pro-max-ortaya-cikti-7-inc-ekran-ve-13-500-mah-batarya-e409d590/"
+  },
+  {
+   "id": "2e1fdc4b",
+   "title": "Almanya’da ithalat fiyatlarında enerji maliyetlerinin etkisiyle 4 yılın en hızlı artışı görüldü",
+   "summary": "Almanya'da ithalat fiyat endeksi, Orta Doğu'daki çatışmaların tetiklediği enerji maliyetlerindeki sert tırmanışın etkisiyle ekimde yıllık bazda yüzde 12,2 artarak Kasım 2022'den bu yana en yüksek seviyesine ulaştı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yilin-en-hizli-artisi-goruldu/4143347",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T20:58:59+00:00",
+   "url": "/haber/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yili-2e1fdc4b/"
   },
   {
    "id": "c2f429a2",
@@ -211,15 +244,15 @@
    "url": "/haber/nvidia-israil-de-200-binin-uzerinde-cipin-kullanilacagi-yapay-zeka-fab-a7fc633b/"
   },
   {
-   "id": "3e9dcfb7",
-   "title": "Manisa'daki plastik palet fabrikasındaki yangına müdahale sürüyor",
-   "summary": "Manisa'nın Turgutlu ilçesinde plastik palet üreten fabrikanın bahçesinde çıkan yangına ekiplerin müdahalesi devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/manisadaki-plastik-palet-fabrikasindaki-yangina-mudahale-suruyor/4143263",
+   "id": "84e5193a",
+   "title": "Manisa'daki plastik palet fabrikasındaki yangın kontrol altına alındı",
+   "summary": "Manisa'nın Turgutlu ilçesinde plastik palet üreten fabrikanın bahçesinde çıkan yangın ekiplerin müdahalesiyle kontrol altına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/manisadaki-plastik-palet-fabrikasindaki-yangin-kontrol-altina-alindi/4143263",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-11-30T19:10:03+00:00",
-   "url": "/haber/manisa-daki-plastik-palet-fabrikasindaki-yangina-mudahale-suruyor-3e9dcfb7/"
+   "url": "/haber/manisa-daki-plastik-palet-fabrikasindaki-yangin-kontrol-altina-alindi-84e5193a/"
   },
   {
    "id": "43227f32",
@@ -354,17 +387,6 @@
    "url": "/haber/ozgur-ozel-ekrem-baskan-in-adayliginin-onunde-bir-engel-yoktur-e3b27f7e/"
   },
   {
-   "id": "76560153",
-   "title": "İran: Ülkemize herhangi bir noktadan yapılacak her saldırı meşru hedefimiz olacaktır",
-   "summary": "İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, “İran'a herhangi bir noktadan yapılacak her saldırı meşru hedefimiz olacaktır” dedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-ulkemize-herhangi-bir-noktadan-yapilacak-her-saldiri-mesru-hedefimiz-olacaktir/4143196",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T17:44:33+00:00",
-   "url": "/haber/iran-ulkemize-herhangi-bir-noktadan-yapilacak-her-saldiri-mesru-hedefi-76560153/"
-  },
-  {
    "id": "2cd56c1b",
    "title": "100 milyar euroluk savunma bankası kuruluyor: Türkiye de kurucu üye",
    "summary": "Türkiye'nin de aralarında bulunduğu 9 ülke, savunma yatırımlarına uzun vadeli ve uygun koşullu finansman sağlayacak Savunma, Güvenlik ve Dayanıklılık Bankasının (DSRB) kuruluş anlaşmasını imzaladı.",
@@ -385,17 +407,6 @@
    "category": "gundem",
    "date": "2026-11-30T17:25:39+00:00",
    "url": "/haber/bm-dunyada-2-1-milyar-kisi-hala-guvenli-sekilde-yonetilen-icme-suyunda-9984deda/"
-  },
-  {
-   "id": "e2dfc72c",
-   "title": "Suriye'nin devrik lideri Esed'in eski danışmanı Tümgeneral Hasan, Lübnan'da gözaltına alındı",
-   "summary": "Suriye'nin devrik Baas rejiminin üst düzey askeri yetkililerinden, Beşşar Esed'in eski danışmanı Tümgeneral Bessam el-Hasan'ın, Lübnan'da gözaltına alındığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriyenin-devrik-lideri-esedin-eski-danismani-tumgeneral-hasan-lubnanda-gozaltina-alindi/4143188",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T17:25:21+00:00",
-   "url": "/haber/suriye-nin-devrik-lideri-esed-in-eski-danismani-tumgeneral-hasan-lubna-e2dfc72c/"
   },
   {
    "id": "cd7b65c8",
@@ -440,17 +451,6 @@
    "category": "gundem",
    "date": "2026-11-30T16:59:24+00:00",
    "url": "/haber/x-hesaplarina-siber-saldiri-sorusturmasi-gozaltina-alinan-3-zanli-tutu-083f993d/"
-  },
-  {
-   "id": "513b8173",
-   "title": "Trabzonspor, deplasmanda Göztepe'yi mağlup etti",
-   "summary": "Trendyol Süper Lig'in 13. haftasında Trabzonspor, deplasmanda Göztepe'yi 1-0 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-deplasmanda-goztepeyi-maglup-etti/4143177",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T16:58:30+00:00",
-   "url": "/haber/trabzonspor-deplasmanda-goztepe-yi-maglup-etti-513b8173/"
   },
   {
    "id": "d2a2fe4f",
@@ -619,14 +619,14 @@
   },
   {
    "id": "64f3df7f",
-   "title": "WhatsApp seyahat eSIM nasıl alınır ve kurulur?",
+   "title": "WhatsApp eSIM nasıl alınır ve kurulur?",
    "summary": "WhatsApp, 26 Kasım 2026 tarihinde yaptığı duyuruyla uygulama içi seyahat eSIM özelliğini resmen tanıttı. Yeni araç, kullanıcıların farklı bir uygulamaya geçmeden veri paketi almasını sağlıyor.",
    "link": "https://shiftdelete.net/whatsapp-seyahat-esim-nasil-alinir-kurulum",
    "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/whatsapp-resmi-meta-kapak-2011.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-11-30T14:57:37+00:00",
-   "url": "/haber/whatsapp-seyahat-esim-nasil-alinir-ve-kurulur-64f3df7f/"
+   "url": "/haber/whatsapp-esim-nasil-alinir-ve-kurulur-64f3df7f/"
   },
   {
    "id": "01cb0951",
