@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:30:53.324499+00:00",
+ "updated": "2026-11-30T03:01:04.009939+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T02:30:00+00:00",
+   "date": "2026-11-30T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
+  },
+  {
+   "id": "ce0c6d9d",
+   "title": "Trump'tan, İspanya'da sol iktidarın seçimleri kaybetmesinin \"çok güzel bir şey\" olduğu yorumu",
+   "summary": "ABD Başkanı Donald Trump, İspanya'da dün yapılan seçimlerde sol partinin başında bulunan Başbakan Pedro Sanchez'in seçimi kaybetmesine ilişkin, \"çok güzel bir şey, o kaybetmeyi hak etti.” dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trumptan-ispanyada-sol-iktidarin-secimleri-kaybetmesinin-cok-guzel-bir-sey-oldugu-yorumu/4142413",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T02:38:30+00:00",
+   "url": "/haber/trump-tan-ispanya-da-sol-iktidarin-secimleri-kaybetmesinin-cok-guzel-b-ce0c6d9d/"
   },
   {
    "id": "a87b714a",
@@ -396,17 +407,6 @@
    "category": "teknoloji",
    "date": "2026-11-29T18:00:00+00:00",
    "url": "/haber/lenovo-dan-24-inc-ekranli-dev-tasinabilir-monitor-5-saat-kullanim-sure-9f4610ee/"
-  },
-  {
-   "id": "c0dfe967",
-   "title": "Mısır'daki tanker kazasında can kaybı 34'e yükseldi",
-   "summary": "Mısır'ın başkenti Kahire'nin batısındaki Giza kentinin Verrak bölgesinde çevre yolunda meydana gelen yakıt tankeri kazası ve ardından çıkan yangında hayatını kaybedenlerin sayısı 34'e çıktı.",
-   "link": "https://www.aa.com.tr/tr/dunya/misirdaki-tanker-kazasinda-can-kaybi-34e-yukseldi/4142257",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-29T17:56:57+00:00",
-   "url": "/haber/misir-daki-tanker-kazasinda-can-kaybi-34-e-yukseldi-c0dfe967/"
   },
   {
    "id": "98b384a7",
