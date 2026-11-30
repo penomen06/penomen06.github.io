@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:01:05.390953+00:00",
+ "updated": "2026-11-30T08:30:53.488058+00:00",
  "items": [
   {
    "id": "a2d54545",
@@ -9,30 +9,294 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T08:00:00+00:00",
+   "date": "2026-11-30T08:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a2d54545/"
   },
   {
-   "id": "154adc5f",
-   "title": "Husiler: Suudi Arabistan güçleri Yemen'in Muha kentinde cezaevine saldırı düzenledi",
-   "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan güçlerinin ülkenin güneybatısındaki Taiz vilayetine bağlı Muha kentinde merkezi cezaevine saldırı düzenlediğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistan-gucleri-yemenin-muha-kentinde-cezaevine-saldiri-duzenledi/4142547",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:52:31+00:00",
-   "url": "/haber/husiler-suudi-arabistan-gucleri-yemen-in-muha-kentinde-cezaevine-saldi-154adc5f/"
+   "id": "fa3aee34",
+   "title": "Samsung Türkiye, “S Wallet” ile IBAN bilgisi paylaşılmadan para transferi dönemini başlattı",
+   "summary": "“Samsung’un dijital cüzdan uygulaması S Wallet’ın yeni S Transfer özelliği, telefonları birbirine yaklaştırarak IBAN bilgisi paylaşmadan para göndermeyi mümkün kılıyor. S Wallet’ın 12-18 yaş arası gençlere yönelik Genç…",
+   "link": "https://www.log.com.tr/samsung-turkiye-s-wallet-ile-iban-bilgisi-paylasilmadan-para-transferi-donemini-baslatti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/1796025391_SW_1920x1080___STransfer__90lar_FHD-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:29:49+00:00",
+   "url": "/haber/samsung-turkiye-s-wallet-ile-iban-bilgisi-paylasilmadan-para-transferi-fa3aee34/"
   },
   {
-   "id": "d02af47c",
-   "title": "Gabar'da bugüne kadar üretilen petrol miktarı 75 milyon varili aştı",
-   "summary": "Şırnak'ın Gabar bölgesinde bugüne kadar üretilen petrol miktarı 75 milyon varili aşarken, toplam 135 milyon varillik yerinde petrol potansiyelinin tespit edildiği Gaziler ve Çardaklı sahalarında da ekim itibarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti/4142542",
+   "id": "115c39b5",
+   "title": "İstanbul'da fuhuş operasyonu. 21 gözaltı",
+   "summary": "İstanbul'un 7 ilçesinde düzenlenen fuhuş operasyonunda 21 şüpheli gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/istanbulda-fuhus-operasyonu-21-gozalti-1753259",
+   "image": "https://images.ntv.com.tr/dha/ISTANBUL’DA-MASAJ-SALONLARINA-FUHUS-OPER_1633425_485675-562019.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-30T08:29:14+00:00",
+   "url": "/haber/istanbul-da-fuhus-operasyonu-21-gozalti-115c39b5/"
+  },
+  {
+   "id": "79c1977a",
+   "title": "Milli mas güreşçi Ebrar Yüksek, Dünya Şampiyonası'nda bronz madalya kazandı",
+   "summary": "Türkiye, ilk kez katıldığı Dünya Mas Güreşi Şampiyonası'nda ilk madalyasını elde etti.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-mas-guresci-ebrar-yuksek-dunya-sampiyonasinda-bronz-madalya-kazandi/4142612",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-11-30T07:47:52+00:00",
-   "url": "/haber/gabar-da-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti-d02af47c/"
+   "date": "2026-11-30T08:26:30+00:00",
+   "url": "/haber/milli-mas-guresci-ebrar-yuksek-dunya-sampiyonasi-nda-bronz-madalya-kaz-79c1977a/"
+  },
+  {
+   "id": "0782cf69",
+   "title": "Irak Başbakanı Zeydi: Irak hiçbir ülkeye bağımlı veya herhangi bir tarafın arka bahçesi olmayacak",
+   "summary": "Irak Başbakanı Ali ez-Zeydi, yolsuzluk ve devlet dışı silahlı yapılarla mücadeleyi sürdüreceklerini belirterek, \"Irak hiçbir ülkeye bağımlı veya herhangi bir tarafın arka bahçesi olmayacak.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-irak-hicbir-ulkeye-bagimli-veya-herhangi-bir-tarafin-arka-bahcesi-olmayacak/4142608",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:23:37+00:00",
+   "url": "/haber/irak-basbakani-zeydi-irak-hicbir-ulkeye-bagimli-veya-herhangi-bir-tara-0782cf69/"
+  },
+  {
+   "id": "5b637819",
+   "title": "Sarıyer-Kilyos Tüneli'nin 2027'nin ilk yarısında hizmete açılması hedefleniyor",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, tamamlandığında Türkiye'nin de en uzun dördüncü tüneli olacak Sarıyer-Kilyos Tüneli'ni 2027'nin ilk yarısında hizmete açmayı planladıklarını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sariyer-kilyos-tunelinin-2027nin-ilk-yarisinda-hizmete-acilmasi-hedefleniyor/4142605",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:22:57+00:00",
+   "url": "/haber/sariyer-kilyos-tuneli-nin-2027-nin-ilk-yarisinda-hizmete-acilmasi-hede-5b637819/"
+  },
+  {
+   "id": "d700d215",
+   "title": "Yapay zeka şifrelemeyi kırdı mı: Bilinenler",
+   "summary": "Son iki haftadır sosyal medyada, yapay zeka laboratuvarlarının internetin temelini oluşturan şifrelemeyi kırdığı konuşuluyor. Özellikle Claude modelinin geliştiricisi Anthropic çevresinde dönen yapay zeka şifreleme…",
+   "link": "https://shiftdelete.net/yapay-zeka-sifreleme-iddiasi-anthropic-rsa",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/anthropic-resmi-2011.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:22:14+00:00",
+   "url": "/haber/yapay-zeka-sifrelemeyi-kirdi-mi-bilinenler-d700d215/"
+  },
+  {
+   "id": "cfbd9c47",
+   "title": "One UI 10'un adı Galaxy OS mi olacak?",
+   "summary": "Samsung cihazlarda yıllardır aynı arayüz düzeni kullanılıyor. Bu arayüzün yeni bir isme geçeceği uzun süredir iddia ediliyordu.",
+   "link": "https://shiftdelete.net/one-ui-10-galaxy-os-adi-degismeyebilir",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/galaxy-s26-ultra-one-ui-9-5-kapak.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:21:00+00:00",
+   "url": "/haber/one-ui-10-un-adi-galaxy-os-mi-olacak-cfbd9c47/"
+  },
+  {
+   "id": "04d14974",
+   "title": "Belçika'da son evre kanser hastası Filistinli doktor Ayeş'in tek isteği Gazze'deki ailesine kavuşmak",
+   "summary": "Gazze'deki Şifa Hastanesinde görev yapmış, Belçika'da son evre kanser tedavisi gören Filistinli ortopedi cerrahı Muhammed Ayeş, eşi ve 4 çocuğunun Gazze'den tahliyesi için mücadele ediyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/belcikada-son-evre-kanser-hastasi-filistinli-doktor-ayesin-tek-istegi-gazzedeki-ailesine-kavusmak/4142599",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:20:03+00:00",
+   "url": "/haber/belcika-da-son-evre-kanser-hastasi-filistinli-doktor-ayes-in-tek-isteg-04d14974/"
+  },
+  {
+   "id": "0b9e9f08",
+   "title": "TFF Yayın İhalesi Ne Zaman, Saat Kaçta? Nasıl İzlenir?",
+   "summary": "TFF yayın ihalesi ne zaman, saat kaçta yapılacak? Süper Lig ve 1. Lig yayın ihalesi canlı nasıl izlenir? TFF YouTube canlı yayın bilgileri ve tüm detaylar.",
+   "link": "https://www.webtekno.com/tff-yayin-ihalesi-ne-zaman-saat-kacta-nasil-izlenir-h229582.html",
+   "image": "https://imgrosetta.webtekno.com/file/699052/699052-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:19:49+00:00",
+   "url": "/haber/tff-yayin-ihalesi-ne-zaman-saat-kacta-nasil-izlenir-0b9e9f08/"
+  },
+  {
+   "id": "a6881548",
+   "title": "JASAT ekipleri, 23 yıl önce işlenen cinayetin firari zanlısını Şanlıurfa'da yakaladı",
+   "summary": "İçişleri Bakanlığınca, 23 yıl önce işlenen cinayetten 26 yıl kesinleşmiş hapis cezası ile aranan B.B'nin Şanlıurfa'da saklandığı adreste Jandarma Suç Araştırma Timi (JASAT) ekiplerince yakalandığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/jasat-ekipleri-23-yil-once-islenen-cinayetin-firari-zanlisini-sanliurfada-yakaladi/4142591",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:16:16+00:00",
+   "url": "/haber/jasat-ekipleri-23-yil-once-islenen-cinayetin-firari-zanlisini-sanliurf-a6881548/"
+  },
+  {
+   "id": "526190ad",
+   "title": "Yeni Snapdragon'un LPDDR6 desteği kalkabilir",
+   "summary": "Qualcomm'un merakla beklenen yeni amiral gemisi işlemcisi hakkında dikkat çeken bir sızıntı ortaya çıktı. Notebookcheck tarafından paylaşılan bilgilere göre, yeni nesil Snapdragon LPDDR6 bellek desteğini geride…",
+   "link": "https://shiftdelete.net/qualcomm-sm8a75-lpddr6-destegi-sizinti",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/snapdragon-sm8a75-lpddr6-sizinti-kapak-3011.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:14:08+00:00",
+   "url": "/haber/yeni-snapdragon-un-lpddr6-destegi-kalkabilir-526190ad/"
+  },
+  {
+   "id": "2b8cbad1",
+   "title": "Mısırlı mimar Vekil, şehirlerin bilim ve medeniyet birikimiyle inşa edilmesi gerektiğini vurguladı",
+   "summary": "Dünyanın önde gelen Müslüman mimarlarından Mısırlı Abdülvahid el-Vekil, \"Mimarlık kültür gerektirir, tarih bilgisi gerektirir. Roma ve Bizans mimarisinin, Doğu mimarisinin, Çin ve Japon mimarisinin nasıl inşa edildiğini…",
+   "link": "https://www.aa.com.tr/tr/kultur/misirli-mimar-vekil-sehirlerin-bilim-ve-medeniyet-birikimiyle-insa-edilmesi-gerektigini-vurguladi/4142587",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:13:40+00:00",
+   "url": "/haber/misirli-mimar-vekil-sehirlerin-bilim-ve-medeniyet-birikimiyle-insa-edi-2b8cbad1/"
+  },
+  {
+   "id": "27de8ea0",
+   "title": "Bursa’da üretilecek Dacia Striker’ın Türkiye fiyatları ortaya çıkmış olabilir",
+   "summary": "Bursa Oyak Renault Otomobil Fabrikaları’nda üretilecek Dacia Striker için Türkiye fiyatları, Türkiye Sigortalar Birliği’nin sitesinde listelenen kasko bedelleri üzerinden ortaya çıkmış olabilir. Henüz kesin değil ancak…",
+   "link": "https://www.log.com.tr/bursada-uretilecek-dacia-strikerin-turkiye-fiyatlari-ortaya-cikmis-olabilir/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/07/2026-07-08_09-00-47_CLQAt-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:12:39+00:00",
+   "url": "/haber/bursa-da-uretilecek-dacia-striker-in-turkiye-fiyatlari-ortaya-cikmis-o-27de8ea0/"
+  },
+  {
+   "id": "19c76830",
+   "title": "Yeni iltisak hatları, sanayi merkezleri ile limanlar arasında can damarı olacak",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, sanayi üretim alanlarını limanlara, lojistik merkezlere ve demir yolu güzergahlarına bağlayan 451 kilometrelik iltisak hattını 2028'e kadar 624 kilometreye çıkarmayı…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yeni-iltisak-hatlari-sanayi-merkezleri-ile-limanlar-arasinda-can-damari-olacak/4142584",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:11:13+00:00",
+   "url": "/haber/yeni-iltisak-hatlari-sanayi-merkezleri-ile-limanlar-arasinda-can-damar-19c76830/"
+  },
+  {
+   "id": "db33bcc9",
+   "title": "Milli motokrosçu Yiğit Ali Selek, Avrupa şampiyonluğu için yeniden gaza basacak",
+   "summary": "Balkan Motosiklet Birliği Avrupa Motokros Şampiyonası'nın MX1 sınıfında ikinci olan milli sporcu, 2027'de düzenlenecek organizasyonda yarım kalan şampiyonluk hedefine ulaşmak için hazırlıklarını Adana'da sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-motokroscu-yigit-ali-selek-avrupa-sampiyonlugu-icin-yeniden-gaza-basacak/4142582",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:10:50+00:00",
+   "url": "/haber/milli-motokroscu-yigit-ali-selek-avrupa-sampiyonlugu-icin-yeniden-gaza-db33bcc9/"
+  },
+  {
+   "id": "37be96c1",
+   "title": "Geleceğin savaşları dijital dünyada mı başlayacak?",
+   "summary": "Bir ülkenin kriz anında kendi verilerine erişebilmesi, kritik dijital sistemlerini bağımsız biçimde işletebilmesi ve karar alma mekanizmalarının güvenilirliğini koruyabilmesi, ulusal egemenliğin giderek daha önemli bir…",
+   "link": "https://www.aa.com.tr/tr/analiz/gelecegin-savaslari-dijital-dunyada-mi-baslayacak/4142576",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:09:51+00:00",
+   "url": "/haber/gelecegin-savaslari-dijital-dunyada-mi-baslayacak-37be96c1/"
+  },
+  {
+   "id": "85c9d028",
+   "title": "Para Masa Tenisi Milli Takımı'nın hedefi, Los Angeles 2028'de madalya geleneğini sürdürmek",
+   "summary": "Para Masa Tenisi Tekerlekli Sandalye Milli Takımlar Genel Koordinatörü İlhami Kılınçkaya:, \"Los Angeles 2028 için 1,5 yıl boyunca çalışacağız. Projeler üreteceğiz, performanslarımızı değerlendireceğiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/spor/para-masa-tenisi-milli-takiminin-hedefi-los-angeles-2028de-madalya-gelenegini-surdurmek/4142574",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:08:55+00:00",
+   "url": "/haber/para-masa-tenisi-milli-takimi-nin-hedefi-los-angeles-2028-de-madalya-g-85c9d028/"
+  },
+  {
+   "id": "40e20379",
+   "title": "İkinci el araç alacaklara uyarı: “Güvenli kapora” tuzağı",
+   "summary": "Ticaret Bakanlığı araç alacakları “Güvenli Kapora Sistemi” adıyla yapılan dolandırıcılığa karşı uyardı. Noterliklerde böyle bir sistem bulunmadığını belirterek para ve erişim taleplerine dikkat çekti.",
+   "link": "https://www.donanimhaber.com/ikinci-el-arac-alacaklara-uyari-guvenli-kapora-tuzagi--213545",
+   "image": "https://www.donanimhaber.com/images/images/haber/213545/1200x675ikinci-el-arac-alacaklara-uyari-guvenli-kapora-tuzagi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:08:40+00:00",
+   "url": "/haber/ikinci-el-arac-alacaklara-uyari-guvenli-kapora-tuzagi-40e20379/"
+  },
+  {
+   "id": "c03a138a",
+   "title": "İzmir hafta boyunca kültür sanat etkinliklerine ev sahipliği yapacak",
+   "summary": "İzmir'de 1-6 Aralık'ta tiyatro, bale, konser ve söyleşilerden oluşan kültür sanat etkinlikleri sanatseverlerle buluşacak.",
+   "link": "https://www.aa.com.tr/tr/kultur/izmir-hafta-boyunca-kultur-sanat-etkinliklerine-ev-sahipligi-yapacak/4142572",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:08:36+00:00",
+   "url": "/haber/izmir-hafta-boyunca-kultur-sanat-etkinliklerine-ev-sahipligi-yapacak-c03a138a/"
+  },
+  {
+   "id": "f65d281e",
+   "title": "Organize tarım bölgelerinden üretim ve istihdama katkı",
+   "summary": "Türkiye'de faaliyete geçen 16 organize tarım bölgesinde (OTB) 12 bin kişilik doğrudan istihdam, yıllık 75 bin ton bitkisel üretim ve 200 bin büyükbaş besi kapasitesi oluşturulurken yeni 11 bölgenin daha altyapısının…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/organize-tarim-bolgelerinden-uretim-ve-istihdama-katki/4142570",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:08:04+00:00",
+   "url": "/haber/organize-tarim-bolgelerinden-uretim-ve-istihdama-katki-f65d281e/"
+  },
+  {
+   "id": "aab84684",
+   "title": "İsrail'in Gazze ve Lübnan'da kullandığı beyaz fosfor mühimmatı uluslararası hukuku ihlal ediyor",
+   "summary": "HRW Kıdemli Silah Danışmanı Bonnie Docherty, İsrail'in Gazze ve Lübnan'da beyaz fosfor kullanmasının uluslararası hukuku ihlal ettiğini belirterek, bu mühimmatı yasa dışı kılacak uluslararası bir antlaşmaya ihtiyaç…",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-gazze-ve-lubnanda-kullandigi-beyaz-fosfor-muhimmati-uluslararasi-hukuku-ihlal-ediyor/4142568",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:07:39+00:00",
+   "url": "/haber/israil-in-gazze-ve-lubnan-da-kullandigi-beyaz-fosfor-muhimmati-uluslar-aab84684/"
+  },
+  {
+   "id": "632c0cdb",
+   "title": "3D yazıcılar hobi meraklılarına ticaretin kapısını aralıyor",
+   "summary": "Teknoloji meraklılarının yaygın olarak kullandığı ev tipi 3D yazıcılar, kullanım kolaylığının artması ve farklı bütçelere hitap eden modellerin piyasaya sunulmasıyla daha geniş kullanıcı kitlesine ulaştı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/3d-yazicilar-hobi-meraklilarina-ticaretin-kapisini-araliyor/4142567",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:06:53+00:00",
+   "url": "/haber/3d-yazicilar-hobi-meraklilarina-ticaretin-kapisini-araliyor-632c0cdb/"
+  },
+  {
+   "id": "aabab2c6",
+   "title": "Araçların Camındaki Küçük Siyah Noktalar Ne İşe Yarıyor?",
+   "summary": "Her araç camında gördüğümüz siyah ufak noktalar ne işe yarıyor? Sanılandan çok daha önemli işlevleri var!",
+   "link": "https://www.webtekno.com/arac-camlarindaki-kucuk-siyah-noktalar-ne-ise-yariyor-h229561.html",
+   "image": "https://imgrosetta.webtekno.com/file/698944/698944-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:06:15+00:00",
+   "url": "/haber/araclarin-camindaki-kucuk-siyah-noktalar-ne-ise-yariyor-aabab2c6/"
+  },
+  {
+   "id": "704346c3",
+   "title": "Türk Futbolunda Kritik Gün: 5 Yıllık Yayın İhalesinde Geri Sayım Başladı!",
+   "summary": "Süper Lig ve 1. Lig'in 2027-2028 sezonundan itibaren beş yıllık yayın haklarını belirleyecek ihale bugün gerçekleşecek. İşte ihaleye dair tüm detaylar!",
+   "link": "https://www.webtekno.com/turk-futbolunda-5-yillik-yayin-ihalesinde-geri-sayim-basladi-h229580.html",
+   "image": "https://imgrosetta.webtekno.com/file/699044/699044-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:05:16+00:00",
+   "url": "/haber/turk-futbolunda-kritik-gun-5-yillik-yayin-ihalesinde-geri-sayim-baslad-704346c3/"
+  },
+  {
+   "id": "2a843d97",
+   "title": "İstanbul Başakşehir'den Süper Lig'de dört dörtlük performans",
+   "summary": "Ligin ilk 9 haftasında 11 puan toplayan turuncu-lacivertli takım, son 4 karşılaşmada 12 puan elde ederek 12. sıradan 6. basamağa yükseldi.",
+   "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehirden-super-ligde-dort-dortluk-performans/4142563",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T08:04:05+00:00",
+   "url": "/haber/istanbul-basaksehir-den-super-lig-de-dort-dortluk-performans-2a843d97/"
+  },
+  {
+   "id": "7706a2b7",
+   "title": "Bankalardan Devlet Sırlarına Kadar Büyük Tehlike: Yapay Zekâ 2048-Bit RSA Şifrelemesini Kırdı mı?",
+   "summary": "Yapay zekânın 2048-bit RSA şifrelemesini kırdığına dair iddialar sonrası dünya devleri kapalı kapılar ardında toplanmaya başladı.",
+   "link": "https://www.webtekno.com/yapay-zeka-2048-bit-rsa-sifrelemesini-kirdi-mi-h229579.html",
+   "image": "https://imgrosetta.webtekno.com/file/699028/699028-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-11-30T08:02:29+00:00",
+   "url": "/haber/bankalardan-devlet-sirlarina-kadar-buyuk-tehlike-yapay-zeka-2048-bit-r-7706a2b7/"
   },
   {
    "id": "5d3c4f3c",
@@ -68,17 +332,6 @@
    "url": "/haber/fon-sorusturmasinda-14-yeni-gozalti-61cc309b/"
   },
   {
-   "id": "8c6560de",
-   "title": "İspanya'daki seçim sonuçları İsrail'i mutlu etti",
-   "summary": "Seçimlerin ardından muhalefete gerileyen İspanya Başbakanı Pedro Sanchez, İsrail'in Gazze'de soykırım işlediğini belirten ve Filistin Devleti'ni tanıma kararı alan isim olarak öne çıkıyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/ispanyadaki-secim-sonuclari-israili-mutlu-etti/4142539",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:44:34+00:00",
-   "url": "/haber/ispanya-daki-secim-sonuclari-israil-i-mutlu-etti-8c6560de/"
-  },
-  {
    "id": "24f8a01c",
    "title": "3,5 milyar şifre ve hesap internete sızdı: Google, Amazon ve Netflix de listede",
    "summary": "3,5 milyardan fazla hesap bilgisi ve kişisel veri korumasız şekilde internete açıldı. Sızıntılarda parolalar ve belgelerin yanı sıra Google, Amazon ve Netflix hesapları da bulunuyor.",
@@ -88,17 +341,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T07:43:39+00:00",
    "url": "/haber/3-5-milyar-sifre-ve-hesap-internete-sizdi-google-amazon-ve-netflix-de-24f8a01c/"
-  },
-  {
-   "id": "f0f8aedd",
-   "title": "HBO Max, Türk ve dünya sinemasının farklı dönemlerinden yapımları arşivinde buluşturuyor",
-   "summary": "Dijital yayın platformu HBO Max, Türk ve dünya sinemasından farklı dönemlere ve anlatım biçimlerine sahip yapımları bir araya getirdiği film kütüphanesini genişletmeyi sürdürüyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/hbo-max-turk-ve-dunya-sinemasinin-farkli-donemlerinden-yapimlari-arsivinde-bulusturuyor/4142536",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:39:23+00:00",
-   "url": "/haber/hbo-max-turk-ve-dunya-sinemasinin-farkli-donemlerinden-yapimlari-arsiv-f0f8aedd/"
   },
   {
    "id": "2db91d2e",
@@ -121,17 +363,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T07:35:00+00:00",
    "url": "/haber/tapuda-guvenli-odeme-yarin-zorunlu-ucret-belli-oldu-6fa3b809/"
-  },
-  {
-   "id": "73499191",
-   "title": "A Milli Kadın Futbol Takımı, hazırlık maçında yarın Kamerun ile karşılaşacak",
-   "summary": "A Milli Kadın Futbol Takımı, hazırlık maçında yarın Antalya'da Kamerun ile karşı karşıya gelecek.",
-   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-futbol-takimi-hazirlik-macinda-yarin-kamerun-ile-karsilasacak/4142531",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:33:07+00:00",
-   "url": "/haber/a-milli-kadin-futbol-takimi-hazirlik-macinda-yarin-kamerun-ile-karsila-73499191/"
   },
   {
    "id": "b666a2cc",
@@ -167,17 +398,6 @@
    "url": "/haber/cozum-surecinde-teyit-tespit-icin-hangi-adimlar-kaldi-ocalan-in-da-yer-343a5d3a/"
   },
   {
-   "id": "6e011541",
-   "title": "Türkiye'nin ihracatı ekimde yüzde 8 artarak 25,9 milyar dolara yükseldi",
-   "summary": "Türkiye'nin ihracatı ekimde geçen yılın aynı ayına göre yüzde 8 artarak 25 milyar 874 milyon dolara, ithalatı yüzde 3,4 yükselişle 32 milyar 580 milyon dolara çıktı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-ihracati-ekimde-yuzde-8-artarak-25-9-milyar-dolara-yukseldi/4142522",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:23:12+00:00",
-   "url": "/haber/turkiye-nin-ihracati-ekimde-yuzde-8-artarak-25-9-milyar-dolara-yukseld-6e011541/"
-  },
-  {
    "id": "6b383bc7",
    "title": "Gabar'da üretim 75 milyon varili aştı",
    "summary": "Türkiye’nin en kaliteli petrolünün çıkarıldığı Şırnak’ın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede, 135 milyon varillik keşfin…",
@@ -200,17 +420,6 @@
    "url": "/haber/halk-tv-sorusturmasinda-9-kisi-adliyeye-sevk-edildi-aralarinda-ekran-y-80d5e1b5/"
   },
   {
-   "id": "4fa76b09",
-   "title": "AYM, konkordatoda uygulanan tedbire itiraz edilememesine ilişkin düzenlemeyi iptal etti",
-   "summary": "Anayasa Mahkemesi (AYM), konkordatoda uygulanan tedbire itiraz edilememesi düzenlemesini Anayasa'ya aykırı bularak iptal etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/aym-konkordatoda-uygulanan-tedbire-itiraz-edilememesine-iliskin-duzenlemeyi-iptal-etti/4142520",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:21:17+00:00",
-   "url": "/haber/aym-konkordatoda-uygulanan-tedbire-itiraz-edilememesine-iliskin-duzenl-4fa76b09/"
-  },
-  {
    "id": "b75836b6",
    "title": "Bakan Ersoy duyurdu. Kapadokya'ya üç uluslararası ödül",
    "summary": "Kapadokya'daki Göreme ve Güvercinlik Vadisi'nin aydınlatma projeleri, 63 ülkeden bin 22 başvurunun yapıldığı uluslararası yarışmada üç ödül kazandı.",
@@ -220,39 +429,6 @@
    "category": "gundem",
    "date": "2026-11-30T07:20:46+00:00",
    "url": "/haber/bakan-ersoy-duyurdu-kapadokya-ya-uc-uluslararasi-odul-b75836b6/"
-  },
-  {
-   "id": "b0066905",
-   "title": "CENTCOM: Hürmüz Boğazı'nda mayın döşemeye çalışan İran'a ait insansız deniz aracını vurduk",
-   "summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), Hürmüz Boğazı'nda deniz mayınları döşemeye çalışan İran'a ait insansız deniz aracını hedef aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/centcom-hurmuz-bogazinda-mayin-dosemeye-calisan-irana-ait-insansiz-deniz-aracini-vurduk/4142516",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:18:09+00:00",
-   "url": "/haber/centcom-hurmuz-bogazi-nda-mayin-dosemeye-calisan-iran-a-ait-insansiz-d-b0066905/"
-  },
-  {
-   "id": "8b7ac545",
-   "title": "İş gücü istatistikleri açıklandı",
-   "summary": "Türkiye'de işsizlik oranı, ekimde bir önceki aya göre 0,1 puan azalışla yüzde 8,3 olarak gerçekleşti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/is-gucu-istatistikleri-aciklandi/4142511",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:13:33+00:00",
-   "url": "/haber/is-gucu-istatistikleri-aciklandi-8b7ac545/"
-  },
-  {
-   "id": "c0956255",
-   "title": "ABD'nin New York kentinde \"Filistin'le dayanışma yürüyüşü\" yapıldı",
-   "summary": "ABD'nin New York kentinde \"29 Kasım Filistin Halkıyla Uluslararası Dayanışma Günü\" dolayısıyla destek yürüyüşü düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-new-york-kentinde-filistinle-dayanisma-yuruyusu-yapildi/4142509",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:12:26+00:00",
-   "url": "/haber/abd-nin-new-york-kentinde-filistin-le-dayanisma-yuruyusu-yapildi-c0956255/"
   },
   {
    "id": "830cb801",
@@ -277,39 +453,6 @@
    "url": "/haber/fon-sorusturmasinda-14-supheli-daha-gozaltinda-4a7e64c2/"
   },
   {
-   "id": "34766628",
-   "title": "Ziraat Türkiye Kupası'nda 4. eleme turu yarın başlayacak",
-   "summary": "Ziraat Türkiye Kupası'nda 4. eleme turu, yarın oynanacak 8 müsabakayla başlayacak.",
-   "link": "https://www.aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-4-eleme-turu-yarin-baslayacak/4142504",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:05:33+00:00",
-   "url": "/haber/ziraat-turkiye-kupasi-nda-4-eleme-turu-yarin-baslayacak-34766628/"
-  },
-  {
-   "id": "66c4a98c",
-   "title": "NBA'de Spurs, Wembanyama'nın 40 sayı attığı maçta Celtics'i mağlup etti",
-   "summary": "Amerikan Basketbol Ligi'nde (NBA) San Antonio Spurs, Fransız yıldız oyuncu Victor Wembanyama'nın 40 sayı attığı maçta Boston Celtics'i 126-105 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/nbade-spurs-wembanyamanin-40-sayi-attigi-macta-celticsi-maglup-etti/4142503",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:05:12+00:00",
-   "url": "/haber/nba-de-spurs-wembanyama-nin-40-sayi-attigi-macta-celtics-i-maglup-etti-66c4a98c/"
-  },
-  {
-   "id": "fe49a4bd",
-   "title": "Erzurum, Ardahan, Kars ve Ağrı'da kar yağışı etkili oldu",
-   "summary": "Erzurum, Ardahan, Ağrı ve Kars'ta etkili olan kar yağışı, şehir merkezlerini beyaza bürüdü.",
-   "link": "https://www.aa.com.tr/tr/gundem/erzurum-ardahan-kars-ve-agrida-kar-yagisi-etkili-oldu/4142502",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T07:02:37+00:00",
-   "url": "/haber/erzurum-ardahan-kars-ve-agri-da-kar-yagisi-etkili-oldu-fe49a4bd/"
-  },
-  {
    "id": "c701cf70",
    "title": "WhatsApp bu iPhone'larda artık çalışmayacak",
    "summary": "Popüler mesajlaşma uygulaması bugün itibarıyla eski işletim sistemlerinde çalışmayı durdurdu. Haziran ayında yapılan resmi duyurunun ardından WhatsApp iOS 15.5 altındaki sürümlere desteğini kalıcı olarak kesti.",
@@ -330,17 +473,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T07:00:04+00:00",
    "url": "/haber/grafik-tasarim-icin-laptop-ekraninda-hangi-ozellikler-aranir-42656a7a/"
-  },
-  {
-   "id": "c3ff6a09",
-   "title": "Borsa güne yükselişle başladı",
-   "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,71 yükselişle 10.054,83 puandan başladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4142500",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T06:59:37+00:00",
-   "url": "/haber/borsa-gune-yukselisle-basladi-c3ff6a09/"
   },
   {
    "id": "7b9720cb",
@@ -517,17 +649,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T05:52:00+00:00",
    "url": "/haber/steam-sayfasi-turkiye-den-erisime-engellenen-oyun-sayisi-1-281-e-yukse-b80582ed/"
-  },
-  {
-   "id": "33ac1793",
-   "title": "SpaceX, “İran, ABD’ye karşı yürüttüğü askeri operasyonlarda Starlink’i kullandı” iddiasını yalanladı",
-   "summary": "The Washington Post, İran’ın ABD’ye karşı yürüttüğü bazı askeri operasyonlarda Elon Musk’ın özel uzay şirketi SpaceX’e ait Starlink sistemini kullandığını iddia etmişti. Habere göre İran, uzaydan internet bağlantısı…",
-   "link": "https://www.log.com.tr/spacex-iran-abdye-karsi-yuruttugu-askeri-operasyonlarda-starlinki-kullandi-iddiasini-yalanladi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/uzaydan-internet-sunan-spacex-starlink-niue-ve-kuveytte-de-aktif-edildi-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-30T05:47:36+00:00",
-   "url": "/haber/spacex-iran-abd-ye-karsi-yuruttugu-askeri-operasyonlarda-starlink-i-ku-33ac1793/"
   },
   {
    "id": "9dc29f2d",
@@ -728,17 +849,6 @@
    "url": "/haber/hmd-den-yapay-zekali-ucuz-android-telefon-7bcb7803/"
   },
   {
-   "id": "c9486db0",
-   "title": "Intel'in eski yapay zeka çipi H100'ü geçti",
-   "summary": "Intel Gaudi 2, Standard Kernel'in yazılım optimizasyonlarıyla uzun bağlamlı bir yapay zeka testinde Nvidia H100'ü yanıt üretme hızında yüzde 60 geride bıraktı.",
-   "link": "https://shiftdelete.net/intel-gaudi-2-nvidia-h100-standard-kernel-optimizasyon",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/intel-gaudi-2-kart-kapak-2911.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T18:44:51+00:00",
-   "url": "/haber/intel-in-eski-yapay-zeka-cipi-h100-u-gecti-c9486db0/"
-  },
-  {
    "id": "b78228a3",
    "title": "Süper Loto çekiliş sonuçları belli oldu: 25 Ağustos 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
    "summary": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de…",
@@ -783,28 +893,6 @@
    "url": "/haber/sans-topu-sonuclari-sorgulama-ekrani-26-agustos-mpi-sans-topu-sonuclar-df254b3f/"
   },
   {
-   "id": "8e26e3ce",
-   "title": "Dünyanın en iyi 100 kadın bilim insanı listesinde dört Türk fizikçi: İlk 10’da bir Türk var",
-   "summary": "AD Scientific Index’in 2027 yılının en iyi kadın bilim insanları listesini duyurdu. 100 kadın araştırmacının olduğu listede Türkiye'den 4 isim girmeyi başardı.",
-   "link": "https://www.ntv.com.tr/turkiye/dunyanin-en-iyi-100-kadin-bilim-insani-listesinde-dort-turk-fizikci-ilk-10da-bir-turk-var-1753183",
-   "image": "https://images.ntv.com.tr/images/bilim-464202.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-29T18:17:57+00:00",
-   "url": "/haber/dunyanin-en-iyi-100-kadin-bilim-insani-listesinde-dort-turk-fizikci-il-8e26e3ce/"
-  },
-  {
-   "id": "2043472a",
-   "title": "New Balance'ta 3,7 milyon müşteri verisi sızdı",
-   "summary": "New Balance veri ihlali Japonya'daki online mağaza üyelerini vurdu. Şirketin kullandığı KARTE hizmetine yapılan saldırıda 3,74 milyona kadar müşteri kaydı sızdı.",
-   "link": "https://shiftdelete.net/new-balance-japonya-veri-ihlali-karte-plaid",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/new-balance-japonya-magaza-kapak-2911.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T18:13:27+00:00",
-   "url": "/haber/new-balance-ta-3-7-milyon-musteri-verisi-sizdi-2043472a/"
-  },
-  {
    "id": "9f4610ee",
    "title": "Lenovo'dan 24 inç ekranlı dev taşınabilir monitör: 5 saat kullanım süresi sunuyor",
    "summary": "Lenovo, 24,5 inç taşınabilir akıllı monitörünü Çin'de satışa sundu. 96 Wh bataryasıyla 5 saate kadar video oynatabilen cihaz, yapay zeka özellikleri ve bağımsız işletim sistemiyle dikkat çekiyor.",
@@ -827,17 +915,6 @@
    "url": "/haber/a-milli-erkek-basketbol-takimi-izlanda-yi-maglup-etti-2b7fa687/"
   },
   {
-   "id": "fd933a92",
-   "title": "Samsung, Apple'ın indirim talebini reddetti",
-   "summary": "Samsung MLCC fiyatlarında geri adım atmadı. Kore basınına göre Samsung Electro-Mechanics, Apple olduğu yazılan bir teknoloji devinin indirim talebini reddetti.",
-   "link": "https://shiftdelete.net/samsung-mlcc-apple-fiyat-indirimi-reddetti",
-   "image": "https://ares.shiftdelete.net/static/en/2025/12/Apple-Samsung.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-29T17:37:41+00:00",
-   "url": "/haber/samsung-apple-in-indirim-talebini-reddetti-fd933a92/"
-  },
-  {
    "id": "9995852b",
    "title": "RTX 5050, 5060 ve 5070 laptop karşılaştırması: Hangisi size uygun?",
    "summary": "Laptop için GeForce RTX 5050 mi GeForce 5060 mı yoksa GeForce 5070 laptop mu almak gerekiyor? İşte üç ekran kartı arasındaki performans farkları ve ideal laptop önerileri:",
@@ -847,17 +924,6 @@
    "category": "teknoloji",
    "date": "2026-11-29T17:30:00+00:00",
    "url": "/haber/rtx-5050-5060-ve-5070-laptop-karsilastirmasi-hangisi-size-uygun-9995852b/"
-  },
-  {
-   "id": "8c168e75",
-   "title": "PS5’te depolama sorununa güçlü çözüm; Sandisk Optimus GX PRO 850P NVMe incelemesi",
-   "summary": "PlayStation 5, sunduğu grafik kalitesi ve hızlı yükleme süreleriyle oyun deneyimini farklı bir noktaya taşıyor. Ancak konsolun depolama alanı, özellikle büyük boyutlu oyunları aynı anda oynamayı seven kullanıcılar için…",
-   "link": "https://www.log.com.tr/ps5inize-hiz-ve-depolama-alani-kazandirin-ps5te-depolama-sorununa-guclu-cozum-sandisk-optimus-gx-pro-850p-nvme-incelemesi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/Sandisk-Optimus-GX-PRO-850P-NVMe-26-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-29T17:00:49+00:00",
-   "url": "/haber/ps5-te-depolama-sorununa-guclu-cozum-sandisk-optimus-gx-pro-850p-nvme-8c168e75/"
   },
   {
    "id": "0c8c2e8d",
@@ -957,17 +1023,6 @@
    "category": "teknoloji",
    "date": "2026-11-29T14:30:00+00:00",
    "url": "/haber/jailbreak-li-ps5-pro-da-gta-vi-hiz-rekoru-100fps-ustune-cikildi-4cba57bf/"
-  },
-  {
-   "id": "5995b831",
-   "title": "Galaxy A58 için hayal kırıklığı yaratan işlemci iddiası ortaya çıktı",
-   "summary": "Samsung Galaxy A58 hakkında ortaya çıkan yeni sızıntı, telefonun Galaxy A57 ile aynı Exynos 1680 işlemcisini kullanacağını gösteriyor.",
-   "link": "https://www.donanimhaber.com/samsung-galaxy-a58-selefiyle-ayni-islemciyi-kullanabilir--213535",
-   "image": "https://www.donanimhaber.com/images/images/haber/213535/1200x675samsung-galaxy-a58-selefiyle-ayni-islemciyi-kullanabilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-29T14:00:00+00:00",
-   "url": "/haber/galaxy-a58-icin-hayal-kirikligi-yaratan-islemci-iddiasi-ortaya-cikti-5995b831/"
   },
   {
    "id": "fb7b1073",
@@ -1179,17 +1234,6 @@
    "url": "/haber/hyundai-den-bataryasi-degistirilebilen-yeni-elektrikli-suv-geliyor-kar-debb07c7/"
   },
   {
-   "id": "989fc69a",
-   "title": "Empa Elektronik'in 9 aylık cirosu 4,33 milyar liraya, net karı 66 milyon liraya çıktı",
-   "summary": "Empa Elektronik Üst Yöneticisi (CEO) Murat Sarpel, 2026'nın 9 ayında geçen yılın aynı dönemine göre cirolarını yüzde 35 artırarak 4,33 milyar liraya, net karlarını ise yüzde 66 artışla 66 milyon liraya çıkardıklarını…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/empa-elektronikin-9-aylik-cirosu-4-33-milyar-liraya-net-kari-66-milyon-liraya-cikti/4140465",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-27T13:12:32+00:00",
-   "url": "/haber/empa-elektronik-in-9-aylik-cirosu-4-33-milyar-liraya-net-kari-66-milyo-989fc69a/"
-  },
-  {
    "id": "04c3fa48",
    "title": "Samsung Telefonlara Şarjı Unutturmayacak Bir Özellik Gelebilir!",
    "summary": "Samsung, One UI 9.5 kodlarında ortaya çıkan akıllı şarj hatırlatıcısıyla, alıştığınız şarj saatini kaçırdığınızda devreye girmeyi hedefliyor.",
@@ -1221,50 +1265,6 @@
    "category": "teknoloji",
    "date": "2026-11-27T11:32:29+00:00",
    "url": "/haber/apple-in-20-yilina-ozel-seramik-iphone-20-pro-gelebilir-sinirli-uretim-8041f4be/"
-  },
-  {
-   "id": "49771b28",
-   "title": "Chery’nin Yeni Amiral Gemisi Otomobili Ortaya Çıktı: Audi’yi Kızdıracak!",
-   "summary": "Chery, 5 metrelik yeni amiral gemisi Arrizo 9 ile otomotiv dünyasını hareketlendirmeye hazırlanıyor.",
-   "link": "https://www.webtekno.com/chery-yeni-amiral-gemisi-arrizo-9-ortaya-cikti-h229552.html",
-   "image": "https://imgrosetta.webtekno.com/file/698887/698887-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-11-27T11:32:04+00:00",
-   "url": "/haber/chery-nin-yeni-amiral-gemisi-otomobili-ortaya-cikti-audi-yi-kizdiracak-49771b28/"
-  },
-  {
-   "id": "158e070e",
-   "title": "Yeni Çıkanlardan Klasiklere: Farklı Kategorilerden Kitap Tavsiyeleri",
-   "summary": "Kitaplığınıza yeni eserler eklemek istiyor ancak yüzlerce seçenek arasında karar vermekte zorlanıyorsanız doğru yerdesiniz. Bu hafta Amazon'da öne çıkan ve okurların ilgisini çeken kitapları farklı kategoriler altında…",
-   "link": "https://www.webtekno.com/yeni-cikanlardan-klasiklere-farkli-kategorilerden-kitap-tavsiyeleri-h229543.html",
-   "image": "https://imgrosetta.webtekno.com/file/698893/698893-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-11-27T11:14:18+00:00",
-   "url": "/haber/yeni-cikanlardan-klasiklere-farkli-kategorilerden-kitap-tavsiyeleri-158e070e/"
-  },
-  {
-   "id": "1f2b9952",
-   "title": "Apple’ın Hiç Üretmediği Mac Bilgisayar Gerçeğe Dönüştürüldü",
-   "summary": "Apple'ın 1982'de ele aldığı ama hiç üretmediği \"Happy Mac\" konsepti, modern parçalarla çalışan bir bilgisayara dönüştürüldü.",
-   "link": "https://www.webtekno.com/apple-hic-uretmedigi-mac-bilgisayar-gercege-donusturuldu-h229546.html",
-   "image": "https://imgrosetta.webtekno.com/file/698881/698881-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-11-27T10:40:53+00:00",
-   "url": "/haber/apple-in-hic-uretmedigi-mac-bilgisayar-gercege-donusturuldu-1f2b9952/"
-  },
-  {
-   "id": "61725a93",
-   "title": "Apple, Katlanabilir iPhone’un En Büyük Sorunlarından Birini Çözdü",
-   "summary": "Katlanabilir iPhone Duo'da Face ID'nin olmayışı yüzünden yaşanan Touch ID çilesi, iOS 27.3 ile büyük ölçüde hafifliyor. Apple, yazılım yoluyla cihaza ön kamerayla yüz tanıma ve kilit açma özelliği getiriyor.",
-   "link": "https://www.webtekno.com/apple-katlanabilir-iphone-duo-yuz-tanima-cozumu-h229534.html",
-   "image": "https://imgrosetta.webtekno.com/file/698863/698863-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-11-27T09:21:12+00:00",
-   "url": "/haber/apple-katlanabilir-iphone-un-en-buyuk-sorunlarindan-birini-cozdu-61725a93/"
   }
  ]
 }
