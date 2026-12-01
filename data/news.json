@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-01T06:30:56.424171+00:00",
+ "updated": "2026-12-01T06:51:20.385526+00:00",
  "items": [
+  {
+   "id": "b8a3b770",
+   "title": "Anthropic’in yapay zekası kuantum sonrası şifrelemede ilk gediği açtı",
+   "summary": "Anthropic, kuantum bilgisayarlara dayanıklı iki önemli şifreleme standardında teorik zayıflık buldu. Keşif, mevcut sistemler için tehdit oluşturmasa da gelecek için soru işaretleri yarattı.",
+   "link": "https://www.donanimhaber.com/anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti--213593",
+   "image": "https://www.donanimhaber.com/images/images/haber/213593/1200x675anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:48:37+00:00",
+   "url": "/haber/anthropic-in-yapay-zekasi-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti-b8a3b770/"
+  },
+  {
+   "id": "19ad0cdb",
+   "title": "Yeni Claude Modeli Ertelendi: Peki Neden?",
+   "summary": "Anthropic, güvenlik önlemlerini artırmak amacıyla yeni Claude modelinin eğitimini ocak ayına erteledi.",
+   "link": "https://www.webtekno.com/yeni-claude-modeli-ertelendi-h229708.html",
+   "image": "https://imgrosetta.webtekno.com/file/699352/699352-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:46:26+00:00",
+   "url": "/haber/yeni-claude-modeli-ertelendi-peki-neden-19ad0cdb/"
+  },
+  {
+   "id": "415acba8",
+   "title": "İzleme Komisyonu'nun ilk toplantı tarihi belli oldu",
+   "summary": "Terörsüz Türkiye süreci çerçevesinde Meclis'te kurulacak 19 üyeli İzleme Komisyonu'nun perşembe günü ilk toplantısını yapması planlanıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/izleme-komisyonunun-ilk-toplanti-tarihi-belli-oldu-1753407",
+   "image": "https://images.ntv.com.tr/images/tbmm-546585.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-01T06:46:02+00:00",
+   "url": "/haber/izleme-komisyonu-nun-ilk-toplanti-tarihi-belli-oldu-415acba8/"
+  },
+  {
+   "id": "446ccb6b",
+   "title": "Benzin ve motorine ÖTV zammı yapıldı",
+   "summary": "Benzin ve motorine uygulanan özel tüketim vergisinde kademeli artış, 1 Aralık itibarıyla doğrudan fiyatlara yansıtıldı. Bu kapsamda benzinin litre fiyatına 4,16 TL, motorinin litre fiyatına ise 3,60 TL zam yansıdı.…",
+   "link": "https://www.log.com.tr/benzin-ve-motorine-otv-zammi-yapildi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2023/07/benzin-icin-tam-2-tllik-zam-yapildi-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:44:21+00:00",
+   "url": "/haber/benzin-ve-motorine-otv-zammi-yapildi-446ccb6b/"
+  },
+  {
+   "id": "042bd2bc",
+   "title": "Galaxy A18 5G şarj hızı 25W olarak onaylandı",
+   "summary": "Samsung'un yeni modeli için Galaxy A18 5G şarj hızı, TÜV Rheinland sertifikasıyla kesinleşti.",
+   "link": "https://shiftdelete.net/galaxy-a18-5g-sarj-hizi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/samsung-galaxy-a18-renkler-kapak-0112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:43:25+00:00",
+   "url": "/haber/galaxy-a18-5g-sarj-hizi-25w-olarak-onaylandi-042bd2bc/"
+  },
+  {
+   "id": "292d7ebc",
+   "title": "Ticaret Bakanlığı e-ihracat desteklerine ilişkin esasları yeniden düzenledi",
+   "summary": "Ticaret Bakanlığı, e-ihracat destekleri kapsamında ödenebilecek yıllık toplam destek tutarının üst limitini, firmanın yıllık e-ihracat değerinin yüzde 50'si olarak tespit etti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-e-ihracat-desteklerine-iliskin-esaslari-yeniden-duzenledi/4143463",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:42:55+00:00",
+   "url": "/haber/ticaret-bakanligi-e-ihracat-desteklerine-iliskin-esaslari-yeniden-duze-292d7ebc/"
+  },
+  {
+   "id": "fdddb6ca",
+   "title": "OpenMouse Desktop ile 269 fare ayarı tek uygulamada",
+   "summary": "Açık kaynaklı OpenMouse Desktop 1.0, 42 markadan 269 oyuncu faresini tek uygulamadan ayarlamayı sağlıyor.",
+   "link": "https://shiftdelete.net/openmouse-desktop-1-0-cikti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/openmouse-desktop-kapak-0112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:42:15+00:00",
+   "url": "/haber/openmouse-desktop-ile-269-fare-ayari-tek-uygulamada-fdddb6ca/"
+  },
+  {
+   "id": "177dba8b",
+   "title": "Japon otomobil üreticileri, maliyetleri azaltmak için yine bir araya geldi",
+   "summary": "Japonya Otomobil Üreticileri Birliği (JAMA), Çinli otomobil üreticilerinin oluşturduğu tehdide karşı Toyota, Honda, Nissan, Mazda, Subaru, Suzuki ve Mitsubishi gibi ülkenin en büyük markalarıyla çalışan tedarikçiler…",
+   "link": "https://www.log.com.tr/japon-otomobil-ureticileri-maliyetleri-azaltmak-icin-bir-araya-geldi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_09-24-08_HULns-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:39:34+00:00",
+   "url": "/haber/japon-otomobil-ureticileri-maliyetleri-azaltmak-icin-yine-bir-araya-ge-177dba8b/"
+  },
+  {
+   "id": "6b341670",
+   "title": "Trump ve Aliyev, Beyaz Saray'da stratejik ortaklık belgesi imzalayacak",
+   "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev'in ABD'de Başkan Donald Trump ile görüşerek Kapsamlı Stratejik Ortaklık Belgesi imzalayacağı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-ve-aliyev-beyaz-sarayda-stratejik-ortaklik-belgesi-imzalayacak/4143461",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:39:02+00:00",
+   "url": "/haber/trump-ve-aliyev-beyaz-saray-da-stratejik-ortaklik-belgesi-imzalayacak-6b341670/"
+  },
+  {
+   "id": "5404bf69",
+   "title": "Filistin topraklarını gasbeden İsrailliler, işgal altındaki Batı Şeria'da bir kiliseyi ateşe verdi",
+   "summary": "Filistin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'nın Ramallah kenti yakınlarındaki Tayyibe beldesinde bir kiliseyi, Abud beldesinde de araçları ateşe verdiği ve bir kiliseyi kundaklamaya…",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-isgal-altindaki-bati-seriada-bir-kiliseyi-atese-verdi/4143456",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:30:20+00:00",
+   "url": "/haber/filistin-topraklarini-gasbeden-israilliler-isgal-altindaki-bati-seria-5404bf69/"
+  },
   {
    "id": "de1180f6",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 01 Aralık 2026",
@@ -11,6 +121,17 @@
    "category": "gundem",
    "date": "2026-12-01T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "da0b2224",
+   "title": "Trendyol Süper Lig'de görünüm",
+   "summary": "Futbolda Trendyol Süper Lig'de 13. hafta sona erdi.",
+   "link": "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-gorunum/4143454",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:29:05+00:00",
+   "url": "/haber/trendyol-super-lig-de-gorunum-da0b2224/"
   },
   {
    "id": "f75c7f31",
@@ -28,7 +149,7 @@
    "title": "OpenAI süper zeka için yavaşlama çağrısı yaptı",
    "summary": "Sam Altman ve Greg Brockman, 30 Kasım'da yayımladıkları ortak metinle OpenAI süper zeka sınırlarını gündeme taşıdı.",
    "link": "https://shiftdelete.net/openai-super-zeka-yavaslama-cagrisi",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/openai-ceyrek-gelir-kapak-1211.webp",
+   "image": "https://ares.shiftdelete.net/2026/10/openaiin-eski-calisani-yapay-zeka-nukleer-santraller-gibi-denetlenmeli.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-01T06:22:34+00:00",
@@ -66,6 +187,17 @@
    "category": "gundem",
    "date": "2026-12-01T06:17:54+00:00",
    "url": "/haber/iran-in-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanaca-7dca4e73/"
+  },
+  {
+   "id": "3994d309",
+   "title": "DOSYA HABER: Dünya Şiir Günü",
+   "summary": "UNESCO tarafından şiiri ve dilsel çeşitliliği desteklemek amacıyla ilan edilen 21 Mart Dünya Şiir Günü, çeyrek asırdır dünya genelinde çeşitli etkinliklerle kutlanıyor.",
+   "link": "https://www.aa.com.tr/tr/kultur/dosya-haber-dunya-siir-gunu/4143444",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:13:09+00:00",
+   "url": "/haber/dosya-haber-dunya-siir-gunu-3994d309/"
   },
   {
    "id": "e60402eb",
@@ -453,28 +585,6 @@
    "url": "/haber/milli-savunma-bakani-guler-abd-li-mevkidasi-hegseth-ile-pentagon-da-go-2e690f07/"
   },
   {
-   "id": "ce32712a",
-   "title": "ECB Başkanı Lagarde'dan enflasyon ve büyüme uyarısı",
-   "summary": "Avrupa Merkez Bankası (ECB) Başkanı Christine Lagarde, Avro Bölgesi ekonomisine ilişkin görünümün belirsizliğini koruduğunu belirterek, enflasyonda yukarı yönlü, ekonomik büyümede ise aşağı yönlü risklerin bulunduğunu…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ecb-baskani-lagardedan-enflasyon-ve-buyume-uyarisi/4143358",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T21:05:20+00:00",
-   "url": "/haber/ecb-baskani-lagarde-dan-enflasyon-ve-buyume-uyarisi-ce32712a/"
-  },
-  {
-   "id": "1ea49caa",
-   "title": "İşitme engelli milli güreşçilerden Avrupa şampiyonası rekoru",
-   "summary": "Avrupa İşitme Engelliler Güreş Şampiyonası'nda milli güreşçiler, yıldızlar, gençler ve büyükler kategorisinde 58 madalya kazanarak Rusya'ya ait şampiyona rekorunu kırdı.",
-   "link": "https://www.aa.com.tr/tr/spor/isitme-engelli-milli-gurescilerden-avrupa-sampiyonasi-rekoru/4143357",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T21:05:01+00:00",
-   "url": "/haber/isitme-engelli-milli-gurescilerden-avrupa-sampiyonasi-rekoru-1ea49caa/"
-  },
-  {
    "id": "e409d590",
    "title": "Honor X90 Pro Max ortaya çıktı: 7 inç ekran ve 13.500 mAh batarya!",
    "summary": "Honor, dev bataryalı X90 Pro Max modelini piyasaya sürmeye hazırlanıyor. Sızıntılar, cihazın 13.500 mAh batarya ve yaklaşık 7 inç ekranla geleceğine işaret ediyor.",
@@ -486,17 +596,6 @@
    "url": "/haber/honor-x90-pro-max-ortaya-cikti-7-inc-ekran-ve-13-500-mah-batarya-e409d590/"
   },
   {
-   "id": "2e1fdc4b",
-   "title": "Almanya’da ithalat fiyatlarında enerji maliyetlerinin etkisiyle 4 yılın en hızlı artışı görüldü",
-   "summary": "Almanya'da ithalat fiyat endeksi, Orta Doğu'daki çatışmaların tetiklediği enerji maliyetlerindeki sert tırmanışın etkisiyle ekimde yıllık bazda yüzde 12,2 artarak Kasım 2022'den bu yana en yüksek seviyesine ulaştı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yilin-en-hizli-artisi-goruldu/4143347",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T20:58:59+00:00",
-   "url": "/haber/almanya-da-ithalat-fiyatlarinda-enerji-maliyetlerinin-etkisiyle-4-yili-2e1fdc4b/"
-  },
-  {
    "id": "c2f429a2",
    "title": "Eski Fransa Cumhurbaşkanı Sarkozy Libya davasında temyizi de kaybetti",
    "summary": "Eski Fransa cumhurbaşkanı Nicolas Sarkozy ve eşi Carla Bruni-Sarkozy, dönemin Libya lideri Muammer Kaddafi'nin 2007'de Fransa'daki seçim kampanyasına usulsüz şekilde mali destek sağladığı iddialarıyla ilgili gelecek yıl…",
@@ -506,17 +605,6 @@
    "category": "gundem",
    "date": "2026-11-30T20:57:18+00:00",
    "url": "/haber/eski-fransa-cumhurbaskani-sarkozy-libya-davasinda-temyizi-de-kaybetti-c2f429a2/"
-  },
-  {
-   "id": "f6662ecc",
-   "title": "İran'ın Tahran eyaletinde ikişer saatlik elektrik kesintisi uygulanacak",
-   "summary": "İran genelinde elektrik santrallerinde yaşanan yakıt temini sorunları ve artan elektrik tüketimi nedeniyle Tahran eyaletinde planlı elektrik kesintileri uygulanacak.",
-   "link": "https://www.aa.com.tr/tr/dunya/iranin-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanacak/4143341",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T20:54:08+00:00",
-   "url": "/haber/iran-in-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanaca-f6662ecc/"
   },
   {
    "id": "311dfeef",
@@ -539,17 +627,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T20:20:00+00:00",
    "url": "/haber/fabrikalarda-8-saat-mesai-yapabilen-insansi-robot-uretildi-95900a75/"
-  },
-  {
-   "id": "722568ff",
-   "title": "OpenAI, süper zekanın geliştirilmesine yönelik iki ilke önerdi",
-   "summary": "Yapay zeka şirketi OpenAI, süper zekanın insanlara kıyasla ne ölçüde akıllı hale gelebileceğine ilişkin sınırlar getirilmesini ve yeni yetenek eşiklerinin aşılmasından önce yeterli güvenlik önlemlerinin bulunduğunun…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-super-zekanin-gelistirilmesine-yonelik-iki-ilke-onerdi/4143316",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T20:12:39+00:00",
-   "url": "/haber/openai-super-zekanin-gelistirilmesine-yonelik-iki-ilke-onerdi-722568ff/"
   },
   {
    "id": "6a92f1c2",
@@ -750,17 +827,6 @@
    "url": "/haber/uctan-uca-sifreli-ilk-yapay-zeka-sohbet-robotu-bel-0-tanitildi-d818ecd2/"
   },
   {
-   "id": "70286cf8",
-   "title": "İş laptoplarında MIL-STD-810H testi neyi kanıtlıyor? Casper NevoPro P40 ve Nirvana serisinin test sonuçları",
-   "summary": "Casper NevoPro P40 ve Nirvana X100/X200 modelleri, MIL-STD-810H kapsamında gerçekleştirilen sıcaklık ve toz testlerini başarıyla tamamladı. İşte testin detayları.",
-   "link": "https://www.donanimhaber.com/casper-nevopro-p40-ve-nirvana-mil-std-810h-testi-neyi-kanitliyor--213494",
-   "image": "https://www.donanimhaber.com/images/images/haber/213494/1200x675casper-nevopro-p40-ve-nirvana-mil-std-810h-testi-neyi-kanitliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-30T17:00:00+00:00",
-   "url": "/haber/is-laptoplarinda-mil-std-810h-testi-neyi-kanitliyor-casper-nevopro-p40-70286cf8/"
-  },
-  {
    "id": "083f993d",
    "title": "X hesaplarına siber saldırı soruşturması. Gözaltına alınan 3 zanlı tutuklandı",
    "summary": "Sosyal medya platformu X'e yönelik siber saldırı düzenledikleri ve çok sayıda hesabı ele geçirdikleri iddiasıyla gözaltına alınan dört şüpheliden üçü tutuklandı.",
@@ -816,17 +882,6 @@
    "url": "/haber/apple-music-replay-2026-yayinda-all-time-geldi-53d474f3/"
   },
   {
-   "id": "f5c4d74a",
-   "title": "Yeni Apple TV 4K inceleme: 22.499 TL'yi hak ediyor mu?",
-   "summary": "Yeni Apple TV 4K'yı A19 çipi, Wi-Fi 7 ve yapay zeka destekli Siri özellikleriyle test ettik. 22.499 TL'lik fiyatıyla kullanıcılara neler sunuyor?",
-   "link": "https://shiftdelete.net/yeni-apple-tv-4k-inceleme-22-499-tl-yi-hak-ediyor-mu",
-   "image": "https://shiftdelete.net/static/img/content/26-11/30/yeni-apple-tv-4k-inceleme.jpeg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T16:27:31+00:00",
-   "url": "/haber/yeni-apple-tv-4k-inceleme-22-499-tl-yi-hak-ediyor-mu-f5c4d74a/"
-  },
-  {
    "id": "8763f780",
    "title": "CHP kurultay davasında gerekçeli karar açıklandı",
    "summary": "CHP’nin 38’inci Olağan Kurultayı’na ilişkin aralarında Ekrem İmamoğlu’nun da bulunduğu 9 sanığın 2 yıl 1’er ay hapis cezasına çarptırıldığı davada gerekçeli karar açıklandı.",
@@ -836,28 +891,6 @@
    "category": "gundem",
    "date": "2026-11-30T16:18:40+00:00",
    "url": "/haber/chp-kurultay-davasinda-gerekceli-karar-aciklandi-8763f780/"
-  },
-  {
-   "id": "f70c466a",
-   "title": "BİM PlayStation 5 Dijital Sürüm satacak",
-   "summary": "BİM, 2 Aralık 2026 Çarşamba günü Türkiye genelindeki mağazalarında Sony PlayStation 5 Dijital Sürüm satıyor. Satışa çıkan BİM PlayStation 5 modeli, 49.000 TL fiyat etiketiyle aktüel kataloğunda yer alıyor.",
-   "link": "https://shiftdelete.net/bim-playstation-5-dijital-surum",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/ps5-fiyati-2026-kapak-1911.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T16:07:41+00:00",
-   "url": "/haber/bim-playstation-5-dijital-surum-satacak-f70c466a/"
-  },
-  {
-   "id": "aa6da8fa",
-   "title": "Bakan Göktaş'tan Özgür Özel'e diploma tepkisi",
-   "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, diplomasına ilişkin açıklamalarda bulunan Özgür Özel'e tepki gösterdi.",
-   "link": "https://www.ntv.com.tr/turkiye/bakan-goktastan-ozele-diploma-tepkisi-1753324",
-   "image": "https://images.ntv.com.tr/images/mahinurozdemirgoktas-479614.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-30T15:22:27+00:00",
-   "url": "/haber/bakan-goktas-tan-ozgur-ozel-e-diploma-tepkisi-aa6da8fa/"
   },
   {
    "id": "c3e84265",
@@ -1003,17 +1036,6 @@
    "url": "/haber/ak-parti-nin-izleme-komisyonu-uyeleri-belli-oldu-658b1f60/"
   },
   {
-   "id": "86ea4663",
-   "title": "Süper Lig ve TFF 1. Lig yayın ihalesini beIN Media Group kazandı",
-   "summary": "Süper Lig ve TFF 1. Lig yayın ihalesini (beş sezonu kapsıyor) 340 milyon dolar karşılığında “beIN Media Group” kazandı. HaberTürk’ün aktardığına göre beIN Medya Group ile Turkcell arasındaki açık artırma 330 milyon…",
-   "link": "https://www.log.com.tr/super-lig-ve-tff-1-lig-yayin-ihalesini-bein-media-group-kazandi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-30_16-37-12_OR24I-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-30T13:39:54+00:00",
-   "url": "/haber/super-lig-ve-tff-1-lig-yayin-ihalesini-bein-media-group-kazandi-86ea4663/"
-  },
-  {
    "id": "ab6a1364",
    "title": "Ticaret Bakanlığı, İkinci El Araç Alım Satımıyla İlgili Dolandırıcılık Uyarısı Yaptı",
    "summary": "Ticaret Bakanlığı, ikinci el araç alım satımında artan dolandırıcılık girişimlerine karşı vatandaşları resmî ödeme kanallarını kullanmaları için uyardı.",
@@ -1023,17 +1045,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T13:32:25+00:00",
    "url": "/haber/ticaret-bakanligi-ikinci-el-arac-alim-satimiyla-ilgili-dolandiricilik-ab6a1364/"
-  },
-  {
-   "id": "b9d34837",
-   "title": "Apple, yeni “(PRODUCT)RED” ürünlerini tanıttı",
-   "summary": "Apple bugün geçtiğimiz hafta gündeme gelen yeni “(PRODUCT)RED” ürünlerini tanıttı. “Apple ve (RED) olarak, AIDS’e karşı mücadelemizi yıllardır kararlı bir şekilde sürdürüyoruz. Desteğiniz bizim için önemli. Satın…",
-   "link": "https://www.log.com.tr/apple-yeni-productred-urunlerini-tanitti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-30_16-30-56_XYIij-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-30T13:12:09+00:00",
-   "url": "/haber/apple-yeni-product-red-urunlerini-tanitti-b9d34837/"
   },
   {
    "id": "12c487a3",
@@ -1089,17 +1100,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T11:30:26+00:00",
    "url": "/haber/bir-robot-yarismasinda-rakibinize-yardim-eder-miydiniz-cartesian-robot-674eaef7/"
-  },
-  {
-   "id": "0b9e9f08",
-   "title": "TFF Yayın İhalesi Ne Zaman, Saat Kaçta? Nasıl İzlenir?",
-   "summary": "TFF yayın ihalesi ne zaman, saat kaçta yapılacak? Süper Lig ve 1. Lig yayın ihalesi canlı nasıl izlenir? TFF YouTube canlı yayın bilgileri ve tüm detaylar.",
-   "link": "https://www.webtekno.com/tff-yayin-ihalesi-ne-zaman-saat-kacta-nasil-izlenir-h229582.html",
-   "image": "https://imgrosetta.webtekno.com/file/699052/699052-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-11-30T11:03:44+00:00",
-   "url": "/haber/tff-yayin-ihalesi-ne-zaman-saat-kacta-nasil-izlenir-0b9e9f08/"
   },
   {
    "id": "3529f03d",
