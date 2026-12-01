@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:01:04.590259+00:00",
+ "updated": "2026-12-01T06:30:56.424171+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,118 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T06:00:00+00:00",
+   "date": "2026-12-01T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "f75c7f31",
+   "title": "MACTECH'26 Marmara Üniversitesi'nde başlıyor",
+   "summary": "MACSEC'in düzenlediği MACTECH'26, 2 Aralık 2026'da Marmara Üniversitesi'nde teknoloji meraklılarını bir araya getiriyor.",
+   "link": "https://shiftdelete.net/mactech-26-marmara-universitesi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/mactech-26-marmara-kapak-0112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:24:29+00:00",
+   "url": "/haber/mactech-26-marmara-universitesi-nde-basliyor-f75c7f31/"
+  },
+  {
+   "id": "72e1211e",
+   "title": "OpenAI süper zeka için yavaşlama çağrısı yaptı",
+   "summary": "Sam Altman ve Greg Brockman, 30 Kasım'da yayımladıkları ortak metinle OpenAI süper zeka sınırlarını gündeme taşıdı.",
+   "link": "https://shiftdelete.net/openai-super-zeka-yavaslama-cagrisi",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/openai-ceyrek-gelir-kapak-1211.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:22:34+00:00",
+   "url": "/haber/openai-super-zeka-icin-yavaslama-cagrisi-yapti-72e1211e/"
+  },
+  {
+   "id": "1777a42b",
+   "title": "Google, arama geçmişinin yapay zeka eğitiminin dışında açık tutulmasına imkan tanıyacak",
+   "summary": "Google, arama geçmişinin yapay zeka eğitiminin dışında tutularak açık tutulmasına imkan tanıyacak bir ayarın yolda olduğunu duyurdu. Bu ayar sayesinde Arama Hizmetleri Geçmişi’ni açık tutan kullanıcılar, Arama,…",
+   "link": "https://www.log.com.tr/google-arama-gecmisinin-yapay-zeka-egitiminin-disinda-acik-tutulmasina-imkan-taniyacak/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/06/Google-ust-duzey-yapay-zeka-arastirmacilarini-elinden-kaciriyor-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:19:54+00:00",
+   "url": "/haber/google-arama-gecmisinin-yapay-zeka-egitiminin-disinda-acik-tutulmasina-1777a42b/"
+  },
+  {
+   "id": "a1ad1ade",
+   "title": "Netanyahu, muhalefetin hükümet kurma ihtimaline karşı Meclis önünde protesto çağrısı yaptı",
+   "summary": "İsrail'de geçici Başbakan Binyamin Netanyahu, muhalefet bloğunun İsrail vatandaşı Filistinlileri temsil eden partilerin desteğiyle hükümet kurma ihtimaline karşı protesto çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahu-muhalefetin-hukumet-kurma-ihtimaline-karsi-meclis-onunde-protesto-cagrisi-yapti/4143446",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:18:02+00:00",
+   "url": "/haber/netanyahu-muhalefetin-hukumet-kurma-ihtimaline-karsi-meclis-onunde-pro-a1ad1ade/"
+  },
+  {
+   "id": "7dca4e73",
+   "title": "İran'ın Tahran eyaletinde ikişer saatlik elektrik kesintisi uygulanacak",
+   "summary": "İran genelinde elektrik santrallerinde yaşanan yakıt temini sorunları ve artan elektrik tüketimi nedeniyle Tahran eyaletinde planlı elektrik kesintileri uygulanacak.",
+   "link": "https://www.aa.com.tr/tr/dunya/iranin-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanacak/4143445",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:17:54+00:00",
+   "url": "/haber/iran-in-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanaca-7dca4e73/"
+  },
+  {
+   "id": "e60402eb",
+   "title": "HarmonyOS'li bilgisayar Huawei HM650 çıktı",
+   "summary": "Huawei, HarmonyOS ile çalışan ilk masaüstü bilgisayarı Qingyun HM650 modelini Çin'de satışa sundu.",
+   "link": "https://shiftdelete.net/harmonyos-bilgisayar-fiyati-huawei-hm650",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/huawei-harmonyos-bilgisayar-hm650-kapak-0112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:08:10+00:00",
+   "url": "/haber/harmonyos-li-bilgisayar-huawei-hm650-cikti-e60402eb/"
+  },
+  {
+   "id": "d32c9543",
+   "title": "Anthropic ve OpenAI’dan yapay zekada yavaşlama için yeni çağrı",
+   "summary": "Anthropic ve OpenAI, yapay zeka sektörünün yavaşlaması ve gelişmiş modellerin insan kontrolünde kalması için yeni sınırlamalar ile geliştirme molaları getirilmesini istiyor. Anthropic CEO’su Dario Amodei, dün yaptığı…",
+   "link": "https://www.log.com.tr/anthropic-ve-openaidan-yapay-zekada-yavaslama-icin-yeni-cagri/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/05/openai-o3-ve-gpt-4-5-modellerini-emekliye-ayiriyor-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T06:07:49+00:00",
+   "url": "/haber/anthropic-ve-openai-dan-yapay-zekada-yavaslama-icin-yeni-cagri-d32c9543/"
+  },
+  {
+   "id": "1300cf79",
+   "title": "Küresel piyasalarda Fed baskısı artıyor",
+   "summary": "Küresel piyasalarda, teknoloji ve yapay zeka bağlantılı hisselerdeki toparlanma sürerken, ABD Merkez Bankasının (Fed) parasal sıkılaşmayı hızlandırabileceğine ilişkin endişeler risk iştahını sınırlıyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-fed-baskisi-artiyor/4143441",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T06:04:39+00:00",
+   "url": "/haber/kuresel-piyasalarda-fed-baskisi-artiyor-1300cf79/"
+  },
+  {
+   "id": "576148ab",
+   "title": "5 katlı binanın altından sokak geçiyor, yayalar kullanıyor. \"Burası çok ilginç bir yol\"",
+   "summary": "Samsun'da altından sokak geçen 5 katlı apartman görenleri şaşırtıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-5-katli-binanin-altindan-sokak-geciyor-yayalar-kullaniyor-burasi-cok-ilginc-bir-yol-1753387",
+   "image": "https://images.ntv.com.tr/images/1-539023.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-01T06:02:28+00:00",
+   "url": "/haber/5-katli-binanin-altindan-sokak-geciyor-yayalar-kullaniyor-burasi-cok-i-576148ab/"
+  },
+  {
+   "id": "10a14b4f",
+   "title": "Halk TV soruşturmasında 6 tutuklama ve Ece Üner'e ev hapsi",
+   "summary": "Halk TV'ye yönelik üçüncü dalga operasyonda gözaltına alınan 9 kişiden 6'sı tutuklandı. Spiker Ece Üner Bayramoğlu'na ise ev hapsi ve yurt dışı çıkış yasağı verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-unere-ev-hapsi-1753375",
+   "image": "https://images.ntv.com.tr/images/halk-tv-366149(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-01T06:02:02+00:00",
+   "url": "/haber/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-uner-e-ev-hapsi-10a14b4f/"
   },
   {
    "id": "83fcce2f",
@@ -22,17 +132,6 @@
    "category": "gundem",
    "date": "2026-12-01T05:56:20+00:00",
    "url": "/haber/kamu-kurum-ve-kuruluslarinin-mali-raporlamalarina-iliskin-kavramsal-ce-83fcce2f/"
-  },
-  {
-   "id": "10a14b4f",
-   "title": "Halk TV soruşturmasında 6 tutuklama ve Ece Üner'e ev hapsi",
-   "summary": "Halk TV'ye yönelik üçüncü dalga operasyonda gözaltına alınan 9 kişiden 6'sı tutuklandı. Spiker Ece Üner Bayramoğlu'na ise ev hapsi ve yurt dışı çıkış yasağı verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-unere-ev-hapsi-1753375",
-   "image": "https://images.ntv.com.tr/images/halk-tv-366149(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T05:53:44+00:00",
-   "url": "/haber/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-uner-e-ev-hapsi-10a14b4f/"
   },
   {
    "id": "b5a3f285",
@@ -409,6 +508,17 @@
    "url": "/haber/eski-fransa-cumhurbaskani-sarkozy-libya-davasinda-temyizi-de-kaybetti-c2f429a2/"
   },
   {
+   "id": "f6662ecc",
+   "title": "İran'ın Tahran eyaletinde ikişer saatlik elektrik kesintisi uygulanacak",
+   "summary": "İran genelinde elektrik santrallerinde yaşanan yakıt temini sorunları ve artan elektrik tüketimi nedeniyle Tahran eyaletinde planlı elektrik kesintileri uygulanacak.",
+   "link": "https://www.aa.com.tr/tr/dunya/iranin-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanacak/4143341",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-11-30T20:54:08+00:00",
+   "url": "/haber/iran-in-tahran-eyaletinde-ikiser-saatlik-elektrik-kesintisi-uygulanaca-f6662ecc/"
+  },
+  {
    "id": "311dfeef",
    "title": "AMD, Zen 6 işlemcilerinde isimlendirmeyi değiştiriyor: Ryzen AIR serisi ortaya çıktı",
    "summary": "AMD, Zen 6 işlemcilerinde Ryzen AIR markasını kullanmaya hazırlanıyor olabilir. Düşük güç tüketimli modellerde kullanılması beklenen isimlendirmeye sahip iki işlemci sızdırıldı.",
@@ -440,17 +550,6 @@
    "category": "gundem",
    "date": "2026-11-30T20:12:39+00:00",
    "url": "/haber/openai-super-zekanin-gelistirilmesine-yonelik-iki-ilke-onerdi-722568ff/"
-  },
-  {
-   "id": "21d5092b",
-   "title": "Netanyahu, İspanya'da seçimlerde oylarını artıran sağcı Vox Partisi'nin liderini tebrik etti",
-   "summary": "İsrail geçici Başbakanı Binyamin Netanyahu, İspanya genel seçimlerinden oylarını artırarak çıkan ve kurulacak sağ hükümetin ortağı olması beklenen göçmen karşıtı sağcı Vox Partisi'nin lideri Santiago Abascal'ı tebrik…",
-   "link": "https://www.aa.com.tr/tr/dunya/netanyahu-ispanyada-secimlerde-oylarini-artiran-sagci-vox-partisinin-liderini-tebrik-etti/4143313",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T20:08:30+00:00",
-   "url": "/haber/netanyahu-ispanya-da-secimlerde-oylarini-artiran-sagci-vox-partisi-nin-21d5092b/"
   },
   {
    "id": "6a92f1c2",
@@ -497,17 +596,6 @@
    "url": "/haber/capcut-chatgpt-eklentisi-kullanima-acildi-440cd7d4/"
   },
   {
-   "id": "739c2ed5",
-   "title": "Kars ve Kırklareli'nde eğitime kar engeli",
-   "summary": "Kars'ta olumsuz hava koşulları nedeniyle taşımalı eğitim kapsamındaki okullarda, Kırklareli'nin Kofçaz ve Vize ilçelerinde ise yoğun kar yağışı nedeniyle eğitime ara verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kars-ve-kirklarelinde-egitime-kar-engeli/4143287",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T19:42:19+00:00",
-   "url": "/haber/kars-ve-kirklareli-nde-egitime-kar-engeli-739c2ed5/"
-  },
-  {
    "id": "ecd72f4e",
    "title": "GTA 6'nın çıkışı Red Dead Redemption 2'ye yaradı: Oyuncu sayısında rekor artış",
    "summary": "GTA 6 için bir süre daha beklemesi gereken PC oyuncuları, bu boşluğu Red Dead Redemption 2 ile dolduruyor. Rockstar Games'in western oyunu, GTA 6'nın çıkışıyla zirveyi gördü.",
@@ -517,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T19:36:00+00:00",
    "url": "/haber/gta-6-nin-cikisi-red-dead-redemption-2-ye-yaradi-oyuncu-sayisinda-reko-ecd72f4e/"
-  },
-  {
-   "id": "3c746ad7",
-   "title": "Husiler: Suudi Arabistan'ın saldırılarında 6 kişi yaşamını yitirdi",
-   "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın Yemen'in çeşitli bölgelerine düzenlediği saldırılarda, aralarında çocukların da bulunduğu 6 kişinin hayatını kaybettiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-saldirilarinda-6-kisi-yasamini-yitirdi/4143272",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T19:24:32+00:00",
-   "url": "/haber/husiler-suudi-arabistan-in-saldirilarinda-6-kisi-yasamini-yitirdi-3c746ad7/"
   },
   {
    "id": "7deb89e9",
@@ -550,17 +627,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T19:14:00+00:00",
    "url": "/haber/anadolu-grubu-turkiye-de-motosiklet-uretimine-hazirlaniyor-20c72b85/"
-  },
-  {
-   "id": "0ce805df",
-   "title": "Beşiktaş-Galatasaray derbisinden galip çıkmadı",
-   "summary": "Trendyol Süper Lig'in 13. haftasındaki derbide Beşiktaş ile Galatasaray, 1-1 berabere kaldı.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-galatasaray-derbisinden-galip-cikmadi/4143248",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T18:55:03+00:00",
-   "url": "/haber/besiktas-galatasaray-derbisinden-galip-cikmadi-0ce805df/"
   },
   {
    "id": "e12e7863",
@@ -794,39 +860,6 @@
    "url": "/haber/bakan-goktas-tan-ozgur-ozel-e-diploma-tepkisi-aa6da8fa/"
   },
   {
-   "id": "0e4890e7",
-   "title": "Tesla SpaceX birleşmesi hisseyi uçurdu",
-   "summary": "Tesla (TSLA) hissesi, 20-27 Kasım haftasında ABD borsasında yaklaşık yüzde 16 yükseldi. Bu güçlü yükseliş, şirket için son 18 ayın en iyi haftalık performansı oldu.",
-   "link": "https://shiftdelete.net/tesla-spacex-birlesmesi-hisse-yukselisi",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/tesla-cybercab-starlink-kapak-2511.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T15:13:38+00:00",
-   "url": "/haber/tesla-spacex-birlesmesi-hisseyi-ucurdu-0e4890e7/"
-  },
-  {
-   "id": "fa495049",
-   "title": "Spotify Wrapped 2026 ne zaman çıkacak?",
-   "summary": "Müzik platformu Spotify, kullanıcıların merakla beklediği yıllık dinleme özeti için ilk resmi adımı attı. Şirket, X üzerinden yaptığı paylaşımla Wrapped 2026'nın çok yakında geleceğini doğruladı.",
-   "link": "https://shiftdelete.net/spotify-wrapped-2026-ne-zaman",
-   "image": "https://ares.shiftdelete.net/2026/08/spotify-premium-kullanicilari-icin-yeni-kosu-ozelligi-iste-guncellemenin-detaylari.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T15:13:37+00:00",
-   "url": "/haber/spotify-wrapped-2026-ne-zaman-cikacak-fa495049/"
-  },
-  {
-   "id": "0360df7f",
-   "title": "HONOR X9e Pro için Türkiye'de ön kayıt başladı",
-   "summary": "HONOR, dayanıklılığı öne çıkardığı X9e Pro'yu 3 Aralık'ta Türkiye'de tanıtacak. Telefon için şirketin online mağazasında ön kayıt açıldı; kayıt sayısı arttıkça indirim ve hediyeler devreye giriyor.",
-   "link": "https://shiftdelete.net/honor-x9e-pro-turkiye-on-kayit",
-   "image": "https://shiftdelete.net/static/img/content/26-11/30/honor-x9e-pro-5g.png",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T14:58:04+00:00",
-   "url": "/haber/honor-x9e-pro-icin-turkiye-de-on-kayit-basladi-0360df7f/"
-  },
-  {
    "id": "c3e84265",
    "title": "Apple, Siri AI için çeşitli haber kuruluşlarıyla iş birliği gerçekleştirdi",
    "summary": "Apple bugün, Siri AI yanıtlarında haber içerikleri sunmak amacıyla çeşitli haber yayıncılarıyla ticari iş birlikleri yaptığını duyurdu. Bu konuda şirketten yapılan resmi açıklama şöyle oldu: “Bu iş birlikleri sayesinde…",
@@ -902,17 +935,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T14:29:08+00:00",
    "url": "/haber/casper-excalibur-23-8-flat-inceleme-6-bin-tl-ye-200-hz-oyun-monitoru-286399c1/"
-  },
-  {
-   "id": "63da021b",
-   "title": "Terörsüz Türkiye süreci: İzleme Komisyonu'nun üyeleri belli oldu",
-   "summary": "Terörsüz Türkiye süreci kapsamında TBMM'de kurulacak İzleme Komisyonu'nda görev alacak 15 milletvekili belli oldu.",
-   "link": "https://www.ntv.com.tr/turkiye/terorsuz-turkiye-sureci-izleme-komisyonunun-uyeleri-belli-oldu-1753321",
-   "image": "https://images.ntv.com.tr/images/tbmm-256622.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-30T14:25:13+00:00",
-   "url": "/haber/terorsuz-turkiye-sureci-izleme-komisyonu-nun-uyeleri-belli-oldu-63da021b/"
   },
   {
    "id": "0c0c3313",
@@ -1012,28 +1034,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T13:12:09+00:00",
    "url": "/haber/apple-yeni-product-red-urunlerini-tanitti-b9d34837/"
-  },
-  {
-   "id": "5b1218dc",
-   "title": "Amazon, Quick Docs, Quick Sheets ve Quick Slides’ı duyurdu",
-   "summary": "Amazon, kurumsal kullanıcılara yönelik “AWS Quick” çatısı altında Quick Docs, Quick Sheets ve Quick Slides adlı yeni servislerini duyurdu. Quick Docs temelde Microsoft Word ve Google Docs’un, Quick Sheets Microsoft…",
-   "link": "https://www.log.com.tr/amazon-quick-docs-quick-sheets-ve-quick-slidesi-duyurdu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-30_16-08-34_EJuAB-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-30T13:09:37+00:00",
-   "url": "/haber/amazon-quick-docs-quick-sheets-ve-quick-slides-i-duyurdu-5b1218dc/"
-  },
-  {
-   "id": "90bf4df0",
-   "title": "Honor X90 Pro Max, 13.500 mAh civarında batarya ile geliyor",
-   "summary": "Kısa süre önce 12.070 mAh kapasiteli bataryalarıyla dikkat çeken yeni modelleri WIN RT2 ve WIN Turbo2’yi tanıtan Honor, yakında daha büyük batarya taşıyan bir telefonla karşımıza çıkacak. Çinli kaynak Digital Chat…",
-   "link": "https://www.log.com.tr/honor-x90-pro-max-13-500-mah-civarinda-batarya-ile-geliyor/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/2026-11-30_15-45-57_y6Zyp-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-11-30T12:49:49+00:00",
-   "url": "/haber/honor-x90-pro-max-13-500-mah-civarinda-batarya-ile-geliyor-90bf4df0/"
   },
   {
    "id": "12c487a3",
