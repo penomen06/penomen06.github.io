@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:30:52.697172+00:00",
+ "updated": "2026-12-01T08:01:01.471116+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,151 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T07:30:00+00:00",
+   "date": "2026-12-01T08:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "320fbd8f",
+   "title": "Anthropic, yeni yapay zeka modellerini en az 6 hafta erteledi",
+   "summary": "Anthropic, yeni yapay zeka modellerinin eğitimini en az altı hafta erteledi. Şirket, bu süreyi güvenlik önlemlerini güçlendirmek ve otonom gelişim risklerini azaltmak için kullanacak.",
+   "link": "https://www.donanimhaber.com/anthropic-yeni-yapay-zeka-modellerini-en-az-6-hafta-erteledi--213595",
+   "image": "https://www.donanimhaber.com/images/images/haber/213595/1200x675anthropic-yeni-yapay-zeka-modellerini-en-az-6-hafta-erteledi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-01T07:59:01+00:00",
+   "url": "/haber/anthropic-yeni-yapay-zeka-modellerini-en-az-6-hafta-erteledi-320fbd8f/"
+  },
+  {
+   "id": "8f7cf6da",
+   "title": "Tapuda yeni ödeme sistemine ilişkin merak edilenler 5 soruda yanıtlandı",
+   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, tapuda ödeme sistemini kolaylaştıracak yeni ödeme sistemine ilişkin merak edilenleri 5 soruda cevapladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/tapuda-yeni-odeme-sistemine-iliskin-merak-edilenler-5-soruda-yanitlandi/4143565",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:53:27+00:00",
+   "url": "/haber/tapuda-yeni-odeme-sistemine-iliskin-merak-edilenler-5-soruda-yanitland-8f7cf6da/"
+  },
+  {
+   "id": "2dcc830b",
+   "title": "Ambulansın camını kırıp şoförünü darbeden saldırgan tutuklandı",
+   "summary": "İzmir Konak'ta kırmızı ışıkta bekleyen ambulansın camını kırarak şoförünü darbeden saldırgan, çıkarıldığı mahkemece tutuklandı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-ambulansin-camini-kirip-soforunu-darbeden-saldirgan-tutuklandi-1753432",
+   "image": "https://images.ntv.com.tr/images/AW843897_01-710691.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-01T07:51:48+00:00",
+   "url": "/haber/ambulansin-camini-kirip-soforunu-darbeden-saldirgan-tutuklandi-2dcc830b/"
+  },
+  {
+   "id": "7e5a3419",
+   "title": "Ankara'da uyuşturucu operasyonunda 14 şüpheli gözaltına alındı",
+   "summary": "Ankara'da jandarma ekiplerince düzenlenen uyuşturucu operasyonunda 14 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-uyusturucu-operasyonunda-14-supheli-gozaltina-alindi-/4143550",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:44:24+00:00",
+   "url": "/haber/ankara-da-uyusturucu-operasyonunda-14-supheli-gozaltina-alindi-7e5a3419/"
+  },
+  {
+   "id": "80d27ce2",
+   "title": "Bugün okullar tatil mi? İşte eğitime ara verilen il ve ilçeler",
+   "summary": "Yurt genelinde etkili olan bazı iller ve ilçelerde örgün ve taşımalı eğitime ara verildi. İşte okulların tatil edildiği il ve ilçeler...",
+   "link": "https://www.ntv.com.tr/turkiye/kirklareli-ve-karsta-egitime-kar-engeli-1753353",
+   "image": "https://images.ntv.com.tr/images/AA-20251227-40093421-40093404-DUZCEDE_KAR_YAGISI-225429.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-01T07:44:15+00:00",
+   "url": "/haber/bugun-okullar-tatil-mi-iste-egitime-ara-verilen-il-ve-ilceler-80d27ce2/"
+  },
+  {
+   "id": "9f89e401",
+   "title": "Galatasaray Çağdaş Faktoring, FIBA Kadınlar Avrupa Ligi'nde yarın Kızılyıldız'a konuk olacak",
+   "summary": "Galatasaray Çağdaş Faktoring Kadın Basketbol Takımı, FIBA Avrupa Ligi'nin 6. ve son haftasında B Grubu'nda yarın Sırbistan'ın Kızılyıldız ekibiyle deplasmanda karşılaşacak.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-cagdas-faktoring-fiba-kadinlar-avrupa-liginde-yarin-kizilyildiza-konuk-olacak/4143548",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:43:11+00:00",
+   "url": "/haber/galatasaray-cagdas-faktoring-fiba-kadinlar-avrupa-ligi-nde-yarin-kizil-9f89e401/"
+  },
+  {
+   "id": "6c99cbe0",
+   "title": "Yasa dışı veri sorgu sistemi soruşturmasında 12 zanlı gözaltına alındı",
+   "summary": "İstanbul'un da aralarında bulunduğu 5 ilde düzenlenen operasyonda, yasa dışı sorgu sistemi üzerinden elde edilen kişisel ve kamu hizmeti kapsamındaki kurumsal verilerin ele geçirilip satılmasına ilişkin 12 şüpheli…",
+   "link": "https://www.aa.com.tr/tr/gundem/yasa-disi-veri-sorgu-sistemi-sorusturmasinda-12-zanli-gozaltina-alindi/4143542",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:39:08+00:00",
+   "url": "/haber/yasa-disi-veri-sorgu-sistemi-sorusturmasinda-12-zanli-gozaltina-alindi-6c99cbe0/"
+  },
+  {
+   "id": "cb8306e1",
+   "title": "Vox lideri Santioga Abascal: Marjinal partiyi iktidar anahtarına dönüştüren siyasetçi",
+   "summary": "Santiago Abascal, ETA’nın gölgesinde büyüdü. Vox ise bundan 13 yıl önce kuruldu. Şimdi ise elinde, sosyalist Pedro Sanchez’i İspanya hükümetinden uzaklaştırmayı sağlayacak anahtar bulunuyor.",
+   "link": "https://www.bbc.com/turkce/articles/c5vg2kv10wvdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c4fe/live/50297050-ec5e-11f1-b26c-57fb09711f98.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-01T07:39:01+00:00",
+   "url": "/haber/vox-lideri-santioga-abascal-marjinal-partiyi-iktidar-anahtarina-donust-cb8306e1/"
+  },
+  {
+   "id": "be3a8d82",
+   "title": "Phantom Blade Zero satışları beklentileri aştı, stüdyo yeni içerikler için kolları sıvadı",
+   "summary": "Bu yılın en iyi oyunları arasında gösterilen Phantom Blade Zero, satış performansıyla da adından söz ettiriyor. Oyunun başarısı, yeni içeriklerin de önünü açmış görünüyor.",
+   "link": "https://www.donanimhaber.com/phantom-blade-zero-satislari-beklentileri-asti--213594",
+   "image": "https://www.donanimhaber.com/images/images/haber/213594/1200x675phantom-blade-zero-satislari-beklentileri-asti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-01T07:34:33+00:00",
+   "url": "/haber/phantom-blade-zero-satislari-beklentileri-asti-studyo-yeni-icerikler-i-be3a8d82/"
+  },
+  {
+   "id": "5e868884",
+   "title": "İsrail'de hükümet kurma çalışmalarını sürdüren Eisenkot, Trump ile ilk kez görüştü",
+   "summary": "İsrail'de hükümet kurma çalışmalarını sürdüren Yashar Partisi lideri Gadi Eisenkot, seçimler öncesinde geçici Başbakan Binyamin Netanyahu'ya destek açıklayan ABD Başkanı Donald Trump ile ilk kez bir görüşme…",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-hukumet-kurma-calismalarini-surduren-eisenkot-trump-ile-ilk-kez-gorustu/4143535",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:34:33+00:00",
+   "url": "/haber/israil-de-hukumet-kurma-calismalarini-surduren-eisenkot-trump-ile-ilk-5e868884/"
+  },
+  {
+   "id": "aeb9832b",
+   "title": "Türkiye'de 2025'te kültür harcamaları arttı",
+   "summary": "Türkiye'de kültür harcamaları, geçen yıl bir önceki yıla kıyasla yüzde 34,3 artarak 548 milyar 417 milyon 825 bin lira olarak kayıtlara geçti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-2025te-kultur-harcamalari-artti/4143530",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:31:31+00:00",
+   "url": "/haber/turkiye-de-2025-te-kultur-harcamalari-artti-aeb9832b/"
+  },
+  {
+   "id": "aae28249",
+   "title": "Steam Next Fest iptal edildi, Valve özür diledi",
+   "summary": "Valve, 22 Şubat'ta başlayacak Steam Next Fest'i inceleme süreçlerindeki gecikmeler nedeniyle iptal etti. Şubat kayıtları otomatik silinecek ve geliştiriciler oyunlarını hemen Haziran 2027 baskısına kaydedebilecek.",
+   "link": "https://shiftdelete.net/steam-next-fest-iptal-edildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/yi-steam-next-fest-temsili-0112-1796108709.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T07:31:00+00:00",
+   "url": "/haber/steam-next-fest-iptal-edildi-valve-ozur-diledi-aae28249/"
+  },
+  {
+   "id": "45efca8a",
+   "title": "Anthropic, internet güvenliğini sağlayan şifreleme yöntemlerinde teorik açık tespit etti",
+   "summary": "ABD merkezli yapay zeka şirketi Anthropic, internet güvenliğinde kullanılan şifreleme sistemlerinde teorik bir açık keşfettiğini ve bu sistemlerin dayandığı karmaşık matematik problemlerini çözmek için yeni bir yöntem…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-internet-guvenligini-saglayan-sifreleme-yontemlerinde-teorik-acik-tespit-etti/4143528",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:29:57+00:00",
+   "url": "/haber/anthropic-internet-guvenligini-saglayan-sifreleme-yontemlerinde-teorik-45efca8a/"
   },
   {
    "id": "a4d9a795",
@@ -22,6 +165,17 @@
    "category": "teknoloji",
    "date": "2026-12-01T07:27:56+00:00",
    "url": "/haber/deepmind-in-lideri-koray-kavukcuoglu-google-in-kisa-surede-dort-yeni-y-a4d9a795/"
+  },
+  {
+   "id": "2b3af6a4",
+   "title": "Trump Media, borçlarını azaltmak için bitcoin varlıklarının bir kısmını sattı",
+   "summary": "ABD Başkanı Donald Trump'ın en büyük hissedarı olduğu Trump Media, 883,5 milyon doların üzerindeki tahvil borcunu ödemek amacıyla elindeki bitcoin varlıklarının bir kısmını nakde çevirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trump-media-borclarini-azaltmak-icin-bitcoin-varliklarinin-bir-kismini-satti/4143527",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:27:36+00:00",
+   "url": "/haber/trump-media-borclarini-azaltmak-icin-bitcoin-varliklarinin-bir-kismini-2b3af6a4/"
   },
   {
    "id": "88390511",
@@ -57,15 +211,15 @@
    "url": "/haber/apple-in-yeni-red-serisi-urunleri-turkiye-de-satisa-sunuldu-iste-turki-41765a4e/"
   },
   {
-   "id": "7972a047",
-   "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
-   "summary": "İran Devrim Muhafızları Ordusundan yapılan açıklamada, Hürmüz Boğazı'nda iki petrol tankerinin mayına çarparak patladığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi/4143516",
+   "id": "79f66e47",
+   "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak alev aldı",
+   "summary": "İran Devrim Muhafızları Ordusu, Umman’ın Musendem kentinin doğusu ile Hasab limanının kuzeyinde iki petrol tankerinin mayına çarparak alev aldığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-alev-aldi/4143516",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-01T07:21:31+00:00",
-   "url": "/haber/iran-devrim-muhafizlari-hurmuz-bogazi-nda-iki-petrol-tankeri-mayina-ca-7972a047/"
+   "url": "/haber/iran-devrim-muhafizlari-hurmuz-bogazi-nda-iki-petrol-tankeri-mayina-ca-79f66e47/"
   },
   {
    "id": "e1cf1710",
@@ -77,6 +231,17 @@
    "category": "teknoloji",
    "date": "2026-12-01T07:21:00+00:00",
    "url": "/haber/ultramob-casus-yazilimi-app-store-a-sizdi-e1cf1710/"
+  },
+  {
+   "id": "a6f242c9",
+   "title": "Emine Erdoğan, Doha'da \"Gelin Hazineleri: Osmanlı ve Anadolu Çeyizlerinde Bir Yolculuk\" sergisinin açılışını yaptı",
+   "summary": "Emine Erdoğan, Olgunlaşma Enstitüleri'nin müze koleksiyonlarından hazırlanan ve Osmanlı ile Anadolu'nun çeyiz mirasından örnekleri içeren \"Gelin Hazineleri: Osmanlı ve Anadolu Çeyizlerinde Bir Yolculuk\" sergisinin…",
+   "link": "https://www.aa.com.tr/tr/gundem/emine-erdogan-dohada-gelin-hazineleri-osmanli-ve-anadolu-ceyizlerinde-bir-yolculuk-sergisinin-acilisini-yapti/4143510",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T07:18:57+00:00",
+   "url": "/haber/emine-erdogan-doha-da-gelin-hazineleri-osmanli-ve-anadolu-ceyizlerinde-a6f242c9/"
   },
   {
    "id": "23eab508",
@@ -123,15 +288,15 @@
    "url": "/haber/ryan-gosling-li-star-wars-starfighter-filminden-ilk-fragman-geldi-898e7718/"
   },
   {
-   "id": "c2543310",
-   "title": "Siber devriye faaliyetleriyle yasa dışı bahis ve dolandırıcılıkla ilgili 398 internet sitesi engellendi",
-   "summary": "Ankara İl Jandarma Komutanlığınca yürütülen sanal devriye faaliyetleriyle 398 internet sitesine erişim engellendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/siber-devriye-faaliyetleriyle-yasa-disi-bahis-ve-dolandiricilikla-ilgili-398-internet-sitesi-engellendi/4143499",
+   "id": "533d1db3",
+   "title": "Beşiktaş BOA, Kadınlar Avrupa Kupası'nda yarın Villeneuve d'Ascq LM'ye konuk olacak",
+   "summary": "Beşiktaş BOA Kadın Basketbol Takımı, FIBA Avrupa Kupası B Grubu 6. ve son hafta maçında yarın Fransa temsilcisi Villeneuve d'Ascq LM'ye konuk olacak.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-boa-kadinlar-avrupa-kupasinda-yarin-villeneuve-dascq-lmye-konuk-olacak/4143500",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-01T07:08:24+00:00",
-   "url": "/haber/siber-devriye-faaliyetleriyle-yasa-disi-bahis-ve-dolandiricilikla-ilgi-c2543310/"
+   "date": "2026-12-01T07:08:50+00:00",
+   "url": "/haber/besiktas-boa-kadinlar-avrupa-kupasi-nda-yarin-villeneuve-d-ascq-lm-ye-533d1db3/"
   },
   {
    "id": "31b166c1",
@@ -167,50 +332,6 @@
    "url": "/haber/nba-de-rockets-alperen-sengun-un-en-skorer-oyuncu-oldugu-macta-lakers-9cc9ab28/"
   },
   {
-   "id": "23830473",
-   "title": "Türkiye ekonomisi yılın üçüncü çeyreğinde yıllık bazda yüzde 3 büyüdü",
-   "summary": "Türkiye ekonomisi, yılın üçüncü çeyreğinde yüzde 3 ile beklentilerin üzerinde büyüdü.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ekonomisi-yilin-ucuncu-ceyreginde-yillik-bazda-yuzde-3-buyudu/4143485",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T07:01:39+00:00",
-   "url": "/haber/turkiye-ekonomisi-yilin-ucuncu-ceyreginde-yillik-bazda-yuzde-3-buyudu-23830473/"
-  },
-  {
-   "id": "b83944c7",
-   "title": "Estonya, Rusya ile tüm kara sınır kapılarını kapattı",
-   "summary": "Estonya, güvenlik tehditleri ve sabotaj riskleri nedeniyle Rusya ile olan tüm kara sınır kapılarını 6 ay süreyle kapattı.",
-   "link": "https://www.aa.com.tr/tr/dunya/estonya-rusya-ile-tum-kara-sinir-kapilarini-kapatti/4143483",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T07:01:27+00:00",
-   "url": "/haber/estonya-rusya-ile-tum-kara-sinir-kapilarini-kapatti-b83944c7/"
-  },
-  {
-   "id": "f6cfaaf4",
-   "title": "Borsa güne yükselişle başladı",
-   "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,36 yükselişle 10.984,82 puandan başladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4143482",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T07:01:18+00:00",
-   "url": "/haber/borsa-gune-yukselisle-basladi-f6cfaaf4/"
-  },
-  {
-   "id": "d1ae0bd3",
-   "title": "Belçika'dan Nike'a 1,5 milyar avroluk vergi talebi",
-   "summary": "Belçika vergi ve gümrük makamları, Asya'dan ithal ettiği spor ürünleri için eksik gümrük vergisi ve katma değer vergisi (KDV) ödediği gerekçesiyle ABD'li spor giyim şirketi Nike'tan cezalar dahil toplam 1,5 milyar avro…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/belcikadan-nikea-1-5-milyar-avroluk-vergi-talebi/4143479",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T07:00:05+00:00",
-   "url": "/haber/belcika-dan-nike-a-1-5-milyar-avroluk-vergi-talebi-d1ae0bd3/"
-  },
-  {
    "id": "aacf30bb",
    "title": "Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü",
    "summary": "Gayrisafi Yurt İçi Hasıla (GSYH) 2026 yılı üçüncü çeyreğinde yüzde 3 arttı. Böylece Türkiye ekonomisi art arda 25 çeyrektir büyümüş oldu.",
@@ -244,17 +365,6 @@
    "url": "/haber/evdeki-akilli-yada-kamerali-cihazlar-guvenlik-icin-bir-tehlike-mi-c1065200/"
   },
   {
-   "id": "7a511a52",
-   "title": "Emlak Konut Kadın Basketbol Takımı, FIBA Avrupa Ligi'nde yarın ZVVZ USK Prag'ı ağırlayacak",
-   "summary": "Emlak Konut Kadın Basketbol Takımı, FIBA Avrupa Ligi ilk tur grup etabının 6. ve son haftasında yarın Çekya'nın ZVVZ USK Prag ekibini konuk edecek.",
-   "link": "https://www.aa.com.tr/tr/spor/emlak-konut-kadin-basketbol-takimi-fiba-avrupa-liginde-yarin-zvvz-usk-pragi-agirlayacak/4143474",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T06:54:13+00:00",
-   "url": "/haber/emlak-konut-kadin-basketbol-takimi-fiba-avrupa-ligi-nde-yarin-zvvz-usk-7a511a52/"
-  },
-  {
    "id": "415acba8",
    "title": "İzleme Komisyonu'nun ilk toplantı tarihi belli oldu",
    "summary": "Terörsüz Türkiye süreci çerçevesinde Meclis'te kurulacak 19 üyeli İzleme Komisyonu'nun perşembe günü ilk toplantısını yapması planlanıyor.",
@@ -264,17 +374,6 @@
    "category": "gundem",
    "date": "2026-12-01T06:51:15+00:00",
    "url": "/haber/izleme-komisyonu-nun-ilk-toplanti-tarihi-belli-oldu-415acba8/"
-  },
-  {
-   "id": "c916e625",
-   "title": "Kanada, siber tehdit unsurlarının yapay zekayla hükümet ağlarına yetkisiz eriştiğini bildirdi",
-   "summary": "Kanada hükümeti, son haftalarda yapay zeka araçları kullanan siber tehdit unsurları tarafından hükümet ağlarına yetkisiz erişim sağlandığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kanada-siber-tehdit-unsurlarinin-yapay-zekayla-hukumet-aglarina-yetkisiz-eristigini-bildirdi/4143471",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T06:50:59+00:00",
-   "url": "/haber/kanada-siber-tehdit-unsurlarinin-yapay-zekayla-hukumet-aglarina-yetkis-c916e625/"
   },
   {
    "id": "b666a2cc",
@@ -332,17 +431,6 @@
    "url": "/haber/galaxy-a18-5g-sarj-hizi-25w-olarak-onaylandi-042bd2bc/"
   },
   {
-   "id": "292d7ebc",
-   "title": "Ticaret Bakanlığı e-ihracat desteklerine ilişkin esasları yeniden düzenledi",
-   "summary": "Ticaret Bakanlığı, e-ihracat destekleri kapsamında ödenebilecek yıllık toplam destek tutarının üst limitini, firmanın yıllık e-ihracat değerinin yüzde 50'si olarak tespit etti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakanligi-e-ihracat-desteklerine-iliskin-esaslari-yeniden-duzenledi/4143463",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T06:42:55+00:00",
-   "url": "/haber/ticaret-bakanligi-e-ihracat-desteklerine-iliskin-esaslari-yeniden-duze-292d7ebc/"
-  },
-  {
    "id": "fdddb6ca",
    "title": "OpenMouse Desktop ile 269 fare ayarı tek uygulamada",
    "summary": "Açık kaynaklı OpenMouse Desktop 1.0, 42 markadan 269 oyuncu faresini tek uygulamadan ayarlamayı sağlıyor.",
@@ -363,17 +451,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T06:39:34+00:00",
    "url": "/haber/japon-otomobil-ureticileri-maliyetleri-azaltmak-icin-yine-bir-araya-ge-177dba8b/"
-  },
-  {
-   "id": "6b341670",
-   "title": "Trump ve Aliyev, Beyaz Saray'da stratejik ortaklık belgesi imzalayacak",
-   "summary": "Azerbaycan Cumhurbaşkanı İlham Aliyev'in ABD'de Başkan Donald Trump ile görüşerek Kapsamlı Stratejik Ortaklık Belgesi imzalayacağı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-ve-aliyev-beyaz-sarayda-stratejik-ortaklik-belgesi-imzalayacak/4143461",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T06:39:02+00:00",
-   "url": "/haber/trump-ve-aliyev-beyaz-saray-da-stratejik-ortaklik-belgesi-imzalayacak-6b341670/"
   },
   {
    "id": "f75c7f31",
@@ -407,17 +484,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T06:19:54+00:00",
    "url": "/haber/google-arama-gecmisinin-yapay-zeka-egitiminin-disinda-acik-tutulmasina-1777a42b/"
-  },
-  {
-   "id": "3994d309",
-   "title": "DOSYA HABER: Dünya Şiir Günü",
-   "summary": "UNESCO tarafından şiiri ve dilsel çeşitliliği desteklemek amacıyla ilan edilen 21 Mart Dünya Şiir Günü, çeyrek asırdır dünya genelinde çeşitli etkinliklerle kutlanıyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/dosya-haber-dunya-siir-gunu/4143444",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T06:13:09+00:00",
-   "url": "/haber/dosya-haber-dunya-siir-gunu-3994d309/"
   },
   {
    "id": "e60402eb",
@@ -484,17 +550,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T05:47:40+00:00",
    "url": "/haber/apple-yeni-red-urunlerini-turkiye-de-satisa-sundu-4830619b/"
-  },
-  {
-   "id": "80d27ce2",
-   "title": "Bugün okullar tatil mi? İşte eğitime ara verilen il ve ilçeler",
-   "summary": "Kırklareli'nin üç ilçesinde kar yağışı nedeniyle eğitime bir gün ara verilirken, Kars'ta da taşımalı eğitim kapsamındaki okullarda eğitime ara verildiği duyuruldu.",
-   "link": "https://www.ntv.com.tr/turkiye/kirklareli-ve-karsta-egitime-kar-engeli-1753353",
-   "image": "https://images.ntv.com.tr/images/AA-20251227-40093421-40093404-DUZCEDE_KAR_YAGISI-225429.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T05:38:07+00:00",
-   "url": "/haber/bugun-okullar-tatil-mi-iste-egitime-ara-verilen-il-ve-ilceler-80d27ce2/"
   },
   {
    "id": "15ac3386",
@@ -871,17 +926,6 @@
    "url": "/haber/bilim-insanlari-yeni-bir-boya-turu-gelistirdi-otomotiv-ve-havacilikta-73468e84/"
   },
   {
-   "id": "4524d2ca",
-   "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 30 Kasım 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
-   "summary": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1753332",
-   "image": "https://images.ntv.com.tr/images/on-numara-cekilis-174764.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-30T18:26:39+00:00",
-   "url": "/haber/on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-30-kasim-20-4524d2ca/"
-  },
-  {
    "id": "05d2692a",
    "title": "SANY, 100 tonluk sürücüsüz elektrikli maden kamyonunu tanıttı",
    "summary": "SANY, 100 ton taşıma kapasiteli sürücüsüz elektrikli maden kamyonunu ve 1.000 kWh bataryalı otonom silindirini tanıttı. Şirket ayrıca Ay'da madenciliğine de göz kırptı.",
@@ -893,17 +937,6 @@
    "url": "/haber/sany-100-tonluk-surucusuz-elektrikli-maden-kamyonunu-tanitti-05d2692a/"
   },
   {
-   "id": "be57bea2",
-   "title": "Küresel TV satışları düştü: Mini LED televizyonların payı hızla artıyor",
-   "summary": "Küresel televizyon sevkiyatları 2026'nın üçüncü çeyreğinde yüzde 5 düşerek 49,9 milyon adede geriledi. Mini LED modeller ise aynı dönemde yüzde 162 büyüyerek pazar payını yüzde 17'ye çıkardı.",
-   "link": "https://www.donanimhaber.com/kuresel-tv-satislari-dustu-mini-led-televizyonlarin-payi-artiyor--213584",
-   "image": "https://www.donanimhaber.com/images/images/haber/213584/1200x675kuresel-tv-satislari-dustu-mini-led-televizyonlarin-payi-artiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-30T17:47:00+00:00",
-   "url": "/haber/kuresel-tv-satislari-dustu-mini-led-televizyonlarin-payi-hizla-artiyor-be57bea2/"
-  },
-  {
    "id": "e3b27f7e",
    "title": "Özgür Özel: 'Ekrem Başkan'ın adaylığının önünde bir engel yoktur'",
    "summary": "Yeni Parti Genel Başkanı Özgür Özel, tutuklanarak İstanbul Büyükşehir Belediye (İBB) Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu'nun Belçika'da bir üniversiteden diploma aldığını, bu diplomayla cumhurbaşkanlığı…",
@@ -913,17 +946,6 @@
    "category": "gundem",
    "date": "2026-11-30T17:45:59+00:00",
    "url": "/haber/ozgur-ozel-ekrem-baskan-in-adayliginin-onunde-bir-engel-yoktur-e3b27f7e/"
-  },
-  {
-   "id": "cd7b65c8",
-   "title": "Christopher Nolan beğenilmeyen filmi savundu: \"İnsanlar yıllarca bu filmi konuşacak\"",
-   "summary": "Bu yıl en tartışmalı filmlerinden olan, pek çok kişinin hayal kırıklığı olarak nitelendirdiği Digger, Christopher Nolan'dan ise tam not aldı. Nolan'a göre Digger'ın kıymeti zamanla anlaşılacak.",
-   "link": "https://www.donanimhaber.com/christopher-nolan-dan-digger-a-buyuk-ovgu--213587",
-   "image": "https://www.donanimhaber.com/images/images/haber/213587/1200x675christopher-nolan-dan-digger-a-buyuk-ovgu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-11-30T17:25:00+00:00",
-   "url": "/haber/christopher-nolan-begenilmeyen-filmi-savundu-insanlar-yillarca-bu-film-cd7b65c8/"
   },
   {
    "id": "d2a2fe4f",
@@ -946,17 +968,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T16:48:57+00:00",
    "url": "/haber/besiktas-galatasaray-maci-canli-izle-tod-yayin-25244b8d/"
-  },
-  {
-   "id": "2fde4403",
-   "title": "Anthropic modeli erteledi: Yeni güvenlik adımı",
-   "summary": "Anthropic modeli erteledi ve bir sonraki yapay zeka sisteminin ön eğitimini en az 6 hafta ileri aldı. Şirketin CEO'su Dario Amodei, bu kararı 19 Kasım'daki halka arzından (IPO) yaklaşık 11 gün sonra duyurdu.",
-   "link": "https://shiftdelete.net/anthropic-modeli-erteledi",
-   "image": "https://ares.shiftdelete.net/2026/10/anthropic-claude-fable-5-5-icin-geri-sayim-basladi.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T16:42:36+00:00",
-   "url": "/haber/anthropic-modeli-erteledi-yeni-guvenlik-adimi-2fde4403/"
   },
   {
    "id": "10ab85ba",
@@ -1232,17 +1243,6 @@
    "category": "gundem",
    "date": "2026-11-29T19:31:37+00:00",
    "url": "/haber/beynimiz-ayni-anda-birden-cok-isi-yapmaya-uygun-degil-2f2e9be1/"
-  },
-  {
-   "id": "eadb0232",
-   "title": "Hem 'sihirli' hem de öldüren ilk mantarı keşfeden öğrenci",
-   "summary": "Bir öğrencinin sıradan küçük kahverengi bir mantara duyduğu merak, bilim insanlarının mantarlar hakkındaki bilgilerini değiştiren bir keşfi beraberinde getirdi.",
-   "link": "https://www.bbc.com/turkce/articles/cmvg2j2893ydo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0db6/live/b16cbba0-ea5c-11f1-99b6-a35a62fa4264.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-29T15:04:24+00:00",
-   "url": "/haber/hem-sihirli-hem-de-olduren-ilk-mantari-kesfeden-ogrenci-eadb0232/"
   },
   {
    "id": "90879abd",
