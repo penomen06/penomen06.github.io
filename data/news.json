@@ -1,16 +1,148 @@
 {
- "updated": "2026-12-01T12:30:57.562670+00:00",
+ "updated": "2026-12-01T13:01:05.886424+00:00",
  "items": [
+  {
+   "id": "8e619d78",
+   "title": "Nvidia, uzaydaki veri merkezlerine yönelik geliştirilen Kyber Galaxy’yi duyurdu",
+   "summary": "Nvidia, bugün GTC Washington kapsamında uzayda kurulacak veri merkezleri için geliştirdiği Kyber Galaxy’yi duyurdu. Vera Rubin temelli sistemde, NVLink üzerinden birbirine bağlanan 72 Rubin GPU ile 36 Vera CPU bir araya…",
+   "link": "https://www.log.com.tr/nvidia-uzaydaki-veri-merkezlerine-yonelik-gelistirilen-kyber-galaxyyi-duyurdu/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_15-51-31_li1OE-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T12:57:34+00:00",
+   "url": "/haber/nvidia-uzaydaki-veri-merkezlerine-yonelik-gelistirilen-kyber-galaxy-yi-8e619d78/"
+  },
+  {
+   "id": "393f9129",
+   "title": "İsrailliler, Ekim 2023'ten beri Batı Şeria'da Hristiyanlara ait dini mekanlara 18 saldırı düzenledi",
+   "summary": "Ayrım Duvarı ve Yahudi Yerleşim Birimleriyle Mücadele Konseyi, Ekim 2023'ten bu yana işgal altındaki Batı Şeria'daki Hristiyanlara ait dini mekanlar ile çevrelerine yönelik 18, kiliselere ait arazi ve kurumlara 7…",
+   "link": "https://www.aa.com.tr/tr/dunya/israilliler-ekim-2023ten-beri-bati-seriada-hristiyanlara-ait-dini-mekanlara-18-saldiri-duzenledi/4144112",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:55:38+00:00",
+   "url": "/haber/israilliler-ekim-2023-ten-beri-bati-seria-da-hristiyanlara-ait-dini-me-393f9129/"
+  },
+  {
+   "id": "c859b30d",
+   "title": "İsrail'de Eisenkot ile Bennett-Lapid ikilisi koalisyon anlaşması konusunda mutabakata vardı",
+   "summary": "İsrail'de hükümet kurma çalışmalarını sürdüren Yashar Partisi lideri Gadi Eisenkot, Birlikte Partisi liderleri Naftali Bennett ve Yair Lapid ile koalisyon anlaşması konusunda mutabakata vardı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-ile-bennett-lapid-ikilisi-koalisyon-anlasmasi-konusunda-mutabakata-vardi/4144098",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:49:11+00:00",
+   "url": "/haber/israil-de-eisenkot-ile-bennett-lapid-ikilisi-koalisyon-anlasmasi-konus-c859b30d/"
+  },
+  {
+   "id": "36677922",
+   "title": "Nvidia’nın RTX Spark bilgisayarları artık Linux’u da destekliyor",
+   "summary": "Nvidia’nın Windows desteğiyle çıkan “RTX Spark” dizüstü bilgisayarları ve mini PC modelleri artık resmi olarak Linux’u da destekliyor. Ubuntu ve Omarchy (ilk aşamada Asus ve Dell’in dizüstülerinde) desteğiyle başlayan…",
+   "link": "https://www.log.com.tr/nvidianin-rtx-spark-dizustu-bilgisayarlari-artik-linuxu-da-destekliyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_15-47-02_FDYSZ-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T12:49:01+00:00",
+   "url": "/haber/nvidia-nin-rtx-spark-bilgisayarlari-artik-linux-u-da-destekliyor-36677922/"
+  },
+  {
+   "id": "eea71288",
+   "title": "NATO: Ukrayna hava sahasında Rus dronlarının vurulması konusunda oy birliği bulunmuyor",
+   "summary": "NATO Genel Sekreteri Mark Rutte, Polonya'nın müttefik ülkelere saldırıyı engellemek için Ukrayna hava sahasında Rus dronlarının vurulmasını talep etmesinin ardından bu konuda müttefikler arasında oy birliği…",
+   "link": "https://www.aa.com.tr/tr/dunya/nato-ukrayna-hava-sahasinda-rus-dronlarinin-vurulmasi-konusunda-oy-birligi-bulunmuyor/4144090",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:46:07+00:00",
+   "url": "/haber/nato-ukrayna-hava-sahasinda-rus-dronlarinin-vurulmasi-konusunda-oy-bir-eea71288/"
+  },
   {
    "id": "76d70c6a",
    "title": "Cumhurbaşkanı Erdoğan: Adaletin güçlü olduğu yerde devlet de güçlüdür",
    "summary": "Cumhurbaşkanı Erdoğan, adaletin güçlü olduğu yerde devletin de güçlü olacağına yönelik mesaj verdi. Erdoğan, \"Adaletin etkin ve eksiksiz tecellisi için çalışmaktan geri durmayacağız.\" dedi.",
    "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-adaletin-guclu-oldugu-yerde-devlet-de-gucludur-1753482",
-   "image": "https://images.ntv.com.tr/images/erdogan1-872867(6).jpg",
+   "image": "https://images.ntv.com.tr/anadolu-ajansi/20261201_2_77176008_131703460_Web.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T12:22:37+00:00",
+   "date": "2026-12-01T12:42:08+00:00",
    "url": "/haber/cumhurbaskani-erdogan-adaletin-guclu-oldugu-yerde-devlet-de-gucludur-76d70c6a/"
+  },
+  {
+   "id": "b3f84d75",
+   "title": "DMM, Türkiye'nin nüfus verilerinin değiştirildiği ve nüfusa ekleme yapıldığı iddialarını yalanladı",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi (DMM), nüfus verilerinin 2014 yılına kadar geriye dönük olarak değiştirildiği ve nüfusa milyonlarca kişinin eklendiği yönündeki iddiaların…",
+   "link": "https://www.aa.com.tr/tr/gundem/dmm-turkiyenin-nufus-verilerinin-degistirildigi-ve-nufusa-ekleme-yapildigi-iddialarini-yalanladi/4144084",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:41:52+00:00",
+   "url": "/haber/dmm-turkiye-nin-nufus-verilerinin-degistirildigi-ve-nufusa-ekleme-yapi-b3f84d75/"
+  },
+  {
+   "id": "819f283b",
+   "title": "Yeni Chery Tiggo 8 Plus tanıtıldı: Daha büyük ve artık hibrit",
+   "summary": "Chery, yeni Tiggo 8 Plus’ı benzinli ve hibrit motor seçenekleriyle tanıttı. Aks mesafesi 14 cm uzayan SUV; yeni kabini, beş ve yedi koltuk seçenekleri ve gelişmiş sürüş destek sistemleriyle geliyor.",
+   "link": "https://www.donanimhaber.com/yeni-chery-tiggo-8-plus-tanitildi-daha-buyuk-ve-artik-hibrit--213608",
+   "image": "https://www.donanimhaber.com/images/images/haber/213608/1200x675yeni-chery-tiggo-8-plus-tanitildi-daha-buyuk-ve-artik-hibrit.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-01T12:40:00+00:00",
+   "url": "/haber/yeni-chery-tiggo-8-plus-tanitildi-daha-buyuk-ve-artik-hibrit-819f283b/"
+  },
+  {
+   "id": "9668c388",
+   "title": "İş dünyası temsilcileri büyüme rakamlarını değerlendirdi",
+   "summary": "İş dünyası temsilcileri, Türkiye ekonomisinin yılın üçüncü çeyreğinde yüzde 3 büyümesine ilişkin değerlendirmelerde bulundu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/is-dunyasi-temsilcileri-buyume-rakamlarini-degerlendirdi/4144076",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:38:05+00:00",
+   "url": "/haber/is-dunyasi-temsilcileri-buyume-rakamlarini-degerlendirdi-9668c388/"
+  },
+  {
+   "id": "bf59b1cb",
+   "title": "GTA 6 konsolları bozdu! Tamirciler bayram etti!",
+   "summary": "Polonya'daki konsol tamir merkezi Modibox, GTA 6 çıktıktan sonra gelen arızalı cihazlar yüzünden bu yıl yeni konsol kabul etmiyor.",
+   "link": "https://shiftdelete.net/gta-6-konsol-arizasi-tamir-merkezi",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/gta-6-jason-lucia-gorev-kapak-1911.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T12:33:23+00:00",
+   "url": "/haber/gta-6-konsollari-bozdu-tamirciler-bayram-etti-bf59b1cb/"
+  },
+  {
+   "id": "a485f3fa",
+   "title": "Ford, Almanya’daki neredeyse 100 yıllık otomobil fabrikasında üretimi sona erdiriyor",
+   "summary": "Ford, Almanya’nın Köln kentindeki neredeyse 100 yıllık otomobil fabrikasında üretimi durdurma kararı aldığını duyurdu. Şu anda elektrikli Explorer ve Capri’nin hayat bulduğu fabrikada üretim, eğer planlarda bir…",
+   "link": "https://www.log.com.tr/ford-almanyadaki-neredeyse-100-yillik-otomobil-fabrikasinda-uretimi-sona-erdiriyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_15-26-36_C2COM-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-01T12:31:54+00:00",
+   "url": "/haber/ford-almanya-daki-neredeyse-100-yillik-otomobil-fabrikasinda-uretimi-s-a485f3fa/"
+  },
+  {
+   "id": "865f7ef0",
+   "title": "Sanatçı Jale Yavuz'un \"Sessiz Hikayeler II\" sergisi açıldı",
+   "summary": "ANKARA (AA) - Sanatçı Jale Yavuz'un tezhip ve minyatür eserlerinden oluşan \"Sessiz Hikayeler II\" sergisi açıldı.",
+   "link": "https://www.aa.com.tr/tr/kultur/sanatci-jale-yavuzun-sessiz-hikayeler-ii-sergisi-acildi/4144064",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:27:23+00:00",
+   "url": "/haber/sanatci-jale-yavuz-un-sessiz-hikayeler-ii-sergisi-acildi-865f7ef0/"
+  },
+  {
+   "id": "ff2aa88d",
+   "title": "Uzaya bağımsız erişim ve güvenli uydu haberleşmesi SEDEC 2026'da ele alındı",
+   "summary": "SEDEC 2026'da düzenlenen \"Güvenlik ve Uzay-Uzay ve Uydu Teknolojileri\" panelinde, uzaya bağımsız erişim, yer gözlem ve haberleşme uyduları ile karıştırmaya karşı dayanıklı uydu haberleşmesi alanındaki çalışmalar ele…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/uzaya-bagimsiz-erisim-ve-guvenli-uydu-haberlesmesi-sedec-2026da-ele-alindi/4144056",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T12:22:18+00:00",
+   "url": "/haber/uzaya-bagimsiz-erisim-ve-guvenli-uydu-haberlesmesi-sedec-2026-da-ele-a-ff2aa88d/"
   },
   {
    "id": "dc3d19d7",
@@ -134,17 +266,6 @@
    "url": "/haber/turkiye-10-bin-yapay-zeka-uzmani-yetistirecek-25c76ebb/"
   },
   {
-   "id": "49a2c220",
-   "title": "Doğu Akdeniz ve İstanbul için kuvvetli sağanak, yurdun bazı bölgeleri için kuvvetli kar uyarısı",
-   "summary": "Doğu Akdeniz ve İstanbul için kuvvetli sağanak, yurdun bazı bölgeleri için kuvvetli kar uyarısında bulunuldu.",
-   "link": "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-ve-istanbul-icin-kuvvetli-saganak-yurdun-bazi-bolgeleri-icin-kuvvetli-kar-uyarisi/4143983",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T11:56:09+00:00",
-   "url": "/haber/dogu-akdeniz-ve-istanbul-icin-kuvvetli-saganak-yurdun-bazi-bolgeleri-i-49a2c220/"
-  },
-  {
    "id": "dcc7f36f",
    "title": "Yapay zekâ pazarında Çin rüzgarı sürüyor: DeepSeek bir haftada 100 trilyon token işledi",
    "summary": "OpenRouter verileri, Çinli yapay zekâ modellerinin küresel kullanımda Batılı rakiplerine büyük fark attığını gösteriyor. DeepSeek tek başına 100 trilyon token'a ulaştı.",
@@ -165,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-01T11:54:16+00:00",
    "url": "/haber/cin-mutfagi-unesco-somut-olmayan-kulturel-miras-listesi-ne-alindi-e51a60a4/"
-  },
-  {
-   "id": "44deb46d",
-   "title": "JAK timi, sıfırın altında 8 derecede telesiyejde mahsur kalanları kurtarma eğitimi verdi",
-   "summary": "Jandarma Arama Kurtarma (JAK) timi, AFAD ekiplerine telesiyejde mahsur kalanları kurtarma eğitimi verdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/jak-timi-sifirin-altinda-8-derecede-telesiyejde-mahsur-kalanlari-kurtarma-egitimi-verdi/4143979",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T11:53:16+00:00",
-   "url": "/haber/jak-timi-sifirin-altinda-8-derecede-telesiyejde-mahsur-kalanlari-kurta-44deb46d/"
   },
   {
    "id": "1e7d3fd2",
@@ -200,39 +310,6 @@
    "url": "/haber/bm-israil-in-lubnan-daki-saldirilarinda-savas-suclari-isledigine-dair-0250f32c/"
   },
   {
-   "id": "fd2a125e",
-   "title": "Bodrum FK, Ziraat Türkiye Kupası'nda yarın Eskişehirspor'u konuk edecek",
-   "summary": "Trendyol 1. Lig ekiplerinden Bodrum FK, Ziraat Türkiye Kupası 4. turunda yarın Eskişehirspor ile karşılaşacak.",
-   "link": "https://www.aa.com.tr/tr/spor/bodrum-fk-ziraat-turkiye-kupasinda-yarin-eskisehirsporu-konuk-edecek/4143975",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T11:52:52+00:00",
-   "url": "/haber/bodrum-fk-ziraat-turkiye-kupasi-nda-yarin-eskisehirspor-u-konuk-edecek-fd2a125e/"
-  },
-  {
-   "id": "7f07b666",
-   "title": "İstanbul Başakşehir FK'den \"Profesyonel Futbol Yönetimi Sertifika Programı\"",
-   "summary": "İstanbul Başakşehir Futbol Kulübünün düzenlediği \"Profesyonel Futbol Yönetimi Sertifika Programı\"nın (PFYSP) başvuruları 15 Aralık Salı günü sona erecek.",
-   "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-fkden-profesyonel-futbol-yonetimi-sertifika-programi/4143974",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T11:52:44+00:00",
-   "url": "/haber/istanbul-basaksehir-fk-den-profesyonel-futbol-yonetimi-sertifika-progr-7f07b666/"
-  },
-  {
-   "id": "97dfefd6",
-   "title": "ABD basını: Netanyahu, bu hafta İran'a saldırmak için Trump'tan destek istedi ancak alamayınca vazgeçti",
-   "summary": "İsrail Başbakanı Binyamin Netanyahu'nun bu hafta İran'a saldırılar planladığı ancak ABD'nin desteğini alamayınca saldırılardan vazgeçtiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-basini-netanyahu-bu-hafta-irana-saldirmak-icin-trumptan-destek-istedi-ancak-alamayinca-vazgecti/4143968",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T11:47:57+00:00",
-   "url": "/haber/abd-basini-netanyahu-bu-hafta-iran-a-saldirmak-icin-trump-tan-destek-i-97dfefd6/"
-  },
-  {
    "id": "ab310bf3",
    "title": "Efsane Kasım'da 3 milyon kupon kullanıldı",
    "summary": "Efsane Kasım'da yaklaşık 3 milyon indirim kuponu kullanıldı, alışverişin zirve saati 21.00 oldu. Cam silme robotlarının satışı yüzde 91 artarken alışverişin en çok arttığı şehir Niğde oldu.",
@@ -255,17 +332,6 @@
    "url": "/haber/trump-in-nvidia-dan-hisse-alimini-degerlendirdigi-iddia-edildi-f06eb619/"
   },
   {
-   "id": "e74ba235",
-   "title": "Mekke yollarında Türkçe ilahilerle umrecilerin gönüllerine dokunuyor",
-   "summary": "Suudi Arabistan'ın Mekke kentinde Türk umrecileri otellerinden Mescid-i Haram'a götürüp getiren Yemenli şoför Abdullah es-Sabahi, servis aracında Türkçe ilahiler söyleyerek gönüllere dokunuyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/mekke-yollarinda-turkce-ilahilerle-umrecilerin-gonullerine-dokunuyor/4143958",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T11:41:01+00:00",
-   "url": "/haber/mekke-yollarinda-turkce-ilahilerle-umrecilerin-gonullerine-dokunuyor-e74ba235/"
-  },
-  {
    "id": "fb26c846",
    "title": "Kuzey Kore'nin Çin'e 44 yıl sonra ilk devlet ziyareti ne anlama geliyor?",
    "summary": "Kuzey Kore lideri Kim Jong Un, Şi Cinping'in daveti üzerine Çin'e ilk devlet ziyaretini gerçekleştiriyor. Ziyaretin iki ülke arasındaki ilişkilere yönelik sonuçları neler olabilir?",
@@ -278,8 +344,8 @@
   },
   {
    "id": "085faa11",
-   "title": "Özgür Özel Yeni Parti'nin asgari ücret teklifini açıkladı: 50 bin 500 TL",
-   "summary": "Yeni Parti Genel Başkanı Özgür Özel partisinin grup toplantısında gelecek hafta ilk toplantısını yapması beklenen Asgari Ücret Tespit Komisyonu öncesi tekliflerini açıkladı. Yeni asgari ücret rakamının 31 Aralık…",
+   "title": "Özgür Özel, Yeni Parti'nin asgari ücret teklifini açıkladı: 50 bin 500 TL",
+   "summary": "Yeni Parti Genel Başkanı Özgür Özel partisinin grup toplantısında, İmamoğlu'nun diploması, fon soruşturması gibi güncel konulara değindi ve partisinin asgari ücret teklifini açıkladı. Gelecek hafta ilk toplantısını…",
    "link": "https://www.bbc.com/turkce/articles/ckj0518e14mjo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fc0b/live/0b22b0b0-ed77-11f1-99a1-253766e7ad8b.jpg",
    "source": "BBC Turkish",
@@ -385,6 +451,17 @@
    "category": "teknoloji",
    "date": "2026-12-01T11:03:13+00:00",
    "url": "/haber/sifreler-yapay-zeka-ile-kirilabiliyor-mu-anthropic-ten-aciklama-geldi-f0e6a12d/"
+  },
+  {
+   "id": "5319ed88",
+   "title": "Eski Almanya Başbakanı Scholz, Heidelberg Üniversitesinde Filistin destekçileri tarafından protesto edildi",
+   "summary": "Eski Almanya Başbakanı Olaf Scholz, Heidelberg Üniversitesinde Filistin destekçileri tarafından protesto edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/eski-almanya-basbakani-scholz-heidelberg-universitesinde-filistin-destekcileri-tarafindan-protesto-edildi/4143875",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T10:54:58+00:00",
+   "url": "/haber/eski-almanya-basbakani-scholz-heidelberg-universitesinde-filistin-dest-5319ed88/"
   },
   {
    "id": "97e59517",
@@ -528,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T09:42:39+00:00",
    "url": "/haber/benzin-ve-motorine-otv-zammi-geldi-991e7723/"
-  },
-  {
-   "id": "e20218b4",
-   "title": "Cumhurbaşkanı Erdoğan: Adaletin tecelli edeceği tek adres bağımsız ve tarafsız mahkemelerdir",
-   "summary": "Cumhurbaşkanı Erdoğan, \"Adalet gereksiz merak duygularını tatmin aracı değildir. Dolayısıyla televizyon ekranlarının reyting kavgasına meze yapılamaz. Adaletin tecelli edeceği tek adres bağımsız ve tarafsız…",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-adaletin-tecelli-edecegi-tek-adres-bagimsiz-ve-tarafsiz-mahkemelerdir/4143766",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T09:37:31+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-adaletin-tecelli-edecegi-tek-adres-bagimsiz-ve-t-e20218b4/"
   },
   {
    "id": "4afba093",
@@ -882,17 +948,6 @@
    "url": "/haber/phantom-blade-zero-satislari-beklentileri-asti-studyo-yeni-icerikler-i-be3a8d82/"
   },
   {
-   "id": "aae28249",
-   "title": "Steam Next Fest iptal edildi, Valve özür diledi",
-   "summary": "Valve, 22 Şubat'ta başlayacak Steam Next Fest'i inceleme süreçlerindeki gecikmeler nedeniyle iptal etti. Şubat kayıtları otomatik silinecek ve geliştiriciler oyunlarını hemen Haziran 2027 baskısına kaydedebilecek.",
-   "link": "https://shiftdelete.net/steam-next-fest-iptal-edildi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/yi-steam-next-fest-temsili-0112-1796108709.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-01T07:31:00+00:00",
-   "url": "/haber/steam-next-fest-iptal-edildi-valve-ozur-diledi-aae28249/"
-  },
-  {
    "id": "a4d9a795",
    "title": "DeepMind’ın lideri Koray Kavukçuoğlu, Google’ın kısa sürede dört yeni yapay zeka modeli çıkarabilmesini RSI’a bağladı",
    "summary": "Kısa süre içinde Gemini 4 Argon, Carbon, Hydrogen ve Neon adlı gelişmiş yapay zeka modellerini görücüye çıkaran Google, ciddi biçimde geride kaldığı yapay zeka yarışında nasıl oldu da birden bu kadar hızlanıp yeniden…",
@@ -981,17 +1036,6 @@
    "url": "/haber/oxford-2026-yilinin-kelimesini-secti-slopaganda-ddbe2009/"
   },
   {
-   "id": "edae7540",
-   "title": "SpaceX, Cursor’ın adını “Grok Build” olarak değiştirdi",
-   "summary": "SpaceX ve Cursor, bugün yaptıkları açıklamayla yapay zeka kodlama ürünlerini “Grok Build” adı altında tek çatıda topladıklarını duyurdu. Bu değişiklikle Cursor, performans iyileştirmeleri ve ekiplerin birlikte…",
-   "link": "https://www.log.com.tr/spacex-cursorin-adini-grok-build-olarak-degistirdi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_09-46-47_1iXQ3-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-01T06:56:35+00:00",
-   "url": "/haber/spacex-cursor-in-adini-grok-build-olarak-degistirdi-edae7540/"
-  },
-  {
    "id": "b666a2cc",
    "title": "Halk TV soruşturmasında 6 tutuklama, Ece Üner ve Deniz Bayramoğlu'na adli kontrol",
    "summary": "Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında 27 Kasım'da gözaltına alınan dokuz kişiden altısı tutuklandı. Halk TV spikeri Özge Ece Üner Bayramoğlu ve iş insanı Ali Kemal Korgan…",
@@ -1014,17 +1058,6 @@
    "url": "/haber/emekli-maaslarinda-yeni-donem-8787f0de/"
   },
   {
-   "id": "b8a3b770",
-   "title": "Anthropic’in yapay zekası kuantum sonrası şifrelemede ilk gediği açtı",
-   "summary": "Anthropic, kuantum bilgisayarlara dayanıklı iki önemli şifreleme standardında teorik zayıflık buldu. Keşif, mevcut sistemler için tehdit oluşturmasa da gelecek için soru işaretleri yarattı.",
-   "link": "https://www.donanimhaber.com/anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti--213593",
-   "image": "https://www.donanimhaber.com/images/images/haber/213593/1200x675anthropic-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-01T06:48:37+00:00",
-   "url": "/haber/anthropic-in-yapay-zekasi-kuantum-sonrasi-sifrelemede-ilk-gedigi-acti-b8a3b770/"
-  },
-  {
    "id": "19ad0cdb",
    "title": "Yeni Claude Modeli Ertelendi: Peki Neden?",
    "summary": "Anthropic, güvenlik önlemlerini artırmak amacıyla yeni Claude modelinin eğitimini ocak ayına erteledi.",
@@ -1034,28 +1067,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T06:46:26+00:00",
    "url": "/haber/yeni-claude-modeli-ertelendi-peki-neden-19ad0cdb/"
-  },
-  {
-   "id": "446ccb6b",
-   "title": "Benzin ve motorine ÖTV zammı yapıldı",
-   "summary": "Benzin ve motorine uygulanan özel tüketim vergisinde kademeli artış, 1 Aralık itibarıyla doğrudan fiyatlara yansıtıldı. Bu kapsamda benzinin litre fiyatına 4,16 TL, motorinin litre fiyatına ise 3,60 TL zam yansıdı.…",
-   "link": "https://www.log.com.tr/benzin-ve-motorine-otv-zammi-yapildi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2023/07/benzin-icin-tam-2-tllik-zam-yapildi-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-01T06:44:21+00:00",
-   "url": "/haber/benzin-ve-motorine-otv-zammi-yapildi-446ccb6b/"
-  },
-  {
-   "id": "177dba8b",
-   "title": "Japon otomobil üreticileri, maliyetleri azaltmak için yine bir araya geldi",
-   "summary": "Japonya Otomobil Üreticileri Birliği (JAMA), Çinli otomobil üreticilerinin oluşturduğu tehdide karşı Toyota, Honda, Nissan, Mazda, Subaru, Suzuki ve Mitsubishi gibi ülkenin en büyük markalarıyla çalışan tedarikçiler…",
-   "link": "https://www.log.com.tr/japon-otomobil-ureticileri-maliyetleri-azaltmak-icin-bir-araya-geldi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_09-24-08_HULns-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-01T06:39:34+00:00",
-   "url": "/haber/japon-otomobil-ureticileri-maliyetleri-azaltmak-icin-yine-bir-araya-ge-177dba8b/"
   },
   {
    "id": "ead03a69",
@@ -1133,17 +1144,6 @@
    "category": "gundem",
    "date": "2026-11-30T21:53:42+00:00",
    "url": "/haber/kuzey-kore-deki-barbeku-restorani-haberleri-ulke-ekonomisi-icin-ne-anl-58ef6903/"
-  },
-  {
-   "id": "feb69b04",
-   "title": "Türkiye, Lüksemburg'da savunma finansmanı ve mali işbirliği için iki imza attı",
-   "summary": "Türkiye, Lüksemburg'da Savunma, Güvenlik ve Dayanıklılık Bankasının (DSRB) kuruluş anlaşmasını ve Türkiye-Lüksemburg Yapısal Finans Diyalog Mekanizması'nı kuran mutabakat muhtırasını imzaladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-luksemburgda-savunma-finansmani-ve-mali-isbirligi-icin-iki-imza-atti/4143366",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T21:15:00+00:00",
-   "url": "/haber/turkiye-luksemburg-da-savunma-finansmani-ve-mali-isbirligi-icin-iki-im-feb69b04/"
   },
   {
    "id": "c2f429a2",
