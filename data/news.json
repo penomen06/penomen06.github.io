@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-01T15:01:12.470196+00:00",
+ "updated": "2026-12-01T15:30:59.651626+00:00",
  "items": [
+  {
+   "id": "5204b255",
+   "title": "Borsa günü yükselişle tamamladı",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,79 değer kazanarak 11.140,63 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4144317",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T15:21:15+00:00",
+   "url": "/haber/borsa-gunu-yukselisle-tamamladi-5204b255/"
+  },
+  {
+   "id": "1597f84d",
+   "title": "Kupada 4. eleme turu 5 maçla başladı",
+   "summary": "Ziraat Türkiye Kupası'nda 4. eleme turu, 5 müsabakayla başladı.",
+   "link": "https://www.aa.com.tr/tr/spor/kupada-4-eleme-turu-5-macla-basladi/4144307",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T15:17:17+00:00",
+   "url": "/haber/kupada-4-eleme-turu-5-macla-basladi-1597f84d/"
+  },
+  {
+   "id": "ce6bd75d",
+   "title": "Samsung’dan dünyanın ilk büyük ölçekli yüzer veri merkezi hamlesi",
+   "summary": "Samsung, ABD’de 100 MW kapasiteli dünyanın ilk büyük ölçekli yüzer veri merkezini kurmaya hazırlanıyor. Planlanan tesisin yaklaşık 12 ayda tamamlanması hedefleniyor.",
+   "link": "https://www.donanimhaber.com/samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi--213611",
+   "image": "https://www.donanimhaber.com/images/images/haber/213611/1200x675samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-01T15:13:00+00:00",
+   "url": "/haber/samsung-dan-dunyanin-ilk-buyuk-olcekli-yuzer-veri-merkezi-hamlesi-ce6bd75d/"
+  },
+  {
+   "id": "d41f8fac",
+   "title": "Star Wars: Starfighter'dan ilk fragman geldi",
+   "summary": "Ryan Gosling'in Kade Auberon'u canlandırdığı Star Wars: Starfighter'ın ilk fragmanı ve posteri yayınlandı. Film, ilk Star Wars filminin 50. yıl dönümü haftasında, 28 Mayıs 2027'de vizyona giriyor.",
+   "link": "https://shiftdelete.net/star-wars-starfighter-fragmani",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/star-wars-starfighter-fragman-kapak-0112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T15:11:54+00:00",
+   "url": "/haber/star-wars-starfighter-dan-ilk-fragman-geldi-d41f8fac/"
+  },
+  {
+   "id": "b32dc028",
+   "title": "AB, sınırda bekleme sürelerini kısaltmak için yeni dijital uygulama geliştirmeyi planlıyor",
+   "summary": "Avrupa Birliği (AB) kurumları, Schengen bölgesine seyahat edenlerin sınırda bekleme sürelerinin azaltılmasına yardımcı olması hedeflenen yeni dijital uygulamanın geliştirilmesi konusunda anlaştı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-sinirda-bekleme-surelerini-kisaltmak-icin-yeni-dijital-uygulama-gelistirmeyi-planliyor/4144302",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T15:11:11+00:00",
+   "url": "/haber/ab-sinirda-bekleme-surelerini-kisaltmak-icin-yeni-dijital-uygulama-gel-b32dc028/"
+  },
+  {
+   "id": "b5c748aa",
+   "title": "Suriye’de 12 yıl hapis yatan Hristiyan muhalif, Esed rejiminin cezaevlerinde yaşadıklarını anlattı",
+   "summary": "Hafız Esed rejimine muhalif olduğu için 12 yıl hapis yatan Hristiyan siyasi tutuklu Hikmet Mercani, Tedmur, Halep ve Adra cezaevlerinde gördüğü işkenceleri anlatarak rejimin devrilmesiyle oluşan özgürlük ortamına dikkat…",
+   "link": "https://www.aa.com.tr/tr/dunya/suriye-de-12-yil-hapis-yatan-hristiyan-muhalif-esed-rejiminin-cezaevlerinde-yasadiklarini-anlatti/4144301",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T15:07:37+00:00",
+   "url": "/haber/suriye-de-12-yil-hapis-yatan-hristiyan-muhalif-esed-rejiminin-cezaevle-b5c748aa/"
+  },
+  {
+   "id": "072390e4",
+   "title": "Nvidia ve SpaceX'ten uzayda yapay zeka veri merkezleri kurmak için işbirliği",
+   "summary": "ABD'li çip şirketi Nvidia, SpaceX işbirliğiyle Vera Rubin NVL72 sistemlerini uzay ortamında çalıştıracak Kyber Galaxy altyapısını geliştirdiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nvidia-ve-spacexten-uzayda-yapay-zeka-veri-merkezleri-kurmak-icin-isbirligi/4144297",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T15:02:28+00:00",
+   "url": "/haber/nvidia-ve-spacex-ten-uzayda-yapay-zeka-veri-merkezleri-kurmak-icin-isb-072390e4/"
+  },
+  {
+   "id": "e209ab83",
+   "title": "Kayısı çekirdeği yemek zehirlenmeye yol açar mı?",
+   "summary": "İngiltere'de bir kişinin geçen yıl çok sayıda kayısı çekirdeği yedikten sonra hayatını kaybetmesi üzerine rapor hazırlayan hekimler, kayısı çekirdeği paketlerine uyarı eklenmesi çağrısında bulundu. Peki kayısı çekirdeği…",
+   "link": "https://www.bbc.com/turkce/articles/cwg5rm777el9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c966/live/14f08070-ed92-11f1-ab94-57f965707d21.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-01T14:55:35+00:00",
+   "url": "/haber/kayisi-cekirdegi-yemek-zehirlenmeye-yol-acar-mi-e209ab83/"
+  },
   {
    "id": "e46f3254",
    "title": "Elektrikli Mercedes GLA Türkiye'de satışa çıktı",
@@ -278,36 +366,14 @@
   },
   {
    "id": "f381f800",
-   "title": "Çanakkale Boğazı'nda gemi trafiği arızalanan gemi nedeniyle çift yönlü askıya alındı",
-   "summary": "Çanakkale Boğazı'nda gemi trafiği makine arızası yapan gemi nedeniyle çift yönlü olarak askıya alındı.",
+   "title": "Çanakkale Boğazı'nda gemi trafiği, arızalanan gemi nedeniyle çift yönlü askıya alındı",
+   "summary": "Çanakkale Boğazı'nda gemi trafiği, makine arızası yapan gemi nedeniyle çift yönlü olarak askıya alındı.",
    "link": "https://www.aa.com.tr/tr/gundem/canakkale-bogazinda-gemi-trafigi-arizalanan-gemi-nedeniyle-cift-yonlu-askiya-alindi/4144176",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-01T13:41:42+00:00",
    "url": "/haber/canakkale-bogazi-nda-gemi-trafigi-arizalanan-gemi-nedeniyle-cift-yonlu-f381f800/"
-  },
-  {
-   "id": "6207f4a8",
-   "title": "Putin yapay zeka yatırımlarındaki risklere dikkati çekti",
-   "summary": "Putin, yapay zeka yatırımlarındaki hızlı artışa dikkat çekerek; henüz üretilmemiş kapasiteler, inşa edilmemiş veri merkezleri ve oluşmamış talep üzerinden kredi kullanıldığını, bunun da ciddi riskler barındırdığını…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/putin-yapay-zeka-yatirimlarindaki-risklere-dikkati-cekti/4144167",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T13:36:42+00:00",
-   "url": "/haber/putin-yapay-zeka-yatirimlarindaki-risklere-dikkati-cekti-6207f4a8/"
-  },
-  {
-   "id": "f1ad7438",
-   "title": "FETÖ'nün güncel finans yapılanmasına yönelik soruşturmada 5 şüpheli gözaltına alındı",
-   "summary": "Fetullahçı Terör Örgütü'nün (FETÖ) güncel finans yapılanmasına yönelik soruşturma kapsamında, örgüt adına terörizmin finansmanı faaliyetlerini yürüttükleri belirlenen 7 şüpheliden 5'i gözaltına alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/fetonun-guncel-finans-yapilanmasina-yonelik-sorusturmada-5-supheli-gozaltina-alindi/4144163",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T13:35:43+00:00",
-   "url": "/haber/feto-nun-guncel-finans-yapilanmasina-yonelik-sorusturmada-5-supheli-go-f1ad7438/"
   },
   {
    "id": "6473b15f",
@@ -332,17 +398,6 @@
    "url": "/haber/iphone-18-ve-iphone-18e-de-a20-islemci-ile-9-gb-ram-bulunabilir-5fe2bd1d/"
   },
   {
-   "id": "0f0d8864",
-   "title": "Halkbank uluslararası piyasalardan 802 milyon dolarlık sendikasyon kredisi aldı",
-   "summary": "Halkbank, 23 ülkeden 42 bankanın katılımıyla gerçekleştirdiği 802 milyon dolar karşılığı sendikasyon kredisiyle uluslararası piyasalardan güçlü talep gördü.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/halkbank-uluslararasi-piyasalardan-802-milyon-dolarlik-sendikasyon-kredisi-aldi/4144154",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T13:24:08+00:00",
-   "url": "/haber/halkbank-uluslararasi-piyasalardan-802-milyon-dolarlik-sendikasyon-kre-0f0d8864/"
-  },
-  {
    "id": "15ec2128",
    "title": "Türkiye, S-400'lerin mülkiyetinden vazgeçmeye hazır",
    "summary": "Milli Savunma Bakanı Yaşar Güler, Türkiye'nin S-400 sistemlerinin mülkiyetinden vazgeçmeye hazır olduğunu açıkladı. Ankara, bu adımla F-35 programına dönmeyi hedefliyor.",
@@ -363,17 +418,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T13:23:26+00:00",
    "url": "/haber/tacit-sessiz-konusmayi-algilayip-yaziya-dokebilen-bir-kablosuz-kulakli-42799b50/"
-  },
-  {
-   "id": "74834180",
-   "title": "Cumhurbaşkanı Erdoğan, büyükelçilerin güven mektuplarını kabul etti",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Angola, Pakistan, Kamboçya, Macaristan ve Ekvator Ginesi büyükelçilerini kabul etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-buyukelcilerin-guven-mektuplarini-kabul-etti/4144153",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T13:21:53+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-buyukelcilerin-guven-mektuplarini-kabul-etti-74834180/"
   },
   {
    "id": "60dea010",
@@ -506,17 +550,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T12:31:54+00:00",
    "url": "/haber/ford-almanya-daki-neredeyse-100-yillik-otomobil-fabrikasinda-uretimi-s-a485f3fa/"
-  },
-  {
-   "id": "89aa7715",
-   "title": "Tarım ve Orman Bakanı Yumaklı: Ülkemiz, çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladı",
-   "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkiye'nin çeyreklik verilerde son 24 yılın en yüksek tarımsal büyümesini yakaladığını belirterek, \"Yüzde 19'luk büyüme tarım sektörünün yapısal olarak ne kadar güçlü olduğunu da…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladi/4144059",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T12:23:42+00:00",
-   "url": "/haber/tarim-ve-orman-bakani-yumakli-ulkemiz-ceyreklik-verilerde-son-24-yilin-89aa7715/"
   },
   {
    "id": "dc3d19d7",
@@ -860,28 +893,6 @@
    "url": "/haber/cumhuriyet-savcisi-ercan-kayhan-in-katiline-muebbet-hapis-cezasi-8f98b880/"
   },
   {
-   "id": "0071a105",
-   "title": "Hyundai'den pili değişen elektrikli otomobil",
-   "summary": "Hyundai, Çin pazarına özel geliştirdiği küçük SUV modeli Mercury Concept'i Guangzhou Otomobil Fuarı'nda gösterdi.",
-   "link": "https://shiftdelete.net/hyundai-mercury-concept-batarya-degisimi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/hyundai-mercury-concept-kapak-0112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-01T10:02:26+00:00",
-   "url": "/haber/hyundai-den-pili-degisen-elektrikli-otomobil-0071a105/"
-  },
-  {
-   "id": "1aada4b9",
-   "title": "Samsung, sodyum bataryaların en büyük sorunlarından birine çözüm bulmuş olabilir",
-   "summary": "Samsung, lityuma alternatif olarak görülen sodyum bataryalar üzerindeki çalışmalarında önemli bir aşamaya ulaştı. Şirketin geliştirdiği batarya, 500 döngü sonunda kapasitesinin yüzde 95'ini koruyor.",
-   "link": "https://www.donanimhaber.com/samsung-daha-uzun-omurlu-sodyum-batarya-gelistirdi--213599",
-   "image": "https://www.donanimhaber.com/images/images/haber/213599/1200x675samsung-daha-uzun-omurlu-sodyum-batarya-gelistirdi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-01T09:30:00+00:00",
-   "url": "/haber/samsung-sodyum-bataryalarin-en-buyuk-sorunlarindan-birine-cozum-bulmus-1aada4b9/"
-  },
-  {
    "id": "5686a663",
    "title": "Toyota Aralık 2026 Fiyat Listesi",
    "summary": "Toyota Aralık ayına ait güncel fiyat listesini açıkladı. Güncel listeye göre fiyat listesini inceliyoruz.",
@@ -1177,17 +1188,6 @@
    "category": "gundem",
    "date": "2026-11-30T22:45:00+00:00",
    "url": "/haber/bazi-il-ve-ilcelerde-egitime-bir-gun-ara-verildi-93785bbf/"
-  },
-  {
-   "id": "58ef6903",
-   "title": "Kuzey Kore'deki barbekü restoranı haberleri ülke ekonomisi için ne anlatıyor?",
-   "summary": "Yeni açılan pahalı barbekü restoranları, büyüyen bir tüketim sınıfının işareti olarak görülüyor.",
-   "link": "https://www.bbc.com/turkce/articles/cmlydkewzk5ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-30T21:53:42+00:00",
-   "url": "/haber/kuzey-kore-deki-barbeku-restorani-haberleri-ulke-ekonomisi-icin-ne-anl-58ef6903/"
   },
   {
    "id": "c2f429a2",
