@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:31:06.151682+00:00",
+ "updated": "2026-12-01T00:01:08.341789+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-11-30T23:30:00+00:00",
+   "date": "2026-12-01T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "f580cc17",
+   "title": "Soğuk hava ne kadar sürecek?",
+   "summary": "Soğuk ve yağışlı hava yurdun büyük bölümünde etkisini sürdürüyor. İstanbul'da rüzgarın etkisiyle sıcaklık iki gün daha 0 derece hissedilecek. Ayrıca, 8-10 dereceyi bulan ani değişimler bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-soguk-ve-yagisli-hava-surecek-istanbulda-iki-gun-daha-0-derece-hissedilecek-1753352",
+   "image": "https://images.ntv.com.tr/images/AA-20260103-40150570-40150552-BOLUDA_RUZGAR_ETKILI_OLDU-686154-884788.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-11-30T23:47:51+00:00",
+   "url": "/haber/soguk-hava-ne-kadar-surecek-f580cc17/"
   },
   {
    "id": "4d8b4fc3",
@@ -277,15 +288,15 @@
    "url": "/haber/gta-6-nin-cikisi-red-dead-redemption-2-ye-yaradi-oyuncu-sayisinda-reko-ecd72f4e/"
   },
   {
-   "id": "c64175e8",
-   "title": "Arap Koalisyonu: Suudi Arabistan'ın güneyindeki gaz tesisi, Husilerin İHA'lı saldırısına maruz kaldı",
-   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Suudi Arabistan'ın Hamis el-Muşayt kentindeki gaz tesisinin İran destekli Husilerin insansız hava aracı (İHA) saldırısına maruz…",
-   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-guneyindeki-gaz-tesisi-husilerin-ihali-saldirisina-maruz-kaldi/4143272",
+   "id": "3c746ad7",
+   "title": "Husiler: Suudi Arabistan'ın saldırılarında 6 kişi yaşamını yitirdi",
+   "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın Yemen'in çeşitli bölgelerine düzenlediği saldırılarda, aralarında çocukların da bulunduğu 6 kişinin hayatını kaybettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-saldirilarinda-6-kisi-yasamini-yitirdi/4143272",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-11-30T19:24:32+00:00",
-   "url": "/haber/arap-koalisyonu-suudi-arabistan-in-guneyindeki-gaz-tesisi-husilerin-ih-c64175e8/"
+   "url": "/haber/husiler-suudi-arabistan-in-saldirilarinda-6-kisi-yasamini-yitirdi-3c746ad7/"
   },
   {
    "id": "7deb89e9",
@@ -1078,17 +1089,6 @@
    "category": "gundem",
    "date": "2026-11-30T10:57:00+00:00",
    "url": "/haber/kirmizi-bultenle-ve-ulusal-seviyede-aranan-8-suclu-turkiye-ye-getirild-613a6d65/"
-  },
-  {
-   "id": "aa22830c",
-   "title": "Dökek adı verilen çukurdan çıkarıldı, pazar yolculuğu başladı. En fazla Aydın ve İzmir'de üretiliyor",
-   "summary": "Kasım ayında hasat edilip dökek adı verilen çukurlarda bekletilen kestaneler çıkmaya başladı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-dokek-adi-verilen-cukurdan-cikarildi-pazar-yolculugu-basladi-en-fazla-aydin-ve-izmirde-uretiliyor-1753287",
-   "image": "https://images.ntv.com.tr/images/AW843266_04-310138.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-11-30T10:16:39+00:00",
-   "url": "/haber/dokek-adi-verilen-cukurdan-cikarildi-pazar-yolculugu-basladi-en-fazla-aa22830c/"
   },
   {
    "id": "024f301a",
