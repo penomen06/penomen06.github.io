@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:30:52.785587+00:00",
+ "updated": "2026-12-01T04:01:02.886323+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T03:30:00+00:00",
+   "date": "2026-12-01T04:00:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "62e950bf",
+   "title": "ABD Temsilciler Meclisi raporunda CIA, Kennedy suikastında gerçekleri gizlemekle suçlandı",
+   "summary": "ABD Temsilciler Meclisi'nin yayımladığı yeni raporunda, ABD'nin istihbarat servisi CIA'nin 1963'teki Başkan John F. Kennedy suikastına ilişkin gerçekleri onlarca yıldır gizlediği ileri sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisi-raporunda-cia-kennedy-suikastinda-gercekleri-gizlemekle-suclandi/4143417",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T03:46:42+00:00",
+   "url": "/haber/abd-temsilciler-meclisi-raporunda-cia-kennedy-suikastinda-gercekleri-g-62e950bf/"
+  },
+  {
+   "id": "786ab9cb",
+   "title": "Tapuda güvenli ödeme dönemi bugün başlıyor",
+   "summary": "Taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık risklerine karşı korunması, kayıt dışılığın azaltılması amacıyla geliştirilen \"Güvenli Ödeme Sistemi\" bugün devreye girecek.",
+   "link": "https://www.trthaber.com/haber/gundem/tapuda-guvenli-odeme-donemi-bugun-basliyor-964955.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2382000/konut-anlasma-depo-2383510.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-01T03:42:00+00:00",
+   "url": "/haber/tapuda-guvenli-odeme-donemi-bugun-basliyor-786ab9cb/"
+  },
+  {
+   "id": "cb72b4be",
+   "title": "Nvidia GPU konum kontrolü zorunlu oluyor",
+   "summary": "Nvidia, 30 Kasım'da ihracat kontrolü uyum programlarını genişlettiğini duyurdu. Şirket, dünya genelinde gelişmiş yapay zeka donanımlarına uzaktan erişime yeni kısıtlamalar getiriyor.",
+   "link": "https://shiftdelete.net/nvidia-gpu-konum-kontrolu-neocloud",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/nvidia_kapak.png",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T03:39:52+00:00",
+   "url": "/haber/nvidia-gpu-konum-kontrolu-zorunlu-oluyor-cb72b4be/"
+  },
+  {
+   "id": "557ad982",
+   "title": "Rus füzeleri Polonya hava sahasına girdi",
+   "summary": "Ukrayna'nın müttefikleri, Polonya'da düzenledikleri ilk büyük savaş sonrası güç tatbikatını tamamladı. Ancak 20 Kasım'daki gösterim gününden saatler önce, üç Rus Kh-101 seyir füzesi sınırı aştı.",
+   "link": "https://shiftdelete.net/rus-fuzeleri-polonya-nato-hava-sahasi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/poland_kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-01T03:16:17+00:00",
+   "url": "/haber/rus-fuzeleri-polonya-hava-sahasina-girdi-557ad982/"
   },
   {
    "id": "06a7fbc3",
@@ -88,6 +132,17 @@
    "category": "gundem",
    "date": "2026-11-30T23:47:51+00:00",
    "url": "/haber/soguk-hava-ne-kadar-surecek-f580cc17/"
+  },
+  {
+   "id": "93785bbf",
+   "title": "Bazı il ve ilçelerde eğitime bir gün ara verildi",
+   "summary": "Kırklareli'nin Kofçaz ve Vize ilçelerinde, Sinop’un Gerze ilçesinde yoğun kar yağışı nedeniyle eğitime ara verildi. Kars'ta da kar yağışı nedeniyle taşımalı eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-bir-gun-ara-verildi-964947.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2142000/kar-tatili-cocuk-kar-yagisi-aa-2143254.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-11-30T22:45:00+00:00",
+   "url": "/haber/bazi-il-ve-ilcelerde-egitime-bir-gun-ara-verildi-93785bbf/"
   },
   {
    "id": "4d8b4fc3",
@@ -396,17 +451,6 @@
    "category": "gundem",
    "date": "2026-11-30T19:12:25+00:00",
    "url": "/haber/nvidia-israil-de-200-binin-uzerinde-cipin-kullanilacagi-yapay-zeka-fab-a7fc633b/"
-  },
-  {
-   "id": "43227f32",
-   "title": "Lahey'de Hollanda ve Endonezya'nın ev sahipliğinde Filistin için iki devletli çözüm toplantısı yapıldı",
-   "summary": "Hollanda ve Endonezya'nın ev sahipliğinde, İsrail-Filistin meselesinde iki devletli çözümün hayata geçirilmesi amacıyla kurulan İki Devletli Çözümün Uygulanması için Küresel İttifak'ın toplantısı Lahey'de düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/dunya/laheyde-hollanda-ve-endonezyanin-ev-sahipliginde-filistin-icin-iki-devletli-cozum-toplantisi-yapildi/4143254",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-11-30T19:03:07+00:00",
-   "url": "/haber/lahey-de-hollanda-ve-endonezya-nin-ev-sahipliginde-filistin-icin-iki-d-43227f32/"
   },
   {
    "id": "0ce805df",
@@ -882,28 +926,6 @@
    "url": "/haber/vanli-kara-haydar-dosyasinda-masak-raporu-ortaya-cikti-89904f77/"
   },
   {
-   "id": "46c52d24",
-   "title": "Apple (RED) ürün koleksiyonunu tanıttı",
-   "summary": "",
-   "link": "https://shiftdelete.net/apple-red-urun-koleksiyonunu-tanitti",
-   "image": "https://shiftdelete.net/static/img/content/26-11/30/apple-red.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T13:58:19+00:00",
-   "url": "/haber/apple-red-urun-koleksiyonunu-tanitti-46c52d24/"
-  },
-  {
-   "id": "ea4e92d6",
-   "title": "Süper Lig ve 1. Lig Yayın ihalesi sonuçlandı",
-   "summary": "Süper Lig ve TFF 1. Lig'in 2027-2028 sonrası 5 yıllık yayın ihalesini beIN Media Group 342 milyon dolarla kazandı. İhale detayları burada.",
-   "link": "https://shiftdelete.net/super-lig-ve-1-lig-yayin-ihalesi-sonuclandi",
-   "image": "https://shiftdelete.net/static/img/content/26-11/30/super-lig.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-11-30T13:46:01+00:00",
-   "url": "/haber/super-lig-ve-1-lig-yayin-ihalesi-sonuclandi-ea4e92d6/"
-  },
-  {
    "id": "658b1f60",
    "title": "AK Parti'nin İzleme Komisyonu üyeleri belli oldu",
    "summary": "AK Parti, Terörsüz Türkiye hedefi kapsamında TBMM'de kurulacak İzleme Komisyonu'nda görev alacak milletvekillerini Meclis Başkanlığına bildirdi.",
@@ -1201,17 +1223,6 @@
    "url": "/haber/beynimiz-ayni-anda-birden-cok-isi-yapmaya-uygun-degil-2f2e9be1/"
   },
   {
-   "id": "2b7fa687",
-   "title": "A Milli Erkek Basketbol Takımı İzlanda'yı mağlup etti",
-   "summary": "A Milli Erkek Basketbol Takımı, FIBA 2027 Dünya Kupası Elemeleri'nde konuk ettiği İzlanda'yı geriden gelerek 101-83 mağlup etti.",
-   "link": "https://www.trthaber.com/haber/turkiye/a-milli-erkek-basketbol-takimi-izlandayi-maglup-etti-964816.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/basket-aa-2507196.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-29T17:46:00+00:00",
-   "url": "/haber/a-milli-erkek-basketbol-takimi-izlanda-yi-maglup-etti-2b7fa687/"
-  },
-  {
    "id": "eadb0232",
    "title": "Hem 'sihirli' hem de öldüren ilk mantarı keşfeden öğrenci",
    "summary": "Bir öğrencinin sıradan küçük kahverengi bir mantara duyduğu merak, bilim insanlarının mantarlar hakkındaki bilgilerini değiştiren bir keşfi beraberinde getirdi.",
@@ -1221,17 +1232,6 @@
    "category": "gundem",
    "date": "2026-11-29T15:04:24+00:00",
    "url": "/haber/hem-sihirli-hem-de-olduren-ilk-mantari-kesfeden-ogrenci-eadb0232/"
-  },
-  {
-   "id": "fb7b1073",
-   "title": "Sıcaklıklar 6 ila 10 derece birden düşecek: 32 ile sarı kodlu uyarı",
-   "summary": "Hava sıcaklığı yarından itibaren yurt genelinde hissedilir derecede düşecek. Pazartesi günü 32 il için sarı kodlu uyarı yapılırken Doğu Anadolu Bölgesi'nde kar yağışının etkili olacağı belirtildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-964811.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2196000/kar-yagisi-aa-2196147.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-11-29T13:58:00+00:00",
-   "url": "/haber/sicakliklar-6-ila-10-derece-birden-dusecek-32-ile-sari-kodlu-uyari-fb7b1073/"
   },
   {
    "id": "53c7b031",
