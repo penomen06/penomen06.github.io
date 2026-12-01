@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:30:55.649943+00:00",
+ "updated": "2026-12-01T23:01:05.865854+00:00",
  "items": [
   {
    "id": "74226c50",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T22:30:00+00:00",
+   "date": "2026-12-01T23:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-74226c50/"
+  },
+  {
+   "id": "9d19d2bc",
+   "title": "Birçok ilde eğitime kar engeli",
+   "summary": "Uyarıların ardından yurdun farklı bölgelerinde kar yağışı etkili oluyor. Birçok ilde kar yağışı nedeniyle eğitime ara verildiği duyuruldu.",
+   "link": "https://www.ntv.com.tr/turkiye/bircok-ilde-egitime-kar-engeli-1753515",
+   "image": "https://images.ntv.com.tr/images/1-245624.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-01T22:57:06+00:00",
+   "url": "/haber/bircok-ilde-egitime-kar-engeli-9d19d2bc/"
   },
   {
    "id": "36569d9e",
@@ -1078,17 +1089,6 @@
    "category": "gundem",
    "date": "2026-12-01T08:22:05+00:00",
    "url": "/haber/17-ilde-siber-suc-operasyonu-233-supheli-tutuklandi-61d0ce08/"
-  },
-  {
-   "id": "ebf68c11",
-   "title": "Tuba'nın rotası: 16 ayda tam 15 bin kilometre yüzdü",
-   "summary": "Uydu cihazı takılan caretta caretta Tuba, 16 ayda 15 bin kilometre yüzdü. Tuba'nın rotası, deniz kaplumbağalarının sadece uzun göçler yapmadığını, kıyı ve ada çevrelerinde de dolaştığını kanıtladı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tubanin-rotasi-16-ayda-tam-15-bin-kilometre-yuzdu-1753442",
-   "image": "https://images.ntv.com.tr/images/CARETTA-CARETTA-TUBA-16-AYDA-15-BIN-K_1634837_486112-138354(3).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T08:21:18+00:00",
-   "url": "/haber/tuba-nin-rotasi-16-ayda-tam-15-bin-kilometre-yuzdu-ebf68c11/"
   },
   {
    "id": "cb8306e1",
