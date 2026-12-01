@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:01:10.918818+00:00",
+ "updated": "2026-12-01T01:30:53.419222+00:00",
  "items": [
   {
    "id": "de1180f6",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T00:30:02+00:00",
+   "date": "2026-12-01T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-de1180f6/"
+  },
+  {
+   "id": "b666a2cc",
+   "title": "Halk TV soruşturmasında Ece Üner ve Deniz Bayramoğlu'na adli kontrol",
+   "summary": "Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında 27 Kasım Cuma günü gözaltına alınan dokuz kişi adliyeye sevk edildi.",
+   "link": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f1f/live/60ee9110-ea40-11f1-a094-5fdc692f3e33.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-01T01:02:03+00:00",
+   "url": "/haber/halk-tv-sorusturmasinda-ece-uner-ve-deniz-bayramoglu-na-adli-kontrol-b666a2cc/"
   },
   {
    "id": "4dc6789c",
@@ -594,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-11-30T16:27:31+00:00",
    "url": "/haber/yeni-apple-tv-4k-inceleme-22-499-tl-yi-hak-ediyor-mu-f5c4d74a/"
-  },
-  {
-   "id": "b666a2cc",
-   "title": "Halk TV soruşturmasında gözaltına alınan üç kişiye adli kontrol, altı kişiye tutuklama talebi",
-   "summary": "Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında 27 Kasım Cuma günü gözaltına alınan dokuz kişi adliyeye sevk edildi. Savcılık, kalan üç kişiden ikisinin firari, birinin ise…",
-   "link": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f1f/live/60ee9110-ea40-11f1-a094-5fdc692f3e33.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-11-30T16:20:49+00:00",
-   "url": "/haber/halk-tv-sorusturmasinda-gozaltina-alinan-uc-kisiye-adli-kontrol-alti-k-b666a2cc/"
   },
   {
    "id": "8763f780",
