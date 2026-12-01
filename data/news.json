@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:01:01.902325+00:00",
+ "updated": "2026-12-01T21:31:00.432816+00:00",
  "items": [
   {
    "id": "74226c50",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-01T21:00:00+00:00",
+   "date": "2026-12-01T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-74226c50/"
+  },
+  {
+   "id": "de711b86",
+   "title": "Jensen Huang'tan sorgu öncesi Kongre'ye açıklama: 'Gizli bilgiler verdiğimi düşünmüyorum'",
+   "summary": "Nvidia patronu Jensen Huang, Kongre'ye yönelik yaptığı açıklamada, Çin casusu olduğundan şüphelenilen ilişki yaşadığı kişiye herhangi bir gizli bilgi vermediğine inandığını iddia etti.",
+   "link": "https://www.bbc.com/turkce/articles/c6n4k1jz791vo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d158/live/dbe618f0-edcb-11f1-a750-ab88967d5025.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-01T21:16:44+00:00",
+   "url": "/haber/jensen-huang-tan-sorgu-oncesi-kongre-ye-aciklama-gizli-bilgiler-verdig-de711b86/"
+  },
+  {
+   "id": "313f8c57",
+   "title": "OpenAI'ın yeni yapay zeka modeli 200 yıllık tarihi gizemi 20 dakikada çözdü",
+   "summary": "OpenAI’ın ChatGPT 6.2 Astra modeli, 1808 yılında Kanada’da hazırlanan ve sanatçısı bilinmeyen bir eskiz defterinin sahibini yalnızca 20 dakikada tespit etti.",
+   "link": "https://www.donanimhaber.com/openai-in-yeni-modeli-200-yillik-tarihi-gizemi-20-dakikada-cozdu--213635",
+   "image": "https://www.donanimhaber.com/images/images/haber/213635/1200x675openai-in-yeni-modeli-200-yillik-tarihi-gizemi-20-dakikada-cozdu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-01T21:15:00+00:00",
+   "url": "/haber/openai-in-yeni-yapay-zeka-modeli-200-yillik-tarihi-gizemi-20-dakikada-313f8c57/"
+  },
+  {
+   "id": "b0491ca3",
+   "title": "İsrailli gaspçılar, işgal altındaki Batı Şeria'da bir haftada Filistinlilere yönelik 468 saldırı gerçekleştirdi",
+   "summary": "Filistin hükümeti, işgal altındaki Batı Şeria'da sadece bir hafta içinde Filistinlilere ve mülklerine yönelik İsrailliler tarafından 468 saldırının belgelendiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilli-gaspcilar-isgal-altindaki-bati-seriada-bir-haftada-filistinlilere-yonelik-468-saldiri-gerceklestirdi/4144675",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-01T21:08:35+00:00",
+   "url": "/haber/israilli-gaspcilar-isgal-altindaki-bati-seria-da-bir-haftada-filistinl-b0491ca3/"
   },
   {
    "id": "88020cd8",
@@ -253,17 +286,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T19:43:00+00:00",
    "url": "/haber/iphone-18e-maket-modeli-ortaya-cikti-centik-tarih-oluyor-ace64a58/"
-  },
-  {
-   "id": "0fd74fae",
-   "title": "Beşiktaş'ta 29 kişinin öldüğü gece kulübü yangını davasında mütalaa açıklandı",
-   "summary": "Beşiktaş'ta 2 Nisan 2024'te bir gece kulübünde tadilat sırasında çıkan yangında 29 kişinin ölümüne ilişkin, aralarında iş yeri sahiplerinin de bulunduğu 4'ü tutuklu 22 sanığın yargılandığı davada, Cumhuriyet savcısı…",
-   "link": "https://www.aa.com.tr/tr/gundem/besiktasta-29-kisinin-oldugu-gece-kulubu-yangini-davasinda-mutalaa-aciklandi/4144593",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T19:39:59+00:00",
-   "url": "/haber/besiktas-ta-29-kisinin-oldugu-gece-kulubu-yangini-davasinda-mutalaa-ac-0fd74fae/"
   },
   {
    "id": "978d0a76",
@@ -528,17 +550,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T16:13:46+00:00",
    "url": "/haber/gta-6-nvidia-gtx-1060-ekran-kartinda-calisti-f9d1acd4/"
-  },
-  {
-   "id": "dac688df",
-   "title": "Avrupa’da Euro 7 dönemi başladı: Nedir? Neyi değiştirecek? Ne getiriyor?",
-   "summary": "AB’de Euro 7 standartları yeni tip onayı alacak otomobiller için uygulanmaya başladı. Düzenleme, egzoz emisyonlarının yanı sıra fren tozunu ve elektrikli araç batarya dayanıklılığını da kapsıyor.",
-   "link": "https://www.donanimhaber.com/avrupa-da-euro-7-donemi-basladi-elektriklileri-de-kapsiyor--213627",
-   "image": "https://www.donanimhaber.com/images/images/haber/213627/1200x675avrupa-da-euro-7-donemi-basladi-elektriklileri-de-kapsiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-01T15:55:00+00:00",
-   "url": "/haber/avrupa-da-euro-7-donemi-basladi-nedir-neyi-degistirecek-ne-getiriyor-dac688df/"
   },
   {
    "id": "77e818eb",
@@ -1056,17 +1067,6 @@
    "category": "gundem",
    "date": "2026-12-01T08:34:47+00:00",
    "url": "/haber/sakarya-da-cig-kofteciler-sopalarla-birbirine-girdi-yedi-yarali-uc-goz-98a7a401/"
-  },
-  {
-   "id": "09bb7c0b",
-   "title": "Milli Savunma Bakanı Güler'in ABD ziyareti: 'F-35 programı en önemli öncelikler arasında'",
-   "summary": "Milli Savunma Bakanı Yaşar Güler, ABD'li mevkidaşı Pete Hegseth ile görüştü. İkili Türkiye'ye F-16 savaş uçaklarının tedariği ve F-35 programına geri dönüş konularını da ele aldı.",
-   "link": "https://www.bbc.com/turkce/articles/cm7029xw17kwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3df/live/d8a56c50-ed5c-11f1-99a1-253766e7ad8b.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-01T08:29:22+00:00",
-   "url": "/haber/milli-savunma-bakani-guler-in-abd-ziyareti-f-35-programi-en-onemli-onc-09bb7c0b/"
   },
   {
    "id": "61d0ce08",
