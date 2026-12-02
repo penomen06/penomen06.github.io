@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:01:07.380228+00:00",
+ "updated": "2026-12-02T21:31:09.583941+00:00",
  "items": [
   {
    "id": "4c45b8c5",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-02T21:00:00+00:00",
+   "date": "2026-12-02T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4c45b8c5/"
+  },
+  {
+   "id": "25b0b982",
+   "title": "Amazon’dan yapay zekayı şaha kaldıracak yeni çip: Trainium3SR",
+   "summary": "Amazon, yapay zeka yanıtlarını 5 kat hızlandırabilen özel Trainium3SR çipini tanıttı. Şirketin yeni nesil Trainium4 işlemcisi ise 10 kat daha fazla hesaplama gücü sunacak.",
+   "link": "https://www.donanimhaber.com/amazon-dan-yapay-zekayi-saha-kaldiracak-yeni-cip-trainium3sr--213667",
+   "image": "https://www.donanimhaber.com/images/images/haber/213667/1200x675amazon-dan-yapay-zekayi-saha-kaldiracak-yeni-cip-trainium3sr.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-02T21:19:00+00:00",
+   "url": "/haber/amazon-dan-yapay-zekayi-saha-kaldiracak-yeni-cip-trainium3sr-25b0b982/"
+  },
+  {
+   "id": "6bb1981b",
+   "title": "Gemini 4 Live Translate Türkçe destekle geldi",
+   "summary": "Google'ın yeni gerçek zamanlı ses modelleri yanıt ve çeviri sürelerini kısaltıyor. Gemini 4 Live Translate, Google Translate uygulamasında Türkiye dahil dünya genelinde yayılıyor.",
+   "link": "https://shiftdelete.net/gemini-4-live-translate-turkce",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/gemini-4-live-translate-intelligent-eyewear-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T21:09:52+00:00",
+   "url": "/haber/gemini-4-live-translate-turkce-destekle-geldi-6bb1981b/"
+  },
+  {
+   "id": "7a54a30f",
+   "title": "İsrail saldırılarında yerle bir olan Gazze'de yağış, çadırlarda yaşayan Filistinlilerin çilesini katladı",
+   "summary": "İsrail'in soykırım saldırılarında büyük yıkıma uğrayan Gazze Şeridi'nde, zorla yerinden edilerek çadırlarda yaşam mücadelesi veren Filistinlilerin çilesi aşırı yağışlarla daha da arttı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-saldirilarinda-yerle-bir-olan-gazzede-yagis-cadirlarda-yasayan-filistinlilerin-cilesini-katladi/4146001",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T20:53:27+00:00",
+   "url": "/haber/israil-saldirilarinda-yerle-bir-olan-gazze-de-yagis-cadirlarda-yasayan-7a54a30f/"
   },
   {
    "id": "1d248dae",
@@ -22,6 +55,28 @@
    "category": "teknoloji",
    "date": "2026-12-02T20:47:00+00:00",
    "url": "/haber/geforce-621-47-surucusu-cikti-iste-yenilikler-ve-giderilen-hatalar-1d248dae/"
+  },
+  {
+   "id": "bba18fc7",
+   "title": "Para milli sporcular bu yıl uluslararası turnuvalarda 693 madalya kazandı",
+   "summary": "Para milli sporcular, bu yılın 11 aylık döneminde uluslararası şampiyona ve turnuvalarda 693 madalya kazanarak önemli bir başarıya imza attı.",
+   "link": "https://www.aa.com.tr/tr/spor/para-milli-sporcular-bu-yil-uluslararasi-turnuvalarda-693-madalya-kazandi/4145989",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T20:45:30+00:00",
+   "url": "/haber/para-milli-sporcular-bu-yil-uluslararasi-turnuvalarda-693-madalya-kaza-bba18fc7/"
+  },
+  {
+   "id": "6b7f4fad",
+   "title": "A Milli Kadın Hentbol Takımı, Avrupa Şampiyonası'nda ikinci kez boy gösterecek",
+   "summary": "A Milli Kadın Hentbol Takımı, tarihinde ikinci defa mücadele edeceği Avrupa Şampiyonası'na ev sahipliği yapacak.",
+   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasinda-ikinci-kez-boy-gosterecek/4145986",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T20:42:54+00:00",
+   "url": "/haber/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasi-nda-ikinci-kez-boy-gos-6b7f4fad/"
   },
   {
    "id": "91565804",
@@ -211,17 +266,6 @@
    "url": "/haber/rusya-ingiltere-ukrayna-ya-rus-topraklarina-saldiri-duzenleme-konusund-21a6d1d9/"
   },
   {
-   "id": "e8063c13",
-   "title": "ABD’nin Riyad, Kuveyt ve Manama büyükelçilikleri olası Husi saldırılarına karşı güvenlik uyarısını yineledi",
-   "summary": "ABD’nin Riyad, Kuveyt ve Manama büyükelçilikleri, Yemen’deki İran destekli Husilerin olası saldırılarına karşı bulundukları ülkelerdeki ABD vatandaşlarına yönelik güvenlik uyarılarını yineledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-nin-riyad-kuveyt-ve-manama-buyukelcilikleri-olasi-husi-saldirilarina-karsi-guvenlik-uyarisini-yineledi/4145925",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T19:19:03+00:00",
-   "url": "/haber/abd-nin-riyad-kuveyt-ve-manama-buyukelcilikleri-olasi-husi-saldirilari-e8063c13/"
-  },
-  {
    "id": "c65022f0",
    "title": "Erdoğan ve Özel arasında sosyal medyada 'diploma polemiği'",
    "summary": "Tutuklandıktan sonra görevden uzaklaştırılan İBB Başkanı Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den (VUB) diploma aldığının duyurulması siyasette tartışma yaratmayı sürdürüyor. Erdoğan, Özel'i hedef…",
@@ -231,28 +275,6 @@
    "category": "gundem",
    "date": "2026-12-02T19:15:54+00:00",
    "url": "/haber/erdogan-ve-ozel-arasinda-sosyal-medyada-diploma-polemigi-c65022f0/"
-  },
-  {
-   "id": "86202c71",
-   "title": "Bakan Işıkhan: Asgari ücrette ortak aklı esas alacağız",
-   "summary": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan, 2027'de geçerli olacak asgari ücreti belirlemek üzere Asgari Ücret Tespit Komisyonu'nun 9 Aralık'ta toplanacağını belirterek, süreçte sosyal diyalog ve ortak aklın esas…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-isikhan-asgari-ucrette-ortak-akli-esas-alacagiz/4145918",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T19:06:07+00:00",
-   "url": "/haber/bakan-isikhan-asgari-ucrette-ortak-akli-esas-alacagiz-86202c71/"
-  },
-  {
-   "id": "cdba0f8e",
-   "title": "Trump'ın Suriye'ye silah satışının önünü açan kararı yürürlüğe girdi",
-   "summary": "ABD Başkanı Donald Trump'ın imzaladığı ve Suriye'nin ABD askeri yardımlarından, savunma ekipmanından ve savunma hizmetlerinden yararlanabilmesine imkan tanıyan kararı yürürlüğe girdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/trumpin-suriyeye-silah-satisinin-onunu-acan-karari-yururluge-girdi/4145917",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T19:05:37+00:00",
-   "url": "/haber/trump-in-suriye-ye-silah-satisinin-onunu-acan-karari-yururluge-girdi-cdba0f8e/"
   },
   {
    "id": "35ac7217",
@@ -422,7 +444,7 @@
   {
    "id": "84ed676a",
    "title": "Bazı il ve ilçelerde eğitime kar tatili",
-   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle bazı illerde yarın eğitime ara verildi.",
+   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle bazı illerde bugün eğitime ara verildi.",
    "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/kar-tatil-aa-2330857.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -473,17 +495,6 @@
    "category": "gundem",
    "date": "2026-12-02T16:38:49+00:00",
    "url": "/haber/baklava-unesco-insanlik-mirasi-listesine-girdi-5a21647c/"
-  },
-  {
-   "id": "9da03e06",
-   "title": "Sıfır araba fiyatları: En ucuz 0 km araç fiyatları & kampanyaları (Aralık 2026)",
-   "summary": "Türkiye’de satılan en ucuz sıfır araba fiyatları ne kadar? Otomobil satın alacaklar için güncel bayiden 0 araç kampanyaları & fiyatları (Aralık 2026)",
-   "link": "https://www.donanimhaber.com/sifir-araba-fiyatlari-kampanyalari--182165",
-   "image": "https://www.donanimhaber.com/images/images/haber/182165/1200x675sifir-araba-fiyatlari-kampanyalari.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-02T16:34:54+00:00",
-   "url": "/haber/sifir-araba-fiyatlari-en-ucuz-0-km-arac-fiyatlari-kampanyalari-aralik-9da03e06/"
   },
   {
    "id": "799c80d6",
@@ -726,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T14:21:41+00:00",
    "url": "/haber/baykar-kizilelma-uretim-hedefini-acikladi-9ee2e964/"
-  },
-  {
-   "id": "85935b49",
-   "title": "Hifilife'ta ses sistemleri yan yana deneniyor",
-   "summary": "Hifilife, Sonos, Bang & Olufsen, Sennheiser ve KEF gibi markaların ses sistemlerini İstanbul, Ankara ve İzmir'deki mağazalarında deneyime açıyor. Aynı şarkıyı farklı hoparlörlerde dinleyip karşılaştırabilirsiniz.",
-   "link": "https://shiftdelete.net/hifilife-deneyim-magazalari-ses-sistemleri",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/hifilife-dinleme-odasi-kapak-0212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-02T14:12:37+00:00",
-   "url": "/haber/hifilife-ta-ses-sistemleri-yan-yana-deneniyor-85935b49/"
   },
   {
    "id": "95b835e4",
