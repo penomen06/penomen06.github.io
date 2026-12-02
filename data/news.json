@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:30:54.304302+00:00",
+ "updated": "2026-12-02T03:01:07.313363+00:00",
  "items": [
   {
    "id": "74226c50",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-02T02:30:00+00:00",
+   "date": "2026-12-02T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-74226c50/"
+  },
+  {
+   "id": "33ac99b2",
+   "title": "Başkentte kar yağışı etkili oldu",
+   "summary": "Ankara'da kar yağışı etkisini gösterdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/baskentte-kar-yagisi-etkili-oldu/4144733",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T02:47:31+00:00",
+   "url": "/haber/baskentte-kar-yagisi-etkili-oldu-33ac99b2/"
+  },
+  {
+   "id": "ba75c6b6",
+   "title": "Ankara'da kar yağışı etkili oluyor",
+   "summary": "Ankara'da gece saatlerinde etkili olan kar yağışıyla birlikte parklar, yeşil alanlar ve park halindeki otomobillerin üzeri beyaza büründü.",
+   "link": "https://www.ntv.com.tr/turkiye/ankarada-kar-yagisi-etkili-oluyor-1753520",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-02052820-703540.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T02:32:14+00:00",
+   "url": "/haber/ankara-da-kar-yagisi-etkili-oluyor-ba75c6b6/"
   },
   {
    "id": "7fd46f0e",
@@ -341,17 +363,6 @@
    "category": "gundem",
    "date": "2026-12-01T20:00:11+00:00",
    "url": "/haber/turkiye-nin-bm-temsilcisi-yildiz-dan-israil-in-ihlallerden-sorumlu-tut-9952806c/"
-  },
-  {
-   "id": "38c792ab",
-   "title": "BUDO'nun 12 seferi olumsuz hava koşulları nedeniyle iptal edildi",
-   "summary": "Bursa Deniz Otobüslerinin (BUDO) yarınki 12 seferi olumsuz hava şartları nedeniyle iptal edildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/budonun-12-seferi-olumsuz-hava-kosullari-nedeniyle-iptal-edildi/4144606",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T19:55:10+00:00",
-   "url": "/haber/budo-nun-12-seferi-olumsuz-hava-kosullari-nedeniyle-iptal-edildi-38c792ab/"
   },
   {
    "id": "ace64a58",
@@ -1056,17 +1067,6 @@
    "category": "gundem",
    "date": "2026-12-01T09:19:00+00:00",
    "url": "/haber/bm-israil-mart-2026-dan-bu-yana-lubnan-da-savas-sucu-islemis-olabilir-4f48dffe/"
-  },
-  {
-   "id": "a301fcb0",
-   "title": "Yaptığı binalarda 194 kişi öldü. Tahliye edilen müteahhit kaçak olarak aranıyor",
-   "summary": "Adıyaman'da 6 Şubat depremlerinde müteahhidi aynı olan ve toplam 194 kişinin öldüğü Arı Apartmanı, Üzümkent Sitesi ve Yukarı Şehir Kooperatif Evleri'ni yapan Şükrü İşitmen firari olarak aranıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/yaptigi-binalarda-194-kisi-oldu-tahliye-edilen-muteahhit-kacak-olarak-araniyor-1753427",
-   "image": "https://images.ntv.com.tr/images/deprem-912633.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T09:18:42+00:00",
-   "url": "/haber/yaptigi-binalarda-194-kisi-oldu-tahliye-edilen-muteahhit-kacak-olarak-a301fcb0/"
   },
   {
    "id": "cba3d9e0",
