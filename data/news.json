@@ -1,6 +1,171 @@
 {
- "updated": "2026-12-02T12:01:10.238013+00:00",
+ "updated": "2026-12-02T12:31:00.439117+00:00",
  "items": [
+  {
+   "id": "96fa6304",
+   "title": "Ece Üner maaş ve telif tartışmalarına sözleşmesiyle yanıt verdi",
+   "summary": "Halk TV'ye yönelik soruşturmada adli kontrol şartıyla serbest bırakılan spiker Ece Üner, maaşına yönelik tartışmalar üzerine yeni bir açıklama yaptı.",
+   "link": "https://www.ntv.com.tr/turkiye/ece-uner-maas-ve-telif-tartismalarina-sozlesmesiyle-yanit-verdi-1753626",
+   "image": "https://images.ntv.com.tr/images/halk-tv-366149(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T12:29:45+00:00",
+   "url": "/haber/ece-uner-maas-ve-telif-tartismalarina-sozlesmesiyle-yanit-verdi-96fa6304/"
+  },
+  {
+   "id": "0a4e2199",
+   "title": "Çeşme'de fırtına sahili vurdu, yol kumla kaplandı",
+   "summary": "İzmir'in Çeşme ilçesinde etkili olan şiddetli fırtına, Ilıca Plajı'nda kum taşınımına neden oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/video-cesmede-firtina-sahili-vurdu-yol-kumla-kaplandi-1753647",
+   "image": "https://images.ntv.com.tr/images/AW845060_02-642057.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T12:29:36+00:00",
+   "url": "/haber/cesme-de-firtina-sahili-vurdu-yol-kumla-kaplandi-0a4e2199/"
+  },
+  {
+   "id": "290f3f69",
+   "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetiyle görüşüyor",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Halkların Eşitlik ve Demokrasi Partisi (DEM Parti) heyeti ile Beştepe'de bir araya geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-dem-parti-heyetiyle-gorusecek-1753623",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_35589dbe7bc0e64b5f340bb3a2251002-514513.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T12:27:37+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-dem-parti-heyetiyle-gorusuyor-290f3f69/"
+  },
+  {
+   "id": "001c327b",
+   "title": "Spelunkr, Internet Archive'ı TV kanalına çevirdi",
+   "summary": "Spelunkr, Internet Archive'daki eski TV yayınlarını ve filmleri 39 kanalda 7/24 ücretsiz yayınlıyor. Hesap ve reklam olmadan Türkiye'den de izlenebiliyor.",
+   "link": "https://shiftdelete.net/spelunkr-internet-archive-ucretsiz-tv",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/spelunkr-internet-archive-tv-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T12:24:30+00:00",
+   "url": "/haber/spelunkr-internet-archive-i-tv-kanalina-cevirdi-001c327b/"
+  },
+  {
+   "id": "ef86fd51",
+   "title": "AB, sınır ötesi enerji altyapısını güçlendirmeyi planlıyor",
+   "summary": "Avrupa Birliği (AB) kurumları, sınır ötesi enerji altyapı projelerinin planlanmasını, maliyetlerin daha adil paylaşılmasını ve elektrik şebekelerinin güvenliğinin artırılmasını içeren düzenleme konusunda anlaşmaya vardı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-sinir-otesi-enerji-altyapisini-guclendirmeyi-planliyor/4145439",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:19:30+00:00",
+   "url": "/haber/ab-sinir-otesi-enerji-altyapisini-guclendirmeyi-planliyor-ef86fd51/"
+  },
+  {
+   "id": "2b432035",
+   "title": "Polonya Başbakanı Tusk, Pegasus yazılımıyla kendisinin ve ailesinin dinlendiğini belirtti",
+   "summary": "Polonya Başbakanı Donald Tusk, önceki hükümetin Pegasus casus yazılımıyla kendisini ve ailesini de dinlediğini, İsrailli şirketin Polonya güvenlik birimlerince toplanan bilgilere tam erişim sağladığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/polonya-basbakani-tusk-pegasus-yazilimiyla-kendisinin-ve-ailesinin-dinlendigini-belirtti/4145437",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:17:05+00:00",
+   "url": "/haber/polonya-basbakani-tusk-pegasus-yazilimiyla-kendisinin-ve-ailesinin-din-2b432035/"
+  },
+  {
+   "id": "220e91f0",
+   "title": "AMD, yeni Ryzen 8000 işlemcileri tanıttı: Dahili NPU geliyor",
+   "summary": "AMD, AM5 platformunu yeni Ryzen 8000 ve Ryzen PRO 8000 işlemcilerle genişletti. Zen 4 tabanlı modeller, 16 TOPS seviyesine ulaşan yapay zeka işlemcisiyle geliyor.",
+   "link": "https://www.donanimhaber.com/amd-yeni-ryzen-8000-islemcileri-tanitti-dahili-npu-geliyor--213654",
+   "image": "https://www.donanimhaber.com/images/images/haber/213654/1200x675amd-yeni-ryzen-8000-islemcileri-tanitti-dahili-npu-geliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-02T12:11:00+00:00",
+   "url": "/haber/amd-yeni-ryzen-8000-islemcileri-tanitti-dahili-npu-geliyor-220e91f0/"
+  },
+  {
+   "id": "7a1a980d",
+   "title": "İran: Enerji altyapımıza saldırılırsa bölgedeki tüm enerji altyapılarını imha ederiz",
+   "summary": "İran Genelkurmay Başkanı Ali Abdullahi, ülkenin enerji altyapısına yönelik bir saldırıya karşılık bölgedeki tüm enerji altyapılarının imha edileceği tehdidinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-enerji-altyapimiza-saldirilirsa-bolgedeki-tum-enerji-altyapilarini-imha-ederiz/4145425",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:10:07+00:00",
+   "url": "/haber/iran-enerji-altyapimiza-saldirilirsa-bolgedeki-tum-enerji-altyapilarin-7a1a980d/"
+  },
+  {
+   "id": "14a261a2",
+   "title": "Rollme Hero D1 fener özelliği ile geldi",
+   "summary": "Rollme, GPS, LED fener ve askeri standart dayanıklılık sunan yeni akıllı saati Hero D1'i tanıttı. Saat, 1.100 mAh bataryasıyla 100 güne kadar bekleme süresi vaat ediyor.",
+   "link": "https://shiftdelete.net/rollme-hero-d1-akilli-saat-tanitildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/rollme-hero-d1-akilli-saat-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T12:09:10+00:00",
+   "url": "/haber/rollme-hero-d1-fener-ozelligi-ile-geldi-14a261a2/"
+  },
+  {
+   "id": "aa86b7ed",
+   "title": "Ulaştırma ve Altyapı Bakanı Uraloğlu, Üçlü Koordinasyon Toplantısı için Şam’da",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Türkiye, Suriye ve Ürdün arasındaki ulaştırma projelerini değerlendirmek üzere gerçekleştirilecek Üçlü Koordinasyon Toplantısı’na katılmak amacıyla Suriye’nin başkenti…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ulastirma-ve-altyapi-bakani-uraloglu-uclu-koordinasyon-toplantisi-icin-sam-da/4145419",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:08:22+00:00",
+   "url": "/haber/ulastirma-ve-altyapi-bakani-uraloglu-uclu-koordinasyon-toplantisi-icin-aa86b7ed/"
+  },
+  {
+   "id": "fe2605f0",
+   "title": "Malatya Çevre Yolu hizmete açıldı",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Malatya Çevre Yolu'nun 15,3 kilometrelik son kesiminin de trafiğe açıldığını belirterek, \"53,5 kilometrelik yolumuzun tamamını hizmete sunduk.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/malatya-cevre-yolu-hizmete-acildi/4145417",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:07:48+00:00",
+   "url": "/haber/malatya-cevre-yolu-hizmete-acildi-fe2605f0/"
+  },
+  {
+   "id": "d83b20d0",
+   "title": "Macron, 2032 cumhurbaşkanlığı seçimlerinde adaylık ihtimalini dışlamıyor",
+   "summary": "Fransa'da anayasa gereği 2027'deki cumhurbaşkanlığı seçimlerinde yeniden aday olamayan Emmanuel Macron, 2032'de yeniden cumhurbaşkanı adayı olma ihtimalini dışlamıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/macron-2032-cumhurbaskanligi-secimlerinde-adaylik-ihtimalini-dislamiyor/4145415",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:07:20+00:00",
+   "url": "/haber/macron-2032-cumhurbaskanligi-secimlerinde-adaylik-ihtimalini-dislamiyo-d83b20d0/"
+  },
+  {
+   "id": "80ee1678",
+   "title": "14. İslam İktisadı ve Finansı Zirvesi'nde İslami finans ve ekonomide bilinçli gelecek konuşuldu",
+   "summary": "Hamad Bin Khalifa Üniversitesi Öğretim Üyesi Prof. Dr. Ahmet Faruk Aysan, İslam iktisadının yalnızca tarihsel köklere odaklanmaması, bugünün ve geleceğin sorunlarına çözüm üretmesi gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/14-islam-iktisadi-ve-finansi-zirvesinde-islami-finans-ve-ekonomide-bilincli-gelecek-konusuldu/4145414",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:06:56+00:00",
+   "url": "/haber/14-islam-iktisadi-ve-finansi-zirvesi-nde-islami-finans-ve-ekonomide-bi-80ee1678/"
+  },
+  {
+   "id": "fa4b7e99",
+   "title": "Avro Bölgesi'nde işsizlik ekimde yüzde 6,6'ya yükseldi",
+   "summary": "Avro Bölgesi'nde mevsim etkisinden arındırılmış işsizlik oranı ekim ayında bir önceki aya göre 0,1 puan artarak yüzde 6,6'ya çıktı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-issizlik-ekimde-yuzde-6-6ya-yukseldi/4145413",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:05:03+00:00",
+   "url": "/haber/avro-bolgesi-nde-issizlik-ekimde-yuzde-6-6-ya-yukseldi-fa4b7e99/"
+  },
+  {
+   "id": "9b55f6bf",
+   "title": "Cumhurbaşkanı Erdoğan, \"500'üncü Doğum Yıl Dönümünde Takiyyüddin Rasıd Sempozyumu\"na video mesaj gönderdi",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Takiyyüddin Rasıd yalnızca geçmişten devralınan bilgileri kullanmakla kalmamış, bu bilgileri yeni yöntemlerle geliştirerek bilimsel problemlere yeni çözümler de üretmiştir.\"…",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-500uncu-dogum-yil-donumunde-takiyyuddin-rasid-sempozyumuna-video-mesaj-gonderdi/4145412",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T12:03:56+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-500-uncu-dogum-yil-donumunde-takiyyuddin-rasid-s-9b55f6bf/"
+  },
   {
    "id": "d9dbe615",
    "title": "MİT'ten 95 yıllık belge. \"Gayet mahrem\" damgasıyla Yunan ataşesi için talimat",
@@ -233,17 +398,6 @@
    "url": "/haber/imamoglu-belcika-daki-universiteden-nasil-mezun-oldu-diplomasi-gecerli-47fb5f54/"
   },
   {
-   "id": "96fa6304",
-   "title": "Ece Üner maaş ve telif tartışmalarına sözleşmesiyle yanıt verdi",
-   "summary": "Halk TV'ye yönelik soruşturmada adli kontrol şartıyla serbest bırakılan spiker Ece Üner, maaşına yönelik tartışmalar üzerine yeni bir açıklama yaptı.",
-   "link": "https://www.ntv.com.tr/turkiye/ece-uner-maas-ve-telif-tartismalarina-sozlesmesiyle-yanit-verdi-1753626",
-   "image": "https://images.ntv.com.tr/images/halk-tv-366149(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T11:23:46+00:00",
-   "url": "/haber/ece-uner-maas-ve-telif-tartismalarina-sozlesmesiyle-yanit-verdi-96fa6304/"
-  },
-  {
    "id": "c7ef15b7",
    "title": "İletişim Başkanı Duran, İsrailli yasa dışı yerleşimcilerin Batı Şeria'daki kiliselere saldırılarını kınadı",
    "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"İnanç özgürlüğünün ve kutsal mekanların korunması uluslararası hukukun ve insani değerlerin gereğidir.\" ifadesini kullandı.",
@@ -253,17 +407,6 @@
    "category": "gundem",
    "date": "2026-12-02T11:23:43+00:00",
    "url": "/haber/iletisim-baskani-duran-israilli-yasa-disi-yerlesimcilerin-bati-seria-d-c7ef15b7/"
-  },
-  {
-   "id": "290f3f69",
-   "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetiyle görüşecek",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Halkların Eşitlik ve Demokrasi Partisi (DEM Parti) heyeti ile saat 14.30'da Beştepe'de bir araya gelecek.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-dem-parti-heyetiyle-gorusecek-1753623",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_35589dbe7bc0e64b5f340bb3a2251002-514513.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T11:15:47+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dem-parti-heyetiyle-gorusecek-290f3f69/"
   },
   {
    "id": "c65022f0",
@@ -288,37 +431,15 @@
    "url": "/haber/insta360-ace-pro-3-te-lensler-artik-degisiyor-200123e1/"
   },
   {
-   "id": "a804937a",
-   "title": "YÖK Başkanı Özvar'a İslam İktisadı Araştırma Ödülü verildi",
-   "summary": "İslam İktisadı Araştırma Ödülü'ne layık görülen Yükseköğretim Kurulu (YÖK) Başkanı Prof. Dr. Erol Özvar, \"İslam toplumunun hayat tecrübesi, İslam iktisadı ve finansı alanının belki ana eksenini teşkil ediyor.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yok-baskani-ozvara-islam-iktisadi-arastirma-odulu-verildi/4145334",
+   "id": "dbe6efee",
+   "title": "İslam İktisadı ve Finansı Zirvesi'nde İslam dünyasında kalkınmanın geleceği konuşuldu",
+   "summary": "Orta Doğu Küresel İlişkiler Konseyi Kıdemli Araştırmacısı Tarık Yusuf, \"Ekonomik büyümeden ziyade üretken dönüşüme odaklanmalı, finansal birikimi stratejik yatırımlara yönlendirmeli ve bölgesel tamamlayıcılıkları ön…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/islam-iktisadi-ve-finansi-zirvesinde-islam-dunyasinda-kalkinmanin-gelecegi-konusuldu/4145328",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-02T11:10:26+00:00",
-   "url": "/haber/yok-baskani-ozvar-a-islam-iktisadi-arastirma-odulu-verildi-a804937a/"
-  },
-  {
-   "id": "62e03b6b",
-   "title": "İstanbul'un da aralarında bulunduğu 18 il için sarı kodlu uyarı",
-   "summary": "İstanbul, Bursa ve Adana'nın da aralarında bulunduğu 18 il için sarı kodlu meteorolojik uyarı yayımlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulun-da-aralarinda-bulundugu-18-il-icin-sari-kodlu-uyari/4145327",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T11:07:21+00:00",
-   "url": "/haber/istanbul-un-da-aralarinda-bulundugu-18-il-icin-sari-kodlu-uyari-62e03b6b/"
-  },
-  {
-   "id": "5f5f1317",
-   "title": "Fenerbahçe Tarfin, Basketbol Avrupa Ligi'nde yarın Kızılyıldız'ı konuk edecek",
-   "summary": "Fenerbahçe Tarfin Erkek Basketbol Takımı, Avrupa Ligi'nin (EuroLeague) 15. haftasında yarın Sırbistan ekibi Kızılyıldız'ı ağırlayacak.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-basketbol-avrupa-liginde-yarin-kizilyildizi-konuk-edecek/4145325",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T11:05:54+00:00",
-   "url": "/haber/fenerbahce-tarfin-basketbol-avrupa-ligi-nde-yarin-kizilyildiz-i-konuk-5f5f1317/"
+   "date": "2026-12-02T11:07:42+00:00",
+   "url": "/haber/islam-iktisadi-ve-finansi-zirvesi-nde-islam-dunyasinda-kalkinmanin-gel-dbe6efee/"
   },
   {
    "id": "a89573cf",
@@ -354,17 +475,6 @@
    "url": "/haber/android-telefonlara-gelecek-7-yeni-ozellik-c6ca86bd/"
   },
   {
-   "id": "cb87c414",
-   "title": "Volvo Cars'ın küresel satışları Çin ve ABD'deki zayıf talebin etkisiyle yüzde 17 geriledi",
-   "summary": "İsveç merkezli otomobil üreticisi Volvo Cars'ın küresel satışları, Çin ve ABD pazarlarındaki zayıf seyrin etkisiyle kasım ayıyla biten 3 aylık dönemde geçen yılın aynı dönemine göre yüzde 17 düşüşle 150 bin 919 adede…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/volvo-carsin-kuresel-satislari-cin-ve-abddeki-zayif-talebin-etkisiyle-yuzde-17-geriledi/4145305",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T10:50:32+00:00",
-   "url": "/haber/volvo-cars-in-kuresel-satislari-cin-ve-abd-deki-zayif-talebin-etkisiyl-cb87c414/"
-  },
-  {
    "id": "65e80ac1",
    "title": "Asgari ücret görüşmelerinde ilk toplantı 9 Aralık'ta",
    "summary": "Asgari Ücret Tespit Komisyonu'nun ilk toplantısında sürecin işleyişine dair takvimin oluşturulması bekleniyor. Nihai kararın dört toplantı sonrası alınacağı öngörülüyor.",
@@ -374,28 +484,6 @@
    "category": "gundem",
    "date": "2026-12-02T10:47:36+00:00",
    "url": "/haber/asgari-ucret-gorusmelerinde-ilk-toplanti-9-aralik-ta-65e80ac1/"
-  },
-  {
-   "id": "0cecfd57",
-   "title": "Kamboçya, vatandaşların iş vaadiyle Rusya'ya götürülüp savaşmaya zorlandıkları iddiasını araştıracak",
-   "summary": "Kamboçya Başbakanı Hun Manet, vatandaşlarının iş vaadiyle Rusya'ya çekildikleri ve ardından Ukrayna'ya karşı savaşmaya zorlandıkları yönündeki iddialara ilişkin üst düzey bir soruşturma başlatılması talimatı verdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/kambocya-vatandaslarin-is-vaadiyle-rusyaya-goturulup-savasmaya-zorlandiklari-iddiasini-arastiracak/4145298",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T10:47:01+00:00",
-   "url": "/haber/kambocya-vatandaslarin-is-vaadiyle-rusya-ya-goturulup-savasmaya-zorlan-0cecfd57/"
-  },
-  {
-   "id": "659c4e4a",
-   "title": "KKTC'nin Girne kentinde aşırı yağışlar ve su baskınları hayatı olumsuz etkiledi",
-   "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nin (KKTC) Girne kentinde aşırı yağış ve su baskınlarının hayatı olumsuz etkilemesi üzerine vatandaşlardan, \"mecbur kalmadıkça evlerinizden çıkmamaları\" istendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kktcnin-girne-kentinde-asiri-yagislar-ve-su-baskinlari-hayati-olumsuz-etkiledi/4145291",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T10:43:51+00:00",
-   "url": "/haber/kktc-nin-girne-kentinde-asiri-yagislar-ve-su-baskinlari-hayati-olumsuz-659c4e4a/"
   },
   {
    "id": "e9faa345",
@@ -418,39 +506,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T10:42:23+00:00",
    "url": "/haber/huawei-maimang-50-de-5-yil-sonra-huawei-logosu-kullanilacak-e2563fe5/"
-  },
-  {
-   "id": "f0c5d919",
-   "title": "Gazze Sağlık Bakanlığı: Yakıt tedarikinin durması nedeniyle hastaneler bir hafta içinde işlevsiz kalabilir",
-   "summary": "İsrail'in yakıt ve yardım girişini kısıtladığı Gazze Şeridi'ndeki Sağlık Bakanlığı, yakıt tedarikinin durmasının ardından hastanelerde sağlık hizmetlerini kısıtlayarak yakıt tüketimini azaltma kararı aldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-yakit-tedarikinin-durmasi-nedeniyle-hastaneler-bir-hafta-icinde-islevsiz-kalabilir/4145286",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T10:41:49+00:00",
-   "url": "/haber/gazze-saglik-bakanligi-yakit-tedarikinin-durmasi-nedeniyle-hastaneler-f0c5d919/"
-  },
-  {
-   "id": "069472a2",
-   "title": "Almanya: Ukrayna’da yaşananlar tüm Avrupa’nın güvenliğini doğrudan etkiliyor",
-   "summary": "Almanya Dışişleri Bakanı Johann Wadephul, Ukrayna’da yaşananların tüm Avrupa’nın güvenliğini doğrudan etkilediğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanya-ukrayna-da-yasananlar-tum-avrupa-nin-guvenligini-dogrudan-etkiliyor/4145281",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T10:38:06+00:00",
-   "url": "/haber/almanya-ukrayna-da-yasananlar-tum-avrupa-nin-guvenligini-dogrudan-etki-069472a2/"
-  },
-  {
-   "id": "f8ec7125",
-   "title": "Turizm öğrencilerine kariyer ve istihdam desteği sağlanacak",
-   "summary": "Muğla Sıtkı Koçman Üniversitesi (MSKÜ) ile Profesyonel Otel Yöneticileri Derneği (POYD) arasında, turizm eğitimi alan öğrencilerin sektöre uyumunu kolaylaştırmak ve istihdam olanaklarını artırmak amacıyla işbirliği…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turizm-ogrencilerine-kariyer-ve-istihdam-destegi-saglanacak/4145254",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T10:28:56+00:00",
-   "url": "/haber/turizm-ogrencilerine-kariyer-ve-istihdam-destegi-saglanacak-f8ec7125/"
   },
   {
    "id": "d627d817",
@@ -684,17 +739,6 @@
    "url": "/haber/tubitak-duyurdu-bilge-model-ailesi-11-aralik-itibariyla-kullanima-sunu-29ceba60/"
   },
   {
-   "id": "34c20113",
-   "title": "Ekrem İmamoğlu'nun Belçika'dan aldığı diploma için iki bakandan açıklama: \"Geçerliliği yok\"",
-   "summary": "Milli Eğitim Bakanı Yusuf Tekin, Ekrem İmamoğlu'nun Belçika'daki üniversiteden aldığı diploma için \"Geçerliliği yok.\" dedi. Adalet Bakanı Akın Gürlek ise cezaevine bu konuda belge gelmediğini söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/ekrem-imamoglunun-belcikadan-aldigi-diploma-icin-iki-bakandan-aciklama-gecerliligi-yok-1753576",
-   "image": "https://images.ntv.com.tr/images/ekrem-imamoglu-yeni-diploma-905148.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T09:13:45+00:00",
-   "url": "/haber/ekrem-imamoglu-nun-belcika-dan-aldigi-diploma-icin-iki-bakandan-acikla-34c20113/"
-  },
-  {
    "id": "e62371ed",
    "title": "Avı azaldı ama tahtını koruyor. Tezgahta çeşitlilik, bolluk var",
    "summary": "Trabzon'da balık tezgahları farklı türde balıklarla renklenirken, sezonun başından itibaren avlanan palamut Aralık ayında da tezgahlardaki yerini koruyor.",
@@ -814,17 +858,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T08:34:00+00:00",
    "url": "/haber/crispr-artik-dna-yi-kesmeden-genleri-susturabiliyor-3fefa61e/"
-  },
-  {
-   "id": "484eb9ca",
-   "title": "Ağzıyla tuttuğu kalemle engelleri aştı, çizimleri KAAN ve AKSUNGUR'a uzandı",
-   "summary": "Geçirdiği kaza sonucu iki kolunu kaybeden ve devlet korumasında yetişen Yusuf Akgün, ağzıyla kalem tutarak başladığı çizim çalışmalarını milli muharip uçak KAAN'ın dış desenlemesine, AKSUNGUR İHA ve diğer savunma…",
-   "link": "https://www.aa.com.tr/tr/dosya-haber/agziyla-tuttugu-kalemle-engelleri-asti-cizimleri-kaan-ve-aksungura-uzandi/4144969",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T08:32:40+00:00",
-   "url": "/haber/agziyla-tuttugu-kalemle-engelleri-asti-cizimleri-kaan-ve-aksungur-a-uz-484eb9ca/"
   },
   {
    "id": "377f7730",
@@ -968,39 +1001,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T08:00:43+00:00",
    "url": "/haber/ses-dunyasinin-oncu-markalari-hifilife-ta-iste-detaylar-fa8f06bb/"
-  },
-  {
-   "id": "cb3547a9",
-   "title": "Kasımda en çok satılan otomobiller belli oldu: Zirvede Togg var",
-   "summary": "Kasımda Türkiye'de en çok satılan otomobil Togg T10X oldu. Ocak-kasım toplamında ise Renault Clio liderliğini korudu. İşte aylık ve ilk 11 aylık satışlarda ilk 10’a giren otomobiller.",
-   "link": "https://www.donanimhaber.com/kasimda-en-cok-satilan-otomobiller-belli-oldu-zirvede-togg-var--213655",
-   "image": "https://www.donanimhaber.com/images/images/haber/213655/1200x675kasimda-en-cok-satilan-otomobiller-belli-oldu-zirvede-togg-var.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-02T07:55:00+00:00",
-   "url": "/haber/kasimda-en-cok-satilan-otomobiller-belli-oldu-zirvede-togg-var-cb3547a9/"
-  },
-  {
-   "id": "12ed6468",
-   "title": "Kasım'ın en hızlı Android telefonu belli oldu",
-   "summary": "AnTuTu, Kasım 2026'nın en hızlı Android telefonlar listesini yayınladı. Honor Win 2 ikinci kez zirvede, ancak Xiaomi 18 Fold yalnızca 7.607 puan geride.",
-   "link": "https://shiftdelete.net/en-hizli-android-telefonlar-kasim-2026-antutu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/honor-win-2-kapak-0212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-02T07:49:21+00:00",
-   "url": "/haber/kasim-in-en-hizli-android-telefonu-belli-oldu-12ed6468/"
-  },
-  {
-   "id": "eedb4154",
-   "title": "Koç Holding, soğutma devi Güntner'i alabilir",
-   "summary": "Koç Holding, veri merkezleri için soğutma sistemleri de üreten Alman Güntner Group'u satın almak için bağlayıcı teklif verdi ve münhasır müzakerelere başladı.",
-   "link": "https://shiftdelete.net/koc-holding-guntner-satin-alma",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/guntner-veri-merkezi-sogutucu-kapak-0212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-02T07:49:19+00:00",
-   "url": "/haber/koc-holding-sogutma-devi-guntner-i-alabilir-eedb4154/"
   },
   {
    "id": "de711b86",
