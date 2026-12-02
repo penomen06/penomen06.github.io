@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:30:55.857349+00:00",
+ "updated": "2026-12-02T01:01:07.112410+00:00",
  "items": [
   {
    "id": "74226c50",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-02T00:30:00+00:00",
+   "date": "2026-12-02T01:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-74226c50/"
+  },
+  {
+   "id": "7fd46f0e",
+   "title": "İsrail'de koalisyona doğru: Eisenkot, Trump ile görüştü",
+   "summary": "İsrail'de 27 Ekim'de yapılan seçimler sonrası hükümet kurma görevini üslenen muhalif lider Gadi Eisenkot, koalisyon için eski Başbakan Naftali Bennett ile anlaştıklarını duyurdu.",
+   "link": "https://www.bbc.com/turkce/articles/cmrrgk54z8llo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57bd/live/80413a30-ede8-11f1-8f7f-9f802976b4bc.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-02T00:38:50+00:00",
+   "url": "/haber/israil-de-koalisyona-dogru-eisenkot-trump-ile-gorustu-7fd46f0e/"
   },
   {
    "id": "df574b52",
@@ -671,17 +682,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T14:36:12+00:00",
    "url": "/haber/openai-yapay-zekayi-yavaslatma-cagrisinda-anthropic-e-destek-verdi-0b4c8d18/"
-  },
-  {
-   "id": "7fd46f0e",
-   "title": "İsrail'de muhalif partiler koalisyon kurmak için anlaştı",
-   "summary": "İsrail'de 27 Ekim'de yapılan seçimler sonrası hükümet kurma görevini üslenen muhalif lider Gadi Eisenkot, koalisyon için eski Başbakan Naftali Bennett ile anlaştıklarını duyurdu.",
-   "link": "https://www.bbc.com/turkce/articles/cmrrgk54z8llo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/580e/live/2e3fd430-ed8e-11f1-97fd-45a1fb62e199.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-01T14:23:34+00:00",
-   "url": "/haber/israil-de-muhalif-partiler-koalisyon-kurmak-icin-anlasti-7fd46f0e/"
   },
   {
    "id": "1e7639db",
