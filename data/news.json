@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02T19:31:00.495908+00:00",
+ "updated": "2026-12-02T20:01:00.242696+00:00",
  "items": [
+  {
+   "id": "e0b7ab4d",
+   "title": "Vivo V80 FE tanıtıldı: 7.000 mAh batarya ve 50 MP selfie kamerası",
+   "summary": "Vivo, V80 serisinin daha uygun fiyatlı üyesi V80 FE modelini tanıttı. 7.000 mAh silikon-karbon batarya, 90W hızlı şarj ve 50 MP çift arka kamerayla gelen telefon neler sunuyor?",
+   "link": "https://www.donanimhaber.com/vivo-v80-fe-tanitildi-iste-ozellikleri-ve-fiyati--213682",
+   "image": "https://www.donanimhaber.com/images/images/haber/213682/1200x675vivo-v80-fe-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-02T19:45:00+00:00",
+   "url": "/haber/vivo-v80-fe-tanitildi-7-000-mah-batarya-ve-50-mp-selfie-kamerasi-e0b7ab4d/"
+  },
+  {
+   "id": "30d2056a",
+   "title": "Eğitime kar engeli: İşte okulların tatil edildiği il ve ilçeler",
+   "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı ve buzlanma nedeniyle 6 ilde bazı ilçelerde eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-1753665",
+   "image": "https://images.ntv.com.tr/images/AA-20261202-43239773-43239771-TRAKYADA_KAR_YAGISI_VE_SOGUK_HAVA_ETKILI_OLUYOR-545644.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T19:41:56+00:00",
+   "url": "/haber/egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-30d2056a/"
+  },
+  {
+   "id": "7bcd6631",
+   "title": "Venezuela Geçici Devlet Başkanı Rodriguez: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
+   "summary": "Venezuela Geçici Devlet Başkanı Delcy Rodriguez, hükümetin bugüne kadar 16 ülkeden 44 şirketle petrol alanında 85 anlaşma imzaladığını, 9 ülkeden 21 şirketle de müzakerelerin sürdüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/venezuela-gecici-devlet-baskani-rodriguez-16-ulkeden-44-sirketle-85-petrol-anlasmasi-imzaladik/4145942",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T19:29:56+00:00",
+   "url": "/haber/venezuela-gecici-devlet-baskani-rodriguez-16-ulkeden-44-sirketle-85-pe-7bcd6631/"
+  },
   {
    "id": "b6cc0e0a",
    "title": "Elon Musk, SpaceX'in Starbase veri merkezi için 10 GW güç hedefliyor",
@@ -244,28 +277,6 @@
    "url": "/haber/google-dan-abd-nin-georgia-eyaletine-17-milyar-dolarlik-veri-merkezi-y-f0cfead5/"
   },
   {
-   "id": "fd607567",
-   "title": "BM: Yemen’de çatışmalar nedeniyle temmuzdan bu yana yerinden edilenlerin sayısı yaklaşık 390 bine yükseldi",
-   "summary": "Birleşmiş Milletler (BM), Yemen’de hükümet güçleri ile İran destekli Husiler arasında yaşanan çatışmalar nedeniyle yerinden edilenlerin sayısının temmuz ayından bu yana yaklaşık 390 bine yükseldiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/bm-yemen-de-catismalar-nedeniyle-temmuzdan-bu-yana-yerinden-edilenlerin-sayisi-yaklasik-390-bine-yukseldi/4145872",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T18:08:08+00:00",
-   "url": "/haber/bm-yemen-de-catismalar-nedeniyle-temmuzdan-bu-yana-yerinden-edilenleri-fd607567/"
-  },
-  {
-   "id": "884f3ecf",
-   "title": "İspanya'da ilk Türkçe Dil Merkezi Salamanca Üniversitesinde açıldı",
-   "summary": "İspanya'nın en köklü üniversitelerinden biri olan Salamanca Üniversitesinde Türkçe Dil Merkezi açıldı.",
-   "link": "https://www.aa.com.tr/tr/kultur/ispanyada-ilk-turkce-dil-merkezi-salamanca-universitesinde-acildi/4145869",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T18:05:51+00:00",
-   "url": "/haber/ispanya-da-ilk-turkce-dil-merkezi-salamanca-universitesinde-acildi-884f3ecf/"
-  },
-  {
    "id": "bbff920b",
    "title": "ABD’nin otonom savaşı İHA’sı ilk kez havadan karaya bomba attı",
    "summary": "Boeing'in otonom savaş İHA'sı MQ-28 Ghost Bat, ilk kez havadan karaya bomba attı. İHA, insan operatörün onayıyla GBU-39/B hassas güdümlü bombayı hedefe bıraktı.",
@@ -297,6 +308,17 @@
    "category": "teknoloji",
    "date": "2026-12-02T17:16:00+00:00",
    "url": "/haber/leapmotor-b03-avrupa-da-satisa-cikti-iste-fiyati-ve-ozellikleri-3935b778/"
+  },
+  {
+   "id": "4c4a4636",
+   "title": "Bakan Kacır: Mesleki Yeniden Yönlendirme Programı'nı hayata geçireceğiz",
+   "summary": "Sanayi ve Teknoloji Bakanı Kacır, Mesleki Yeniden Yönlendirme Programı'nı hayata geçireceklerini belirterek, plan dönemi sonuna kadar en az 1 milyon çalışana mesleki dönüşüm rehberliği sunacaklarını söyledi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-mesleki-yeniden-yonlendirme-programini-hayata-gecirecegiz/4145836",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T17:14:42+00:00",
+   "url": "/haber/bakan-kacir-mesleki-yeniden-yonlendirme-programi-ni-hayata-gecirecegiz-4c4a4636/"
   },
   {
    "id": "28fdd5fd",
@@ -440,17 +462,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T16:11:00+00:00",
    "url": "/haber/msi-claw-8-ex-ai-el-konsoluna-pc-gamer-dan-en-yuksek-performans-odulu-b2343fdf/"
-  },
-  {
-   "id": "9ce30995",
-   "title": "Netflix'in 2026'da çıkan en başarılı filmi Swapped oldu",
-   "summary": "Animasyon filmler Netflix'in yüzünü güldürmeye devam ediyor. FlixPatrol'un son raporuna göre Netflix'in 2026'da çıkan en başarılı filmi animasyon türündeki Swapped (Yerime Geç) oldu.",
-   "link": "https://www.donanimhaber.com/netflix-in-2026-daki-en-basarili-filmi-swapped-oldu--213660",
-   "image": "https://www.donanimhaber.com/images/images/haber/213660/1200x675netflix-in-2026-daki-en-basarili-filmi-swapped-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-02T15:55:00+00:00",
-   "url": "/haber/netflix-in-2026-da-cikan-en-basarili-filmi-swapped-oldu-9ce30995/"
   },
   {
    "id": "cb59828b",
@@ -1078,17 +1089,6 @@
    "category": "gundem",
    "date": "2026-12-02T09:16:00+00:00",
    "url": "/haber/devlet-bahceli-eksenimiz-turkiye-dir-1ee96c5d/"
-  },
-  {
-   "id": "e62371ed",
-   "title": "Avı azaldı ama tahtını koruyor. Tezgahta çeşitlilik, bolluk var",
-   "summary": "Trabzon'da balık tezgahları farklı türde balıklarla renklenirken, sezonun başından itibaren avlanan palamut Aralık ayında da tezgahlardaki yerini koruyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-avi-azaldi-ama-tahtini-koruyor-tezgahta-cesitlilik-bolluk-var-1753608",
-   "image": "https://images.ntv.com.tr/images/AW844823_06-190047.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T09:11:51+00:00",
-   "url": "/haber/avi-azaldi-ama-tahtini-koruyor-tezgahta-cesitlilik-bolluk-var-e62371ed/"
   },
   {
    "id": "a9eb928c",
