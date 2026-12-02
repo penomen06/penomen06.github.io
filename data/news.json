@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-02T03:01:07.313363+00:00",
+ "updated": "2026-12-02T03:30:55.959306+00:00",
  "items": [
+  {
+   "id": "b87bd4c1",
+   "title": "Trump açıkladı: \"Türkiye S-400'leri satacak, F-35 alacak\"",
+   "summary": "Trump, Türkiye'nin S-400'leri elden çıkarmayı kabul ettiğini ilk kez açıkça belirterek F-35 savaş uçaklarını vereceklerini söyledi. Açıklama, yıllardır süren krizde yeni bir dönemin işareti oldu.",
+   "link": "https://www.donanimhaber.com/trump-acikladi-turkiye-s-400-leri-satacak-f-35-alacak--213645",
+   "image": "https://www.donanimhaber.com/images/images/haber/213645/1200x675trump-acikladi-turkiye-s-400-leri-satacak-f-35-alacak.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-02T03:30:00+00:00",
+   "url": "/haber/trump-acikladi-turkiye-s-400-leri-satacak-f-35-alacak-b87bd4c1/"
+  },
   {
    "id": "74226c50",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Aralık 2026",
@@ -9,8 +20,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-02T03:00:00+00:00",
+   "date": "2026-12-02T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-74226c50/"
+  },
+  {
+   "id": "171a3e92",
+   "title": "Dearsan OPV 76 gemileri Libya'da göreve başladı",
+   "summary": "Libya Ulusal Ordusu, Bingazi Deniz Üssü'nde düzenlenen törenle Türk tersanesi Dearsan'ın ürettiği iki OPV 76 karakol gemisini hizmete aldı. Aynı gemi tipi Eylül 2026'da Nijerya'da da hizmete girmişti.",
+   "link": "https://shiftdelete.net/dearsan-opv-76-libya-bingazi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/dearsan-opv-76-libya-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T03:16:34+00:00",
+   "url": "/haber/dearsan-opv-76-gemileri-libya-da-goreve-basladi-171a3e92/"
+  },
+  {
+   "id": "e0190a32",
+   "title": "BUDO’nun 12 seferi iptal edildi",
+   "summary": "Bursa ile İstanbul arasında deniz ulaşımını sağlayan BUDO’nun, olumsuz hava şartları nedeniyle 2 Aralık Çarşamba günü gerçekleştireceği 12 sefer iptal edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/budonun-12-seferi-iptal-edildi-1753521",
+   "image": "https://images.ntv.com.tr/images/BUDO1-728942.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T03:11:08+00:00",
+   "url": "/haber/budo-nun-12-seferi-iptal-edildi-e0190a32/"
   },
   {
    "id": "33ac99b2",
@@ -607,17 +640,6 @@
    "url": "/haber/abd-baskani-donald-trump-turkiye-ye-f35-leri-verecegiz-380638e9/"
   },
   {
-   "id": "1975e263",
-   "title": "Apple, OpenAI'ın 481 ticari sırrını ele geçirdiğini iddia etti",
-   "summary": "Apple, OpenAI'a karşı açtığı davaya yeni iddialar ekleyerek şirketin en az 481 ticari sırrı ele geçirdiğini öne sürdü. Suçlamaların merkezinde, eski Apple yöneticisi Tang Tan bulunuyor.",
-   "link": "https://www.donanimhaber.com/apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti--213624",
-   "image": "https://www.donanimhaber.com/images/images/haber/213624/1200x675apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-01T16:19:00+00:00",
-   "url": "/haber/apple-openai-in-481-ticari-sirrini-ele-gecirdigini-iddia-etti-1975e263/"
-  },
-  {
    "id": "f9d1acd4",
    "title": "GTA 6 Nvidia GTX 1060 ekran kartında çalıştı",
    "summary": "Resmi PC sürümü olmayan GTA 6, 2016 çıkışlı GTX 1060 6GB ile çalıştırıldı. Oyun saniyede 6-10 kare veriyor ve görüntüsü GTA: Vice City'yi andırıyor.",
@@ -649,17 +671,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T15:43:18+00:00",
    "url": "/haber/iphone-18e-nin-tasarimi-ortaya-cikti-onemli-bir-degisiklik-var-d6d15606/"
-  },
-  {
-   "id": "ad402dfc",
-   "title": "Nvidia RTX 60 serisi sızdı",
-   "summary": "Sızıntı kaynağı kopite7kimi'ye göre Nvidia, RTX 60 serisi için GR202, GR203, GR204 ve GR206 yongalarını hazırlıyor. Kaynak, GeForce Rubin'in çıkış takvimi konusunda artık iyimser.",
-   "link": "https://shiftdelete.net/rtx-60-serisi-yongalari-sizdirildi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/nvidia-rtx-60-rubin-sizinti-kapak-0112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-01T15:43:14+00:00",
-   "url": "/haber/nvidia-rtx-60-serisi-sizdi-ad402dfc/"
   },
   {
    "id": "e209ab83",
@@ -1089,17 +1100,6 @@
    "category": "gundem",
    "date": "2026-12-01T08:36:29+00:00",
    "url": "/haber/cop31-de-ucretsiz-alip-ikinci-el-siteye-satisa-koydular-fiyatlar-45-bi-ca6eeec5/"
-  },
-  {
-   "id": "98a7a401",
-   "title": "Sakarya'da çiğ köfteciler sopalarla birbirine girdi: Yedi yaralı, üç gözaltı",
-   "summary": "Sakarya'da yan yana hizmet veren iki çiğ köfte dükkanının sahipleri arasında kavga çıkan kavgada yedi kişi yaralandı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-sakaryada-cig-kofteciler-sopalarla-birbirine-girdi-yedi-yarali-uc-gozalti-1753444",
-   "image": "https://images.ntv.com.tr/images/çiğköfteci-kavgası-1-145749.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T08:34:47+00:00",
-   "url": "/haber/sakarya-da-cig-kofteciler-sopalarla-birbirine-girdi-yedi-yarali-uc-goz-98a7a401/"
   },
   {
    "id": "cb8306e1",
