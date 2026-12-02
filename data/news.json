@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:01:10.191777+00:00",
+ "updated": "2026-12-02T06:30:56.861747+00:00",
  "items": [
   {
    "id": "74226c50",
@@ -9,8 +9,173 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-02T06:00:00+00:00",
+   "date": "2026-12-02T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-74226c50/"
+  },
+  {
+   "id": "5eda0ba1",
+   "title": "İstanbul'da gemi karaya oturdu, 10 denizci mahsur",
+   "summary": "İstanbul Sarıyer'de bir kargo gemisi karaya oturdu. Gemide mahsur kalan 10 denizci için kurtarma çalışması başlatılacak.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-gemi-karaya-oturdu-10-denizci-mahsur-1753558",
+   "image": "https://images.ntv.com.tr/images/sarıyer-gemi-1-956528.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T06:27:26+00:00",
+   "url": "/haber/istanbul-da-gemi-karaya-oturdu-10-denizci-mahsur-5eda0ba1/"
+  },
+  {
+   "id": "7be72603",
+   "title": "Warren Buffett öldü: Apple ve teknoloji mirası",
+   "summary": "Berkshire Hathaway'in efsanevi yöneticisi Warren Buffett 96 yaşında öldü. Apple yatırımıyla teknoloji dünyasında da iz bırakan Buffett'ı Tim Cook ve Bill Gates andı.",
+   "link": "https://shiftdelete.net/warren-buffett-oldu-apple-teknoloji-yatirimlari",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/warren-buffett-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:26:48+00:00",
+   "url": "/haber/warren-buffett-oldu-apple-ve-teknoloji-mirasi-7be72603/"
+  },
+  {
+   "id": "1eea6b83",
+   "title": "Amazon, 1,1 trilyon parametreye sahip açık ağırlıklı yapay zeka modeli Ergo’yu duyurdu",
+   "summary": "Amazon, bugün ilk açık ağırlıklı yapay zeka modeli Ergo’yu duyurdu. MoE mimarisine dayanan Ergo, toplam 1,1 trilyon parametreden oluşuyor ve her token için bunların 55 milyarını aktif olarak kullanıyor. Şirket, yeni…",
+   "link": "https://www.log.com.tr/amazon-11-trilyon-parametreye-sahip-acik-agirlikli-yapay-zeka-modeli-ergoyu-duyurdu/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-02_09-13-29_sATRn-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:22:57+00:00",
+   "url": "/haber/amazon-1-1-trilyon-parametreye-sahip-acik-agirlikli-yapay-zeka-modeli-1eea6b83/"
+  },
+  {
+   "id": "3631451b",
+   "title": "AK Parti Sözcüsü Ömer Çelik'ten Batı Şeria'daki kilise saldırılarına tepki",
+   "summary": "AK Parti Sözcüsü Ömer Çelik \"İsrailli yasa dışı yerleşimcilerin İşgal altındaki Batı Şeria'nın Taybeh ve Abud beldelerindeki kiliselere saldırmasını şiddetle kınıyoruz.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/ak-parti-sozcusu-omer-celikten-bati-seriadaki-kilise-saldirilarina-tepki-1753549",
+   "image": "https://images.ntv.com.tr/images/ömerçelikakparti-301324.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T06:20:56+00:00",
+   "url": "/haber/ak-parti-sozcusu-omer-celik-ten-bati-seria-daki-kilise-saldirilarina-t-3631451b/"
+  },
+  {
+   "id": "2e1c2a65",
+   "title": "Samsung nem uyarısı yedekleme de isteyebilir",
+   "summary": "Samsung, Galaxy telefonun içinde nem algılandığında verileri yedeklemeyi hatırlatan yeni bir uyarı hazırlıyor. Uyarının metinleri Samsung Cloud uygulamasının kodunda görüldü.",
+   "link": "https://shiftdelete.net/samsung-nem-uyarisi-yedekleme",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/samsung-galaxy-s26-nem-algilandi-uyarisi-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:20:17+00:00",
+   "url": "/haber/samsung-nem-uyarisi-yedekleme-de-isteyebilir-2e1c2a65/"
+  },
+  {
+   "id": "7658bf80",
+   "title": "ABD'nin alıkoyduğu Maduro ve eşinin dokunulmazlık talebi yargılandıkları mahkemece kabul edilmedi",
+   "summary": "Washington yönetiminin 3 Ocak'taki askeri müdahalesi sonucu alıkonulan Venezuela Devlet Başkanı Nicolas Maduro ve eşi Cilia Flores'in dokunulmazlık talepleri, yargılandıkları mahkeme heyetince reddedildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-alikoydugu-maduro-ve-esinin-dokunulmazlik-talebi-yargilandiklari-mahkemece-kabul-edilmedi/4144776",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T06:19:11+00:00",
+   "url": "/haber/abd-nin-alikoydugu-maduro-ve-esinin-dokunulmazlik-talebi-yargilandikla-7658bf80/"
+  },
+  {
+   "id": "c491e8aa",
+   "title": "Öğretmenlere WhatsApp soruşturması",
+   "summary": "Bursa'da bir ortaokul müdürü, müdür yardımcısı ve bazı öğretmenlerin yer aldığı iddia edilen WhatsApp grubundaki mesajlarla ilgili inceleme başlatıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-ogretmenlerin-whatsapp-grubuna-inceleme-para-dolu-canta-fotografi-ve-zorbalik-mesajlari-1753536",
+   "image": "https://images.ntv.com.tr/images/öğretmen-wp-4-751954.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T06:14:26+00:00",
+   "url": "/haber/ogretmenlere-whatsapp-sorusturmasi-c491e8aa/"
+  },
+  {
+   "id": "c54f005e",
+   "title": "Uzay veri merkezi için Nvidia'dan 72 GPU'lu raf",
+   "summary": "NVIDIA, uzay veri merkezi için SpaceX ile birlikte tasarladığı 72 GPU'lu Kyber Galaxy sistemini tanıttı. Sistem SpaceX'in Starmind uydularında kullanılacak; NVIDIA onu 2027'de uzaya göndermeyi hedefliyor.",
+   "link": "https://shiftdelete.net/uzay-veri-merkezi-nvidia-kyber-galaxy",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/nvidia-uzay-veri-merkezi-kapak-0212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:11:07+00:00",
+   "url": "/haber/uzay-veri-merkezi-icin-nvidia-dan-72-gpu-lu-raf-c54f005e/"
+  },
+  {
+   "id": "6f5ad49e",
+   "title": "Meta’nın “Tamagotchi” tarzı yapay zeka cihazı Muse Charm’ın satış fiyatı açıklandı",
+   "summary": "Meta, Muse adını verdiği yapay zeka ajanı için kendi donanımını geliştirdi ve yurt dışında 299 dolardan satışa sunacağını duyurdu. İlk olarak Connect 2026’da tanıtılan “Muse Charm”, yaklaşık 2 inçlik OLED ekranıyla…",
+   "link": "https://www.log.com.tr/metanin-tamagotchi-tarzi-yapay-zeka-cihazi-muse-charmin-satis-fiyati-aciklandi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-02_09-05-41_RH5sS-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:10:48+00:00",
+   "url": "/haber/meta-nin-tamagotchi-tarzi-yapay-zeka-cihazi-muse-charm-in-satis-fiyati-6f5ad49e/"
+  },
+  {
+   "id": "019bbb47",
+   "title": "Çin'den alışılmadık jet motoru deneyi: Metal tozuyla çalışan art yakıcı teknolojisi",
+   "summary": "Çinli araştırmacılar, kerosen yerine metal tozu kullanan jet motoru art yakıcısını ilk kez yer testinde ateşledi. Sistem, daha güçlü jet motorları için yeni bir alternatif olabilir.",
+   "link": "https://www.donanimhaber.com/cin-den-alisilmadik-jet-motoru-testi-yeni-art-yakici-teknolojisi--213634",
+   "image": "https://www.donanimhaber.com/images/images/haber/213634/1200x675cin-den-alisilmadik-jet-motoru-testi-yeni-art-yakici-teknolojisi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:09:09+00:00",
+   "url": "/haber/cin-den-alisilmadik-jet-motoru-deneyi-metal-tozuyla-calisan-art-yakici-019bbb47/"
+  },
+  {
+   "id": "1a15f81a",
+   "title": "Nvidia CEO'su Kongre'de ifade verdi: \"O casus değil, gizli bilgiler paylaşmadım\"",
+   "summary": "Yeniden göreve getirilen NVIDIA CEO'su, Temsilciler Meclisi'ndeki bir oturumda Alice Huang'ın Çin casusu olduğuna asla inanmadığını ve onunla gizli bilgiler paylaşmadığını söyledi.",
+   "link": "https://www.donanimhaber.com/nvidia-ceo-su-jensen-huang-temsilciler-meclisi-nde-ter-doktu--213636",
+   "image": "https://www.donanimhaber.com/images/images/haber/213636/1200x675nvidia-ceo-su-jensen-huang-temsilciler-meclisi-nde-ter-doktu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:09:00+00:00",
+   "url": "/haber/nvidia-ceo-su-kongre-de-ifade-verdi-o-casus-degil-gizli-bilgiler-payla-1a15f81a/"
+  },
+  {
+   "id": "e089f196",
+   "title": "“Türkiye, F-35’leri alabilmek için S-400’lerden vazgeçmeyi kabul etti”",
+   "summary": "ABD Başkanı Donald Trump, Beyaz Saray’da Azerbaycan Cumhurbaşkanı İlham Aliyev ile görüşmesi sırasında, Türkiye’nin çok sayıda F-35 savaş uçağı satın almak istediğini söyledi. Türkiye’nin envanterinde Rusya tarafından…",
+   "link": "https://www.log.com.tr/turkiye-f-35leri-alabilmek-icin-s-400lerden-vazgecmeyi-kabul-etti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-02_09-00-19_UOUD2-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-02T06:04:32+00:00",
+   "url": "/haber/turkiye-f-35-leri-alabilmek-icin-s-400-lerden-vazgecmeyi-kabul-etti-e089f196/"
+  },
+  {
+   "id": "b67e36dc",
+   "title": "Birçok il beyaza büründü, vatandaşlar karla uyandı",
+   "summary": "Türkiye'nin birçok yerinde kar yağışı etkili oluyor. Ekipler olumsuz bir durum yaşanmaması için aralıksız görev yapıyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bircok-il-beyaza-burundu-vatandaslar-karla-uyandi-1753531",
+   "image": "https://images.ntv.com.tr/images/AA-20261202-43236536-43236534-ANKARADA_KAR_YAGISI-821681.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T06:04:31+00:00",
+   "url": "/haber/bircok-il-beyaza-burundu-vatandaslar-karla-uyandi-b67e36dc/"
+  },
+  {
+   "id": "9d19d2bc",
+   "title": "Bugün okullar tatil mi? Hangi illerde okullar tatil? 2 Aralık Çarşamba günü tatil olan iller",
+   "summary": "2 Aralık Çarşamba günü yurt genelinde etkisini gösteren soğuk hava ve kar yağışı nedeniyle bazı illerde okullar tatil edildi. Bugün okullar tatil mi? 2 Aralık tarihinde okulların tatil olduğu iller.",
+   "link": "https://www.ntv.com.tr/turkiye/bircok-ilde-egitime-kar-engeli-1753515",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-02020148-317956.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T06:03:45+00:00",
+   "url": "/haber/bugun-okullar-tatil-mi-hangi-illerde-okullar-tatil-2-aralik-carsamba-g-9d19d2bc/"
+  },
+  {
+   "id": "bb9c6b30",
+   "title": "Küresel piyasalar ABD'de açıklanacak istihdam verilerine odaklandı",
+   "summary": "Küresel piyasalarda, ABD'de açıklanan verilerin ekonominin canlılığını koruduğuna işaret etmesine karşın, teknoloji sektöründeki iyileşme risk iştahını desteklerken, bugün gözler ABD'de açıklanacak ADP özel sektör…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-abdde-aciklanacak-istihdam-verilerine-odaklandi/4144766",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T06:03:43+00:00",
+   "url": "/haber/kuresel-piyasalar-abd-de-aciklanacak-istihdam-verilerine-odaklandi-bb9c6b30/"
   },
   {
    "id": "3f2c4c83",
@@ -24,28 +189,6 @@
    "url": "/haber/anthropic-claude-icin-hazirladigi-resmi-apple-watch-uygulamasini-yayin-3f2c4c83/"
   },
   {
-   "id": "9d19d2bc",
-   "title": "Bugün okullar tatil mi? Hangi illerde okullar tatil? 2 Aralık Çarşamba günü tatil olan iller",
-   "summary": "2 Aralık Çarşamba günü yurt genelinde etkisini gösteren soğuk hava ve kar yağışı nedeniyle bazı illerde okullar tatil edildi. Bugün okullar tatil mi? 2 Aralık tarihinde okulların tatil olduğu iller.",
-   "link": "https://www.ntv.com.tr/turkiye/bircok-ilde-egitime-kar-engeli-1753515",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-02020148-317956.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T05:56:16+00:00",
-   "url": "/haber/bugun-okullar-tatil-mi-hangi-illerde-okullar-tatil-2-aralik-carsamba-g-9d19d2bc/"
-  },
-  {
-   "id": "c491e8aa",
-   "title": "Öğretmenlere WhatsApp soruşturması",
-   "summary": "Bursa'da bir ortaokul müdürü, müdür yardımcısı ve bazı öğretmenlerin yer aldığı iddia edilen WhatsApp grubundaki mesajlarla ilgili inceleme başlatıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-ogretmenlerin-whatsapp-grubuna-inceleme-para-dolu-canta-fotografi-ve-zorbalik-mesajlari-1753536",
-   "image": "https://images.ntv.com.tr/images/öğretmen-wp-4-751954.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T05:55:43+00:00",
-   "url": "/haber/ogretmenlere-whatsapp-sorusturmasi-c491e8aa/"
-  },
-  {
    "id": "35f917dd",
    "title": "İstanbul'da kar yağışı: Sokaklar beyaz örtü ile kaplandı",
    "summary": "Silivri'de gece saatlerinde kar yağışı başladı. İlçenin bazı mahallelerinde sokaklar beyaz örtü ile kaplandı.",
@@ -55,6 +198,17 @@
    "category": "gundem",
    "date": "2026-12-02T05:55:43+00:00",
    "url": "/haber/istanbul-da-kar-yagisi-sokaklar-beyaz-ortu-ile-kaplandi-35f917dd/"
+  },
+  {
+   "id": "9062ee6a",
+   "title": "İstanbul merkezli suç örgütü operasyonunda 24 şüpheli yakalandı",
+   "summary": "İstanbul merkezli 5 ilde suç örgütüne yönelik düzenlenen operasyonda 24 şüpheli gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-suc-orgutu-operasyonunda-24-supheli-yakalandi/4144758",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-02T05:53:26+00:00",
+   "url": "/haber/istanbul-merkezli-suc-orgutu-operasyonunda-24-supheli-yakalandi-9062ee6a/"
   },
   {
    "id": "cf7d9490",
@@ -121,17 +275,6 @@
    "category": "gundem",
    "date": "2026-12-02T05:44:04+00:00",
    "url": "/haber/milyarder-yatirimci-warren-buffett-96-yasinda-yasamini-yitirdi-1b44b51b/"
-  },
-  {
-   "id": "b67e36dc",
-   "title": "Birçok il beyaza büründü, vatandaşlar karla uyandı",
-   "summary": "Türkiye'nin birçok yerinde kar yağışı etkili oluyor. Ekipler olumsuz bir durum yaşanmaması için aralıksız görev yapıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bircok-il-beyaza-burundu-vatandaslar-karla-uyandi-1753531",
-   "image": "https://images.ntv.com.tr/images/AA-20261202-43236536-43236534-ANKARADA_KAR_YAGISI-821681.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T05:43:50+00:00",
-   "url": "/haber/bircok-il-beyaza-burundu-vatandaslar-karla-uyandi-b67e36dc/"
   },
   {
    "id": "4e8bb5b3",
@@ -464,15 +607,15 @@
    "url": "/haber/israilli-gaspcilar-isgal-altindaki-bati-seria-da-bir-haftada-filistinl-b0491ca3/"
   },
   {
-   "id": "0c5529ed",
-   "title": "5 ilde eğitime kar engeli",
-   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Gümüşhane, Tekirdağ, Kırklareli'nin bazı ilçelerinde yarın eğitime ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/5-ilde-egitime-kar-engeli-965089.html",
+   "id": "7772fdd7",
+   "title": "7 ilde eğitime kar engeli",
+   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Gümüşhane, Ordu, Isparta, Tekirdağ, Kırklareli'nin bazı ilçelerinde yarın eğitime ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-965089.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-01T21:06:00+00:00",
-   "url": "/haber/5-ilde-egitime-kar-engeli-0c5529ed/"
+   "url": "/haber/7-ilde-egitime-kar-engeli-7772fdd7/"
   },
   {
    "id": "88020cd8",
@@ -497,17 +640,6 @@
    "url": "/haber/japon-otomobil-devleri-guclerini-birlestiriyor-805aa5ae/"
   },
   {
-   "id": "cb512ee7",
-   "title": "Bağdat ile IKBY arasında sınır kapıları ve petrol sahaları anlaşmazlığının çözümü için uzlaşı sağlandı",
-   "summary": "Irak merkezi hükümeti ile IKBY arasında sınır kapıları ve petrol sahalarının devri konusundaki anlaşmazlığın çözümü için düzenlenen Ulusal Diyalog Toplantısı'nda; anayasa ve yargı kararlarına bağlılık ile diyalog…",
-   "link": "https://www.aa.com.tr/tr/dunya/bagdat-ile-ikby-arasinda-sinir-kapilari-ve-petrol-sahalari-anlasmazliginin-cozumu-icin-uzlasi-saglandi/4144664",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T20:50:38+00:00",
-   "url": "/haber/bagdat-ile-ikby-arasinda-sinir-kapilari-ve-petrol-sahalari-anlasmazlig-cb512ee7/"
-  },
-  {
    "id": "5e6bdc26",
    "title": "Uluslararası Af Örgütünden EBU'ya İsrail'i Eurovision'dan çıkarma çağrısı",
    "summary": "Uluslararası Af Örgütü, Avrupa Yayın Birliğine (EBU), İsrail'in Eurovision Şarkı Yarışması'na katılımını askıya alma çağrısında bulundu.",
@@ -519,17 +651,6 @@
    "url": "/haber/uluslararasi-af-orgutunden-ebu-ya-israil-i-eurovision-dan-cikarma-cagr-5e6bdc26/"
   },
   {
-   "id": "019bbb47",
-   "title": "Çin'den alışılmadık jet motoru deneyi: Metal tozuyla çalışan art yakıcı teknolojisi",
-   "summary": "Çinli araştırmacılar, kerosen yerine metal tozu kullanan jet motoru art yakıcısını ilk kez yer testinde ateşledi. Sistem, daha güçlü jet motorları için yeni bir alternatif olabilir.",
-   "link": "https://www.donanimhaber.com/cin-den-alisilmadik-jet-motoru-testi-yeni-art-yakici-teknolojisi--213634",
-   "image": "https://www.donanimhaber.com/images/images/haber/213634/1200x675cin-den-alisilmadik-jet-motoru-testi-yeni-art-yakici-teknolojisi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-01T20:49:00+00:00",
-   "url": "/haber/cin-den-alisilmadik-jet-motoru-deneyi-metal-tozuyla-calisan-art-yakici-019bbb47/"
-  },
-  {
    "id": "0c56e17b",
    "title": "Katar: ABD ile İran arasındaki müzakere sürecini yeniden canlandırmak için çalışıyoruz",
    "summary": "Katar Dışişleri Bakanlığı, ABD ile İran arasındaki müzakere sürecinin yeniden canlandırılması amacıyla tüm taraflarla istişarelerin devam ettiğini belirtti.",
@@ -539,28 +660,6 @@
    "category": "gundem",
    "date": "2026-12-01T20:49:00+00:00",
    "url": "/haber/katar-abd-ile-iran-arasindaki-muzakere-surecini-yeniden-canlandirmak-i-0c56e17b/"
-  },
-  {
-   "id": "cc0d24c0",
-   "title": "Gazze Barış Kurulu'nun, İsrail'in alıkoyduğu Filistin vergi gelirlerini Gazze'nin imarı için istediği iddiası",
-   "summary": "İsrail hükümetinin henüz talebe yanıt vermediği, Gazze Barış Kurulu bünyesindeki hiçbir yetkilinin bu girişim için Filistin yönetiminden onay almadığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/-gazze-baris-kurulunun-israilin-alikoydugu-filistin-vergi-gelirlerini-gazzenin-imari-icin-istedigi-iddiasi/4144650",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T20:36:25+00:00",
-   "url": "/haber/gazze-baris-kurulu-nun-israil-in-alikoydugu-filistin-vergi-gelirlerini-cc0d24c0/"
-  },
-  {
-   "id": "bbe9c3d7",
-   "title": "VakıfBank, Fransa'nın Volley Mulhouse Alsace takımını deplasmanda yendi",
-   "summary": "CEV Kadınlar Şampiyonlar Ligi A Grubu ikinci hafta maçında VakıfBank, Fransa'nın Volley Mulhouse Alsace takımını deplasmanda 3-0 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/vakifbank-fransanin-volley-mulhouse-alsace-takimini-deplasmanda-yendi/4144647",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-01T20:35:03+00:00",
-   "url": "/haber/vakifbank-fransa-nin-volley-mulhouse-alsace-takimini-deplasmanda-yendi-bbe9c3d7/"
   },
   {
    "id": "7d77fe45",
@@ -662,17 +761,6 @@
    "url": "/haber/bioware-den-sonra-efsanevi-bir-oyun-studyosu-daha-kapanabilir-tehlike-948d99ba/"
   },
   {
-   "id": "be3d662a",
-   "title": "Google Arama yapay zeka ajanına dönüşebilir",
-   "summary": "Google, iç belgeye göre arama motorunu 2027 ve sonrasında sizin yerinize işlem yapabilen proaktif bir bilgi ajanına dönüştürmeyi planlıyor. Bu ajan, ilgi alanlarınızı ve aboneliklerinizi öğrenip zamanla sizin adınıza…",
-   "link": "https://shiftdelete.net/google-arama-yapay-zeka-ajani",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/google-arama-ai-mode-kapak-0112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-01T18:59:10+00:00",
-   "url": "/haber/google-arama-yapay-zeka-ajanina-donusebilir-be3d662a/"
-  },
-  {
    "id": "606140ed",
    "title": "Samsung telefonlar suyla temas ettiğinde verileri yedekleyecek",
    "summary": "Samsung, yakında Galaxy kullanıcılarını telefonlarında nem algılandığında dosyalarını yedeklemeleri konusunda uyaracak. Yeni özellik Samsung Cloud uygulamasında keşfedildi.",
@@ -684,17 +772,6 @@
    "url": "/haber/samsung-telefonlar-suyla-temas-ettiginde-verileri-yedekleyecek-606140ed/"
   },
   {
-   "id": "8c7f23c9",
-   "title": "GTA 6 FPS açığı geri döndü",
-   "summary": "Rockstar'ın yayınladığı son yamanın ardından oyundaki kamera hatası yeni bir yöntemle tekrar ortaya çıktı. Oyuncular basit bir garaj taktiğiyle karakterin gözünden oynamaya devam edebiliyor.",
-   "link": "https://shiftdelete.net/gta-6-birinci-sahis-acigi",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/gta-6-jason-araba-kullaniyor-verstappen-kapak-2511.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-01T18:28:18+00:00",
-   "url": "/haber/gta-6-fps-acigi-geri-dondu-8c7f23c9/"
-  },
-  {
    "id": "fb880249",
    "title": "Apple'dan bellek kısıntısı: iPhone 18, 9GB RAM ile geliyor",
    "summary": "iPhone 18 ve iPhone 18e modellerinin işlemci ve bellek bilgileri ortaya çıktı. Bekleyenleri üzecek bilgiler, Apple analisti Ming-Chi Kuo'nun Haziran ayındaki önceki tahminleriyle örtüşüyor.",
@@ -704,17 +781,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T18:17:00+00:00",
    "url": "/haber/apple-dan-bellek-kisintisi-iphone-18-9gb-ram-ile-geliyor-fb880249/"
-  },
-  {
-   "id": "78e2cc5f",
-   "title": "iOS 27.3 Beta 3 yayınlandı! İşte yenilikleri!",
-   "summary": "Apple, iOS 27.3 beta 3 güncellemesini geliştiricilere sundu. Yeni beta, HomePod mini 2'ye Siri AI desteği ve iPhone Duo'nun yüzle kilit açma özelliği için ayrıntılı gizlilik bilgileri getiriyor.",
-   "link": "https://shiftdelete.net/ios-27-3-beta-3-yayinlandi-yenilikler",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/ios-27-3-beta-3-kapak2-0112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-01T18:04:56+00:00",
-   "url": "/haber/ios-27-3-beta-3-yayinlandi-iste-yenilikleri-78e2cc5f/"
   },
   {
    "id": "a738f2f2",
@@ -748,17 +814,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T17:15:00+00:00",
    "url": "/haber/amazon-da-1-000-tl-altina-alinabilecek-20-teknolojik-urun-a8b7fe88/"
-  },
-  {
-   "id": "7c8b82ce",
-   "title": "Mercedes-Benz 190 (1982) neden “Bebek Benz” diye anılıyordu? | Dikiz Aynasında",
-   "summary": "Mercedes’in büyük sedanlarının yanında küçük kalıyordu ama hedefleri büyüktü. “Bebek Benz” lakaplı 190, markanın daha geniş kitlelere ulaşmasını sağlayan dönüşümün önemli adımlarından biriydi.",
-   "link": "https://www.donanimhaber.com/mercedes-benz-190-1982-neden-bebek-benz-diye-aniliyordu--213580",
-   "image": "https://www.donanimhaber.com/images/images/haber/213580/1200x675mercedes-benz-190-1982-neden-bebek-benz-diye-aniliyordu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-01T17:00:00+00:00",
-   "url": "/haber/mercedes-benz-190-1982-neden-bebek-benz-diye-aniliyordu-dikiz-aynasind-7c8b82ce/"
   },
   {
    "id": "4427bbce",
@@ -915,39 +970,6 @@
    "url": "/haber/marc-marquez-garajina-borusan-turk-mavisi-renginde-bir-bmw-m2-de-ekled-95a83efb/"
   },
   {
-   "id": "5fe2bd1d",
-   "title": "iPhone 18 ve iPhone 18e’de A20 işlemci ile 9 GB RAM bulunabilir",
-   "summary": "2027’nin ilk çeyreğinde tanıtılacak iPhone 18 ve iPhone 18e, son iddiaya göre ortak olarak A20 işlemci ve 9 GB RAM ile gelebilir. Çinli kaynak Fixed Focus Digital’e göre yine ilk çeyrekte tanıtılacak ince gövdeli iPhone…",
-   "link": "https://www.log.com.tr/iphone-18-ve-iphone-18ede-a20-islemci-ile-9-gb-ram-bulunabilir/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_16-25-23_KJLbc-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-01T13:29:51+00:00",
-   "url": "/haber/iphone-18-ve-iphone-18e-de-a20-islemci-ile-9-gb-ram-bulunabilir-5fe2bd1d/"
-  },
-  {
-   "id": "42799b50",
-   "title": "Tacit, sessiz konuşmayı algılayıp yazıya dökebilen bir kablosuz kulaklık tanıttı",
-   "summary": "Tacit firması bugün sessiz konuşmayı algılayarak yazıya dökebilen bir kafa üstü kablosuz kulaklık modeli tanıttı. “Tacit Founder Edition” adı verilen kulaklık, oldukça standart bir tasarıma sahip. Teslimatlarına…",
-   "link": "https://www.log.com.tr/tacit-sessiz-konusmayi-algilayip-yaziya-dokebilen-bir-kablosuz-kulaklik-tanitti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_16-10-23_41JKe-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-01T13:23:26+00:00",
-   "url": "/haber/tacit-sessiz-konusmayi-algilayip-yaziya-dokebilen-bir-kablosuz-kulakli-42799b50/"
-  },
-  {
-   "id": "60dea010",
-   "title": "Nvidia, yeni açık yapay zeka modeli Nemotron 4’ü duyurdu",
-   "summary": "Nvidia, bugün GTC Washington etkinliğinde yeni açık yapılı yapay zeka modeli Nemotron 4’ü duyurdu. 2027’nin başında kullanıma sunulacak model, “Ultra, Super ve Lightning” olmak üzere üç farklı ağırlıkla yayınlanacak.…",
-   "link": "https://www.log.com.tr/nvidia-yeni-acik-yapay-zeka-modeli-nemotron-4u-duyurdu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-01_15-58-32_Sb9Zh-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-01T13:07:28+00:00",
-   "url": "/haber/nvidia-yeni-acik-yapay-zeka-modeli-nemotron-4-u-duyurdu-60dea010/"
-  },
-  {
    "id": "e888ffad",
    "title": "Monster Abra AD2 V1.4.3 Oyuncu Kasası İncelemesi",
    "summary": "Webtekno YouTube'daki bu videomuzda Monster Abra AD2 V1.4.3 oyuncu kasası incelemesi ile karşınızdayız.",
@@ -957,17 +979,6 @@
    "category": "teknoloji",
    "date": "2026-12-01T13:03:57+00:00",
    "url": "/haber/monster-abra-ad2-v1-4-3-oyuncu-kasasi-incelemesi-e888ffad/"
-  },
-  {
-   "id": "76d70c6a",
-   "title": "Cumhurbaşkanı Erdoğan: Adaletin güçlü olduğu yerde devlet de güçlüdür",
-   "summary": "Cumhurbaşkanı Erdoğan, adaletin güçlü olduğu yerde devletin de güçlü olacağına yönelik mesaj verdi. Erdoğan, \"Adaletin etkin ve eksiksiz tecellisi için çalışmaktan geri durmayacağız.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-adaletin-guclu-oldugu-yerde-devlet-de-gucludur-1753482",
-   "image": "https://images.ntv.com.tr/anadolu-ajansi/20261201_2_77176008_131703460_Web.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T12:42:08+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-adaletin-guclu-oldugu-yerde-devlet-de-gucludur-76d70c6a/"
   },
   {
    "id": "0f28156b",
@@ -990,17 +1001,6 @@
    "category": "gundem",
    "date": "2026-12-01T12:12:22+00:00",
    "url": "/haber/perge-de-1800-yillik-kadin-heykeli-gun-yuzune-cikti-87fec89b/"
-  },
-  {
-   "id": "0202e524",
-   "title": "81 ilde sahte tıbbi ürünler ve mevzuata aykırı zirai ürünlere yönelik operasyon",
-   "summary": "Türkiye genelinde sahte tıbbi ürünler ve mevzuata aykırı zirai ürünlere yönelik eş zamanlı operasyon düzenlendi. 168 kişi hakkında adli ve idari işlem yapıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/81-ilde-sahte-tibbi-urunler-ve-mevzuata-aykiri-zirai-urunlere-yonelik-operasyon-1753483",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-01145534-368845.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-01T12:09:46+00:00",
-   "url": "/haber/81-ilde-sahte-tibbi-urunler-ve-mevzuata-aykiri-zirai-urunlere-yonelik-0202e524/"
   },
   {
    "id": "0d86a34d",
