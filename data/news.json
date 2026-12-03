@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:01:04.553336+00:00",
+ "updated": "2026-12-03T02:30:53.743172+00:00",
  "items": [
   {
    "id": "4c45b8c5",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-03T02:00:00+00:00",
+   "date": "2026-12-03T02:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4c45b8c5/"
+  },
+  {
+   "id": "30d2056a",
+   "title": "Eğitime kar engeli: İşte okulların tatil edildiği il ve ilçeler",
+   "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı ve buzlanma nedeniyle 8 ilde bazı ilçelerde eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-1753665",
+   "image": "https://images.ntv.com.tr/images/AA-20261202-43239773-43239771-TRAKYADA_KAR_YAGISI_VE_SOGUK_HAVA_ETKILI_OLUYOR-545644.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-03T02:19:55+00:00",
+   "url": "/haber/egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-30d2056a/"
   },
   {
    "id": "ca2dd55b",
@@ -44,17 +55,6 @@
    "category": "gundem",
    "date": "2026-12-03T00:14:49+00:00",
    "url": "/haber/imamoglu-nun-diploma-hamlesi-iktidar-ve-muhalefet-partilerinde-nasil-t-25e3d957/"
-  },
-  {
-   "id": "30d2056a",
-   "title": "Eğitime kar engeli: İşte okulların tatil edildiği il ve ilçeler",
-   "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı ve buzlanma nedeniyle 6 ilde bazı ilçelerde eğitime bir gün ara verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-1753665",
-   "image": "https://images.ntv.com.tr/images/AA-20261202-43239773-43239771-TRAKYADA_KAR_YAGISI_VE_SOGUK_HAVA_ETKILI_OLUYOR-545644.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-03T00:04:31+00:00",
-   "url": "/haber/egitime-kar-engeli-iste-okullarin-tatil-edildigi-il-ve-ilceler-30d2056a/"
   },
   {
    "id": "6548a5c2",
