@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:01:05.067884+00:00",
+ "updated": "2026-12-03T22:30:55.389484+00:00",
  "items": [
   {
    "id": "8d57aab4",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-03T22:00:00+00:00",
+   "date": "2026-12-03T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8d57aab4/"
+  },
+  {
+   "id": "98f0e1b4",
+   "title": "MSB, Suudi Arabistan'daki kazada hayatını kaybeden Suriyeli askeri personel için başsağlığı diledi",
+   "summary": "Milli Savunma Bakanlığı (MSB), Suudi Arabistan'da düzenlenen askeri eğitim programı sırasında meydana gelen kazada yaşamını yitiren Suriyeli askeri personel için başsağlığı mesajı paylaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/msb-suudi-arabistandaki-kazada-hayatini-kaybeden-suriyeli-askeri-personel-icin-bassagligi-diledi/4147315",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T22:05:35+00:00",
+   "url": "/haber/msb-suudi-arabistan-daki-kazada-hayatini-kaybeden-suriyeli-askeri-pers-98f0e1b4/"
   },
   {
    "id": "28d5ac4f",
@@ -242,17 +253,6 @@
    "category": "gundem",
    "date": "2026-12-03T19:27:07+00:00",
    "url": "/haber/michelin-rehberi-nin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi-492ed648/"
-  },
-  {
-   "id": "f12fa0d0",
-   "title": "MİT, organize suç örgütü elebaşı Mehmet Ali Bahçeci'yi Lazkiye'de yakalayarak Türkiye'ye getirdi",
-   "summary": "MİT ve Suriye İstihbarat Teşkilatının ortak operasyonuyla Lazkiye'de yakalanan organize suç örgütü elebaşı Mehmet Ali Bahçeci, Türkiye'ye getirildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceciyi-lazkiyede-yakalayarak-turkiyeye-getirdi/4147226",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T19:15:32+00:00",
-   "url": "/haber/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceci-yi-lazkiye-de-yakal-f12fa0d0/"
   },
   {
    "id": "dbbc2cc7",
