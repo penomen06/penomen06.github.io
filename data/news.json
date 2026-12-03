@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-03T19:01:04.579190+00:00",
+ "updated": "2026-12-03T19:30:56.019853+00:00",
  "items": [
+  {
+   "id": "5097ff9f",
+   "title": "Tayland Başbakanlık Ofisinin bilgi sistemlerine siber saldırı düzenlendi",
+   "summary": "Tayland hükümeti, Başbakanlık Ofisinin bilgi sistemlerine bilgisayar korsanlarının sızdığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlendi/4147224",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T19:14:29+00:00",
+   "url": "/haber/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlen-5097ff9f/"
+  },
+  {
+   "id": "dbbc2cc7",
+   "title": "Fiat Fastback, Latin NCAP çarpışma testinde sıfır yıldız aldı: Türkiye'deki model farklı",
+   "summary": "Brezilya'da üretilen Fiat Fastback, Latin NCAP'in çarpışma testinde sıfır yıldız aldı. Model özellikle arka koltuklardaki yolcuların ve çocukların korunmasında ciddi eksiklikler gösterdi.",
+   "link": "https://www.donanimhaber.com/fiat-fastback-latin-ncap-carpisma-testinde-sifir-yildiz-aldi--213748",
+   "image": "https://www.donanimhaber.com/images/images/haber/213748/1200x675fiat-fastback-latin-ncap-carpisma-testinde-sifir-yildiz-aldi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-03T19:14:00+00:00",
+   "url": "/haber/fiat-fastback-latin-ncap-carpisma-testinde-sifir-yildiz-aldi-turkiye-d-dbbc2cc7/"
+  },
+  {
+   "id": "a13c406c",
+   "title": "Samsung sinematik video modu hazırlıyor",
+   "summary": "Samsung, kamera uygulamasındaki Portrait Video moduna sinema havası katacak yeni seçenekler hazırlıyor. 24 kare kayıt ve film renk profilleri bu moda gelebilir.",
+   "link": "https://shiftdelete.net/samsung-portrait-video-sinematik-gorunum-24-fps",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/samsung-portre-video-kapak-0312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-03T19:12:31+00:00",
+   "url": "/haber/samsung-sinematik-video-modu-hazirliyor-a13c406c/"
+  },
+  {
+   "id": "adba6911",
+   "title": "Çorum'da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?",
+   "summary": "Afet ve Acil Durum Yönetimi Başkanlığı, Çorum'un İskilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. Deprem çevre illerde de hissedildi. İçişleri Bakanı Mustafa Çiftçi, herhangi bir olumsuz durumun…",
+   "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c20/live/98218260-ef49-11f1-ac9e-c777e43aa98b.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-03T19:07:31+00:00",
+   "url": "/haber/corum-da-5-5-buyuklugunde-deprem-bu-fayla-ilgili-ne-biliniyor-adba6911/"
+  },
   {
    "id": "26987b97",
    "title": "Cloudflare CEO'su şifreleme için alarm verdi",
@@ -33,17 +77,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T18:53:00+00:00",
    "url": "/haber/tahminin-yuzde-80-uzerinde-openai-45-milyar-dolar-yakacak-94dd2306/"
-  },
-  {
-   "id": "adba6911",
-   "title": "Çorum'da 5,5 büyüklüğünde deprem: Bu fayla ilgili ne biliniyor?",
-   "summary": "Afet ve Acil Durum Yönetimi Başkanlığı, Çorum'un İskilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. Deprem çevre illerde de hissedildi. İçişleri Bakanı Mustafa Çiftçi, herhangi bir olumsuz durumun…",
-   "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c20/live/98218260-ef49-11f1-ac9e-c777e43aa98b.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-03T18:52:41+00:00",
-   "url": "/haber/corum-da-5-5-buyuklugunde-deprem-bu-fayla-ilgili-ne-biliniyor-adba6911/"
   },
   {
    "id": "548d01d3",
@@ -299,15 +332,15 @@
    "url": "/haber/genclerbirligi-ziraat-turkiye-kupasi-nda-5-eleme-turuna-yukseldi-5256f8ee/"
   },
   {
-   "id": "97beea17",
-   "title": "Kültür ve Turizm Bakanı Ersoy, Michelin Rehberi'ne dair değerlendirmelerde bulundu",
+   "id": "dea3e26d",
+   "title": "Bakan Ersoy: Michelin Rehberi'nin ilk ulusal seçkisi, bölgesel çeşitliliği uluslararası ölçekte görünür kılacak",
    "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Michelin Rehberi'nin Türkiye’nin 81 ilini kapsayan ilk ulusal seçkisinin, ülkenin gastronomi alanındaki bölgesel çeşitliliğini uluslararası ölçekte görünür kılacağını söyledi.",
-   "link": "https://www.aa.com.tr/tr/kultur/kultur-ve-turizm-bakani-ersoy-michelin-rehberine-dair-degerlendirmelerde-bulundu/4147121",
+   "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-michelin-rehberinin-ilk-ulusal-seckisi-bolgesel-cesitliligi-uluslararasi-olcekte-gorunur-kilacak/4147121",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-03T16:54:37+00:00",
-   "url": "/haber/kultur-ve-turizm-bakani-ersoy-michelin-rehberi-ne-dair-degerlendirmele-97beea17/"
+   "url": "/haber/bakan-ersoy-michelin-rehberi-nin-ilk-ulusal-seckisi-bolgesel-cesitlili-dea3e26d/"
   },
   {
    "id": "5df9f95c",
@@ -464,17 +497,6 @@
    "url": "/haber/israil-de-eisenkot-a-koalisyon-ultimatomu-0f9cefea/"
   },
   {
-   "id": "5779c514",
-   "title": "BMW ve Mini araçlara yerleşik Apple Music geldi",
-   "summary": "BMW ve Mini sahipleri artık telefon bağlamadan Apple Music dinleyebilecek. Yerleşik uygulama yaklaşık iki milyon araçta kullanılabiliyor.",
-   "link": "https://shiftdelete.net/bmw-mini-yerlesik-apple-music",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/bmw-apple-music-kapak-0312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-03T15:21:53+00:00",
-   "url": "/haber/bmw-ve-mini-araclara-yerlesik-apple-music-geldi-5779c514/"
-  },
-  {
    "id": "fbd6f1c0",
    "title": "Dünyanın en çok elektrikli otomobil satan markaları belli oldu: İlk 10'da Avrupalı yok",
    "summary": "Küresel elektrikli araç pazarında Çinli markalar büyük bir üstünlük kurmuş durumda. Son çeyrek verilerine göre satışlarda ilk 10'a 8 Çinli üretici girerken, Avrupalı markalar liste dışı kaldı.",
@@ -572,17 +594,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T14:42:00+00:00",
    "url": "/haber/whatsapp-tan-guncellenmeyen-iphone-lara-guvenlik-bildirimi-bae5cb5a/"
-  },
-  {
-   "id": "3c97cbe3",
-   "title": "Tecno, tek sensörle üç farklı lens kullanan kamera sistemini tanıttı",
-   "summary": "Tecno, Future Lens etkinliğinde akıllı telefonlar için üç yeni kamera konsepti tanıttı. Tek 200 MP sensörle üç farklı lens kullanan teknoloji geliyor. İşte detaylar...",
-   "link": "https://www.donanimhaber.com/akilli-telefonlarda-yeni-donem-tek-sensorde-3-kamera-lensi--213707",
-   "image": "https://www.donanimhaber.com/images/images/haber/213707/1200x675akilli-telefonlarda-yeni-donem-tek-sensorde-3-kamera-lensi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-03T14:21:00+00:00",
-   "url": "/haber/tecno-tek-sensorle-uc-farkli-lens-kullanan-kamera-sistemini-tanitti-3c97cbe3/"
   },
   {
    "id": "92a0c186",
@@ -935,17 +946,6 @@
    "category": "gundem",
    "date": "2026-12-03T12:04:00+00:00",
    "url": "/haber/corum-da-5-5-buyuklugunde-deprem-d85b35fd/"
-  },
-  {
-   "id": "01b94b55",
-   "title": "DOSYA: Sessiz Salgın",
-   "summary": "Mobil teknolojinin yaygınlaşması ve Kovid-19 salgınıyla günlük yaşamın vazgeçilmezi haline gelen sosyal medya, insanoğlunun sosyalleşme ve kabul görme ihtiyacına hitap ederken, paylaşma ve beğenilme arzusunu bağımlılığa…",
-   "link": "https://www.aa.com.tr/tr/dosya-haber/dosya-sessiz-salgin/4146663",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T11:56:29+00:00",
-   "url": "/haber/dosya-sessiz-salgin-01b94b55/"
   },
   {
    "id": "c60f932d",
