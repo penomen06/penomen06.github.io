@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-03T12:01:03.879798+00:00",
+ "updated": "2026-12-03T12:30:58.884072+00:00",
  "items": [
+  {
+   "id": "05b84ef7",
+   "title": "Çorum 5,5 büyüklüğünde deprem: Prof. Dr. Okan Tüysüz'den ilk yorum",
+   "summary": "Çorum'un İskilip ilçesinde saat 15.01'de 5,5 büyüklüğünde deprem meydana geldi. Prof. Dr. Okan Tüysüz, \"Sismik açıdan tehlikeli dediğimiz faya denk geliyor\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/corum-55-buyuklugunde-deprem-prof-dr-okan-tuysuzden-ilk-yorum-1753805",
+   "image": "https://images.ntv.com.tr/images/çorum-deprem-470830.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-03T12:29:54+00:00",
+   "url": "/haber/corum-5-5-buyuklugunde-deprem-prof-dr-okan-tuysuz-den-ilk-yorum-05b84ef7/"
+  },
+  {
+   "id": "adba6911",
+   "title": "AFAD: Çorum'un İskilip ilçesinde 5,5 büyüklüğünde deprem oldu",
+   "summary": "Afet ve Acil Durum Yönetimi Başkanlığı, Çorum'un İskilip ilçesinde 5,5 büyüklüğünde bir deprem meydana geldiğini duyurdu. Deprem çevre illerde de hissedildi.",
+   "link": "https://www.bbc.com/turkce/articles/cj62prkl9536o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da2e/live/c11dd190-ef13-11f1-a094-5fdc692f3e33.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-03T12:29:28+00:00",
+   "url": "/haber/afad-corum-un-iskilip-ilcesinde-5-5-buyuklugunde-deprem-oldu-adba6911/"
+  },
+  {
+   "id": "8f30015e",
+   "title": "SON DAKİKA: Çorum İskilip'te 5,5 büyüklüğünde deprem | Ankara ve çevre illerden de hissedildi",
+   "summary": "Çorum'un İskilip ilçesinde 5,5 büyüklüğünde deprem meydana geldi. Sarsıntı Ankara dahil olmak üzere çevre illerden de hissedildi.",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-corum-iskilipte-55-buyuklugunde-deprem-ankara-ve-cevre-illerden-de-hissedildi-1753804",
+   "image": "https://images.ntv.com.tr/images/çorum-deprem-470830.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-03T12:27:32+00:00",
+   "url": "/haber/son-dakika-corum-iskilip-te-5-5-buyuklugunde-deprem-ankara-ve-cevre-il-8f30015e/"
+  },
+  {
+   "id": "3a7e39c6",
+   "title": "Enerji fiyatlarındaki artışla OECD ülkelerinin yaklaşık yarısında enflasyon hızlandı",
+   "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) ülkelerinin yaklaşık yarısında enerji fiyatlarındaki artışın etkisiyle yıllık enflasyon hızlandı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-fiyatlarindaki-artisla-oecd-ulkelerinin-yaklasik-yarisinda-enflasyon-hizlandi/4146742",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T12:26:27+00:00",
+   "url": "/haber/enerji-fiyatlarindaki-artisla-oecd-ulkelerinin-yaklasik-yarisinda-enfl-3a7e39c6/"
+  },
+  {
+   "id": "b91a1d6a",
+   "title": "Yerli üretim Peugeot Rifter resmi olarak satışa sunuldu",
+   "summary": "Yerli üretim Peugeot Rifter, bugün yapılan açıklamaya göre 1 milyon 690 bin TL başlangıç fiyatıyla satışa sunuldu. Şirketin paylaşımına göre i-Cockpit, dijital gösterge paneli, 10 inç dokunmatik multimedya ekranı ve…",
+   "link": "https://www.log.com.tr/yerli-uretim-peugeot-rifter-resmi-olarak-satisa-sunuldu/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-03_15-22-34_S9s7O-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-03T12:26:04+00:00",
+   "url": "/haber/yerli-uretim-peugeot-rifter-resmi-olarak-satisa-sunuldu-b91a1d6a/"
+  },
+  {
+   "id": "d4e6105c",
+   "title": "İmamoğlu'nun yeni diploması: Savcılıktan Belçika'ya 19 başlıkta soru",
+   "summary": "Ankara Cumhuriyet Başsavcılığı, tutuklandıktan sonra görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun Belçika'daki Vrije Universiteit Brussel'den (VUB, Brüksel Özgür Üniversitesi) aldığı…",
+   "link": "https://www.bbc.com/turkce/articles/c6174ze2e2q4o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bdc/live/efcd7250-ef10-11f1-99a1-253766e7ad8b.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-03T12:26:04+00:00",
+   "url": "/haber/imamoglu-nun-yeni-diplomasi-savciliktan-belcika-ya-19-baslikta-soru-d4e6105c/"
+  },
+  {
+   "id": "1f3d41cb",
+   "title": "AB, Meta'nın dolandırıcılık amaçlı reklamlara karşı aldığı önlemleri yetersiz buldu",
+   "summary": "Avrupa Birliği (AB) Komisyonu, Meta'nın Facebook ve Instagram kullanıcılarını dolandırıcılık amaçlı reklamlardan korumak için yeterli önlem almayarak Dijital Hizmetler Yasası'nı (DSA) ihlal ettiği yönünde ön tespitte…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ab-metanin-dolandiricilik-amacli-reklamlara-karsi-aldigi-onlemleri-yetersiz-buldu/4146741",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T12:24:25+00:00",
+   "url": "/haber/ab-meta-nin-dolandiricilik-amacli-reklamlara-karsi-aldigi-onlemleri-ye-1f3d41cb/"
+  },
+  {
+   "id": "a389e13a",
+   "title": "Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi tahliye edildi",
+   "summary": "Belçika'nın başkenti Brüksel'de bomba ihbarı nedeniyle alışveriş merkezi tahliye edilirken bir metro istasyonu kapatıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/brukselde-bomba-ihbari-nedeniyle-alisveris-merkezi-tahliye-edildi/4146739",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T12:23:34+00:00",
+   "url": "/haber/bruksel-de-bomba-ihbari-nedeniyle-alisveris-merkezi-tahliye-edildi-a389e13a/"
+  },
+  {
+   "id": "75524b05",
+   "title": "Spotify ses ikizinizi bulmanın yolu çıktı",
+   "summary": "Spotify Wrapped 2026'daki ses ikizi kartı, müzik zevkinize en yakın dinleyiciyi gösteriyor ama kim olduğunu saklıyor. Ücretsiz bir site ise iki ikizin birbirini bulmasını sağlıyor.",
+   "link": "https://shiftdelete.net/spotify-ses-ikizi-bulma-sitesi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/spotify-wrapped-audio-twin-kapak-0312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-03T12:22:22+00:00",
+   "url": "/haber/spotify-ses-ikizinizi-bulmanin-yolu-cikti-75524b05/"
+  },
+  {
+   "id": "265cd44a",
+   "title": "Hyundai Santa Fe yenileniyor: İlk görseller paylaşıldı",
+   "summary": "Hyundai, radikal tasarımıyla tartışma yaratan Santa Fe'yi yenilemeye hazırlanıyor. Makyajlı SUV, kapsamlı tasarım değişikliklerinin yanı sıra 965 km'yi aşan menzile sahip EREV seçeneğiyle gelecek.",
+   "link": "https://www.donanimhaber.com/hyundai-santa-fe-yenileniyor-ilk-gorseller-paylasildi--213708",
+   "image": "https://www.donanimhaber.com/images/images/haber/213708/1200x675hyundai-santa-fe-yenileniyor-ilk-gorseller-paylasildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-03T12:15:00+00:00",
+   "url": "/haber/hyundai-santa-fe-yenileniyor-ilk-gorseller-paylasildi-265cd44a/"
+  },
+  {
+   "id": "a209defc",
+   "title": "Togg sahiplerine Trugo indirimi yine uzatıldı",
+   "summary": "Togg kullanıcılarına özel yüzde 20 Trugo indirimi Aralık ayı boyunca sürüyor. İndirim, autocharge destekli DC şarj cihazlarında kupon kodu gerektirmeden otomatik olarak uygulanıyor.",
+   "link": "https://shiftdelete.net/trugo-togg-yuzde-20-indirim-aralik",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/trugo-togg-indirim-kapak-0312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-03T12:14:08+00:00",
+   "url": "/haber/togg-sahiplerine-trugo-indirimi-yine-uzatildi-a209defc/"
+  },
+  {
+   "id": "d4d545d7",
+   "title": "Bankacılık sektörünün kredi hacmi 29 trilyon 595 milyar lira oldu",
+   "summary": "Bankacılık sektörünün toplam kredi hacmi, 27 Kasım itibarıyla 29 trilyon 595 milyar liraya yükseldi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-595-milyar-lira-oldu/4146700",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T12:12:19+00:00",
+   "url": "/haber/bankacilik-sektorunun-kredi-hacmi-29-trilyon-595-milyar-lira-oldu-d4d545d7/"
+  },
+  {
+   "id": "2b88c59b",
+   "title": "Cumhurbaşkanı Erdoğan: Engellilerin ayrımcılığa uğramaması için ne gerekiyorsa yapıyoruz",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, engellilerin hiçbir ayrımcılığa uğramadan sosyal hayata eşit katılımlarını sağlamak için ne gerekiyorsa yaptıklarını söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-engellilerin-ayrimciliga-ugramamasi-icin-ne-gerekiyorsa-yapiyoruz-1753799",
+   "image": "https://images.ntv.com.tr/images/erdogan2-296861.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-03T12:11:18+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-engellilerin-ayrimciliga-ugramamasi-icin-ne-gere-2b88c59b/"
+  },
+  {
+   "id": "4a95c7ce",
+   "title": "Bilim Kurgudan Polisiyeye: Farklı Kategorilerden Kitap Tavsiyeleri",
+   "summary": "Kitaplığınıza yeni eserler eklemek istiyor ancak yüzlerce seçenek arasında karar vermekte zorlanıyorsanız doğru yerdesiniz. Bu hafta Amazon'da öne çıkan ve okurların ilgisini çeken kitapları farklı kategoriler altında…",
+   "link": "https://www.webtekno.com/bilim-kurgudan-polisiyeye-farkli-kategorilerden-kitap-tavsiyeleri-h229892.html",
+   "image": "https://imgrosetta.webtekno.com/file/699829/699829-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-03T12:08:30+00:00",
+   "url": "/haber/bilim-kurgudan-polisiyeye-farkli-kategorilerden-kitap-tavsiyeleri-4a95c7ce/"
+  },
+  {
+   "id": "e2ffe1ac",
+   "title": "Çorum'da 5,5 büyüklüğünde deprem",
+   "summary": "Çorum'da saat 15.01'de 5,5 büyüklüğünde deprem meydana geldi. Sarsıntı Ankara, Çankırı, Kırıkkale, Samsun, Kayseri, Amasya ve Kastamonu'da da hissedildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/corumda-5-5-buyuklugunde-deprem/4146683",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T12:05:57+00:00",
+   "url": "/haber/corum-da-5-5-buyuklugunde-deprem-e2ffe1ac/"
+  },
+  {
+   "id": "d85b35fd",
+   "title": "Çorum'da 5,5 büyüklüğünde deprem",
+   "summary": "Çorum'da, merkez üssü İskilip ilçesi olan 5,5 büyüklüğünde deprem meydana geldi. Deprem, Ankara ve çevre illerde de hissedildi.",
+   "link": "https://www.trthaber.com/haber/gundem/corumda-55-buyuklugunde-deprem-965342.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-03T12:04:00+00:00",
+   "url": "/haber/corum-da-5-5-buyuklugunde-deprem-d85b35fd/"
+  },
+  {
+   "id": "b0fd73fe",
+   "title": "Galatasaray MCT Technic Başantrenörü Markoishvili'nin hedefi takımını agresif oynatmak",
+   "summary": "Galatasaray MCT Technic Erkek Basketbol Takımı Başantrenörü Manuchar Markoishvili, oyuncularını agresif oynatmayı amaçladığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-mct-technic-basantrenoru-markoishvilinin-hedefi-takimini-agresif-oynatmak/4146672",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T12:00:57+00:00",
+   "url": "/haber/galatasaray-mct-technic-basantrenoru-markoishvili-nin-hedefi-takimini-b0fd73fe/"
+  },
   {
    "id": "7d213cec",
    "title": "Elon Musk'ın Terafab projesinden 40 milyar dolarlık ASML siparişi",
@@ -44,17 +231,6 @@
    "category": "gundem",
    "date": "2026-12-03T11:53:30+00:00",
    "url": "/haber/kaskli-ve-silahli-kuyumcu-soygunculari-yakalandi-c60f932d/"
-  },
-  {
-   "id": "2b88c59b",
-   "title": "Cumhurbaşkanı Erdoğan: Engellilerin ayrımcılığa uğramaması için ne gerekiyorsa yapıyoruz",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, engellilerin hiçbir ayrımcılığa uğramadan sosyal hayata eşit katılımlarını sağlamak için ne gerekiyorsa yaptıklarını söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-engellilerin-ayrimciliga-ugramamasi-icin-ne-gerekiyorsa-yapiyoruz-1753799",
-   "image": "https://images.ntv.com.tr/images/erdogan2-296861.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-03T11:52:39+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-engellilerin-ayrimciliga-ugramamasi-icin-ne-gere-2b88c59b/"
   },
   {
    "id": "c397f077",
@@ -110,6 +286,17 @@
    "category": "gundem",
    "date": "2026-12-03T11:39:00+00:00",
    "url": "/haber/rtuk-medya-ve-cocuk-dergisi-nin-yapay-zeka-temali-3-sayisi-okurlariyla-9706602c/"
+  },
+  {
+   "id": "1b0ba51e",
+   "title": "Cuhmurbaşkanı Erdoğan: Biz varsak engel yok diyoruz",
+   "summary": "Cumhurbaşkanı Erdoğan, göreve geldikleri ilk günden beri \"kimseyi dışarıda bırakmama\" şiarıyla hareket ettiklerini vurgulayarak, toplam 203 faaliyetten oluşan 2. Engelli Hakları Ulusal Eylem Planı ile çıtayı daha da…",
+   "link": "https://www.trthaber.com/haber/gundem/cuhmurbaskani-erdogan-biz-varsak-engel-yok-diyoruz-965338.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/recep-tayyip-erdogan-2508471.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-03T11:36:00+00:00",
+   "url": "/haber/cuhmurbaskani-erdogan-biz-varsak-engel-yok-diyoruz-1b0ba51e/"
   },
   {
    "id": "74b716a0",
@@ -211,28 +398,6 @@
    "url": "/haber/havelsan-cakarta-ofisi-faaliyete-gecti-e00dc65c/"
   },
   {
-   "id": "18f2e470",
-   "title": "Bitcoin yapay zeka kaynaklı güvenlik endişeleriyle Ağustos 2024'ten bu yana en düşük seviyeye geriledi",
-   "summary": "Bitcoin, yapay zekanın kriptografik güvenliğe yönelik oluşturduğu tehditlere ilişkin endişelerle 51 bin 972 dolarla Ağustos 2024'ten bu yana en düşük seviyeye geriledi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yapay-zeka-kaynakli-guvenlik-endiseleriyle-agustos-2024ten-bu-yana-en-dusuk-seviyeye-geriledi/4146612",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T11:19:35+00:00",
-   "url": "/haber/bitcoin-yapay-zeka-kaynakli-guvenlik-endiseleriyle-agustos-2024-ten-bu-18f2e470/"
-  },
-  {
-   "id": "bf194fd3",
-   "title": "Otomotiv endüstrisi kasımda 3,4 milyar dolarlık ihracatla ilk sırada yer aldı",
-   "summary": "Otomotiv endüstrisi, kasım ayında 3 milyar 419 milyon dolarla en fazla ihracata imza atan sektör olarak kayıtlara geçti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisi-kasimda-3-4-milyar-dolarlik-ihracatla-ilk-sirada-yer-aldi/4146607",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T11:17:05+00:00",
-   "url": "/haber/otomotiv-endustrisi-kasimda-3-4-milyar-dolarlik-ihracatla-ilk-sirada-y-bf194fd3/"
-  },
-  {
    "id": "3cd3879d",
    "title": "Ekrem İmamoğlu'nun diplomasıyla ilgili yeni adım. Belçika makamlarına sorular soruldu, belge istendi",
    "summary": "Ekrem İmamoğlu'nun temmuz ayında Vrije Universiteit Brussel'den aldığı diplomayla ilgili Belçika makamlarından bilgi talep edildi, bazı soruların yanıtlanması istendi.",
@@ -253,28 +418,6 @@
    "category": "gundem",
    "date": "2026-12-03T11:15:40+00:00",
    "url": "/haber/rusya-nin-aradigi-nauruz-temirbulatov-antalya-da-yakalandi-317cda31/"
-  },
-  {
-   "id": "7122db40",
-   "title": "Amazon, bazı yapay zeka destekli oyuncakları satıştan kaldırırken kuralları da sıkılaştırdı",
-   "summary": "Amazon, NBC News ve bağımsız araştırmacıların yapay zeka özellikli oyuncakların \"uygunsuz sözler\" söylemeye yatkın olduğunu ortaya çıkarmasının ardından, bu ürünlerin listelenmesi için ön onay şartı getirdi ve bazı…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-bazi-yapay-zeka-destekli-oyuncaklari-satistan-kaldirirken-kurallari-da-sikilastirdi/4146603",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T11:15:24+00:00",
-   "url": "/haber/amazon-bazi-yapay-zeka-destekli-oyuncaklari-satistan-kaldirirken-kural-7122db40/"
-  },
-  {
-   "id": "32f93746",
-   "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 406 sözleşmeli personel alacak",
-   "summary": "Tarım ve Orman Bakanı Yumaklı, Doğa Koruma ve Milli Parklar (DKMP) Genel Müdürlüğünün merkez ve taşra teşkilatında görev yapmak üzere 406 sözleşmeli personel alacaklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-alacak/4146602",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T11:15:15+00:00",
-   "url": "/haber/doga-koruma-ve-milli-parklar-genel-mudurlugu-406-sozlesmeli-personel-a-32f93746/"
   },
   {
    "id": "1b066154",
@@ -398,17 +541,6 @@
    "url": "/haber/msb-den-yaptirimlar-kalkmali-mesaji-f-35-meselesi-hakkaniyetli-bir-sek-46715ae3/"
   },
   {
-   "id": "67c9ec31",
-   "title": "İstanbul'da 1 ayda 2 ton 246 kilo 550 gram uyuşturucu ele geçirildi",
-   "summary": "İstanbul'da son 1 ayda düzenlenen uyuşturucu operasyonları kapsamında 2 ton 246 kilo 550 gram uyuşturucu ele geçirildi, 214 şüpheli tutuklandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-1-ayda-2-ton-246-kilo-550-gram-uyusturucu-ele-gecirildi/4146573",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T10:58:17+00:00",
-   "url": "/haber/istanbul-da-1-ayda-2-ton-246-kilo-550-gram-uyusturucu-ele-gecirildi-67c9ec31/"
-  },
-  {
    "id": "abd8ccf6",
    "title": "Apple'ın 20. yıl iPhone planı değişti: Çerçevesiz ekran rafa mı kalkıyor?",
    "summary": "Apple'ın 20. yıl iPhone modellerinde tamamen çerçevesiz tasarım beklenmiyor. Yeni sızıntı, dört kenarı kavisli ekranın korunacağını ve Dynamic Island'ın küçüleceğini öne sürüyor.",
@@ -519,17 +651,6 @@
    "url": "/haber/11-ayri-yakalama-karari-var-suc-orgutu-elebasi-alaettin-onur-cavusoglu-0b6770f8/"
   },
   {
-   "id": "51de27ea",
-   "title": "Bursa'da tekstil fabrikasında yangın",
-   "summary": "Bursa'nın Gürsu ilçesindeki tekstil fabrikasında çıkan yangın kontrol altına alındı.",
-   "link": "https://www.ntv.com.tr/turkiye/bursada-tekstil-fabrikasinda-yangin-1753758",
-   "image": "https://images.ntv.com.tr/images/GetFile-802398.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-03T09:54:45+00:00",
-   "url": "/haber/bursa-da-tekstil-fabrikasinda-yangin-51de27ea/"
-  },
-  {
    "id": "eefa6084",
    "title": "MSB’den F35 ve CAATSA açıklaması: Görüşmeler son derece olumlu geçti",
    "summary": "Milli Savunma Bakanı Yaşar Güler'in ABD'deki müzakerelerinin ardından MSB açıklama yayımladı ve görüşmelerin \"son derece olumlu\" geçtiği vurgulandı.",
@@ -597,25 +718,25 @@
   },
   {
    "id": "57c337ec",
-   "title": "Bellek fiyatları Samsung telefonlarını vurdu",
+   "title": "RAM fiyatları Samsung telefonlarını vurdu",
    "summary": "Bellek fiyatlarındaki sert artış, Samsung'un akıllı telefon işini iki çeyrek üst üste zarara soktu. Şirket şimdi kadro kesintisini ve veri merkezi soğutmasında yeni satın almaları masaya yatırıyor.",
    "link": "https://shiftdelete.net/samsung-bellek-fiyatlari-telefon-zarari",
    "image": "https://ares.shiftdelete.net/2026/07/samsungdan-galaxy-s26-ultra-ekran-hatasi-icin-inceleme.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-03T09:29:29+00:00",
-   "url": "/haber/bellek-fiyatlari-samsung-telefonlarini-vurdu-57c337ec/"
+   "url": "/haber/ram-fiyatlari-samsung-telefonlarini-vurdu-57c337ec/"
   },
   {
-   "id": "f6caa040",
-   "title": "Cumhurbaşkanı Erdoğan: Engellilerin sosyal hayata eşit katılımlarını sağlamak için ne gerekiyorsa yapıyoruz",
-   "summary": "Cumhurbaşkanı Erdoğan, \"Tüm imkanlarımızla engelli kardeşlerimizin yanında olmaya gayret ediyoruz. Engellilerin hiçbir ayrımcılığa uğramadan, sosyal hayata bağımsız, onurlu ve eşit katılımlarını sağlamak için ne…",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-engellilerin-sosyal-hayata-esit-katilimlarini-saglamak-icin-ne-gerekiyorsa-yapiyoruz/4146442",
+   "id": "80d2efc7",
+   "title": "Cumhurbaşkanı Erdoğan: 2. Engelli Hakları Ulusal Eylem Planı ile erişilebilirliği tüm alanlarda yaygınlaştıracağız",
+   "summary": "Cumhurbaşkanı Erdoğan, \"Toplam 203 faaliyetten oluşan 2. Engelli Hakları Ulusal Eylem Planı ile erişebilirliği tüm alanlarda yaygınlaştıracağız. Engelli bireylerin hak arama yollarını genişleteceğiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-2-engelli-haklari-ulusal-eylem-plani-ile-erisilebilirligi-tum-alanlarda-yayginlastiracagiz/4146442",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-03T09:29:03+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-engellilerin-sosyal-hayata-esit-katilimlarini-sa-f6caa040/"
+   "url": "/haber/cumhurbaskani-erdogan-2-engelli-haklari-ulusal-eylem-plani-ile-erisile-80d2efc7/"
   },
   {
    "id": "a16796aa",
@@ -761,17 +882,6 @@
    "url": "/haber/msb-f35-programi-icin-temaslarimiz-surecek-fab4676c/"
   },
   {
-   "id": "6a6595dd",
-   "title": "Trabzon'da ilgiç kaza: Dubalara çarpan araç hiçbir şey olmamış gibi yoluna devam etti",
-   "summary": "Trabzon'da otomobil, beton dubaları aşıp, karşı şeride geçerek kaldırımdaki saksıya çarptı. Sürücü kazada yara almazken, o anlar güvenlik kamerasına yansıdı.",
-   "link": "https://www.ntv.com.tr/turkiye/video-trabzonda-ilgic-kaza-dubalara-carpan-arac-hicbir-sey-olmamis-gibi-yoluna-devam-etti-1753764",
-   "image": "https://images.ntv.com.tr/images/sdfdsfds-649962.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-03T08:57:18+00:00",
-   "url": "/haber/trabzon-da-ilgic-kaza-dubalara-carpan-arac-hicbir-sey-olmamis-gibi-yol-6a6595dd/"
-  },
-  {
    "id": "032a5a18",
    "title": "Uygun fiyatlı iPhone 18e geliyor",
    "summary": "Standart iPhone 18 ve uygun fiyatlı iPhone 18e için çıkış takviminden bataryaya kadar pek çok iddia birikti. Sızıntıların bir kısmı birbiriyle çelişiyor.",
@@ -803,28 +913,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T08:41:48+00:00",
    "url": "/haber/makyajli-hyundai-santa-fe-icin-ilk-resmi-gorseller-paylasildi-5bc89f32/"
-  },
-  {
-   "id": "0d1fa8b7",
-   "title": "Huawei, Pura X Max'in zoom gücünü gösterdi",
-   "summary": "Huawei, İstanbul lansmanı öncesinde Pura X Max'in telefoto kamerasını yeni bir videoyla tanıttı. Videoda 10x yakınlaştırmayla çekilen manzara ve gece portreleri yer alıyor.",
-   "link": "https://shiftdelete.net/huawei-pura-x-max-zoom-kamera-tanitim-videosu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/huawei-pura-x-max-zoom-kapak-0312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-03T08:37:08+00:00",
-   "url": "/haber/huawei-pura-x-max-in-zoom-gucunu-gosterdi-0d1fa8b7/"
-  },
-  {
-   "id": "2ed0290c",
-   "title": "App Store Türkiye fiyatı zamlandı: Doları 60'tan hesaplamışlar",
-   "summary": "Apple'ın kur güncellemesi App Store Türkiye'de devreye girdi. Ücretli uygulamalar ve uygulama içi satın almalar zamlandı, otomatik yenilenen abonelikler ise değişmedi.",
-   "link": "https://shiftdelete.net/app-store-turkiye-fiyatlari-zam-gecerli",
-   "image": "https://ares.shiftdelete.net/2024/08/app-store-avrupa-uygulama-gelistirici-e1723767853197.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-03T08:35:55+00:00",
-   "url": "/haber/app-store-turkiye-fiyati-zamlandi-dolari-60-tan-hesaplamislar-2ed0290c/"
   },
   {
    "id": "15042181",
@@ -981,17 +1069,6 @@
    "url": "/haber/2027-de-tanitilacak-mclaren-mcl-820-hakkinda-yeni-teknik-detaylar-payl-954af6e8/"
   },
   {
-   "id": "64a6529d",
-   "title": "Yakında tanıtılacak standart Xiaomi 18 için yeni detaylar paylaşıldı",
-   "summary": "10 Aralık’ta Türkiye’de de satışa sunulacak Xiaomi 18 Pro ve 18 Pro Max’in ardından standart model de yolda bulunuyor. Bu ay içinde Çin’de tanıtılacağı açıklanan cihaz, 200 megapiksellik (1/1.28-inç Omnivision Light…",
-   "link": "https://www.log.com.tr/yakinda-tanitilacak-standart-xiaomi-18-icin-yeni-detaylar-paylasildi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-03_10-20-25_0OlT3-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-03T07:27:37+00:00",
-   "url": "/haber/yakinda-tanitilacak-standart-xiaomi-18-icin-yeni-detaylar-paylasildi-64a6529d/"
-  },
-  {
    "id": "b79200f4",
    "title": "İki tekerlekten çekişli! Fizik kurallarına meydan okuyan motosiklet",
    "summary": "Furion Taran, iki tekerlekten çekiş sistemi, 326 beygir gücü ve ters yönde dönen ön motoruyla motosiklet teknolojisinde yeni bir dönemin kapısını aralamayı hedefliyor.",
@@ -1003,17 +1080,6 @@
    "url": "/haber/iki-tekerlekten-cekisli-fizik-kurallarina-meydan-okuyan-motosiklet-b79200f4/"
   },
   {
-   "id": "991d392c",
-   "title": "Otomobil ile elektrikli bisikletin arasında: Güneş enerjili Dragonfli tanıtıldı",
-   "summary": "Geleneksel elektrikli bisikletlerden farklı olarak kapalı kabin ve dört tekerlekli tasarıma sahip olan NXM Dragonfli, güneş enerjisiyle kendi kendini şarj edebiliyor.",
-   "link": "https://www.donanimhaber.com/dort-tekerlekli-elektrikli-bisiklet-dragonfli-tanitildi--213690",
-   "image": "https://www.donanimhaber.com/images/images/haber/213690/1200x675dort-tekerlekli-elektrikli-bisiklet-dragonfli-tanitildi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-03T07:00:00+00:00",
-   "url": "/haber/otomobil-ile-elektrikli-bisikletin-arasinda-gunes-enerjili-dragonfli-t-991d392c/"
-  },
-  {
    "id": "865cc2c0",
    "title": "Kasım enflasyonu açıklandı",
    "summary": "Tüketici Fiyat Endeksi (TÜFE), kasımda aylık bazda yüzde 1,11, yıllık bazda yüzde 30,08 oldu.",
@@ -1023,17 +1089,6 @@
    "category": "gundem",
    "date": "2026-12-03T07:00:00+00:00",
    "url": "/haber/kasim-enflasyonu-aciklandi-865cc2c0/"
-  },
-  {
-   "id": "7848c461",
-   "title": "Elektrikli Volvo EX60'ın Türkiye Fiyatı Belli Oldu",
-   "summary": "Volvo Car Türkiye, tamamen elektrikli aile SUV'si EX60'ın resmi satış fiyatını duyurdu.",
-   "link": "https://www.webtekno.com/elektrikli-volvo-ex60-turkiye-fiyati-belli-oldu-h229853.html",
-   "image": "https://imgrosetta.webtekno.com/file/699709/699709-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-03T06:57:01+00:00",
-   "url": "/haber/elektrikli-volvo-ex60-in-turkiye-fiyati-belli-oldu-7848c461/"
   },
   {
    "id": "acf74106",
@@ -1157,17 +1212,6 @@
    "url": "/haber/erdogan-ve-ozel-arasinda-sosyal-medyada-diploma-polemigi-c65022f0/"
   },
   {
-   "id": "ad429cb4",
-   "title": "ABD Dışişleri Bakanı: Ukrayna savaşının diğer ülkelere yayılma riski var",
-   "summary": "ABD Dışişleri Bakanı Marco Rubio, Rusya'nın Ukrayna'ya karşı yürüttüğü savaşın, insansız hava araçlarının kullanımının artması ve çatışmaya doğrudan dahil olmayan ülkelere yönelik saldırılar nedeniyle başka ülkelere…",
-   "link": "https://www.bbc.com/turkce/articles/ckp80zr2n2njo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-02T18:17:02+00:00",
-   "url": "/haber/abd-disisleri-bakani-ukrayna-savasinin-diger-ulkelere-yayilma-riski-va-ad429cb4/"
-  },
-  {
    "id": "5a21647c",
    "title": "Baklava UNESCO İnsanlık Mirası listesine girdi",
    "summary": "Baklava, Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) İnsanlığın Somut Olmayan Kültürel Mirasları listesine alındı.",
@@ -1201,17 +1245,6 @@
    "url": "/haber/bes-soruda-s-400-krizi-ve-turkiye-nin-f-35-programina-donme-sureci-9a331656/"
   },
   {
-   "id": "0b3ae043",
-   "title": "Plastik sektörünün uluslararası buluşması Plast Eurasia Fuarı 35'inci kez kapılarını açtı",
-   "summary": "Plastik endüstrisinin Avrasya'daki ticaret organizasyonlarından Uluslararası İstanbul Plastik Endüstrisi Fuarı (Plast Eurasia) 35'inci kez kapılarını açtı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/plastik-sektorunun-uluslararasi-bulusmasi-plast-eurasia-fuari-35inci-kez-kapilarini-acti/4145438",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T12:17:57+00:00",
-   "url": "/haber/plastik-sektorunun-uluslararasi-bulusmasi-plast-eurasia-fuari-35-inci-0b3ae043/"
-  },
-  {
    "id": "cf87170d",
    "title": "Yılmaz: Emekli düzenlemesiyle ilgili çalışmayı yılbaşından önce tamamlayacağız",
    "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, emekli düzenlemesiyle ilgili çalışmaların sürdüğünü belirterek, \"Deklerasyonları yaptık, teknik çalışmaları yürüttüğümüzü ifade ettik. Yılbaşından önce bu rakamı teknik çalışmayı…",
@@ -1232,39 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-02T08:57:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-soygunculari-bu-millete-okutamazsiniz-d21931c9/"
-  },
-  {
-   "id": "4c775b36",
-   "title": "Yeni asgari ücret için ilk toplantı tarihi belli oldu",
-   "summary": "Doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini ilgilendiren yeni asgari ücreti belirleme çalışmaları kapsamında, ilk toplantı 9 Aralık Çarşamba günü yapılacak.",
-   "link": "https://www.trthaber.com/haber/gundem/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-965141.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2424000/asgari-ucret-2425910.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-02T07:22:00+00:00",
-   "url": "/haber/yeni-asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-4c775b36/"
-  },
-  {
-   "id": "e2a07bf8",
-   "title": "Sarıyer'de kuru yük gemisi karaya oturdu",
-   "summary": "Türkeli Demir Sahası'nda demirli bulunan ve ağır hava koşulları nedeniyle su alan \"ALYA BEREN\" isimli kuru yük gemisi karaya oturdu. Gemideki 10 kişilik mürettebatın tahliyesi için çalışma başlatıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/sariyerde-kuru-yuk-gemisi-karaya-oturdu-965127.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/kargo-gemisi-sariyer-iha-2507953.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-02T06:25:00+00:00",
-   "url": "/haber/sariyer-de-kuru-yuk-gemisi-karaya-oturdu-e2a07bf8/"
-  },
-  {
-   "id": "0d86a34d",
-   "title": "Oxford tarafından 2026'nın kelimesi seçilen 'slopaganda' ne demek?",
-   "summary": "Oxford University Press tarafından 2026'nın kelimesi \"Slopaganda\" seçildi. bu, kelime, yapay zeka kullanılarak üretilen ve çevrimiçi olarak dağıtılan düşük kaliteli propagandayı tanımlıyor.",
-   "link": "https://www.bbc.com/turkce/articles/cwkgrm2l4pl9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8081/live/d00c02b0-ece5-11f1-bea7-dbdff43ac2cf.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-01T12:04:33+00:00",
-   "url": "/haber/oxford-tarafindan-2026-nin-kelimesi-secilen-slopaganda-ne-demek-0d86a34d/"
   }
  ]
 }
