@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:31:03.496180+00:00",
+ "updated": "2026-12-03T00:01:02.710055+00:00",
  "items": [
   {
    "id": "4c45b8c5",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-02T23:30:00+00:00",
+   "date": "2026-12-03T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4c45b8c5/"
+  },
+  {
+   "id": "735def2a",
+   "title": "Enflasyon rakamları açıklanacak: Yeniden %30'un üzerine çıkması bekleniyor",
+   "summary": "Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını bugün açıklayacak. Ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen Tüketici Fiyat Endeksi'nin (TÜFE) kasım ayında yeniden %30'un üzerine çıkması…",
+   "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80b1/live/6763a250-ee60-11f1-b48a-a788ca38e8ae.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-02T23:44:37+00:00",
+   "url": "/haber/enflasyon-rakamlari-aciklanacak-yeniden-30-un-uzerine-cikmasi-bekleniy-735def2a/"
+  },
+  {
+   "id": "b587ba2e",
+   "title": "Vali Gül'den karaya oturan gemiye ilişkin açıklama: Mürettebat hava normalleşince kurtarılacak",
+   "summary": "İstanbul'un Sarıyer ilçesinde karaya oturan kuru yük gemisindeki 10 mürettebatın kurtarılması için hava koşullarının normale dönmesi bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/vali-gulden-karaya-oturan-gemiye-iliskin-aciklama-murettebat-hava-normallesince-kurtarilacak-1753667",
+   "image": "https://images.ntv.com.tr/images/AA-20261202-43239981-43239973-AN-998107.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-02T23:32:12+00:00",
+   "url": "/haber/vali-gul-den-karaya-oturan-gemiye-iliskin-aciklama-murettebat-hava-nor-b587ba2e/"
   },
   {
    "id": "0bdcd6b7",
@@ -66,17 +88,6 @@
    "category": "gundem",
    "date": "2026-12-02T22:09:12+00:00",
    "url": "/haber/israil-ordusu-isgal-altindaki-bati-seria-da-9-filistinliyi-gozaltina-a-c626300c/"
-  },
-  {
-   "id": "b587ba2e",
-   "title": "Vali Gül'den karaya oturan gemiye ilişkin açıklama: Mürettebat hava normalleşince kurtarılacak",
-   "summary": "İstanbul'un Sarıyer ilçesinde karaya oturan kuru yük gemisindeki 10 mürettebatın kurtarılması için hava koşullarının normale dönmesi bekleniyor.",
-   "link": "https://www.ntv.com.tr/turkiye/vali-gulden-karaya-oturan-gemiye-iliskin-aciklama-murettebat-hava-normallesince-kurtarilacak-1753667",
-   "image": "https://images.ntv.com.tr/images/AA-20261202-43239981-43239973-AN-998107.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T21:50:42+00:00",
-   "url": "/haber/vali-gul-den-karaya-oturan-gemiye-iliskin-aciklama-murettebat-hava-nor-b587ba2e/"
   },
   {
    "id": "15fedb99",
@@ -583,17 +594,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T15:31:53+00:00",
    "url": "/haber/snapdragon-x3-isinma-sorunu-yasiyor-olabilir-52ab2069/"
-  },
-  {
-   "id": "735def2a",
-   "title": "Enflasyon rakamları açıklanacak: Yeniden %30'un üzerine çıkması bekleniyor",
-   "summary": "Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını 3 Aralık'ta açıklayacak. Ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen Tüketici Fiyat Endeksi'nin (TÜFE) kasım ayında yeniden %30'un üzerine…",
-   "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80b1/live/6763a250-ee60-11f1-b48a-a788ca38e8ae.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-02T15:11:37+00:00",
-   "url": "/haber/enflasyon-rakamlari-aciklanacak-yeniden-30-un-uzerine-cikmasi-bekleniy-735def2a/"
   },
   {
    "id": "53d6fe5b",
