@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:01:03.096416+00:00",
+ "updated": "2026-12-03T03:30:55.079779+00:00",
  "items": [
   {
    "id": "4c45b8c5",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-03T02:30:00+00:00",
+   "date": "2026-12-03T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4c45b8c5/"
   },
   {
@@ -187,6 +187,17 @@
    "category": "gundem",
    "date": "2026-12-02T21:15:00+00:00",
    "url": "/haber/bakan-tekin-belcikadan-alinan-diploma-hukuken-gecersiz-0d616a99/"
+  },
+  {
+   "id": "84ed676a",
+   "title": "Bazı il ve ilçelerde eğitime kar tatili",
+   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle bazı illerde bugün eğitime ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/kar-tatil-aa-2330857.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-02T21:10:00+00:00",
+   "url": "/haber/bazi-il-ve-ilcelerde-egitime-kar-tatili-84ed676a/"
   },
   {
    "id": "6bb1981b",
@@ -550,17 +561,6 @@
    "category": "gundem",
    "date": "2026-12-02T17:00:00+00:00",
    "url": "/haber/son-dakika-mugla-da-deprem-mi-oldu-az-once-deprem-mugla-da-nerede-oldu-4a8ed2d8/"
-  },
-  {
-   "id": "84ed676a",
-   "title": "Bazı il ve ilçelerde eğitime kar tatili",
-   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle bazı illerde bugün eğitime ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/bazi-il-ve-ilcelerde-egitime-kar-tatili-965242.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2330000/kar-tatil-aa-2330857.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-02T17:00:00+00:00",
-   "url": "/haber/bazi-il-ve-ilcelerde-egitime-kar-tatili-84ed676a/"
   },
   {
    "id": "78f85dfb",
