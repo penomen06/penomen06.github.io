@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-03T20:01:02.774751+00:00",
+ "updated": "2026-12-03T20:30:55.155097+00:00",
  "items": [
+  {
+   "id": "09f0b22c",
+   "title": "Hatay'ın Samandağ ilçesinde sağanak hayatı olumsuz etkiledi",
+   "summary": "Hatay'ın Samandağ ilçesinde sağanak nedeniyle dere taştı, cadde ve sokaklarda su birikintileri oluştu.",
+   "link": "https://www.aa.com.tr/tr/gundem/hatayin-samandag-ilcesinde-saganak-hayati-olumsuz-etkiledi/4147257",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T20:18:20+00:00",
+   "url": "/haber/hatay-in-samandag-ilcesinde-saganak-hayati-olumsuz-etkiledi-09f0b22c/"
+  },
+  {
+   "id": "a6ca7f3b",
+   "title": "Çin, 125 mm tank topundan fırlatılan yeni bir İHA geliştirdi",
+   "summary": "Çin, 125 mm tank topundan fırlatılabilen yeni bir İHA geliştirdi. Namludan çıktıktan sonra kanatlarını açarak uçuşa geçen aracın teknik özellikleri ve hangi amaçlarla kullanılacağı henüz açıklanmadı.",
+   "link": "https://www.donanimhaber.com/cin-125-mm-tank-topundan-firlatilan-yeni-bir-iha-gelistirdi--213739",
+   "image": "https://www.donanimhaber.com/images/images/haber/213739/1200x675cin-125-mm-tank-topundan-firlatilan-yeni-bir-iha-gelistirdi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-03T20:17:00+00:00",
+   "url": "/haber/cin-125-mm-tank-topundan-firlatilan-yeni-bir-iha-gelistirdi-a6ca7f3b/"
+  },
+  {
+   "id": "855329ad",
+   "title": "Filistin Esirler Cemiyeti: İsrail hapishane yönetimi Filistinli esirlere köpek şampuanı veriyor",
+   "summary": "Filistin Esirler Cemiyeti, İsrail Cezaevleri İdaresinin uyuz hastalığının yayıldığı cezaevlerinde Filistinli esirlere köpekler için üretilen şampuanlar verdiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-esirler-cemiyeti-israil-hapishane-yonetimi-filistinli-esirlere-kopek-sampuani-veriyor/4147254",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T20:12:48+00:00",
+   "url": "/haber/filistin-esirler-cemiyeti-israil-hapishane-yonetimi-filistinli-esirler-855329ad/"
+  },
+  {
+   "id": "59d58dc0",
+   "title": "Anadolu Efes, sahasında Valencia Basket'e 79-78 mağlup oldu",
+   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında Anadolu Efes, sahasında İspanya ekibi Valencia Basket'e 79-78 mağlup oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-valencia-baskete-79-78-maglup-oldu/4147252",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T19:59:06+00:00",
+   "url": "/haber/anadolu-efes-sahasinda-valencia-basket-e-79-78-maglup-oldu-59d58dc0/"
+  },
   {
    "id": "16200d06",
    "title": "Çin, insansı robot askerini tanıttı: Yanında robot kurtları var",
@@ -25,14 +69,14 @@
   },
   {
    "id": "8cb5a4ad",
-   "title": "Apple M7 çipi ne zaman çıkacak?",
+   "title": "Apple M7 ne zaman çıkacak?",
    "summary": "Apple'ın M6 çipli Mac'leri raflara yeni çıktı ama gözler şimdiden M7'ye çevrildi. Yeni çipin beklenenden erken gelmesi ve ilk olarak MacBook Pro'da görünmesi bekleniyor.",
    "link": "https://shiftdelete.net/apple-m7-cipi-ne-zaman-cikacak",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/apple-m7-macbook-pro-kapak-0312.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-03T19:48:04+00:00",
-   "url": "/haber/apple-m7-cipi-ne-zaman-cikacak-8cb5a4ad/"
+   "url": "/haber/apple-m7-ne-zaman-cikacak-8cb5a4ad/"
   },
   {
    "id": "845fa7f6",
@@ -44,6 +88,17 @@
    "category": "teknoloji",
    "date": "2026-12-03T19:35:00+00:00",
    "url": "/haber/avrupa-kisa-girerken-elektrik-kriziyle-karsi-karsiya-fiyatlar-zirveyi-845fa7f6/"
+  },
+  {
+   "id": "492ed648",
+   "title": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı",
+   "summary": "Dünyanın prestijli restoran değerlendirme sistemlerinden Michelin Rehberi'nin Türkiye'nin 7 bölgesini kapsayan 2027 seçkisi, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy'un katılımıyla düzenlenen törende açıklandı.",
+   "link": "https://www.aa.com.tr/tr/kultur/michelin-rehberinin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi/4147235",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T19:27:07+00:00",
+   "url": "/haber/michelin-rehberi-nin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi-492ed648/"
   },
   {
    "id": "f12fa0d0",
@@ -182,7 +237,7 @@
    "title": "Eski iPhone'lara WhatsApp güvenlik uyarısı geldi",
    "summary": "WhatsApp, eski iOS sürümlerini hedef alan bir zararlı yazılım tespit etti. Güvenlik açığı bulunan iPhone'larda uygulama içi uyarı görünüyor, güncelleme de zorunlu hale geliyor.",
    "link": "https://shiftdelete.net/whatsapp-eski-ios-iphone-guvenlik-uyarisi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/whatsapp-guvenlik-ios-kapak-0312.jpg",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/whatsapp-gizlilik-kapak-1211.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-03T18:13:01+00:00",
@@ -299,17 +354,6 @@
    "url": "/haber/bruksel-de-bomba-ihbari-nedeniyle-alisveris-merkezi-ve-metro-istasyonu-d9e3baec/"
   },
   {
-   "id": "8825d4ac",
-   "title": "Sevan Bıçakçı'nın tasarım yolculuğu \"İkinci Bakış\" sergisinde ele alınıyor",
-   "summary": "Mücevher tasarımcısı Sevan Bıçakçı'nın farklı dönemlerde ürettiği çalışmalarını bir araya getiren \"İkinci Bakış\" sergisi, yoğun ilgi üzerine 29 Aralık'a kadar uzatıldı.",
-   "link": "https://www.aa.com.tr/tr/kultur/sevan-bicakcinin-tasarim-yolculugu-ikinci-bakis-sergisinde-ele-aliniyor/4147146",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T17:12:36+00:00",
-   "url": "/haber/sevan-bicakci-nin-tasarim-yolculugu-ikinci-bakis-sergisinde-ele-aliniy-8825d4ac/"
-  },
-  {
    "id": "4e22d05c",
    "title": "Süper Lig'i telefon bildiriminden önce ve gerçek 4K izlemek mümkün mü?",
    "summary": "Derbilerde golü önce yan komşudan ya da mahalle kahvesinden duyup 45 saniye sonra ekrandan izlemeye son! Süper Lig'i telefon bildiriminden bile hızlı ve gerçek 4K izlemenin formülünü kurguladık.",
@@ -332,17 +376,6 @@
    "url": "/haber/bellek-krizi-xiaomi-yi-vurdu-14-telefon-ve-tablete-zam-da121437/"
   },
   {
-   "id": "4ce4e259",
-   "title": "Irak'ın Necef kentinde 4 milyar varile kadar petrol rezervi tespit edildi",
-   "summary": "Irak Petrol Bakanı Basim Muhammed Hudayyır, ülkenin güneyindeki Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/-irakin-necef-kentinde-4-milyar-varile-kadar-petrol-rezervi-tespit-edildi/4147129",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T17:04:34+00:00",
-   "url": "/haber/irak-in-necef-kentinde-4-milyar-varile-kadar-petrol-rezervi-tespit-edi-4ce4e259/"
-  },
-  {
    "id": "92bd2a19",
    "title": "AMD, Ryzen 8000 serisine yeni işlemciler ekledi",
    "summary": "AMD, Ryzen 8000 masaüstü işlemci ailesine yedi yeni model ekledi. Yeni işlemciler, mevcut modellere göre 100 MHz daha düşük saat hızıyla geliyor.",
@@ -363,17 +396,6 @@
    "category": "gundem",
    "date": "2026-12-03T17:00:02+00:00",
    "url": "/haber/bakan-ciftci-diyarbakir-da-kaymakamlara-terorsuz-turkiye-yi-anlatacak-388c4313/"
-  },
-  {
-   "id": "dea3e26d",
-   "title": "Bakan Ersoy: Michelin Rehberi'nin ilk ulusal seçkisi, bölgesel çeşitliliği uluslararası ölçekte görünür kılacak",
-   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Michelin Rehberi'nin Türkiye’nin 81 ilini kapsayan ilk ulusal seçkisinin, ülkenin gastronomi alanındaki bölgesel çeşitliliğini uluslararası ölçekte görünür kılacağını söyledi.",
-   "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-michelin-rehberinin-ilk-ulusal-seckisi-bolgesel-cesitliligi-uluslararasi-olcekte-gorunur-kilacak/4147121",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T16:54:37+00:00",
-   "url": "/haber/bakan-ersoy-michelin-rehberi-nin-ilk-ulusal-seckisi-bolgesel-cesitlili-dea3e26d/"
   },
   {
    "id": "5df9f95c",
@@ -475,17 +497,6 @@
    "url": "/haber/playstation-link-artik-baska-markalara-aciliyor-a9c7bca3/"
   },
   {
-   "id": "7931b9bf",
-   "title": "Suriye'nin Roma Büyükelçiliği 14 yıl aradan sonra yeniden açıldı",
-   "summary": "İtalya'nın başkenti Roma'daki Suriye Büyükelçiliği 14 yıl aradan sonra faaliyetlerine yeniden başladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriyenin-roma-buyukelciligi-14-yil-aradan-sonra-yeniden-acildi/4147046",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T15:50:38+00:00",
-   "url": "/haber/suriye-nin-roma-buyukelciligi-14-yil-aradan-sonra-yeniden-acildi-7931b9bf/"
-  },
-  {
    "id": "23a043f2",
    "title": "Bu Bluetooth hoparlörler yangın çıkarabilir",
    "summary": "Cambridge Audio, Yoyo (M) Bluetooth hoparlörlerinin tamamını geri çağırdı. Bataryası aşırı ısınabilen hoparlörü kullanıyorsanız hemen fişten çekmeniz gerekiyor.",
@@ -517,17 +528,6 @@
    "category": "gundem",
    "date": "2026-12-03T15:27:35+00:00",
    "url": "/haber/israil-de-eisenkot-a-koalisyon-ultimatomu-0f9cefea/"
-  },
-  {
-   "id": "fbd6f1c0",
-   "title": "Dünyanın en çok elektrikli otomobil satan markaları belli oldu: İlk 10'da Avrupalı yok",
-   "summary": "Küresel elektrikli araç pazarında Çinli markalar büyük bir üstünlük kurmuş durumda. Son çeyrek verilerine göre satışlarda ilk 10'a 8 Çinli üretici girerken, Avrupalı markalar liste dışı kaldı.",
-   "link": "https://www.donanimhaber.com/dunyanin-en-cok-elektrikli-otomobil-satan-markalari-belli-oldu--213735",
-   "image": "https://www.donanimhaber.com/images/images/haber/213735/1200x675dunyanin-en-cok-elektrikli-otomobil-satan-markalari-belli-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-03T15:21:00+00:00",
-   "url": "/haber/dunyanin-en-cok-elektrikli-otomobil-satan-markalari-belli-oldu-ilk-10-fbd6f1c0/"
   },
   {
    "id": "67ef3f1a",
