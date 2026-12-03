@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:30:55.079779+00:00",
+ "updated": "2026-12-03T04:01:03.947640+00:00",
  "items": [
   {
    "id": "4c45b8c5",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-03T03:30:00+00:00",
+   "date": "2026-12-03T04:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4c45b8c5/"
+  },
+  {
+   "id": "e74762a8",
+   "title": "Deniz ulaşımına hava engeli: Çok sayıda sefer iptal",
+   "summary": "Hava koşulları nedeniyle, Bursa Deniz Otobüsleri (BUDO) ile Gökçeada ve Bozcaada hatlarında bazı seferler iptal edildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/deniz-ulasimina-hava-engeli-cok-sayida-sefer-iptal-965272.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2120000/budo-aa-2120798.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-03T03:35:00+00:00",
+   "url": "/haber/deniz-ulasimina-hava-engeli-cok-sayida-sefer-iptal-e74762a8/"
   },
   {
    "id": "30d2056a",
@@ -1232,17 +1243,6 @@
    "category": "gundem",
    "date": "2026-12-01T11:37:00+00:00",
    "url": "/haber/yeni-nesil-suc-orgutlerine-teror-modeli-infaz-duzenlemesi-yolda-d4e6fcb8/"
-  },
-  {
-   "id": "2acd8646",
-   "title": "Eskişehir'e yerli lokomotif fabrikası kurulacak",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, TÜRASAŞ Eskişehir Bölge Müdürlüğü yerleşkesinde kurulacak Lokomotif Montaj Fabrikası'nın inşaatına başlandığını açıkladı.",
-   "link": "https://www.trthaber.com/haber/turkiye/eskisehire-yerli-lokomotif-fabrikasi-kurulacak-965026.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2506000/turasas-fabrika-iha-2507679.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-01T10:47:00+00:00",
-   "url": "/haber/eskisehir-e-yerli-lokomotif-fabrikasi-kurulacak-2acd8646/"
   },
   {
    "id": "4f48dffe",
