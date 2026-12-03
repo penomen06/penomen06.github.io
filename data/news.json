@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:30:53.580914+00:00",
+ "updated": "2026-12-03T05:01:02.288198+00:00",
  "items": [
   {
    "id": "4c45b8c5",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-03T04:30:00+00:00",
+   "date": "2026-12-03T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4c45b8c5/"
+  },
+  {
+   "id": "25bed26b",
+   "title": "ABD'den acil kuantum sonrası şifreleme çağrısı",
+   "summary": "ABD hükümeti, kurumların kuantum sonrası şifrelemeye (PQC) geçişi hızlandırmasını istedi. Amazon, Anthropic, Apple, Google, Microsoft ve OpenAI gibi devler de çağrıya destek verdi. Peki Türkiye bu yarışın neresinde?",
+   "link": "https://shiftdelete.net/kuantum-sonrasi-sifreleme-abd-gecis-turkiye",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/nsa-genel-merkez-kapak-0312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-03T04:39:22+00:00",
+   "url": "/haber/abd-den-acil-kuantum-sonrasi-sifreleme-cagrisi-25bed26b/"
   },
   {
    "id": "e74762a8",
@@ -814,17 +825,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T14:23:04+00:00",
    "url": "/haber/tek-sarjla-1-002-kilometre-yol-yapti-yeni-rekorun-sahibi-belli-oldu-f142967d/"
-  },
-  {
-   "id": "9ee2e964",
-   "title": "Baykar KIZILELMA üretim hedefini açıkladı",
-   "summary": "Selçuk Bayraktar, KIZILELMA'nın yıllık üretim hedefini TUSAŞ'taki konferansta açıkladı. Bayraktar, TB2 ve AKINCI'nın yıllık üretim adetlerini de paylaştı.",
-   "link": "https://shiftdelete.net/kizilelma-uretim-hedefi-tb2-akinci",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/kizilelma-pist-gun-batimi-kapak-0212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-02T14:21:41+00:00",
-   "url": "/haber/baykar-kizilelma-uretim-hedefini-acikladi-9ee2e964/"
   },
   {
    "id": "95b835e4",
