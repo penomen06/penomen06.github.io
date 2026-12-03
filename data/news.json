@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-03T06:30:56.506854+00:00",
+ "updated": "2026-12-03T07:01:11.304495+00:00",
  "items": [
+  {
+   "id": "991d392c",
+   "title": "Otomobil ile elektrikli bisikletin arasında: Güneş enerjili Dragonfli tanıtıldı",
+   "summary": "Geleneksel elektrikli bisikletlerden farklı olarak kapalı kabin ve dört tekerlekli tasarıma sahip olan NXM Dragonfli, güneş enerjisiyle kendi kendini şarj edebiliyor.",
+   "link": "https://www.donanimhaber.com/dort-tekerlekli-elektrikli-bisiklet-dragonfli-tanitildi--213690",
+   "image": "https://www.donanimhaber.com/images/images/haber/213690/1200x675dort-tekerlekli-elektrikli-bisiklet-dragonfli-tanitildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-03T07:00:00+00:00",
+   "url": "/haber/otomobil-ile-elektrikli-bisikletin-arasinda-gunes-enerjili-dragonfli-t-991d392c/"
+  },
+  {
+   "id": "cc00b5db",
+   "title": "Borsa güne yükselişle başladı",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,34 yükselişle 11.145,66 puandan başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-yukselisle-basladi/4146141",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:59:56+00:00",
+   "url": "/haber/borsa-gune-yukselisle-basladi-cc00b5db/"
+  },
+  {
+   "id": "7848c461",
+   "title": "Elektrikli Volvo EX60'ın Türkiye Fiyatı Belli Oldu",
+   "summary": "Volvo Car Türkiye, tamamen elektrikli aile SUV'si EX60'ın resmi satış fiyatını duyurdu.",
+   "link": "https://www.webtekno.com/elektrikli-volvo-ex60-turkiye-fiyati-belli-oldu-h229853.html",
+   "image": "https://imgrosetta.webtekno.com/file/699709/699709-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-03T06:57:01+00:00",
+   "url": "/haber/elektrikli-volvo-ex60-in-turkiye-fiyati-belli-oldu-7848c461/"
+  },
+  {
+   "id": "6cbf0e58",
+   "title": "Fiat Fastback, Latin NCAP Güvenlik Testinden \"Sıfır\" Yıldız Aldı",
+   "summary": "Latin NCAP’in güncellenen 2026 çarpışma testlerine giren Fiat Fastback, güvenlik eksiklikleri nedeniyle sıfır yıldız aldı.",
+   "link": "https://www.webtekno.com/fiat-fastback-latin-ncap-guvenlik-testinden-sifir-yildiz-aldi-h229864.html",
+   "image": "https://imgrosetta.webtekno.com/file/699734/699734-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-03T06:56:11+00:00",
+   "url": "/haber/fiat-fastback-latin-ncap-guvenlik-testinden-sifir-yildiz-aldi-6cbf0e58/"
+  },
+  {
+   "id": "db6a0e45",
+   "title": "ABD'li Senatör Sanders, yapay zekanın \"ulusal acil durum\" teşkil ettiğini söyledi",
+   "summary": "ABD'li Senatör Bernie Sanders, yapay zekanın \"ulusal acil durum\" teşkil ettiğini belirterek, Kongre'ye derhal harekete geçme çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdli-senator-sanders-yapay-zekanin-ulusal-acil-durum-teskil-ettigini-soyledi/4146138",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:55:04+00:00",
+   "url": "/haber/abd-li-senator-sanders-yapay-zekanin-ulusal-acil-durum-teskil-ettigini-db6a0e45/"
+  },
+  {
+   "id": "2d9c5981",
+   "title": "Halk TV soruşturmasında yeni gelişme: Ebru Baki ve Gözde Şeker ifadeye çağrıldı",
+   "summary": "Kayyum atanan Halk TV'nin sahibi Cafer Mahiroğlu hakkında yürütülen soruşturmada kanalın ekran yüzlerinden Ebru Baki ile Gözde Şeker, bilgi sahibi sıfatıyla ifadeye çağrıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/halk-tv-sorusturmasinda-yeni-gelisme-ebru-baki-ve-gozde-seker-ifadeye-cagrildi-1753728",
+   "image": "https://images.ntv.com.tr/images/gözde-şeker-ebru-baki-104305.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-03T06:53:07+00:00",
+   "url": "/haber/halk-tv-sorusturmasinda-yeni-gelisme-ebru-baki-ve-gozde-seker-ifadeye-2d9c5981/"
+  },
+  {
+   "id": "75a0f80c",
+   "title": "Google, Gemini 4 Live ve Gemini 4 Live Translate’i kullanıma sundu",
+   "summary": "Gemini 4 Live ve Gemini 4 Live Translate, Google’ın gerçek zamanlı ses, görüntü ve çeviri odaklı en güçlü yapay zeka modelleri olarak karşımızda. Gemini 3.8 Live ve Gemini 3.5 Live Translate’in yerini alan yeni…",
+   "link": "https://www.log.com.tr/google-gemini-4-live-ve-gemini-4-live-translatei-kullanima-sundu/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-03_09-44-16_KXu5R-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-03T06:50:48+00:00",
+   "url": "/haber/google-gemini-4-live-ve-gemini-4-live-translate-i-kullanima-sundu-75a0f80c/"
+  },
+  {
+   "id": "2f982bac",
+   "title": "ABD'de, şifreleme sistemlerinde kuantum sonrası kriptografiye geçişi hızlandırma çağrısı yapıldı",
+   "summary": "ABD Ulusal Güvenlik Ajansı (NSA), bazı yapay zeka şirketlerinin kullanımdaki bir kısım şifreleme sistemlerini etkileyebilecek güvenlik açıkları tespit etmesinin ardından, kuantum sonrası kriptografiye geçişi hızlandırma…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-sifreleme-sistemlerinde-kuantum-sonrasi-kriptografiye-gecisi-hizlandirma-cagrisi-yapildi/4146133",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:49:48+00:00",
+   "url": "/haber/abd-de-sifreleme-sistemlerinde-kuantum-sonrasi-kriptografiye-gecisi-hi-2f982bac/"
+  },
+  {
+   "id": "f17eea3d",
+   "title": "Trump, 1981'de ölen boks şampiyonu Joe Louis için vergi affı çıkardı",
+   "summary": "ABD Başkanı Donald Trump, 20. yüzyılın en iyi ağır sıklet boksörlerinden olup hayatının son döneminde vergi borçları nedeniyle zor günler yaşayan, 1981 yılında hayatını kaybeden Joe Louis için vergi affı çıkardığını…",
+   "link": "https://www.aa.com.tr/tr/spor/trump-1981de-olen-boks-sampiyonu-joe-louis-icin-vergi-affi-cikardi/4146131",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:48:53+00:00",
+   "url": "/haber/trump-1981-de-olen-boks-sampiyonu-joe-louis-icin-vergi-affi-cikardi-f17eea3d/"
+  },
+  {
+   "id": "e5ba908d",
+   "title": "iPhone Duo menteşe sorunu seviye atladı",
+   "summary": "iPhone Duo'da çatlayan iç ekranların ardından menteşe kaynaklı kabarcıklanma ve gevşeyen kasa şikayetleri geldi. Üstelik Apple mağazalarında onarım parçaları da tükenmeye başladı.",
+   "link": "https://shiftdelete.net/iphone-duo-mentese-sorunu-ekran-kabarcik-parca",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/iphone-duo-kapak-0312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-03T06:48:31+00:00",
+   "url": "/haber/iphone-duo-mentese-sorunu-seviye-atladi-e5ba908d/"
+  },
+  {
+   "id": "4c5664e7",
+   "title": "Sarmaşıkla kaplı \"Yeşil Cami\" mevsimsel geçişte rengarenk oldu",
+   "summary": "Adana'da dış cephesi ve minaresi sarmaşıklarla kaplı Köprüköy Camisi, sarı, turuncu ve kahverenginin farklı tonlarına büründü.",
+   "link": "https://www.aa.com.tr/tr/kultur/sarmasikla-kapli-yesil-cami-mevsimsel-geciste-rengarenk-oldu/4146125",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:44:20+00:00",
+   "url": "/haber/sarmasikla-kapli-yesil-cami-mevsimsel-geciste-rengarenk-oldu-4c5664e7/"
+  },
+  {
+   "id": "326db2c0",
+   "title": "Instagram, etiketlenmeyen gerçekçi yapay zeka içeriklerini öneri sisteminden çıkarıyor",
+   "summary": "Instagram artık etiketlenmeyen, yani yapay zeka sistemleri kullanılarak üretildiği belirtilmeyen gerçekçi içerikleri öneri algoritmasına dahil etmeyecek. Yapay zekayla üretilen ultra gerçekçi içeriklerin bu durum açıkça…",
+   "link": "https://www.log.com.tr/instagram-etiketlenmeyen-gercekci-yapay-zeka-iceriklerini-oneri-sisteminden-cikariyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-03_08-48-08_D6Ct3-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-03T06:41:55+00:00",
+   "url": "/haber/instagram-etiketlenmeyen-gercekci-yapay-zeka-iceriklerini-oneri-sistem-326db2c0/"
+  },
+  {
+   "id": "2f603903",
+   "title": "2032'ye kadar dünyada istihdamın net 89 milyon artması bekleniyor",
+   "summary": "Dünya Ekonomik Forumu (WEF), yapay zeka başta olmak üzere teknolojik, ekonomik ve demografik değişimlerin etkisiyle 2032'ye kadar dünya genelinde istihdamın net 89 milyon artmasının beklendiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2032ye-kadar-dunyada-istihdamin-net-89-milyon-artmasi-bekleniyor/4146119",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:39:45+00:00",
+   "url": "/haber/2032-ye-kadar-dunyada-istihdamin-net-89-milyon-artmasi-bekleniyor-2f603903/"
+  },
+  {
+   "id": "d573416f",
+   "title": "Türkiye kar altında, hava sıcaklığı daha da düşecek. İşte İstanbul'da kar beklenen gün",
+   "summary": "Türkiye'de kuvvetli yağışlar ve soğuk hava etkisini sürdürmeye devam ediyor. Sıcaklığın gelecek hafta daha da düşmesi beklenirken İstanbul için kar yağışı tahmini de netleşmeye başladı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-turkiye-kar-altinda-hava-sicakligi-daha-da-dusecek-iste-istanbulda-kar-beklenen-gun-1753696",
+   "image": "https://images.ntv.com.tr/images/kar1-754625.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-03T06:39:20+00:00",
+   "url": "/haber/turkiye-kar-altinda-hava-sicakligi-daha-da-dusecek-iste-istanbul-da-ka-d573416f/"
+  },
+  {
+   "id": "735def2a",
+   "title": "ENAG'a göre yıllık enflasyon %44,57, gözler TÜİK verilerinde",
+   "summary": "Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını bugün açıklayacak. ENAG tarafından hesaplanan aylık enflasyon kasımda %1,74 olarak kaydedildi. Yıllık enflasyon ise % 44,57 olarak açıklandı.",
+   "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80b1/live/6763a250-ee60-11f1-b48a-a788ca38e8ae.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-03T06:38:03+00:00",
+   "url": "/haber/enag-a-gore-yillik-enflasyon-44-57-gozler-tuik-verilerinde-735def2a/"
+  },
+  {
+   "id": "2220de09",
+   "title": "Lider Galatasaray, Süper Lig'de yarın Çaykur Rizespor'u ağırlayacak",
+   "summary": "Lider Galatasaray, Trendyol Süper Lig'in 14. haftasında yarın Çaykur Rizespor'u konuk edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/lider-galatasaray-super-ligde-yarin-caykur-rizesporu-agirlayacak/4146113",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:36:00+00:00",
+   "url": "/haber/lider-galatasaray-super-lig-de-yarin-caykur-rizespor-u-agirlayacak-2220de09/"
+  },
+  {
+   "id": "91b28a54",
+   "title": "Trakya'da kar yağışı yerini soğuk havaya bıraktı",
+   "summary": "Edirne, Kırklareli ve Tekirdağ’da kar yağışının ardından soğuk hava ve buzlanma etkisini sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/trakyada-kar-yagisi-yerini-soguk-havaya-birakti/4146110",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:34:24+00:00",
+   "url": "/haber/trakya-da-kar-yagisi-yerini-soguk-havaya-birakti-91b28a54/"
+  },
   {
    "id": "d4b024fa",
    "title": "Spotify, Türkiye’de 2026’nın en çok dinlenen şarkı ve şarkıcılarını açıkladı",
@@ -44,6 +231,28 @@
    "category": "teknoloji",
    "date": "2026-12-03T06:26:48+00:00",
    "url": "/haber/openai-ve-spacex-grok-build-merkezli-surpriz-bir-anlasmaya-imza-atti-18019769/"
+  },
+  {
+   "id": "e06ec80a",
+   "title": "Beşiktaş Fuzul, Avrupa Ligi'nde yarın Panathinaikos'u konuk edecek",
+   "summary": "Beşiktaş Fuzul, Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında yarın sahasında Yunanistan ekibi Panathinaikos ile karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-fuzul-avrupa-liginde-yarin-panathinaikosu-konuk-edecek/4146107",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:26:29+00:00",
+   "url": "/haber/besiktas-fuzul-avrupa-ligi-nde-yarin-panathinaikos-u-konuk-edecek-e06ec80a/"
+  },
+  {
+   "id": "029586e5",
+   "title": "Voleybol Efeler Ligi'nde 9. hafta maçları oynanacak",
+   "summary": "Voleybol SMS Grup Efeler Ligi'nde 9. hafta karşılaşmaları, yarın ve 5 Aralık Cumartesi günü yapılacak.",
+   "link": "https://www.aa.com.tr/tr/spor/-voleybol-efeler-liginde-9-hafta-maclari-oynanacak/4146104",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T06:26:19+00:00",
+   "url": "/haber/voleybol-efeler-ligi-nde-9-hafta-maclari-oynanacak-029586e5/"
   },
   {
    "id": "95a86522",
@@ -211,28 +420,6 @@
    "url": "/haber/sony-fotograflarin-kaynagini-dogrulamaya-yonelik-camera-authenticity-s-954fa20f/"
   },
   {
-   "id": "d573416f",
-   "title": "Türkiye kar altında, hava sıcaklığı daha da düşecek. İşte İstanbul'da kar beklenen gün",
-   "summary": "Türkiye'de kuvvetli yağışlar ve soğuk hava etkisini sürdürmeye devam ediyor. Sıcaklığın gelecek hafta daha da düşmesi beklenirken İstanbul için kar yağışı tahmini de netleşmeye başladı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-turkiye-kar-altinda-hava-sicakligi-daha-da-dusecek-iste-istanbulda-kar-beklenen-gun-1753696",
-   "image": "https://images.ntv.com.tr/images/kar1-754625.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-03T05:43:03+00:00",
-   "url": "/haber/turkiye-kar-altinda-hava-sicakligi-daha-da-dusecek-iste-istanbul-da-ka-d573416f/"
-  },
-  {
-   "id": "21df2064",
-   "title": "Amazon, İsrail merkezli çip şirketiyle yapay zeka pazarında Nvidia'ya rakip oluyor",
-   "summary": "ABD'li e-ticaret devi Amazon'un duyurduğu yeni yapay zeka hamlesinin arkasında, İsrail merkezli çip üreticisi Annapurna Labs şirketinin bulunduğu belirtildi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/amazon-israil-merkezli-cip-sirketiyle-yapay-zeka-pazarinda-nvidiaya-rakip-oluyor/4146069",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T05:30:44+00:00",
-   "url": "/haber/amazon-israil-merkezli-cip-sirketiyle-yapay-zeka-pazarinda-nvidia-ya-r-21df2064/"
-  },
-  {
    "id": "32a52cdc",
    "title": "Google DeepMind, kanser araştırmaları için geliştirdiği yeni yapay zekâsını kullanıma açtı",
    "summary": "Google DeepMind, kanser araştırmalarında kullanılmak üzere geliştirdiği yeni yapay zeka modelini açık erişime açtı. Model, laboratuvar deneylerinde dirençli kanser hücrelerinin yok edilmesini sağladı.",
@@ -244,6 +431,17 @@
    "url": "/haber/google-deepmind-kanser-arastirmalari-icin-gelistirdigi-yeni-yapay-zeka-32a52cdc/"
   },
   {
+   "id": "bf3c9b9a",
+   "title": "Karaya oturan gemideki mürettebatı kurtarma çalışmaları sürüyor",
+   "summary": "İstanbul Sarıyer açıklarında kuru yük gemisi dün karaya oturdu. Kıyı Emniyeti Genel Müdürlüğü ekipleri gemi personelini tahliye için saatler süren bir kurtarma çalışması başlattı ancak ağır hava koşulları nedeni ile…",
+   "link": "https://www.trthaber.com/haber/turkiye/karaya-oturan-gemideki-murettebati-kurtarma-calismalari-suruyor-965280.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/kuru-yuk-gemisi-karaya-oturdu-aa-2508353.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-03T05:29:00+00:00",
+   "url": "/haber/karaya-oturan-gemideki-murettebati-kurtarma-calismalari-suruyor-bf3c9b9a/"
+  },
+  {
    "id": "25bed26b",
    "title": "ABD'den acil kuantum sonrası şifreleme çağrısı",
    "summary": "ABD hükümeti, kurumların kuantum sonrası şifrelemeye (PQC) geçişi hızlandırmasını istedi. Amazon, Anthropic, Apple, Google, Microsoft ve OpenAI gibi devler de çağrıya destek verdi. Peki Türkiye bu yarışın neresinde?",
@@ -253,6 +451,28 @@
    "category": "teknoloji",
    "date": "2026-12-03T04:39:22+00:00",
    "url": "/haber/abd-den-acil-kuantum-sonrasi-sifreleme-cagrisi-25bed26b/"
+  },
+  {
+   "id": "acf74106",
+   "title": "Antik Mısır şehrinin altında gizemli bir yapı tespit edildi",
+   "summary": "Arkeologlar, Mısır'ın kuzeybatısındaki Nil Deltası'nda yeni tarama ekipmanlarını test ederken antik bir şehrin kalıntılarının altında gizemli bir yapıyla karşılaştı.",
+   "link": "https://www.trthaber.com/haber/dunya/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-965277.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/arl-2508351.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-03T04:07:00+00:00",
+   "url": "/haber/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-acf74106/"
+  },
+  {
+   "id": "622b3fef",
+   "title": "ABD'de yeni COVID19 varyantı vakaları artırıyor",
+   "summary": "ABD'de grip erken başladı ve artış gösteriyor ancak ülkede yayılan tek solunum yolu hastalığı grip değil. Yaz aylarında ortaya çıkan ve şu anda baskın hale gelen yüksek oranda mutasyona uğramış yeni bir varyant…",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-yeni-covid-19-varyanti-vakalari-artiriyor-965275.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/koronavirus-dha-2026366.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-03T03:47:00+00:00",
+   "url": "/haber/abd-de-yeni-covid19-varyanti-vakalari-artiriyor-622b3fef/"
   },
   {
    "id": "e74762a8",
@@ -310,17 +530,6 @@
    "url": "/haber/ekrem-imamoglu-hakkinda-hangi-sorusturma-ve-davalar-var-6548a5c2/"
   },
   {
-   "id": "735def2a",
-   "title": "Enflasyon rakamları açıklanacak: Yeniden %30'un üzerine çıkması bekleniyor",
-   "summary": "Türkiye İstatistik Kurumu (TÜİK) resmi enflasyon rakamlarını bugün açıklayacak. Ekonomi genelinde fiyatların ne kadar yükseldiğini ölçen Tüketici Fiyat Endeksi'nin (TÜFE) kasım ayında yeniden %30'un üzerine çıkması…",
-   "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/80b1/live/6763a250-ee60-11f1-b48a-a788ca38e8ae.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-02T23:44:37+00:00",
-   "url": "/haber/enflasyon-rakamlari-aciklanacak-yeniden-30-un-uzerine-cikmasi-bekleniy-735def2a/"
-  },
-  {
    "id": "b587ba2e",
    "title": "Vali Gül'den karaya oturan gemiye ilişkin açıklama: Mürettebat hava normalleşince kurtarılacak",
    "summary": "İstanbul'un Sarıyer ilçesinde karaya oturan kuru yük gemisindeki 10 mürettebatın kurtarılması için hava koşullarının normale dönmesi bekleniyor.",
@@ -330,17 +539,6 @@
    "category": "gundem",
    "date": "2026-12-02T23:32:12+00:00",
    "url": "/haber/vali-gul-den-karaya-oturan-gemiye-iliskin-aciklama-murettebat-hava-nor-b587ba2e/"
-  },
-  {
-   "id": "771f84ce",
-   "title": "Yemen'deki Husiler: Suudi Arabistan, başkent Sana'ya hava saldırıları düzenledi",
-   "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın kontrollerindeki başkent Sana'ya hava saldırıları düzenlediğini iddia etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistan-baskent-sanaya-hava-saldirilari-duzenledi/4146033",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T23:23:51+00:00",
-   "url": "/haber/yemen-deki-husiler-suudi-arabistan-baskent-sana-ya-hava-saldirilari-du-771f84ce/"
   },
   {
    "id": "091854e8",
@@ -354,17 +552,6 @@
    "url": "/haber/son-dakika-mersin-de-deprem-mi-oldu-az-once-deprem-mersin-de-nerede-ol-091854e8/"
   },
   {
-   "id": "a12867b4",
-   "title": "Barcelona, Atletico Madrid'i Raphinha ve Yamal ile geçti",
-   "summary": "İspanya Birinci Futbol Ligi'nde (LaLiga) lider Barcelona, sahasında ikinci sıradaki Atletico Madrid'i 2-1 yenerek galibiyet serisini 5 maça çıkardı.",
-   "link": "https://www.aa.com.tr/tr/spor/barcelona-atletico-madridi-raphinha-ve-yamal-ile-gecti/4146029",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T23:04:18+00:00",
-   "url": "/haber/barcelona-atletico-madrid-i-raphinha-ve-yamal-ile-gecti-a12867b4/"
-  },
-  {
    "id": "53238a96",
    "title": "Samsung Galaxy Fit4 sızdırıldı: Daha hafif ve büyük ekran",
    "summary": "Samsung Galaxy Fit4'ün ağırlık, ekran ve batarya özellikleri ortaya çıktı. Yeni akıllı bileklik, Galaxy Fit3'e göre daha hafif ve büyük ekranlı olacak. İşte detaylar...",
@@ -376,15 +563,15 @@
    "url": "/haber/samsung-galaxy-fit4-sizdirildi-daha-hafif-ve-buyuk-ekran-53238a96/"
   },
   {
-   "id": "c626300c",
-   "title": "İsrail ordusu, işgal altındaki Batı Şeria'da 9 Filistinliyi gözaltına aldı",
-   "summary": "İsrail ordusunun işgal altındaki Batı Şeria'nın Cenin kentinde düzenlediği baskında 9 Filistinliyi gözaltına aldığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-9-filistinliyi-gozaltina-aldi/4146024",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
+   "id": "3b0f1583",
+   "title": "Engelsiz Türkiye için yol haritası belirlendi",
+   "summary": "Aile ve Sosyal Hizmetler Bakanlığı koordinasyonunda katılımcı bir anlayışla hazırlanan ve 2026-2030 yıllarını kapsayan II. Engelli Hakları Ulusal Eylem Planı ile hayatın tüm alanlarında engellerin kaldırılması ve…",
+   "link": "https://www.trthaber.com/haber/gundem/engelsiz-turkiye-icin-yol-haritasi-belirlendi-965259.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1478000/engelli-1478948.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-12-02T22:09:12+00:00",
-   "url": "/haber/israil-ordusu-isgal-altindaki-bati-seria-da-9-filistinliyi-gozaltina-a-c626300c/"
+   "date": "2026-12-02T22:02:00+00:00",
+   "url": "/haber/engelsiz-turkiye-icin-yol-haritasi-belirlendi-3b0f1583/"
   },
   {
    "id": "15fedb99",
@@ -396,17 +583,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T21:42:00+00:00",
    "url": "/haber/lenovo-dan-esim-ozellikli-saglam-akilli-saat-watch-sport-2-15fedb99/"
-  },
-  {
-   "id": "b51af04f",
-   "title": "Engelsiz yaşam için 2026-2030 döneminin yol haritası belirlendi",
-   "summary": "Aile ve Sosyal Hizmetler Bakanlığınca hazırlanan 2026-2030 II. Engelli Hakları Ulusal Eylem Planı ile eğitim, sağlık, istihdam, adalete erişim ve bağımsız yaşam alanlarında engellerin kaldırılması, eşit katılım…",
-   "link": "https://www.aa.com.tr/tr/gundem/engelsiz-yasam-icin-2026-2030-doneminin-yol-haritasi-belirlendi/4146016",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T21:28:53+00:00",
-   "url": "/haber/engelsiz-yasam-icin-2026-2030-doneminin-yol-haritasi-belirlendi-b51af04f/"
   },
   {
    "id": "25b0b982",
@@ -453,17 +629,6 @@
    "url": "/haber/gemini-4-live-translate-turkce-destekle-geldi-6bb1981b/"
   },
   {
-   "id": "7a54a30f",
-   "title": "İsrail saldırılarında yerle bir olan Gazze'de yağış, çadırlarda yaşayan Filistinlilerin çilesini katladı",
-   "summary": "İsrail'in soykırım saldırılarında büyük yıkıma uğrayan Gazze Şeridi'nde, zorla yerinden edilerek çadırlarda yaşam mücadelesi veren Filistinlilerin çilesi aşırı yağışlarla daha da arttı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-saldirilarinda-yerle-bir-olan-gazzede-yagis-cadirlarda-yasayan-filistinlilerin-cilesini-katladi/4146001",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T20:53:27+00:00",
-   "url": "/haber/israil-saldirilarinda-yerle-bir-olan-gazze-de-yagis-cadirlarda-yasayan-7a54a30f/"
-  },
-  {
    "id": "1d248dae",
    "title": "GeForce 621.47 sürücüsü çıktı: İşte yenilikler ve giderilen hatalar",
    "summary": "Nvidia, GeForce 621.47 WHQL sürücüsünü yayınladı. Yeni güncelleme Path of Exile 2, Rayman Legends Retold ve Assetto Corsa EVO için optimizasyonlar sunarken bazı önemli hataları da gideriyor.",
@@ -473,61 +638,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T20:47:00+00:00",
    "url": "/haber/geforce-621-47-surucusu-cikti-iste-yenilikler-ve-giderilen-hatalar-1d248dae/"
-  },
-  {
-   "id": "bba18fc7",
-   "title": "Para milli sporcular bu yıl uluslararası turnuvalarda 693 madalya kazandı",
-   "summary": "Para milli sporcular, bu yılın 11 aylık döneminde uluslararası şampiyona ve turnuvalarda 693 madalya kazanarak önemli bir başarıya imza attı.",
-   "link": "https://www.aa.com.tr/tr/spor/para-milli-sporcular-bu-yil-uluslararasi-turnuvalarda-693-madalya-kazandi/4145989",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T20:45:30+00:00",
-   "url": "/haber/para-milli-sporcular-bu-yil-uluslararasi-turnuvalarda-693-madalya-kaza-bba18fc7/"
-  },
-  {
-   "id": "6b7f4fad",
-   "title": "A Milli Kadın Hentbol Takımı, Avrupa Şampiyonası'nda ikinci kez boy gösterecek",
-   "summary": "A Milli Kadın Hentbol Takımı, tarihinde ikinci defa mücadele edeceği Avrupa Şampiyonası'na ev sahipliği yapacak.",
-   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasinda-ikinci-kez-boy-gosterecek/4145986",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T20:42:54+00:00",
-   "url": "/haber/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasi-nda-ikinci-kez-boy-gos-6b7f4fad/"
-  },
-  {
-   "id": "91565804",
-   "title": "Gazze'de olumsuz hava koşulları nedeniyle 3 bin 100'den fazla yardım çağrısı yapıldı",
-   "summary": "Gazze'deki hükümetin medya ofisi, olumsuz hava koşulları nedeniyle 3 bin 100'den fazla insani yardım ve acil müdahale çağrısı aldıklarını, bunlardan yalnızca 558'ine yanıt verebildiklerini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/gazzede-olumsuz-hava-kosullari-nedeniyle-3-bin-100den-fazla-yardim-cagrisi-yapildi/4145985",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T20:42:43+00:00",
-   "url": "/haber/gazze-de-olumsuz-hava-kosullari-nedeniyle-3-bin-100-den-fazla-yardim-c-91565804/"
-  },
-  {
-   "id": "a71f78ef",
-   "title": "Ukrayna: Rusya'nın gün boyu düzenlediği saldırılarda 24 kişi hayatını kaybetti",
-   "summary": "Ukrayna Devlet Acil Durum Servisi (DSNS), Rus ordusunun ülkeye yönelik gün içinde düzenlediği hava saldırılarında 24 sivilin hayatını kaybettiğini ve 90'dan fazla kişinin yaralandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-gun-boyu-duzenledigi-saldirilarda-24-kisi-hayatini-kaybetti/4145980",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T20:38:43+00:00",
-   "url": "/haber/ukrayna-rusya-nin-gun-boyu-duzenledigi-saldirilarda-24-kisi-hayatini-k-a71f78ef/"
-  },
-  {
-   "id": "454037fb",
-   "title": "Arda Güler'in 1 gol attığı maçı Real Madrid farklı kazandı",
-   "summary": "İspanya Birinci Futbol Ligi'nde (LaLiga) oynanan maçta Real Madrid, deplasmanda Real Sociedad'ı 4-0 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/arda-gulerin-1-gol-attigi-maci-real-madrid-farkli-kazandi/4145977",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-02T20:32:52+00:00",
-   "url": "/haber/arda-guler-in-1-gol-attigi-maci-real-madrid-farkli-kazandi-454037fb/"
   },
   {
    "id": "46598f32",
@@ -550,17 +660,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T20:23:11+00:00",
    "url": "/haber/instagram-da-yapay-zeka-kurali-degisti-eac91610/"
-  },
-  {
-   "id": "7212d488",
-   "title": "Altı faili meçhul cinayet aydınlatıldı",
-   "summary": "Faili Meçhul Suçları Araştırma Daire Başkanlığı'nın yaptığı çalışmalar sonucu altı faili meçhul cinayet aydınlatıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/alti-faili-mechul-cinayet-aydinlatildi-1753640",
-   "image": "https://images.ntv.com.tr/images/olayyeri-918523.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-02T20:13:50+00:00",
-   "url": "/haber/alti-faili-mechul-cinayet-aydinlatildi-7212d488/"
   },
   {
    "id": "b07a0b1b",
@@ -695,17 +794,6 @@
    "url": "/haber/abd-disisleri-bakani-ukrayna-savasinin-diger-ulkelere-yayilma-riski-va-ad429cb4/"
   },
   {
-   "id": "bbff920b",
-   "title": "ABD’nin otonom savaşı İHA’sı ilk kez havadan karaya bomba attı",
-   "summary": "Boeing'in otonom savaş İHA'sı MQ-28 Ghost Bat, ilk kez havadan karaya bomba attı. İHA, insan operatörün onayıyla GBU-39/B hassas güdümlü bombayı hedefe bıraktı.",
-   "link": "https://www.donanimhaber.com/abd-nin-otonom-savasi-iha-si-ilk-kez-havadan-karaya-bomba-atti--213688",
-   "image": "https://www.donanimhaber.com/images/images/haber/213688/1200x675abd-nin-otonom-savasi-iha-si-ilk-kez-havadan-karaya-bomba-atti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-02T17:58:00+00:00",
-   "url": "/haber/abd-nin-otonom-savasi-iha-si-ilk-kez-havadan-karaya-bomba-atti-bbff920b/"
-  },
-  {
    "id": "28fdd5fd",
    "title": "Bakan Işıkhan'dan asgari ücret açıklaması: Ortak aklı esas alacağız",
    "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, asgari ücretin belirlenmesinde çalışanların refahının, işverenlerin üretim ve istihdam gücünün yanı sıra ekonomik dengelerin de gözetileceğini söyledi.",
@@ -825,17 +913,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T14:59:17+00:00",
    "url": "/haber/oneplus-turbo-7-nin-tasarimi-ilk-kez-gorundu-d6aa3ccf/"
-  },
-  {
-   "id": "cc0d5664",
-   "title": "Dots artık ChatGPT Plus abonelerine açılıyor",
-   "summary": "OpenAI'ın proaktif kişisel asistanı Dots, ChatGPT Plus ile dünya genelinde kullanıma açılıyor. Avrupa Birliği ve İngiltere de bu kez listede.",
-   "link": "https://shiftdelete.net/chatgpt-plus-dots-kisisel-asistan-turkiye",
-   "image": "https://shiftdelete.net/static/img/content/26-12/02/dots.png",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-02T14:49:07+00:00",
-   "url": "/haber/dots-artik-chatgpt-plus-abonelerine-aciliyor-cc0d5664/"
   },
   {
    "id": "56992daa",
@@ -1003,28 +1080,6 @@
    "url": "/haber/elektrikli-otomobillere-yeni-zorunluluk-otomobil-ureticilerine-euro-7-6c59020f/"
   },
   {
-   "id": "61e04768",
-   "title": "Lischyna, gerçek gizlilik odağıyla kamerasız iPhone modelleri sunmaya başladı",
-   "summary": "Lischyna adlı firma, “STEALTH” koleksiyonu kapsamında “iPhone 18 Pro, 18 Pro Max, Air ve Duo” modellerinin kamerasız sürümlerini sunmaya başladı. Şirketin açıklamasına göre serideki telefonların arkasında kamera yer…",
-   "link": "https://www.log.com.tr/lischyna-gercek-gizlilik-odagiyla-kamerasiz-iphone-modelleri-sunmaya-basladi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-02_17-02-53_jRmKx-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-02T14:05:35+00:00",
-   "url": "/haber/lischyna-gercek-gizlilik-odagiyla-kamerasiz-iphone-modelleri-sunmaya-b-61e04768/"
-  },
-  {
-   "id": "976308fd",
-   "title": "Yeni Ford Ranger Raptor, Türkiye’de satışa sunuldu",
-   "summary": "Yeni Ford Ranger Raptor, bugün itibarıyla Türkiye’de tam 7 milyon 669 bin TL’den (4×4, 3.0L NANO 4X4 292PS, 10 İleri Otomatik, Benzin) satışa sunuldu. Yüksek performanslı arazi aracının kalbinde 3.0 litrelik çift…",
-   "link": "https://www.log.com.tr/yeni-ford-ranger-raptor-turkiyede-satisa-sunuldu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-02_16-51-07_12aFU-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-02T13:53:00+00:00",
-   "url": "/haber/yeni-ford-ranger-raptor-turkiye-de-satisa-sunuldu-976308fd/"
-  },
-  {
    "id": "c03b258a",
    "title": "Google DeepMind’dan Tek Ekran Kartında Çalışan Kanser Yapay Zekâsı: CellGemma!",
    "summary": "Google DeepMind, ilaçların insan hücrelerini nasıl etkileyeceğini tek bir ekran kartında tahmin edebilen açık kaynaklı yapay zekâ modeli CellGemma’yı duyurdu.",
@@ -1034,28 +1089,6 @@
    "category": "teknoloji",
    "date": "2026-12-02T13:37:57+00:00",
    "url": "/haber/google-deepmind-dan-tek-ekran-kartinda-calisan-kanser-yapay-zekasi-cel-c03b258a/"
-  },
-  {
-   "id": "10106836",
-   "title": "Dev Bataryalı ve Sinema Modlu Yeni Chery Tiggo 8 Plus Tanıtıldı: İşte Detaylar!",
-   "summary": "Chery, 2026 Guangzhou Otomobil Fuarı’nda yeni Tiggo 8 Plus’ı tanıttı.",
-   "link": "https://www.webtekno.com/yeni-chery-tiggo-8-plus-ozellikleri-h229825.html",
-   "image": "https://imgrosetta.webtekno.com/file/699658/699658-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-02T13:37:30+00:00",
-   "url": "/haber/dev-bataryali-ve-sinema-modlu-yeni-chery-tiggo-8-plus-tanitildi-iste-d-10106836/"
-  },
-  {
-   "id": "80369948",
-   "title": "Yerli Yapay Zekâ BİLGE Geliyor: İşte Tüm Detaylar!",
-   "summary": "TÜBİTAK BİLGEM tarafından geliştirilen yerli yapay zekâ BİLGE, çok yakında kullanıma açılıyor.",
-   "link": "https://www.webtekno.com/yerli-yapay-zeka-bilge-geliyor-h229813.html",
-   "image": "https://imgrosetta.webtekno.com/file/699613/699613-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-02T13:37:05+00:00",
-   "url": "/haber/yerli-yapay-zeka-bilge-geliyor-iste-tum-detaylar-80369948/"
   },
   {
    "id": "9a331656",
@@ -1190,28 +1223,6 @@
    "url": "/haber/turkiye-den-bati-seria-daki-kiliselere-yonelik-saldirilara-tepki-2e0d265f/"
   },
   {
-   "id": "8201bcb2",
-   "title": "Deniz ulaşımında hava engeli: Çok sayıda sefer yapılamayacak",
-   "summary": "Hava koşulları nedeniyle, Bursa Deniz Otobüsleri (BUDO) ile Gökçeada ve Bozcaada hatlarında bazı seferler iptal edildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-965109.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1506000/budo-dha-1506377.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-02T03:25:00+00:00",
-   "url": "/haber/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-8201bcb2/"
-  },
-  {
-   "id": "7772fdd7",
-   "title": "7 ilde eğitime kar engeli",
-   "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle Hakkari, Konya, Gümüşhane, Ordu, Isparta, Tekirdağ, Kırklareli'nin bazı ilçelerinde yarın eğitime ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-965089.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-01T21:06:00+00:00",
-   "url": "/haber/7-ilde-egitime-kar-engeli-7772fdd7/"
-  },
-  {
    "id": "380638e9",
    "title": "ABD Başkanı Donald Trump: Türkiye'ye F35'leri vereceğiz",
    "summary": "ABD Başkanı Donald Trump, Türkiye'nin F-35 savaş uçakları programına dönmesine ilişkin, \"Olacak olan şey şu: Türkiye'ye F-35'leri vereceğiz.\" dedi.",
@@ -1234,28 +1245,6 @@
    "url": "/haber/oxford-tarafindan-2026-nin-kelimesi-secilen-slopaganda-ne-demek-0d86a34d/"
   },
   {
-   "id": "d4e6fcb8",
-   "title": "Yeni nesil suç örgütlerine terör modeli infaz düzenlemesi yolda",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, \"Yeni nesil suç örgütlerinin eylemlerinin münferit suçlar yerine örgütlü suç kapsamında değerlendirilebilmesi ve terör suçlarında olduğu gibi caydırıcı bir infaz rejimine tabi…",
-   "link": "https://www.trthaber.com/haber/gundem/yeni-nesil-suc-orgutlerine-teror-modeli-infaz-duzenlemesi-yolda-965034.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1708000/hapishane-firar-aa-1709904.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-01T11:37:00+00:00",
-   "url": "/haber/yeni-nesil-suc-orgutlerine-teror-modeli-infaz-duzenlemesi-yolda-d4e6fcb8/"
-  },
-  {
-   "id": "4f48dffe",
-   "title": "BM: İsrail, Mart 2026'dan bu yana Lübnan'da savaş suçu işlemiş olabilir",
-   "summary": "Birleşmiş Milletler, İsrail'in Lübnan'daki eylemlerinin muhtemelen savaş suçu ve insanlığa karşı suç teşkil ettiğini bildirdi. BM, cezasızlığın sona erdirilmesi için soruşturma başlatılması ve uluslararası toplumun…",
-   "link": "https://www.trthaber.com/haber/dunya/bm-israil-mart-2026dan-bu-yana-lubnanda-savas-sucu-islemis-olabilir-965014.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/lubnan-a-2455093.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-01T09:19:00+00:00",
-   "url": "/haber/bm-israil-mart-2026-dan-bu-yana-lubnan-da-savas-sucu-islemis-olabilir-4f48dffe/"
-  },
-  {
    "id": "ac31e278",
    "title": "Binbir Buse: Kadın arzusuna odaklanan Osmanlıca erotika neden unutuldu?",
    "summary": "1922-23'te İstanbul'da yayımlanan Binbir Buse okurlarına bambaşka bir dünya sunuyordu: Aşkların, flörtlerin, kıskançlıkların ve mizahın iç içe geçtiği hikayelerle siyasi çalkantılardan bir kaçış alanı.",
@@ -1265,6 +1254,17 @@
    "category": "gundem",
    "date": "2026-11-29T07:21:37+00:00",
    "url": "/haber/binbir-buse-kadin-arzusuna-odaklanan-osmanlica-erotika-neden-unutuldu-ac31e278/"
+  },
+  {
+   "id": "195ca35c",
+   "title": "Türkofobi nedir, nasıl ortaya çıktı?",
+   "summary": "Kocaeli Üniversitesi Öğretim Üyesi Prof. Dr. Abdulvahap Akıncı, Türk karşıtlığı ya da Türk düşmanlığı olarak isimlendirilen Türkofobi kavramının doğuşunu ve dönüşümünü anlattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/turkofobi-nedir-nasil-ortaya-cikti/3412493",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2024-12-03T18:21:28+00:00",
+   "url": "/haber/turkofobi-nedir-nasil-ortaya-cikti-195ca35c/"
   }
  ]
 }
