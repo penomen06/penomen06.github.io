@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:30:55.075619+00:00",
+ "updated": "2026-12-03T22:01:05.067884+00:00",
  "items": [
   {
    "id": "8d57aab4",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-03T21:30:00+00:00",
+   "date": "2026-12-03T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8d57aab4/"
+  },
+  {
+   "id": "28d5ac4f",
+   "title": "Hakim ve savcı atamaları Resmi Gazete'de yayımlandı",
+   "summary": "Hakimler ve Savcılar Kurulunca (HSK), 91 adli yargı hakim ve cumhuriyet savcısı adayı ile 10 idari yargı hakim adayının atama kararı, Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/hakim-ve-savci-atamalari-resmi-gazetede-yayimlandi/4147312",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-03T21:42:17+00:00",
+   "url": "/haber/hakim-ve-savci-atamalari-resmi-gazete-de-yayimlandi-28d5ac4f/"
   },
   {
    "id": "b0a065f0",
@@ -244,17 +255,6 @@
    "url": "/haber/mit-organize-suc-orgutu-elebasi-mehmet-ali-bahceci-yi-lazkiye-de-yakal-f12fa0d0/"
   },
   {
-   "id": "5097ff9f",
-   "title": "Tayland Başbakanlık Ofisinin bilgi sistemlerine siber saldırı düzenlendi",
-   "summary": "Tayland hükümeti, Başbakanlık Ofisinin bilgi sistemlerine bilgisayar korsanlarının sızdığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlendi/4147224",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T19:14:29+00:00",
-   "url": "/haber/tayland-basbakanlik-ofisinin-bilgi-sistemlerine-siber-saldiri-duzenlen-5097ff9f/"
-  },
-  {
    "id": "dbbc2cc7",
    "title": "Fiat Fastback, Latin NCAP çarpışma testinde sıfır yıldız aldı: Türkiye'deki model farklı",
    "summary": "Brezilya'da üretilen Fiat Fastback, Latin NCAP'in çarpışma testinde sıfır yıldız aldı. Model özellikle arka koltuklardaki yolcuların ve çocukların korunmasında ciddi eksiklikler gösterdi.",
@@ -303,7 +303,7 @@
    "title": "Cloudflare CEO'su şifreleme için alarm verdi",
    "summary": "Cloudflare CEO'su Matthew Prince, şifreli sistemlerin acilen yeni standartlara taşınması gerektiğini söyledi. Şirket de tamamen kuantum sonrası şifrelemeye geçiş takvimini öne çekti.",
    "link": "https://shiftdelete.net/cloudflare-ceo-matthew-prince-sifreleme-uyarisi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/matthew-prince-cloudflare-kapak-0312.jpg",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/cloudflare-basin-kapak-0412.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-03T18:56:27+00:00",
