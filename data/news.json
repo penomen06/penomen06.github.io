@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:30:56.281019+00:00",
+ "updated": "2026-12-04T04:01:04.055917+00:00",
  "items": [
   {
    "id": "8d57aab4",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-04T03:30:00+00:00",
+   "date": "2026-12-04T04:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8d57aab4/"
+  },
+  {
+   "id": "9a253a04",
+   "title": "Ekran kartı sevkiyatları düştü, AMD pay kaptı",
+   "summary": "Ekran kartı pazarı, yapay zeka kaynaklı bellek ve bileşen zamlarının etkisiyle üçüncü çeyrekte daraldı. Küçülen pazarda AMD payını büyütürken Nvidia bir miktar geriledi.",
+   "link": "https://shiftdelete.net/ekran-karti-sevkiyatlari-dustu-amd-nvidia-pazar-payi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/gpu-sevkiyat-kapak-0412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-04T03:52:15+00:00",
+   "url": "/haber/ekran-karti-sevkiyatlari-dustu-amd-pay-kapti-9a253a04/"
   },
   {
    "id": "e3544596",
@@ -605,17 +616,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T16:27:53+00:00",
    "url": "/haber/marvel-s-iron-man-oyunundan-ilk-fragman-geldi-3fc25163/"
-  },
-  {
-   "id": "32f5bd74",
-   "title": "HAVELSAN Endonezya'da yeni ofis açtı",
-   "summary": "HAVELSAN, Endonezya'nın başkenti Cakarta'da ofis açtı. Şirket, yeni ofisle Güneydoğu Asya'daki ihracatını büyütmeyi ve yerel ekiplerle teknoloji geliştirmeyi hedefliyor.",
-   "link": "https://shiftdelete.net/havelsan-endonezya-cakarta-ofis",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/havelsan-endonezya-ofis-kapak-0312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-03T16:06:25+00:00",
-   "url": "/haber/havelsan-endonezya-da-yeni-ofis-acti-32f5bd74/"
   },
   {
    "id": "89ac414b",
