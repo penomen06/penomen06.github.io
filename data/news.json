@@ -1,16 +1,192 @@
 {
- "updated": "2026-12-04T11:01:01.734045+00:00",
+ "updated": "2026-12-04T11:31:03.187647+00:00",
  "items": [
   {
-   "id": "51695425",
-   "title": "Cumhurbaşkanı Erdoğan'dan Prof. Dr. Yusuf Ziya Kavakçı için taziye mesajı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, vefat eden ilahiyatçı Prof. Dr. Yusuf Ziya Kavakçı'nın ailesine ve yakınlarına başsağlığı diledi. Kavakçı'nın Sakarya'daki cenaze törenine Erdoğan da katıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaji-1753875",
-   "image": "https://images.ntv.com.tr/images/erdogan1-464540.jpg",
+   "id": "459b1197",
+   "title": "Togg hisseleri Türkiye Varlık Fonu'na geçti",
+   "summary": "Anadolu Grubu ve Vestel'in Togg'daki payları Türkiye Varlık Fonu'na devredildi. Turkcell de payını artırdı ve Togg'un ortaklık yapısı yeniden şekillendi.",
+   "link": "https://shiftdelete.net/togg-hisseleri-turkiye-varlik-fonu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/toggtvf-kapak-0412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-04T11:26:28+00:00",
+   "url": "/haber/togg-hisseleri-turkiye-varlik-fonu-na-gecti-459b1197/"
+  },
+  {
+   "id": "0266108f",
+   "title": "Bagajdaki cesetle saatlerce dolaşmıştı: Kocaeli'deki vahşette karar verildi",
+   "summary": "Kocaeli'de iş arkadaşını öldürüp, cesetle İstanbul'a gelip yemek yiyen sanık hakkında görülen davada karar belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/bagajdaki-cesetle-saatlerce-dolasmisti-kocaelideki-vahsette-karar-verildi-1753933",
+   "image": "https://images.ntv.com.tr/images/kocaeli-cinayet-405446.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-04T10:53:57+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dan-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaj-51695425/"
+   "date": "2026-12-04T11:25:59+00:00",
+   "url": "/haber/bagajdaki-cesetle-saatlerce-dolasmisti-kocaeli-deki-vahsette-karar-ver-0266108f/"
+  },
+  {
+   "id": "2d1660df",
+   "title": "Robot muyum ben, neyim?",
+   "summary": "İnsansı robotların robotsu insanlarla karışma riskine karşı belki de posthuman (insan sonrası) nesillere aktarılacak en insani değerlerden biri vicdandır.",
+   "link": "https://www.aa.com.tr/tr/analiz/robot-muyum-ben-neyim/4147821",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T11:25:52+00:00",
+   "url": "/haber/robot-muyum-ben-neyim-2d1660df/"
+  },
+  {
+   "id": "fe0d12c4",
+   "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
+   "summary": "Rusya'nın orta kesimindeki Sarov kentinde bulunan bir nükleer araştırma tesisinde meydana gelen kazada beş kişinin hayatını kaybettiği açıklandı.",
+   "link": "https://www.bbc.com/turkce/articles/c5lyk3w1gv80o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19d6/live/46380af0-efd0-11f1-9292-6b87721b96f9.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-04T11:19:43+00:00",
+   "url": "/haber/rusya-da-nukleer-arastirma-merkezindeki-kazada-bes-kisi-oldu-fe0d12c4/"
+  },
+  {
+   "id": "4faa9ba8",
+   "title": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye ile Cumhuriyetimizin ikinci asrının en önemli projesini inşa edeceğiz",
+   "summary": "TBMM Başkanı Kurtulmuş, \"Terörsüz Türkiye ile inşallah Cumhuriyetimizin ikinci asrının en önemli projesini hep beraber inşa edeceğiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-ile-cumhuriyetimizin-ikinci-asrinin-en-onemli-projesini-insa-edecegiz/4147800",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T11:14:50+00:00",
+   "url": "/haber/tbmm-baskani-kurtulmus-terorsuz-turkiye-ile-cumhuriyetimizin-ikinci-as-4faa9ba8/"
+  },
+  {
+   "id": "12367d58",
+   "title": "TBMM İzleme Komisyonu ilk toplantısını yapıyor",
+   "summary": "İktidarın \"Terörsüz Türkiye\", DEM Parti'nin \"Barış ve Demokratik Toplum\" olarak adlandırdığı çözüm süreci kapsamında Türkiye Büyük Millet Meclisi'nde (TBMM) kurulan İzleme Komisyonu ilk toplantısını yapıyor.",
+   "link": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/763c/live/c13edc10-ee2c-11f1-91b4-2768c76e3792.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-04T11:14:10+00:00",
+   "url": "/haber/tbmm-izleme-komisyonu-ilk-toplantisini-yapiyor-12367d58/"
+  },
+  {
+   "id": "df006ab4",
+   "title": "Güngören'de devrilen vinç oyun parkı ile 4 araca zarar verdi",
+   "summary": "İstanbul Güngören'de inşaat çalışması sırasında devrilen vinç, çocuk oyun parkı ile 4 araçta hasara neden oldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/gungorende-devrilen-vinc-oyun-parki-ile-4-araca-zarar-verdi/4147795",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T11:12:53+00:00",
+   "url": "/haber/gungoren-de-devrilen-vinc-oyun-parki-ile-4-araca-zarar-verdi-df006ab4/"
+  },
+  {
+   "id": "ce4b1852",
+   "title": "Cumhurbaşkanı Erdoğan, Prof. Dr. Yusuf Ziya Kavakçı'nın cenaze törenine katıldı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ilahiyatçı Prof. Dr. Yusuf Ziya Kavakçı için Sakarya'da düzenlenen cenaze törenine katıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-prof-dr-yusuf-ziya-kavakcinin-cenaze-torenine-katildi-1753875",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-04140248-943537.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-04T11:09:19+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-prof-dr-yusuf-ziya-kavakci-nin-cenaze-torenine-k-ce4b1852/"
+  },
+  {
+   "id": "35c58622",
+   "title": "Dayanıklılık Standartlarını Yeniden Belirleyen HONOR X9e Pro Türkiye’de Satışa Sunuldu",
+   "summary": "3 metreden düşmeye dayanıklı, 10 metre sualtı çekimi sunan ve 11.000 mAh bataryasıyla öne çıkan HONOR X9e Pro, lansmana özel fırsatlarla Türkiye'de satışa çıktı.",
+   "link": "https://www.webtekno.com/honor-x9e-pro-turkiye-satisa-sunuldu-h229972.html",
+   "image": "https://imgrosetta.webtekno.com/file/699979/699979-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-04T11:08:57+00:00",
+   "url": "/haber/dayaniklilik-standartlarini-yeniden-belirleyen-honor-x9e-pro-turkiye-d-35c58622/"
+  },
+  {
+   "id": "c74969b4",
+   "title": "GTA 6, Xbox Satışlarını Patlama Noktasına Getirdi!",
+   "summary": "GTA 6, 19 Kasım'da çıktı. Birleşik Krallık'tan gelen ilk konsol satış verilerinde en büyük aylık artış, zam ve stok sıkıntısına rağmen satışları yüzde 263 yükselen Xbox'ta görüldü.",
+   "link": "https://www.webtekno.com/gta-6-cikisi-xbox-satislari-yuzde-263-artti-h229976.html",
+   "image": "https://imgrosetta.webtekno.com/file/699988/699988-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-04T11:08:44+00:00",
+   "url": "/haber/gta-6-xbox-satislarini-patlama-noktasina-getirdi-c74969b4/"
+  },
+  {
+   "id": "baf4c011",
+   "title": "116 suçtan aranan örgüt elebaşı hakim karşısındaydı. \"Psikolojik olarak iyi değilim\"",
+   "summary": "Yunanistan'da yakalanarak Türkiye'ye iade edilen suç örgütü elebaşının yargılanmasına başlandı. Savunma için süre isteyen sanığın tutukluluğunun devamına karar verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/116-suctan-aranan-suc-orgutu-elebasi-hakim-karsisindaydi-psikolojik-olarak-iyi-degilim-1753914",
+   "image": "https://images.ntv.com.tr/images/TUTUKLU-YARGILANAN-SUC-ORGUTU-ELEBASI-P_1641333_488055-379624.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-04T11:08:05+00:00",
+   "url": "/haber/116-suctan-aranan-orgut-elebasi-hakim-karsisindaydi-psikolojik-olarak-baf4c011/"
+  },
+  {
+   "id": "d3561ef0",
+   "title": "Tesla, Optimus Robotunun Seri Üretim Tarihi Belli Oldu",
+   "summary": "Tesla CEO’su Elon Musk, 2027 yılına kadar her 10 saniyede bir Cybercab üretmeyi ve Optimus robotları ile AI5 çiplerini seri üretime geçirmeyi hedefliyor.",
+   "link": "https://www.webtekno.com/tesla-optimus-robotunun-seri-uretim-tarihi-belli-oldu-h229967.html",
+   "image": "https://imgrosetta.webtekno.com/file/699967/699967-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-04T11:08:01+00:00",
+   "url": "/haber/tesla-optimus-robotunun-seri-uretim-tarihi-belli-oldu-d3561ef0/"
+  },
+  {
+   "id": "83113ddc",
+   "title": "Sahibinden Temiz \"Keşif Aracı Tekerleği\": Eski NASA Çalışanı, Ay Aracının Parçasını İnternetten Satmaya Çalıştı",
+   "summary": "NASA'nın eski yüklenicilerinden biri, kurumun yüz milyonlarca dolarlık VIPER Ay aracı projesine ait 40 bin dolarlık özel bir tekerleği çaldı. Sonra da tekerleği Facebook Marketplace'e 2 bin dolara koydu.",
+   "link": "https://www.webtekno.com/eski-nasa-calisani-ay-araci-tekerlegi-facebook-satis-h229966.html",
+   "image": "https://imgrosetta.webtekno.com/file/699961/699961-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-04T11:07:41+00:00",
+   "url": "/haber/sahibinden-temiz-kesif-araci-tekerlegi-eski-nasa-calisani-ay-aracinin-83113ddc/"
+  },
+  {
+   "id": "8102c6e1",
+   "title": "Günde 10 Dakika ‘Telefon Kullanmak’ Migren Ataklarını Azaltabilir: İşte Yapılan Araştırma ve Sonuçları",
+   "summary": "Norveç’te yapılan araştırmaya göre sensör destekli mobil uygulamayla günde 10 dakika egzersiz yapmak aylık migren günlerini azaltabiliyor.",
+   "link": "https://www.webtekno.com/gunde-10-dakika-telefon-kullanmak-migren-ataklarini-azaltabilir-h229963.html",
+   "image": "https://imgrosetta.webtekno.com/file/699946/699946-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-04T11:07:32+00:00",
+   "url": "/haber/gunde-10-dakika-telefon-kullanmak-migren-ataklarini-azaltabilir-iste-y-8102c6e1/"
+  },
+  {
+   "id": "947302c8",
+   "title": "Şehide acı veda. Ablasının feryadı yürek burktu",
+   "summary": "Nevşehir'de dün meydana gelen trafik kazasında şehit olan Jandarma Uzman Çavuş Ali Kandemir için Niğde'de tören düzenlendi.",
+   "link": "https://www.ntv.com.tr/turkiye/sehide-aci-veda-ablasinin-feryadi-yurek-burktu-1753920",
+   "image": "https://images.ntv.com.tr/images/şehit-mainart-796985.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-04T11:03:48+00:00",
+   "url": "/haber/sehide-aci-veda-ablasinin-feryadi-yurek-burktu-947302c8/"
+  },
+  {
+   "id": "a08ead13",
+   "title": "Anket: ABD'de İsrail'e silah gönderilmesine karşı çıkanlar 2024'ten bu yana ilk kez çoğunlukta",
+   "summary": "ABD’de yapılan bir ankete göre, İsrail'e silah gönderilmesine karşı çıkan Amerikalıların oranı 2024'ten bu yana ilk kez destekleyenleri geçti.",
+   "link": "https://www.aa.com.tr/tr/dunya/anket-abdde-israile-silah-gonderilmesine-karsi-cikanlar-2024ten-bu-yana-ilk-kez-cogunlukta/4147787",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T11:02:44+00:00",
+   "url": "/haber/anket-abd-de-israil-e-silah-gonderilmesine-karsi-cikanlar-2024-ten-bu-a08ead13/"
+  },
+  {
+   "id": "7bb2985b",
+   "title": "Habur Sınır Kapısı'nda KBRN ve patlayıcı tatbikatı yapıldı",
+   "summary": "Şırnak'ın Silopi ilçesi yakınlarındaki Habur Sınır Kapısı'nda, kimyasal, biyolojik, radyolojik, nükleer (KBRN) ve patlayıcı saha tatbikatı gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/habur-sinir-kapisinda-kbrn-ve-patlayici-tatbikati-yapildi/4147785",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T11:01:03+00:00",
+   "url": "/haber/habur-sinir-kapisi-nda-kbrn-ve-patlayici-tatbikati-yapildi-7bb2985b/"
   },
   {
    "id": "09d32ebe",
@@ -145,28 +321,6 @@
    "url": "/haber/fiat-fiyat-listesi-aralik-2026-e9149df6/"
   },
   {
-   "id": "e96a7b54",
-   "title": "Gençlik ve Spor Bakanı Bak, \"Halkbank Gençİz Zirvesi\"nin açılışına katıldı",
-   "summary": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Halkbank Gençİz Zirvesi'nin açılışında gençlere hitap etti.",
-   "link": "https://www.aa.com.tr/tr/spor/genclik-ve-spor-bakani-bak-halkbank-genciz-zirvesinin-acilisina-katildi/4147730",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T10:23:58+00:00",
-   "url": "/haber/genclik-ve-spor-bakani-bak-halkbank-genciz-zirvesi-nin-acilisina-katil-e96a7b54/"
-  },
-  {
-   "id": "48ee010c",
-   "title": "Ulaştırma ve Altyapı Bakanı Uraloğlu: Milli Elektrikli Hızlı Tren'imizi test etmeye başladık",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, saatte 225 kilometre hıza ulaşabilen \"Milli Elektrikli Hızlı Tren\"in test sürecinin başladığını belirterek, trenin gelecek yıl hizmete alınmasının planlandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ulastirma-ve-altyapi-bakani-uraloglu-milli-elektrikli-hizli-trenimizi-test-etmeye-basladik/4147726",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T10:21:20+00:00",
-   "url": "/haber/ulastirma-ve-altyapi-bakani-uraloglu-milli-elektrikli-hizli-tren-imizi-48ee010c/"
-  },
-  {
    "id": "835f2523",
    "title": "Terörsüz Türkiye süreci. Bakan Çiftçi: Bin yıllık kardeşliğimizi bozamadılar",
    "summary": "İçişleri Bakanı Mustafa Çiftçi, terörsüz Türkiye sürecinin sahada titizlikle takip edileceğini söyledi. Kardeşlik vurgusu yapan Bakan Çiftçi, \"Bin yıllık destanı bozamadılar.\" dedi.",
@@ -189,17 +343,6 @@
    "url": "/haber/tbmm-komisyonu-nun-okul-saldirilarina-iliskin-raporu-bu-ay-tamamlanaca-ebe49c94/"
   },
   {
-   "id": "131e5851",
-   "title": "Rusya'da nükleer merkezde çıkan yangında 5 kişi hayatını kaybetti",
-   "summary": "Rusya Acil Durumlar Bakanlığı, Sarov şehrindeki nükleer merkezde dün çıkan yangında 5 kişinin hayatını kaybettiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusyada-nukleer-merkezde-cikan-yanginda-5-kisi-hayatini-kaybetti/4147712",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T10:10:48+00:00",
-   "url": "/haber/rusya-da-nukleer-merkezde-cikan-yanginda-5-kisi-hayatini-kaybetti-131e5851/"
-  },
-  {
    "id": "7268d3b0",
    "title": "OECD Başekonomisti Scarpetta: Türkiye'de enflasyonun düşmesi sürdürülebilir büyümeyi destekleyecek",
    "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) Başekonomisti Stefano Scarpetta, Türkiye'de dezenflasyonun devam etmesinin daha sürdürülebilir bir ekonomik büyüme sürecini destekleyeceğini belirtti.",
@@ -220,17 +363,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T10:06:00+00:00",
    "url": "/haber/netflix-one-piece-in-yeni-versiyonunun-fragmanini-ve-yayin-tarihini-pa-609aaf66/"
-  },
-  {
-   "id": "8e3e6d44",
-   "title": "OECD, küresel büyüme tahminini yükseltti, Türkiye öngörüsünü yüzde 2,7'de sabit tuttu",
-   "summary": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) küresel ekonomiye ilişkin bu yıl için büyüme tahminini yüzde 3,2'ye çıkarırken, Türkiye için büyüme öngörüsünü yüzde 2,7'de sabit tuttu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/oecd-kuresel-buyume-tahminini-yukseltti-turkiye-ongorusunu-yuzde-2-7de-sabit-tuttu/4147694",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T10:02:57+00:00",
-   "url": "/haber/oecd-kuresel-buyume-tahminini-yukseltti-turkiye-ongorusunu-yuzde-2-7-d-8e3e6d44/"
   },
   {
    "id": "eb4d6bd6",
@@ -264,6 +396,17 @@
    "category": "teknoloji",
    "date": "2026-12-04T10:00:03+00:00",
    "url": "/haber/e-ticaret-siparislerini-yonetmek-icin-laptop-nasil-secilir-casper-nirv-3f7a276a/"
+  },
+  {
+   "id": "c042f269",
+   "title": "İçişleri Bakanı Çiftçi: Artık önümüzde Terörsüz Türkiye var",
+   "summary": "İçişleri Bakanı Çiftçi, \"Artık önümüzde Terörsüz Türkiye var. Bir zamanlar evladının yola çıkmasına kaygılanan bir ailenin, bugün aynı evlat için kendi memleketinde bir gelecek kurabilmesi, huzurun en kıymetli…",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-artik-onumuzde-terorsuz-turkiye-var/4147683",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T09:54:58+00:00",
+   "url": "/haber/icisleri-bakani-ciftci-artik-onumuzde-terorsuz-turkiye-var-c042f269/"
   },
   {
    "id": "51f58bbf",
@@ -365,17 +508,6 @@
    "url": "/haber/xiaomi-yeni-yapay-zeka-gozlugu-icin-kayit-acti-fc916214/"
   },
   {
-   "id": "b6fe7664",
-   "title": "Bakan Bayraktar, 13 bin 373 hektar maden sahasının rehabilite edildiğini bildirdi",
-   "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bugüne kadar 13 bin 373 hektar maden sahasını rehabilite ettiklerini belirterek, \"Yaklaşık 18 bin futbol sahası büyüklüğündeki bu alanlara 24 milyon ağaç diktik.\"…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-13-bin-373-hektar-maden-sahasinin-rehabilite-edildigini-bildirdi/4147590",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T09:00:33+00:00",
-   "url": "/haber/bakan-bayraktar-13-bin-373-hektar-maden-sahasinin-rehabilite-edildigin-b6fe7664/"
-  },
-  {
    "id": "c84cef8c",
    "title": "DirectStorage 1.4 yayınlandı: PC oyunlarının boyutları küçülecek",
    "summary": "Microsoft, DirectStorage 1.4 ve GACL 1.2 sürümlerini yayınladı. Yeni sıkıştırma teknolojileri, PC oyunlarının dosya boyutlarını yüzde 50'ye kadar azaltırken yükleme süreçlerini de destekliyor.",
@@ -442,17 +574,6 @@
    "url": "/haber/kahramanmaras-taki-okul-saldirisi-davasinda-ikinci-durusma-basladi-f33f4806/"
   },
   {
-   "id": "4e1025f8",
-   "title": "Bursa'nın tarihi çarşısının hafızası dijital ortama aktarılıyor",
-   "summary": "Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü Dünya Mirası Listesi'nde yer alan Bursa Tarihi Çarşı ve Hanlar Bölgesi'nin kültürel geçmişi, Bursa Uludağ Üniversitesi tarafından TÜBİTAK desteğiyle yürütülen projeyle…",
-   "link": "https://www.aa.com.tr/tr/kultur/bursanin-tarihi-carsisinin-hafizasi-dijital-ortama-aktariliyor/4147577",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T08:49:25+00:00",
-   "url": "/haber/bursa-nin-tarihi-carsisinin-hafizasi-dijital-ortama-aktariliyor-4e1025f8/"
-  },
-  {
    "id": "a812f5ea",
    "title": "Amazon Prime Aralık 2026 oyunları belli oldu",
    "summary": "Prime üyeleri bu ay altı PC oyununu ek ücret ödemeden alabilecek. Listede Warhammer 40,000: Space Marine – Master Crafted Edition da bulunuyor.",
@@ -475,6 +596,28 @@
    "url": "/haber/mustafa-suleyman-bir-testte-yapay-zeka-modelleri-islemci-onbellegi-uze-305b3a50/"
   },
   {
+   "id": "6d0d6e26",
+   "title": "130 yıllık \"La Boheme\" operası modern yorumuyla sahneye taşınıyor",
+   "summary": "Samsun Devlet Opera ve Balesi (SAMDOB), İtalyan besteci Giacomo Puccini'nin 130 yıllık \"La Boheme\" operasını modern yorumuyla sanatseverlerle buluşturacak.",
+   "link": "https://www.aa.com.tr/tr/kultur/130-yillik-la-boheme-operasi-modern-yorumuyla-sahneye-tasiniyor/4147555",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T08:39:24+00:00",
+   "url": "/haber/130-yillik-la-boheme-operasi-modern-yorumuyla-sahneye-tasiniyor-6d0d6e26/"
+  },
+  {
+   "id": "00af02c3",
+   "title": "Formula 1'de son durak Abu Dabi",
+   "summary": "Formula 1 Dünya Şampiyonası'nda heyecan, sezonun 23. ve son ayağı Abu Dabi Grand Prix'siyle tamamlanacak.",
+   "link": "https://www.aa.com.tr/tr/spor/formula-1de-son-durak-abu-dabi/4147552",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T08:37:49+00:00",
+   "url": "/haber/formula-1-de-son-durak-abu-dabi-00af02c3/"
+  },
+  {
    "id": "772327df",
    "title": "Gözaltına alınan Kürşad Oğuz hakkında yeni gelişme",
    "summary": "Kayyum atanan Halk TV'nin sahibi Cafer Mahiroğlu hakkında yürütülen soruşturmada gözaltına alınan Kürşad Oğuz adliyeye sevk edildi.",
@@ -484,6 +627,17 @@
    "category": "gundem",
    "date": "2026-12-04T08:36:43+00:00",
    "url": "/haber/gozaltina-alinan-kursad-oguz-hakkinda-yeni-gelisme-772327df/"
+  },
+  {
+   "id": "ecb2c4ac",
+   "title": "Filistinli Hristiyanlar, İsraillilerin saldırılarına rağmen topraklarını terk etmeyeceklerini belirtiyor",
+   "summary": "Filistin topraklarını gasbeden İsraillilerin kutsallarına saldırılar düzenlediği Filistinli Hristiyanlar, tüm baskı ve saldırılara rağmen topraklarını terk etmeyecekleri mesajını verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistinli-hristiyanlar-israillilerin-saldirilarina-ragmen-topraklarini-terk-etmeyeceklerini-belirtiyor/4147544",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T08:31:19+00:00",
+   "url": "/haber/filistinli-hristiyanlar-israillilerin-saldirilarina-ragmen-topraklarin-ecb2c4ac/"
   },
   {
    "id": "b666a2cc",
@@ -563,17 +717,6 @@
    "url": "/haber/amerika-cinli-otomobilleri-yasaklayacak-c858e004/"
   },
   {
-   "id": "2320b9d2",
-   "title": "Adana Demirspor'un Avrupa kupalarından 3. Lig'e uzanan düşüşü",
-   "summary": "Futbolda geçmişte Süper Lig ve Avrupa Konferans Ligi'nde başarı arayan Adana Demirspor, FIFA'nın uyguladığı puan silme cezalarının da etkisiyle kötü gidişatını durduramayarak 3. Lig'e düştü.",
-   "link": "https://www.aa.com.tr/tr/spor/adana-demirsporun-avrupa-kupalarindan-3-lige-uzanan-dususu/4147511",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T08:15:07+00:00",
-   "url": "/haber/adana-demirspor-un-avrupa-kupalarindan-3-lig-e-uzanan-dususu-2320b9d2/"
-  },
-  {
    "id": "6acb56aa",
    "title": "249 TL Değerindeki Oyun Epic Games'te Bu Hafta Ücretsiz Oldu [3-10 Aralık]",
    "summary": "Epic Games'in bu hafta ücretsiz vereceği yeni oyun belli oldu. Her hafta oyuncuları yeni ücretsiz oyunlarla mutlu eden Epic Games peki bu hafta hangi oyunu ücretsiz yaptı?",
@@ -583,17 +726,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T08:07:26+00:00",
    "url": "/haber/249-tl-degerindeki-oyun-epic-games-te-bu-hafta-ucretsiz-oldu-3-10-aral-6acb56aa/"
-  },
-  {
-   "id": "58b858f9",
-   "title": "Türk Telekomlu basketbolcu Shaquielle McKissic'in Türkiye ile bağı çok güçlü",
-   "summary": "Türk Telekom'un ABD asıllı Azerbaycan vatandaşı basketbolcusu Shaquielle McKissic, Türkiye'yi evi gibi gördüğünü ve Türk kültürüyle güçlü bir bağ kurduğunu söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/turk-telekomlu-basketbolcu-shaquielle-mckissicin-turkiye-ile-bagi-cok-guclu/4147489",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T08:07:20+00:00",
-   "url": "/haber/turk-telekomlu-basketbolcu-shaquielle-mckissic-in-turkiye-ile-bagi-cok-58b858f9/"
   },
   {
    "id": "7fab0949",
@@ -627,17 +759,6 @@
    "category": "gundem",
    "date": "2026-12-04T08:05:18+00:00",
    "url": "/haber/bitcoin-iki-yilin-en-dusuk-seviyesine-geriledi-24361be7/"
-  },
-  {
-   "id": "29762d65",
-   "title": "Kalça çıkığı nedeniyle yürümede güçlük çeken Elfida, teniste başarılarına yenilerini eklemek için çalışıyor",
-   "summary": "Kalça çıkığı nedeniyle yürümede güçlük çeken 18 yaşındaki Şırnaklı Elfida Algit, teniste başarılarına yenilerini eklemek için çalışıyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/kalca-cikigi-nedeniyle-yurumede-gucluk-ceken-elfida-teniste-basarilarina-yenilerini-eklemek-icin-calisiyor/4147483",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T08:05:13+00:00",
-   "url": "/haber/kalca-cikigi-nedeniyle-yurumede-gucluk-ceken-elfida-teniste-basarilari-29762d65/"
   },
   {
    "id": "bcf6d53f",
@@ -816,15 +937,15 @@
    "url": "/haber/netflix-aralik-2026-yeni-dizi-ve-filmleri-01f6cfa2/"
   },
   {
-   "id": "02cd169d",
-   "title": "Trabzon'un ünlü köpeğinin nesli tükenmekten kurtuldu. Gürcistan da tescil ettirmek istiyor",
-   "summary": "Nesli tükenme noktasına gelen Zerdeva köpeğinin sayısı yeniden artıyor. Henüz Türkiye'de tescil edilmeyen köpeği Gürcistan da sahiplenmeye çalışıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-trabzonun-unlu-kopeginin-nesli-tukenmekten-kurtuldu-gurcistan-da-tescil-ettirmek-istiyor-1753870",
-   "image": "https://images.ntv.com.tr/images/AW846375_02-858267.jpg",
-   "source": "ntv.com.tr",
+   "id": "85960eb9",
+   "title": "İlahiyatçı Yusuf Ziya Kavakçı Sakarya'da son yolculuğuna uğurlandı",
+   "summary": "İlahiyat akademisyeni ve yazar Prof. Dr. Yusuf Ziya Kavakçı, Sakarya'da Cumhurbaşkanı Recep Tayyip Erdoğan'ın da katıldığı törenle son yolculuğuna uğurlandı.",
+   "link": "https://www.trthaber.com/haber/gundem/ilahiyatci-yusuf-ziya-kavakci-sakaryada-son-yolculuguna-ugurlandi-965417.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/kavakci-2508552.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-12-04T06:55:27+00:00",
-   "url": "/haber/trabzon-un-unlu-kopeginin-nesli-tukenmekten-kurtuldu-gurcistan-da-tesc-02cd169d/"
+   "date": "2026-12-04T06:54:00+00:00",
+   "url": "/haber/ilahiyatci-yusuf-ziya-kavakci-sakarya-da-son-yolculuguna-ugurlandi-85960eb9/"
   },
   {
    "id": "b1214a3b",
@@ -882,39 +1003,6 @@
    "url": "/haber/made-in-europe-kurallari-avrupali-elektrikli-otomobilleri-vurabilir-1e00ae3d/"
   },
   {
-   "id": "262921e4",
-   "title": "Son dakika Hatay'da deprem mi oldu? Az önce deprem Hatay'da nerede oldu? Hatay deprem Kandilli ve AFAD son depremler listesi 04 Aralık 2026",
-   "summary": "Son dakika Hatay deprem haberleri.. Hatay'da deprem mi oldu? Az önce deprem Hatay'da nerede oldu? Hatay Kandilli ve AFAD son depremler.. 04 Aralık 2026 Hatay deprem son dakika haberleri haberin detayında... Artçı deprem…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-hatayda-deprem-mi-oldu-az-once-deprem-hatayda-nerede-oldu-hatay-deprem-kandilli-ve-afad-son-depremler-listesi-04-aralik-2026-1753866",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-04T06:30:00+00:00",
-   "url": "/haber/son-dakika-hatay-da-deprem-mi-oldu-az-once-deprem-hatay-da-nerede-oldu-262921e4/"
-  },
-  {
-   "id": "904d9a8b",
-   "title": "Meta Muse Charm tanıtıldı: Fiyatı ve özellikleri",
-   "summary": "Meta, kişisel yapay zeka ajanı Muse için tasarladığı ilk cihaz Muse Charm'ı satışa çıkardı. Cebe sığan cihaz, 2 inç OLED ekran, 5G bağlantı ve iki kamerayla geliyor.",
-   "link": "https://shiftdelete.net/meta-muse-charm-fiyati-ozellikleri",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/meta-muse-charm-kapak-0412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-04T06:26:15+00:00",
-   "url": "/haber/meta-muse-charm-tanitildi-fiyati-ve-ozellikleri-904d9a8b/"
-  },
-  {
-   "id": "b20f7e3d",
-   "title": "Hatay'da 4 büyüklüğünde deprem",
-   "summary": "Hatay'ın Samandağ ilçesi açıklarında 4 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/hatayda-4-buyuklugunde-deprem-1753862",
-   "image": "https://images.ntv.com.tr/images/deprem-802935.webp",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-04T06:18:21+00:00",
-   "url": "/haber/hatay-da-4-buyuklugunde-deprem-b20f7e3d/"
-  },
-  {
    "id": "8b8212e9",
    "title": "Prens 4. sezondan ilk tanıtım geldi",
    "summary": "Dijital platformların en beğenilen yerli yapımları arasına girmeyi başaran Prens dizisi hız kesmeden devam ediyor. Dördüncü sezon için ilk tanıtım videosu paylaşıldı.",
@@ -957,17 +1045,6 @@
    "category": "gundem",
    "date": "2026-12-04T00:51:40+00:00",
    "url": "/haber/rekor-kiran-el-nino-kuresel-sicakliklari-yeni-zirvelere-tasiyor-ac1f9ae0/"
-  },
-  {
-   "id": "12367d58",
-   "title": "TBMM İzleme Komisyonu ilk toplantısını yapacak",
-   "summary": "İktidarın \"Terörsüz Türkiye\", DEM Parti'nin \"Barış ve Demokratik Toplum\" olarak adlandırdığı çözüm süreci kapsamında Türkiye Büyük Millet Meclisi'nde (TBMM) kurulan İzleme Komisyonu ilk toplantısını bugün saat 14.00'te…",
-   "link": "https://www.bbc.com/turkce/articles/ckx28dd9j54zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/763c/live/c13edc10-ee2c-11f1-91b4-2768c76e3792.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-04T00:44:34+00:00",
-   "url": "/haber/tbmm-izleme-komisyonu-ilk-toplantisini-yapacak-12367d58/"
   },
   {
    "id": "79bfd47e",
@@ -1080,28 +1157,6 @@
    "url": "/haber/butun-internet-hacklendi-soylentileri-hakkinda-her-sey-neden-korkmali-44883881/"
   },
   {
-   "id": "1eb7d892",
-   "title": "Hyundai, Elektrikli Araçlarda Menzil Sorununu Yeni Santa Fe ile Çözecek: İşte Menzili ve Özellikleri!",
-   "summary": "Hyundai, 966 kilometrenin üzerinde menzil sunan ilk menzili artırılmış elektrikli SUV modeli yeni Santa Fe EREV’i 2027 yılında satışa sunuyor.",
-   "link": "https://www.webtekno.com/hyundai-menzil-sorununu-yeni-santa-fe-ile-cozecek-h229933.html",
-   "image": "https://imgrosetta.webtekno.com/file/699853/699853-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-03T14:44:27+00:00",
-   "url": "/haber/hyundai-elektrikli-araclarda-menzil-sorununu-yeni-santa-fe-ile-cozecek-1eb7d892/"
-  },
-  {
-   "id": "97b08857",
-   "title": "Telefon Alacaklar Dikkat: Fiyatlar %30 Artabilir, Ucuz Modeller Tarihe Karışabilir!",
-   "summary": "Küresel bellek krizi, akıllı telefon ve bilgisayar pazarını son yılların en sert daralmalarından birine sürüklüyor.",
-   "link": "https://www.webtekno.com/telefon-fiyatlari-artabilir-ucuz-modeller-tarihe-karisabilir-h229925.html",
-   "image": "https://imgrosetta.webtekno.com/file/699883/699883-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-03T14:44:21+00:00",
-   "url": "/haber/telefon-alacaklar-dikkat-fiyatlar-30-artabilir-ucuz-modeller-tarihe-ka-97b08857/"
-  },
-  {
    "id": "5a21647c",
    "title": "Baklava ve yoğurt UNESCO İnsanlık Mirası listesine girdi",
    "summary": "Baklava ve yoğurt, Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Somut Olmayan Kültürel Miras listesine girdi.",
@@ -1111,39 +1166,6 @@
    "category": "gundem",
    "date": "2026-12-03T14:06:08+00:00",
    "url": "/haber/baklava-ve-yogurt-unesco-insanlik-mirasi-listesine-girdi-5a21647c/"
-  },
-  {
-   "id": "56939b16",
-   "title": "LG, Tekerlekleri Bırakıyor: İki Bacaklı İnsansı Robotu CLOiD, CES 2027'de Tanıtılacak",
-   "summary": "LG, daha önce tekerlekli prototipiyle tanıttığı insansı robotu CLOiD'i bu kez iki bacaklı tasarımıyla CES 2027'de sergilemeye hazırlanıyor.",
-   "link": "https://www.webtekno.com/lg-iki-bacakli-insansi-robot-cloid-ces-2027-h229924.html",
-   "image": "https://imgrosetta.webtekno.com/file/699875/699875-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-03T13:38:30+00:00",
-   "url": "/haber/lg-tekerlekleri-birakiyor-iki-bacakli-insansi-robotu-cloid-ces-2027-de-56939b16/"
-  },
-  {
-   "id": "8ca8a618",
-   "title": "Honda Alpha Tanıtıldı: İşte Fiyatı ve Özellikleri",
-   "summary": "Honda, 502 kilometre menzil sunan ve batarya kiralama seçeneğiyle başlangıç maliyetini yarı yarıya düşüren yeni elektrikli SUV modeli Honda Alpha’yı tanıttı.",
-   "link": "https://www.webtekno.com/honda-alpha-tanitildi-iste-fiyati-ve-ozellikleri-h229918.html",
-   "image": "https://imgrosetta.webtekno.com/file/699844/699844-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-03T13:38:27+00:00",
-   "url": "/haber/honda-alpha-tanitildi-iste-fiyati-ve-ozellikleri-8ca8a618/"
-  },
-  {
-   "id": "a2d5870e",
-   "title": "Dev Şirketlerin Ardından Elon Musk da Konuştu: Bitcoin Şifre Tehdidinden Etkilenecek mi?",
-   "summary": "Elon Musk yapay zekâ gelişmelerinin Bitcoin şifrelemesini tehdit edebileceği konusunda uyarılarda bulundu.",
-   "link": "https://www.webtekno.com/bitcoin-sifre-tehdidinden-etkilenecek-mi-h229921.html",
-   "image": "https://imgrosetta.webtekno.com/file/699877/699877-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-03T13:38:24+00:00",
-   "url": "/haber/dev-sirketlerin-ardindan-elon-musk-da-konustu-bitcoin-sifre-tehdidinde-a2d5870e/"
   },
   {
    "id": "71541fcb",
@@ -1177,17 +1199,6 @@
    "category": "gundem",
    "date": "2026-12-03T11:36:00+00:00",
    "url": "/haber/cuhmurbaskani-erdogan-biz-varsak-engel-yok-diyoruz-1b0ba51e/"
-  },
-  {
-   "id": "a054a023",
-   "title": "Teknoloji devlerinden, yapay zeka tehdidine yönelik gelişmiş önlem çağrısı: 'Bu bir tatbikat değil'",
-   "summary": "OpenAI, Anthropic, Microsoft ve Google, kuruluşların ve organizasyonların şifreleme standartlarını güçlendirmesi çağrısında bulunan teknoloji devleri arasında yer alıyor.",
-   "link": "https://www.bbc.com/turkce/articles/cmqlq45p4l1do?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-03T11:08:07+00:00",
-   "url": "/haber/teknoloji-devlerinden-yapay-zeka-tehdidine-yonelik-gelismis-onlem-cagr-a054a023/"
   },
   {
    "id": "b7f858cc",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-03T00:35:33+00:00",
    "url": "/haber/uzayda-yapay-zeka-veri-merkezleri-doga-dostu-mu-riskli-bir-deney-mi-b542913a/"
-  },
-  {
-   "id": "3b0f1583",
-   "title": "Engelsiz Türkiye için yol haritası belirlendi",
-   "summary": "Aile ve Sosyal Hizmetler Bakanlığı koordinasyonunda katılımcı bir anlayışla hazırlanan ve 2026-2030 yıllarını kapsayan II. Engelli Hakları Ulusal Eylem Planı ile hayatın tüm alanlarında engellerin kaldırılması ve…",
-   "link": "https://www.trthaber.com/haber/gundem/engelsiz-turkiye-icin-yol-haritasi-belirlendi-965259.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/engelliler-destek-2508393.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-02T22:02:00+00:00",
-   "url": "/haber/engelsiz-turkiye-icin-yol-haritasi-belirlendi-3b0f1583/"
   }
  ]
 }
