@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-04T04:30:57.199005+00:00",
+ "updated": "2026-12-04T05:01:00.520147+00:00",
  "items": [
+  {
+   "id": "bf940f39",
+   "title": "Filistinli kurum, İsrail’in Batı Şeria’nın güneyinde 438 dönüm araziye el koyduğunu açıkladı",
+   "summary": "Filistin Kurtuluş Örgütü'ne bağlı Ayrım (Utanç) Duvarı ve Yahudi Yerleşim Birimleriyle Mücadele Konseyi, İsrail makamlarının işgal altındaki Batı Şeria’nın güneyinde yer alan El Halil’de 438 dönüm araziyi \"devlet…",
+   "link": "https://www.aa.com.tr/tr/dunya/filistinli-kurum-israil-in-bati-seria-nin-guneyinde-438-donum-araziye-el-koydugunu-acikladi/4147333",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T04:55:09+00:00",
+   "url": "/haber/filistinli-kurum-israil-in-bati-seria-nin-guneyinde-438-donum-araziye-bf940f39/"
+  },
+  {
+   "id": "073b431b",
+   "title": "Şirketler artık yapay zeka modellerini kendi veri merkezlerinde çalıştırabilecek",
+   "summary": "AWS, OpenAI ve Anthropic iş birliğiyle şirketler, hassas verilerini dışarı çıkarmadan gelişmiş yapay zeka modellerini kendi veri merkezlerinde çalıştırabilecek.",
+   "link": "https://www.donanimhaber.com/sirketler-yapay-zekayi-artik-kendi-sunucularinda-calistirabilecek--213703",
+   "image": "https://www.donanimhaber.com/images/images/haber/213703/1200x675sirketler-yapay-zekayi-artik-kendi-sunucularinda-calistirabilecek.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-04T04:51:17+00:00",
+   "url": "/haber/sirketler-artik-yapay-zeka-modellerini-kendi-veri-merkezlerinde-calist-073b431b/"
+  },
+  {
+   "id": "1f277e76",
+   "title": "Prens 4. sezon fragmanı yayınlandı",
+   "summary": "HBO Max, Giray Altınok'un başrolündeki Prens dizisinin dördüncü sezonundan ilk tanıtımı yayınladı. Tanıtımda üçüncü sezon finalinde Prens'in kollarında yere yığılan Hasharia yeniden görünüyor.",
+   "link": "https://shiftdelete.net/prens-4-sezon-ilk-tanitim-hbo-max",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/prens-4-sezon-kapak-0412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-04T04:49:55+00:00",
+   "url": "/haber/prens-4-sezon-fragmani-yayinlandi-1f277e76/"
+  },
+  {
+   "id": "06f6d458",
+   "title": "ASELSAN'ın lazer güdüm kitleri envantere girdi",
+   "summary": "ASELSAN, LGK-82 ve LGK-84 lazer güdüm kitlerini Hava Kuvvetleri Komutanlığına teslim etti. MKE de MK-84 uçak bombasıyla birlikte kara ve hava unsurlarına yeni mühimmat gönderdi.",
+   "link": "https://shiftdelete.net/aselsan-lgk-82-84-lazer-gudum-kiti-mk-84-teslimati",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/aselsan-lgk-kapak-0412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-04T04:43:59+00:00",
+   "url": "/haber/aselsan-in-lazer-gudum-kitleri-envantere-girdi-06f6d458/"
+  },
   {
    "id": "8d57aab4",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 04 Aralık 2026",
@@ -14,25 +58,36 @@
   },
   {
    "id": "c61a2593",
-   "title": "Windows 11 açılış hatası eski sürücüden çıktı",
+   "title": "Windows 11 açılış hatası neden kaynaklanıyor belli oldu",
    "summary": "Microsoft, Windows 11'de görülen açılış hatasının kaynağını eski bir disk yazma sürücüsü olarak belirledi. Sorun, Photoshop Elements 9 ile eski Roxio ve Corel yazılımlarının kurduğu PxHlpa64.sys dosyasından…",
    "link": "https://shiftdelete.net/windows-11-acilis-hatasi-pxhlpa64-surucu",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/windows-11-acilis-hatasi-kapak-0412.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-04T04:21:35+00:00",
-   "url": "/haber/windows-11-acilis-hatasi-eski-surucuden-cikti-c61a2593/"
+   "url": "/haber/windows-11-acilis-hatasi-neden-kaynaklaniyor-belli-oldu-c61a2593/"
+  },
+  {
+   "id": "6ebb89ba",
+   "title": "Arap Koalisyonu: Husilerin Riyad bölgesine fırlattığı seyir füzesi imha edildi",
+   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, Husilerin Suudi Arabistan’ın Riyad bölgesine fırlattığı seyir füzesinin hava savunma sistemlerince engellenerek imha edildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-riyad-bolgesine-firlattigi-seyir-fuzesi-imha-edildi/4147331",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T04:04:26+00:00",
+   "url": "/haber/arap-koalisyonu-husilerin-riyad-bolgesine-firlattigi-seyir-fuzesi-imha-6ebb89ba/"
   },
   {
    "id": "9a253a04",
-   "title": "Ekran kartı sevkiyatları düştü, AMD pay kaptı",
+   "title": "Ekran kartı satışları ne durumda?",
    "summary": "Ekran kartı pazarı, yapay zeka kaynaklı bellek ve bileşen zamlarının etkisiyle üçüncü çeyrekte daraldı. Küçülen pazarda AMD payını büyütürken Nvidia bir miktar geriledi.",
    "link": "https://shiftdelete.net/ekran-karti-sevkiyatlari-dustu-amd-nvidia-pazar-payi",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/gpu-sevkiyat-kapak-0412.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-04T03:52:15+00:00",
-   "url": "/haber/ekran-karti-sevkiyatlari-dustu-amd-pay-kapti-9a253a04/"
+   "url": "/haber/ekran-karti-satislari-ne-durumda-9a253a04/"
   },
   {
    "id": "e3544596",
@@ -286,28 +341,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T20:17:00+00:00",
    "url": "/haber/cin-125-mm-tank-topundan-firlatilan-yeni-bir-iha-gelistirdi-a6ca7f3b/"
-  },
-  {
-   "id": "855329ad",
-   "title": "Filistin Esirler Cemiyeti: İsrail hapishane yönetimi Filistinli esirlere köpek şampuanı veriyor",
-   "summary": "Filistin Esirler Cemiyeti, İsrail Cezaevleri İdaresinin uyuz hastalığının yayıldığı cezaevlerinde Filistinli esirlere köpekler için üretilen şampuanlar verdiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-esirler-cemiyeti-israil-hapishane-yonetimi-filistinli-esirlere-kopek-sampuani-veriyor/4147254",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T20:12:48+00:00",
-   "url": "/haber/filistin-esirler-cemiyeti-israil-hapishane-yonetimi-filistinli-esirler-855329ad/"
-  },
-  {
-   "id": "59d58dc0",
-   "title": "Anadolu Efes, sahasında Valencia Basket'e 79-78 mağlup oldu",
-   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında Anadolu Efes, sahasında İspanya ekibi Valencia Basket'e 79-78 mağlup oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/anadolu-efes-sahasinda-valencia-baskete-79-78-maglup-oldu/4147252",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T19:59:06+00:00",
-   "url": "/haber/anadolu-efes-sahasinda-valencia-basket-e-79-78-maglup-oldu-59d58dc0/"
   },
   {
    "id": "16200d06",
@@ -574,17 +607,6 @@
    "url": "/haber/bakan-ciftci-diyarbakir-da-kaymakamlara-terorsuz-turkiye-yi-anlatacak-388c4313/"
   },
   {
-   "id": "5df9f95c",
-   "title": "Sonra Gözler Görür'den resmi fragman geldi",
-   "summary": "Netflix, Hikmet Hükümenoğlu'nun romanından uyarlanan Sonra Gözler Görür'ün resmi fragmanını yayınladı. Ece Yörenç imzalı dizi, sakin bir kasabadaki gizemli bir ölümü konu alıyor.",
-   "link": "https://shiftdelete.net/sonra-gozler-gorur-resmi-fragman-netflix",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/sonra-gozler-gorur-kapak-0312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-03T16:46:23+00:00",
-   "url": "/haber/sonra-gozler-gorur-den-resmi-fragman-geldi-5df9f95c/"
-  },
-  {
    "id": "41af7083",
    "title": "Ukraynalı mühendisler, dronlar için soğuğa dayanıklı batarya geliştirdi",
    "summary": "Ukraynalı mühendisler, -20 derece sıcaklıkta kapasitesinin yüzde 90'ını koruyabilen yeni bataryalar geliştirdi. Ekip, eski bataryalardan yenilerini üretmek için de çalışıyor.",
@@ -596,17 +618,6 @@
    "url": "/haber/ukraynali-muhendisler-dronlar-icin-soguga-dayanikli-batarya-gelistirdi-41af7083/"
   },
   {
-   "id": "ead3baa3",
-   "title": "Ford yeni nesil BlueCruise sistemini tanıttı",
-   "summary": "Ford, yeni nesil BlueCruise ile otoyolda rampadan rampaya eller serbest sürüş sunacak. Sistem ilk olarak 28.350 dolarlık elektrikli pikap Fathom ile yollara çıkacak.",
-   "link": "https://shiftdelete.net/ford-bluecruise-yeni-nesil-eller-serbest-surus",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/03/ford-bluecruise-yeni-nesil-kapak-0312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-03T16:31:47+00:00",
-   "url": "/haber/ford-yeni-nesil-bluecruise-sistemini-tanitti-ead3baa3/"
-  },
-  {
    "id": "6e051429",
    "title": "100 saatten fazla elektrik sağlayabilen bataryada testler başladı",
    "summary": "Noon Energy, 100 saatten uzun süre elektrik sağlayabilen bataryasını test ediyor. 10 MWh kapasiteli sistemin güneş enerjisiyle kesintisiz elektrik sunması hedefleniyor.",
@@ -616,17 +627,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T16:28:00+00:00",
    "url": "/haber/100-saatten-fazla-elektrik-saglayabilen-bataryada-testler-basladi-6e051429/"
-  },
-  {
-   "id": "89ac414b",
-   "title": "Bellek krizi: Akıllı telefon fiyatları yüzde 30 daha artabilir",
-   "summary": "Küresel RAM krizi akıllı telefon ve bilgisayar pazarında tarihi daralmaya yol açabilir. Akıllı telefon sevkiyatları 2027'de 1 milyar adedin altına düşerken cihaz fiyatları yüzde 30'a kadar artabilir.",
-   "link": "https://www.donanimhaber.com/bellek-krizi-akilli-telefon-fiyatlari-yuzde-30-daha-artabilir--213745",
-   "image": "https://www.donanimhaber.com/images/images/haber/213745/1200x675bellek-krizi-akilli-telefon-fiyatlari-yuzde-30-daha-artabilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-03T16:06:00+00:00",
-   "url": "/haber/bellek-krizi-akilli-telefon-fiyatlari-yuzde-30-daha-artabilir-89ac414b/"
   },
   {
    "id": "a3310e43",
