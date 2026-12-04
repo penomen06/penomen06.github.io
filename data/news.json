@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:01:07.189211+00:00",
+ "updated": "2026-12-04T00:31:01.604214+00:00",
  "items": [
   {
    "id": "8d57aab4",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-04T00:00:00+00:00",
+   "date": "2026-12-04T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8d57aab4/"
+  },
+  {
+   "id": "c1305c43",
+   "title": "Haiti'de güvenlik güçleri, 2 yıldır çetelerin kontrolündeki Ulusal Cezaevini geri aldı",
+   "summary": "Haiti Silahlı Kuvvetleri (FAd'H), düzenlenen operasyonla, yaklaşık iki yıldır çetelerin kontrolünde bulunan başkent Port-au-Prince'teki ülkenin en büyük cezaevi olan Ulusal Cezaevi'nin kontrolünü yeniden ele…",
+   "link": "https://www.aa.com.tr/tr/dunya/haitide-guvenlik-gucleri-2-yildir-cetelerin-kontrolundeki-ulusal-cezaevini-geri-aldi/4147324",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T00:11:13+00:00",
+   "url": "/haber/haiti-de-guvenlik-gucleri-2-yildir-cetelerin-kontrolundeki-ulusal-ceza-c1305c43/"
   },
   {
    "id": "9582e224",
@@ -220,17 +231,6 @@
    "category": "teknoloji",
    "date": "2026-12-03T19:56:00+00:00",
    "url": "/haber/cin-insansi-robot-askerini-tanitti-yaninda-robot-kurtlari-var-16200d06/"
-  },
-  {
-   "id": "61078c59",
-   "title": "ABD'de hukuka aykırı bulunan tarifelerin iadesi için Trump yönetimine dava",
-   "summary": "Hukuka aykırı olduğuna hükmedilen \"122. Bölüm\" tarifelerinin tüm ithalatçılara iade edilmesine ilişkin ABD Başkanı Donald Trump yönetimine karşı toplu dava açılması için başvuruda bulunuldu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-hukuka-aykiri-bulunan-tarifelerin-iadesi-icin-trump-yonetimine-dava/4147249",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-03T19:53:28+00:00",
-   "url": "/haber/abd-de-hukuka-aykiri-bulunan-tarifelerin-iadesi-icin-trump-yonetimine-61078c59/"
   },
   {
    "id": "8cb5a4ad",
