@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:01:06.755589+00:00",
+ "updated": "2026-12-04T22:30:58.602655+00:00",
  "items": [
   {
    "id": "e717be2b",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-04T22:00:00+00:00",
+   "date": "2026-12-04T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e717be2b/"
+  },
+  {
+   "id": "163eda77",
+   "title": "Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
+   "summary": "Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sistemi devreye girdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4148493",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T22:22:46+00:00",
+   "url": "/haber/suudi-arabistan-in-baskenti-riyad-da-saldiri-tehdidine-karsi-erken-uya-163eda77/"
+  },
+  {
+   "id": "42d17ae4",
+   "title": "Ukrayna: Rusya'nın Kiev'e düzenlediği saldırıda 2 kişi öldü, 12 kişi yaralandı",
+   "summary": "Ukrayna Devlet Acil Durum Servisi (DSNS), Rus ordusunun başkent Kiev'e düzenlediği saldırıda ilk belirlemelere göre 2 kişinin öldüğünü, 12 kişinin de yaralandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-kieve-duzenledigi-saldirida-2-kisi-oldu-12-kisi-yaralandi/4148485",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T21:58:25+00:00",
+   "url": "/haber/ukrayna-rusya-nin-kiev-e-duzenledigi-saldirida-2-kisi-oldu-12-kisi-yar-42d17ae4/"
   },
   {
    "id": "5ff43822",
@@ -99,6 +121,50 @@
    "category": "gundem",
    "date": "2026-12-04T21:23:51+00:00",
    "url": "/haber/halk-tv-sorusturmasinda-gazeteci-kursad-oguz-a-ev-hapsi-b666a2cc/"
+  },
+  {
+   "id": "3d882a1b",
+   "title": "İskilip'te depreme yakalanan madenciler yaşadıklarını anlattı",
+   "summary": "Çorum'un İskilip ilçesindeki bir maden ocağında çalışan madenciler, ilçede dün meydana gelen 5,5 büyüklüğündeki depreme vardiya değişiminde yakalandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/iskilipte-depreme-yakalanan-madenciler-yasadiklarini-anlatti/4148460",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T21:06:47+00:00",
+   "url": "/haber/iskilip-te-depreme-yakalanan-madenciler-yasadiklarini-anlatti-3d882a1b/"
+  },
+  {
+   "id": "c261a231",
+   "title": "Türkiye'nin bağımlılıkla mücadelesi 16 ciltlik eserde toplandı",
+   "summary": "Türkiye'nin 81 ilinden 130'u akademisyen olan 400 kişinin görüş ve deneyimlerinden yararlanılarak hazırlanan 16 ciltlik \"Türkiye Bağımlılığı Konuşuyor\" külliyatı, bağımlılıkla mücadeleye toplumsal ve bilimsel açıdan…",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiyenin-bagimlilikla-mucadelesi-16-ciltlik-eserde-toplandi/4148459",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T21:06:03+00:00",
+   "url": "/haber/turkiye-nin-bagimlilikla-mucadelesi-16-ciltlik-eserde-toplandi-c261a231/"
+  },
+  {
+   "id": "21031f05",
+   "title": "Enerji dönüşümü ve elektrifikasyon madenciliğin önemini öne çıkarıyor",
+   "summary": "Küresel enerji dönüşümü hız kazanırken, madencilik sektörü temiz elektrifikasyon hedeflerine ulaşılmasından sürdürülebilir bir geleceğin inşasına kadar uzanan süreçte stratejik rol üstleniyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-donusumu-ve-elektrifikasyon-madenciligin-onemini-one-cikariyor/4148457",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T21:05:45+00:00",
+   "url": "/haber/enerji-donusumu-ve-elektrifikasyon-madenciligin-onemini-one-cikariyor-21031f05/"
+  },
+  {
+   "id": "4056ee5a",
+   "title": "Oyun arkadaşına dönüşen yapay zekalı oyuncaklar çocuklar için güvenlik ve mahremiyet riski taşıyor",
+   "summary": "Çocuklarla sohbet eden, sorularını yanıtlayan, hikayeler anlatan ve duygusal bağ kurabilen yeni nesil yapay zekalı oyuncaklar giderek yaygınlaşırken çocukların güvenliği ve mahremiyeti ile ilgili sorular da gündeme…",
+   "link": "https://www.aa.com.tr/tr/dunya/oyun-arkadasina-donusen-yapay-zekali-oyuncaklar-cocuklar-icin-guvenlik-ve-mahremiyet-riski-tasiyor/4148453",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T21:04:03+00:00",
+   "url": "/haber/oyun-arkadasina-donusen-yapay-zekali-oyuncaklar-cocuklar-icin-guvenlik-4056ee5a/"
   },
   {
    "id": "5ef6a770",
@@ -299,17 +365,6 @@
    "url": "/haber/galaxy-z-trifold-2-nin-anakarti-goruldu-c8a75e2d/"
   },
   {
-   "id": "91129ed5",
-   "title": "AB'nin UCM'yi ABD yaptırımlarından koruyacak \"Engelleme Tüzüğü\"ne ilişkin belirsizlik sürüyor",
-   "summary": "AB Komisyonunun Demokrasi, Adalet, Hukukun Üstünlüğü ve Tüketicinin Korunmasından Sorumlu Üyesi McGrath, UCM'ye yönelik ABD yaptırımlarına karşı AB'nin \"engelleme mevzuatını\" devreye alıp almayacağına ilişkin soruya net…",
-   "link": "https://www.aa.com.tr/tr/dunya/abnin-ucmyi-abd-yaptirimlarindan-koruyacak-engelleme-tuzugune-iliskin-belirsizlik-suruyor/4148336",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T18:51:11+00:00",
-   "url": "/haber/ab-nin-ucm-yi-abd-yaptirimlarindan-koruyacak-engelleme-tuzugu-ne-ilisk-91129ed5/"
-  },
-  {
    "id": "8aa8b6aa",
    "title": "Togg TruOS güncellemesi gelecek hafta başlıyor",
    "summary": "Togg, yeni TruOS yazılım güncellemesini gelecek haftadan itibaren akıllı cihazlara tanımlamaya başlayacak. Profilinizin ve kişisel ayarlarınızın sıfırlanmaması için önce Trustore uygulamasını bir kez açmanız gerekiyor.",
@@ -321,17 +376,6 @@
    "url": "/haber/togg-truos-guncellemesi-gelecek-hafta-basliyor-8aa8b6aa/"
   },
   {
-   "id": "bbba5a7a",
-   "title": "Bitcoin 50 bin doların altına gerileyerek Ağustos 2024'ten bu yana en düşük seviyesini gördü",
-   "summary": "Yapay zeka modelleri ve kuantum bilgisayarların kripto paraların temelini oluşturan şifreleme sistemlerini kırabileceğine yönelik endişeler ile kurumsal fonlarda yaşanan sert para çıkışlarının etkisiyle bitcoinin fiyatı…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-50-bin-dolarin-altina-gerileyerek-agustos-2024ten-bu-yana-en-dusuk-seviyesini-gordu/4148331",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T18:47:41+00:00",
-   "url": "/haber/bitcoin-50-bin-dolarin-altina-gerileyerek-agustos-2024-ten-bu-yana-en-bbba5a7a/"
-  },
-  {
    "id": "157420c1",
    "title": "Kooperatif davası. Tunç Soyer dahil 14 sanığa tahliye kararı",
    "summary": "İzmir'deki kooperatif davasında eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer dahil 14 sanık tahliye edildi.",
@@ -341,17 +385,6 @@
    "category": "gundem",
    "date": "2026-12-04T18:44:42+00:00",
    "url": "/haber/kooperatif-davasi-tunc-soyer-dahil-14-saniga-tahliye-karari-157420c1/"
-  },
-  {
-   "id": "b749b56f",
-   "title": "CENTCOM: Hürmüz Boğazı'nda mayın döşemeye çalışan İran'a ait insansız deniz aracı imha edildi",
-   "summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), Hürmüz Boğazı'nda deniz mayınları döşemeye çalışan İran'a ait insansız deniz aracını (İDA) hedef aldığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/centcom-hurmuz-bogazinda-mayin-dosemeye-calisan-irana-ait-insansiz-deniz-araci-imha-edildi/4148325",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T18:39:27+00:00",
-   "url": "/haber/centcom-hurmuz-bogazi-nda-mayin-dosemeye-calisan-iran-a-ait-insansiz-d-b749b56f/"
   },
   {
    "id": "2dd9e675",
@@ -374,39 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T18:37:30+00:00",
    "url": "/haber/huawei-pura-100-pro-max-cift-periskop-alabilir-e94ccb7a/"
-  },
-  {
-   "id": "20e212d4",
-   "title": "Uluslararası Boks Birliği (IBA) Başkanlık Kupası, İstanbul'da gerçekleştirildi",
-   "summary": "Uluslararası Boks Birliği (IBA) Başkanlık Kupası'nda 12 sıklette şampiyonlar belli oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/uluslararasi-boks-birligi-iba-baskanlik-kupasi-istanbulda-gerceklestirildi/4148317",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T18:26:26+00:00",
-   "url": "/haber/uluslararasi-boks-birligi-iba-baskanlik-kupasi-istanbul-da-gerceklesti-20e212d4/"
-  },
-  {
-   "id": "df6327d2",
-   "title": "Antalya Büyükşehir Belediyesine yönelik soruşturma kapsamında 50 sanığın yargılandığı davada mütalaa sunuldu",
-   "summary": "Antalya Büyükşehir Belediyesine yönelik soruşturma kapsamında haklarında dava açılan, aralarında belediye başkanlığı görevinden uzaklaştırılan Muhittin Böcek'in de bulunduğu 2'si tutuklu 50 sanık hakkındaki mütalaa…",
-   "link": "https://www.aa.com.tr/tr/gundem/antalya-buyuksehir-belediyesine-yonelik-sorusturma-kapsaminda-50-sanigin-yargilandigi-davada-mutalaa-sunuldu/4148310",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T18:23:15+00:00",
-   "url": "/haber/antalya-buyuksehir-belediyesine-yonelik-sorusturma-kapsaminda-50-sanig-df6327d2/"
-  },
-  {
-   "id": "127afcea",
-   "title": "CSO Ada Ankara'da \"Kuzey Işıkları\" konseri düzenlendi",
-   "summary": "Cumhurbaşkanlığı Senfoni Orkestrası (CSO), Türkiye ile Norveç arasındaki diplomatik ilişkilerin 100. yılı dolayısıyla \"Kuzey Işıkları\" konseri verdi.",
-   "link": "https://www.aa.com.tr/tr/kultur/cso-ada-ankarada-kuzey-isiklari-konseri-duzenlendi/4148308",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T18:22:28+00:00",
-   "url": "/haber/cso-ada-ankara-da-kuzey-isiklari-konseri-duzenlendi-127afcea/"
   },
   {
    "id": "a2083616",
