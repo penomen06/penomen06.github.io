@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T14:01:07.116523+00:00",
+ "updated": "2026-12-04T14:05:39.026920+00:00",
  "items": [
+  {
+   "id": "1eefccea",
+   "title": "Yerli üretim Citroën Berlingo satışa çıktı",
+   "summary": "Bursa'daki Tofaş fabrikasında üretilen Citroën Berlingo, Plus ve Max donanımlarıyla satışa sunuldu. Model, Aralık ayına özel 1.600.000 TL'den başlayan fiyatla bayilerde yerini aldı.",
+   "link": "https://shiftdelete.net/yerli-uretim-citroen-berlingo-fiyati",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/yerli-uretim-citroen-berlingo-kapak-0412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-04T14:03:21+00:00",
+   "url": "/haber/yerli-uretim-citroen-berlingo-satisa-cikti-1eefccea/"
+  },
   {
    "id": "786098bf",
    "title": "Bayraktar TB3 10 bin uçuş saatini aştı",
@@ -33,6 +44,17 @@
    "category": "gundem",
    "date": "2026-12-04T13:57:24+00:00",
    "url": "/haber/kocaeli-de-kaldirimin-cokmesiyle-olusan-cukura-dusen-3-kisi-yaralandi-919a2c56/"
+  },
+  {
+   "id": "0bd4759d",
+   "title": "Küresel gıda fiyatları kasımda üst üste ikinci ay geriledi",
+   "summary": "Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO), küresel gıda fiyatlarının kasım ayında şeker ve tahıl fiyatlarındaki düşüşün öncülüğünde üst üste ikinci ay gerilediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-gida-fiyatlari-kasimda-ust-uste-ikinci-ay-geriledi/4148025",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T13:57:22+00:00",
+   "url": "/haber/kuresel-gida-fiyatlari-kasimda-ust-uste-ikinci-ay-geriledi-0bd4759d/"
   },
   {
    "id": "3cdc84df",
@@ -255,6 +277,28 @@
    "url": "/haber/netflix-te-bu-hafta-sonu-ne-izlenir-4-yeni-dizi-10cdadca/"
   },
   {
+   "id": "91978cf4",
+   "title": "60 saniyede ekonomide bugün (04 Aralık 2026)",
+   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-04-aralik-2026/4147961",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T13:20:16+00:00",
+   "url": "/haber/60-saniyede-ekonomide-bugun-04-aralik-2026-91978cf4/"
+  },
+  {
+   "id": "28179a0c",
+   "title": "60 saniyede bugün (04 Aralık 2026)",
+   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-04-aralik-2026/4147960",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T13:19:42+00:00",
+   "url": "/haber/60-saniyede-bugun-04-aralik-2026-28179a0c/"
+  },
+  {
    "id": "2e504c87",
    "title": "AJet, Ankara'dan Semerkant'a sefer başlatıyor",
    "summary": "AJet, Ankara'dan Özbekistan'ın Semerkant kentine direkt sefer başlatacak.",
@@ -288,17 +332,6 @@
    "url": "/haber/ab-israil-in-gazze-deki-erken-toparlanma-projeleri-icin-erisim-saglama-60033849/"
   },
   {
-   "id": "45326d04",
-   "title": "Fitch Ratings: Türk bankalarının dış finansmana erişimi sürüyor",
-   "summary": "Fitch Ratings, küresel faiz oranlarındaki yükselişin ihraç koşullarını zorlaştırması nedeniyle Türk bankalarının teminatsız dış borç ihracının 2026'da gerilediğini ancak yurt dışı sendikasyon kredilerine erişiminin…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/fitch-ratings-turk-bankalarinin-dis-finansmana-erisimi-suruyor/4147956",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T13:17:04+00:00",
-   "url": "/haber/fitch-ratings-turk-bankalarinin-dis-finansmana-erisimi-suruyor-45326d04/"
-  },
-  {
    "id": "0ad448e7",
    "title": "Çinli teknoloji devleri Nvidia'dan uzaklaşıyor: Milyarlarca dolarlık bütçe yerli çiplere kayıyor",
    "summary": "ABD'nin Çin'e yönelik kısıtlamaları Tencent, Alibaba ve ByteDance'i bütçelerini yeniden düzenlemeye itti. Normalde Nvidia'ya gitmesi beklenen milyarlarca dolar, Çinli üreticilere gidecek.",
@@ -330,17 +363,6 @@
    "category": "gundem",
    "date": "2026-12-04T13:13:29+00:00",
    "url": "/haber/reklam-filmi-sansurlenen-gazzeli-meral-den-abd-ye-israil-e-silah-degil-89286edc/"
-  },
-  {
-   "id": "2b4ddc68",
-   "title": "AB'de Filistin topraklarını gasbeden İsraillilere yönelik yeni yaptırım teklifleri \"hala\" masada",
-   "summary": "Avrupa Birliği (AB) Komisyonu Dış İlişkiler Sözcüsü Anouar el Anouni, Filistin topraklarını gasbeden İsraillilere yönelik aylar önce gündeme getirilen ilave yaptırım tekliflerinin hala AB Konseyinde karara bağlanmayı…",
-   "link": "https://www.aa.com.tr/tr/dunya/abde-filistin-topraklarini-gasbeden-israillilere-yonelik-yeni-yaptirim-teklifleri-hala-masada/4147951",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T13:12:04+00:00",
-   "url": "/haber/ab-de-filistin-topraklarini-gasbeden-israillilere-yonelik-yeni-yaptiri-2b4ddc68/"
   },
   {
    "id": "fe0d12c4",
@@ -484,17 +506,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T12:30:19+00:00",
    "url": "/haber/rekabet-kurumu-vize-basvuru-hizmetleri-sektorunde-faaliyet-gosteren-vf-8880a3c2/"
-  },
-  {
-   "id": "1209620e",
-   "title": "EURO 2028 Elemeleri'nde grup kuraları Belfast'ta çekilecek",
-   "summary": "A Milli Futbol Takımı'nın da yer alacağı 2028 Avrupa Şampiyonası (EURO 2028) Elemeleri'nde grup kura çekimi, 6 Aralık Pazar günü gerçekleştirilecek.",
-   "link": "https://www.aa.com.tr/tr/spor/euro-2028-elemelerinde-grup-kuralari-belfastta-cekilecek/4147901",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T12:30:18+00:00",
-   "url": "/haber/euro-2028-elemeleri-nde-grup-kuralari-belfast-ta-cekilecek-1209620e/"
   },
   {
    "id": "5e877824",
@@ -968,17 +979,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T08:59:20+00:00",
    "url": "/haber/directstorage-1-4-yayinlandi-pc-oyunlarinin-boyutlari-kuculecek-c84cef8c/"
-  },
-  {
-   "id": "d65b50ac",
-   "title": "WhatsApp konum isteme özelliği değişiyor",
-   "summary": "WhatsApp, Android beta sürümünde sohbet içinden konum isteme özelliğini dağıtmaya başladı. Karşı taraf, ek menüsünü açmadan konumunu tek dokunuşla paylaşabiliyor.",
-   "link": "https://shiftdelete.net/whatsapp-konum-isteme-android-beta",
-   "image": "https://ares.shiftdelete.net/2026/10/google-messages-ozelligi-artik-whatsapp-uzerinde-kullanilabilecek.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-04T08:58:32+00:00",
-   "url": "/haber/whatsapp-konum-isteme-ozelligi-degisiyor-d65b50ac/"
   },
   {
    "id": "a6d20c9b",
