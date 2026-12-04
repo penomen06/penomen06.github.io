@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:01:17.506303+00:00",
+ "updated": "2026-12-04T21:30:57.242291+00:00",
  "items": [
   {
    "id": "e717be2b",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-04T21:00:00+00:00",
+   "date": "2026-12-04T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e717be2b/"
+  },
+  {
+   "id": "b666a2cc",
+   "title": "Halk TV soruşturmasında gazeteci Kürşad Oğuz'a ev hapsi",
+   "summary": "Halk TV'nin eski haber koordinatörü Kürşad Oğuz hakkında ev hapsi ve yurt dışına çıkış yasağı kararı verildi",
+   "link": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e526/live/e4fdb630-eee5-11f1-8372-8d5e653f622d.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-04T21:23:51+00:00",
+   "url": "/haber/halk-tv-sorusturmasinda-gazeteci-kursad-oguz-a-ev-hapsi-b666a2cc/"
+  },
+  {
+   "id": "5ff43822",
+   "title": "Manisa'da bodrumunda yangın: 3 kişi hayatını kaybetti",
+   "summary": "Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/manisada-bodrumunda-yangin-3-kisi-hayatini-kaybetti-1753984",
+   "image": "https://images.ntv.com.tr/images/AKHISAR’DA-BINANIN-BODRUM-KATINDA-YANGIN_1642391_488375-176454.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-04T21:22:59+00:00",
+   "url": "/haber/manisa-da-bodrumunda-yangin-3-kisi-hayatini-kaybetti-5ff43822/"
+  },
+  {
+   "id": "2fd5688f",
+   "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer tahliye edildi: 'Nerede kalmıştık?'",
+   "summary": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi",
+   "link": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3eb/live/758fc530-f012-11f1-b798-c3540079c0bd.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-04T21:15:33+00:00",
+   "url": "/haber/eski-izmir-buyuksehir-belediye-baskani-tunc-soyer-tahliye-edildi-nered-2fd5688f/"
   },
   {
    "id": "67f323e3",
@@ -242,17 +275,6 @@
    "category": "gundem",
    "date": "2026-12-04T18:44:42+00:00",
    "url": "/haber/kooperatif-davasi-tunc-soyer-dahil-14-saniga-tahliye-karari-157420c1/"
-  },
-  {
-   "id": "2fd5688f",
-   "title": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tahliye kararı",
-   "summary": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer hakkında tutuklu yargılandığı Gaziemir Konut Yapı Kooperatifi davasında tahliye kararı verildi",
-   "link": "https://www.bbc.com/turkce/articles/cq8e05ekw5y3o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d3eb/live/758fc530-f012-11f1-b798-c3540079c0bd.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-04T18:43:09+00:00",
-   "url": "/haber/eski-izmir-buyuksehir-belediye-baskani-tunc-soyer-hakkinda-tahliye-kar-2fd5688f/"
   },
   {
    "id": "b749b56f",
@@ -981,17 +1003,6 @@
    "url": "/haber/qualcomm-mwc-2027-de-akilli-telefonlar-icin-ozel-bir-yapay-zeka-cipi-t-a23e985f/"
   },
   {
-   "id": "3a74c02a",
-   "title": "53 ilde aranan kişilere yönelik eş zamanlı operasyon. 280 kişi yakalandı",
-   "summary": "İçişleri Bakanlığı, 53 ilde aranan kişilere yönelik düzenlenen operasyonlarda 280 kişinin yakalandığını açıkladı. Yakalanan kişilerin 101'inin kesinleşmiş hapis cezası bulunuyor.",
-   "link": "https://www.ntv.com.tr/turkiye/53-ilde-aranan-kisilere-yonelik-es-zamanli-operasyon-280-kisi-yakalandi-1753938",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-04144159-425895.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-04T11:52:22+00:00",
-   "url": "/haber/53-ilde-aranan-kisilere-yonelik-es-zamanli-operasyon-280-kisi-yakaland-3a74c02a/"
-  },
-  {
    "id": "619b12e5",
    "title": "Bebeklerin ekran mesaisi 8 saate ulaştı",
    "summary": "Henüz üç ayını doldurmadan ekranla tanışan, günde 8 saatini ekran karşısında geçiren bebekler var. Türkiye'de yapılan araştırmalar da ekran kullanımının hayatın ilk yıllarına kadar indiğini gösteriyor. Peki bebek…",
@@ -1100,17 +1111,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T08:42:15+00:00",
    "url": "/haber/mustafa-suleyman-bir-testte-yapay-zeka-modelleri-islemci-onbellegi-uze-305b3a50/"
-  },
-  {
-   "id": "b666a2cc",
-   "title": "Halk TV soruşturmasında Kürşad Oğuz adliyeye sevk edildi",
-   "summary": "Halk TV'nin sahibi iş insanı Cafer Mahiroğlu hakkında yürütülen soruşturma kapsamında kanalın eski haber koordinatörü Kürşad Oğuz adliyeye sevk edildi. Oğuz yurtdışı dönüşünde gözaltına alınmıştı.",
-   "link": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e526/live/e4fdb630-eee5-11f1-8372-8d5e653f622d.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-04T08:29:06+00:00",
-   "url": "/haber/halk-tv-sorusturmasinda-kursad-oguz-adliyeye-sevk-edildi-b666a2cc/"
   },
   {
    "id": "74c064dc",
