@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-05T17:30:53.073721+00:00",
+ "updated": "2026-12-05T18:01:12.261151+00:00",
  "items": [
+  {
+   "id": "96b97b90",
+   "title": "Bombardier Global 8000, en hızlı yolcu uçağı unvanını elde etti",
+   "summary": "Bombardier Global 8000, Mach 0,95 azami seyir hızıyla Concorde'un 2003'te emekliye ayrılmasından bu yana hizmetteki en hızlı sivil uçak oldu.",
+   "link": "https://www.donanimhaber.com/bombardier-global-8000-en-hizli-yolcu-ucagi-unvanini-elde-etti--213784",
+   "image": "https://www.donanimhaber.com/images/images/haber/213784/1200x675bombardier-global-8000-en-hizli-yolcu-ucagi-unvanini-elde-etti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-05T18:00:00+00:00",
+   "url": "/haber/bombardier-global-8000-en-hizli-yolcu-ucagi-unvanini-elde-etti-96b97b90/"
+  },
+  {
+   "id": "310cdd4a",
+   "title": "Açık kaynak Nvidia Windows sürücüsü geliyor",
+   "summary": "Açık kaynak Nvidia Windows sürücüsü için çalışmalar başladı. Linux'ta çalışan NVDRIVER, Windows'a da geliyor. Rust ile yazılan sürücü; oyun, masaüstü ve CUDA desteğini hedefliyor.",
+   "link": "https://shiftdelete.net/nvdriver-windows-acik-kaynak-nvidia-surucusu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/01/nvidia-rtx-kart-nvdriver-kapak-0112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T17:58:01+00:00",
+   "url": "/haber/acik-kaynak-nvidia-windows-surucusu-geliyor-310cdd4a/"
+  },
+  {
+   "id": "057dea26",
+   "title": "İstanbul'da yarından itibaren soğuk hava ve kar yağışı etkili olacak",
+   "summary": "İstanbul Valiliği, kentte yarından itibaren soğuk ve yağışlı havanın etkili olmasının beklendiğini, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-yarindan-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T17:47:22+00:00",
+   "url": "/haber/istanbul-da-yarindan-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak-057dea26/"
+  },
   {
    "id": "4b1fedbe",
    "title": "Kontrolden çıkan yapay zeka ajanları matematikle durdurulacak",
@@ -55,6 +88,17 @@
    "category": "gundem",
    "date": "2026-12-05T17:05:24+00:00",
    "url": "/haber/saglik-calisanlarini-darp-eden-belediye-baskani-tutuklandi-d47c958e/"
+  },
+  {
+   "id": "63cdf1fc",
+   "title": "2. Palandöken Ekonomi Forumu kapsamında \"Türk Dünyası Stratejik İşbirliği Paneli\" düzenlendi",
+   "summary": "Erzurum'da, Türk dünyasının değişen küresel sistem içindeki artan stratejik öneminin kurumsal bütünleşme, ekonomik işbirliği, yatırım, enerji ve dijitalleşme eksenlerinde ele alındığı \"Türk Dünyası Stratejik İşbirliği…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-kapsaminda-turk-dunyasi-stratejik-isbirligi-paneli-duzenlendi/4149089",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T17:05:15+00:00",
+   "url": "/haber/2-palandoken-ekonomi-forumu-kapsaminda-turk-dunyasi-stratejik-isbirlig-63cdf1fc/"
   },
   {
    "id": "5e0316e2",
@@ -156,6 +200,17 @@
    "url": "/haber/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insa-b72b8bce/"
   },
   {
+   "id": "7bb94967",
+   "title": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri beşinci gününde sürüyor",
+   "summary": "Lübnan'da Hizbullah'ın çağrısıyla hükümet karşıtı gösteriler düzenleyen Hizbullah destekçileri, ülkenin farklı bölgelerinde yolları trafiğe kapatarak eylemlerini beşinci gününde de sürdürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-besinci-gununde-suruyor/4149027",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T15:31:38+00:00",
+   "url": "/haber/lubnan-da-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-besinc-7bb94967/"
+  },
+  {
    "id": "9a97de37",
    "title": "Erzincanspor'dan Ziraat Türkiye Kupası'ndaki Fenerbahçe maçını Erzincan'da oynama talebi",
    "summary": "Erzincanspor Kulübü Başkanı Alaattin Yavuz Güneş, Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe ile karşılaşacakları maçın Erzincan'da oynanmasını istediklerini söyledi.",
@@ -244,17 +299,6 @@
    "url": "/haber/samsung-galaxy-s27-serisinin-batarya-ozellikleri-ortaya-cikti-7997ad1d/"
   },
   {
-   "id": "602b1329",
-   "title": "Avrupalı sanayiciler AB'nin zorunlu tedarik şartlarına karşı çıktı",
-   "summary": "Avrupalı otomobil, beyaz eşya ve teknoloji sanayisi temsilcileri, AB'nin kritik alanlarda dışa bağımlılığı azaltmayı amaçlayan \"DiversifyEU\" girişimi kapsamında şirketlere tedarik kaynaklarını çeşitlendirme zorunluluğu…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupali-sanayiciler-abnin-zorunlu-tedarik-sartlarina-karsi-cikti/4148996",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T14:54:32+00:00",
-   "url": "/haber/avrupali-sanayiciler-ab-nin-zorunlu-tedarik-sartlarina-karsi-cikti-602b1329/"
-  },
-  {
    "id": "3cea7868",
    "title": "İsrail'in ateşkese rağmen Lübnan'ın güneyine yönelik saldırıları sürüyor",
    "summary": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki Nebatiye vilayetine yönelik saldırılarını sürdürdü.",
@@ -264,17 +308,6 @@
    "category": "gundem",
    "date": "2026-12-05T14:53:27+00:00",
    "url": "/haber/israil-in-ateskese-ragmen-lubnan-in-guneyine-yonelik-saldirilari-suruy-3cea7868/"
-  },
-  {
-   "id": "8c84ae45",
-   "title": "Bakan Şimşek: 2027'nin başında parti grubumuz birçok alanda reformu Meclise sunacak",
-   "summary": "Bakan Şimşek, \"Cumhurbaşkanımız 'Reform yapın.' diyor. 2027'nin başında parti grubumuz, başta sermaye piyasaları alanında olmak üzere birçok alanda reformu Meclise sunacak.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027nin-basinda-parti-grubumuz-bircok-alanda-reformu-meclise-sunacak/4148991",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T14:47:24+00:00",
-   "url": "/haber/bakan-simsek-2027-nin-basinda-parti-grubumuz-bircok-alanda-reformu-mec-8c84ae45/"
   },
   {
    "id": "d5e33160",
@@ -363,17 +396,6 @@
    "category": "gundem",
    "date": "2026-12-05T13:55:34+00:00",
    "url": "/haber/ingiltere-ye-botla-gecmeye-calisirken-olen-kiz-cocugunun-turk-oldugu-a-ca7c340b/"
-  },
-  {
-   "id": "a950013a",
-   "title": "\"4. Milli Sinema Günleri\", Rami Kütüphanesi'nde başladı",
-   "summary": "Uluslararası Sinema Derneği tarafından Kültür ve Turizm Bakanlığı Sinema Genel Müdürlüğünün desteğiyle düzenlenen \"4. Milli Sinema Günleri\", Rami Kütüphanesi'nde başladı.",
-   "link": "https://www.aa.com.tr/tr/kultur/4-milli-sinema-gunleri-rami-kutuphanesinde-basladi/4148951",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T13:46:40+00:00",
-   "url": "/haber/4-milli-sinema-gunleri-rami-kutuphanesi-nde-basladi-a950013a/"
   },
   {
    "id": "253ebef2",
@@ -693,28 +715,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T10:02:24+00:00",
    "url": "/haber/youtube-sonunda-android-auto-ya-gelmeye-basladi-9969fd72/"
-  },
-  {
-   "id": "dd6778b6",
-   "title": "Samsung'un Android 18 ve One UI 10 alacak cihazları ortaya çıktı",
-   "summary": "Samsung'un Android 18 tabanlı One UI 10 güncellemesini alması beklenen Galaxy cihazları ortaya çıktı. Listede Galaxy S, Z, A ve Tab serilerinden çok sayıda model bulunuyor.",
-   "link": "https://www.donanimhaber.com/samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti--213800",
-   "image": "https://www.donanimhaber.com/images/images/haber/213800/1200x675samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-05T10:00:00+00:00",
-   "url": "/haber/samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti-dd6778b6/"
-  },
-  {
-   "id": "b0ca3bc9",
-   "title": "Marvel's Wolverine güncellemesi yayınlandı",
-   "summary": "Marvel's Wolverine için Aralık güncellemesi yayınlandı. Güncelleme yeni kostüm, dört Nightmare Trials görevi ve kalıcı ölüm modu getiriyor.",
-   "link": "https://shiftdelete.net/marvels-wolverine-guncellemesi-permadeath-nightmare-trials",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/marvels-wolverine-guncelleme-kapak-0412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T09:58:42+00:00",
-   "url": "/haber/marvel-s-wolverine-guncellemesi-yayinlandi-b0ca3bc9/"
   },
   {
    "id": "e1d5016d",
