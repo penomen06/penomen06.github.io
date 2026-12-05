@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:30:58.372760+00:00",
+ "updated": "2026-12-05T00:01:07.321921+00:00",
  "items": [
   {
    "id": "e717be2b",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-04T23:30:00+00:00",
+   "date": "2026-12-05T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e717be2b/"
+  },
+  {
+   "id": "42d6931f",
+   "title": "İsrail güçleri Doğu Kudüs'te bir hemşireyi gözaltına aldı, Ramallah'ta Filistinli genci darbetti",
+   "summary": "İsrail güçlerinin, işgal altındaki Doğu Kudüs'te bir hemşireyi gözaltına aldığı, Batı Şeria'nın Ramallah kentinde ise Filistinli bir genci darbettiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-gucleri-dogu-kuduste-bir-hemsireyi-gozaltina-aldi-ramallahta-filistinli-genci-darbetti/4148522",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T23:50:13+00:00",
+   "url": "/haber/israil-gucleri-dogu-kudus-te-bir-hemsireyi-gozaltina-aldi-ramallah-ta-42d6931f/"
+  },
+  {
+   "id": "71664a43",
+   "title": "Trump, Hürmüz Boğazı yakınlarında düşen F-16'nın pilotunun sağlık durumunun iyi olduğunu söyledi",
+   "summary": "ABD Başkanı Donald Trump, Hürmüz Boğazı yakınlarında ABD'ye ait F-16 savaş uçağının düştüğünü doğrulayarak pilotun sağlık durumunun iyi olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-hurmuz-bogazi-yakinlarinda-dusen-f-16nin-pilotunun-saglik-durumunun-iyi-oldugunu-soyledi/4148520",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-04T23:44:53+00:00",
+   "url": "/haber/trump-hurmuz-bogazi-yakinlarinda-dusen-f-16-nin-pilotunun-saglik-durum-71664a43/"
+  },
+  {
+   "id": "79bfd47e",
+   "title": "Trump, Kongre'deki savunmasının ardından Nvidia CEO'su Huang'a destek çıktı",
+   "summary": "ABD Başkanı Donald Trump, Kongre'de ifade veren Nvidia CEO'su Jensen Huang'ı ertesi sabah güçlü sözlerle savundu",
+   "link": "https://www.bbc.com/turkce/articles/cr782vzz720wo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b440/live/e3e22610-ef7f-11f1-b7f6-5b8b6009a638.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-04T23:38:48+00:00",
+   "url": "/haber/trump-kongre-deki-savunmasinin-ardindan-nvidia-ceo-su-huang-a-destek-c-79bfd47e/"
+  },
+  {
+   "id": "4e50072e",
+   "title": "Hürmüz Boğazı yakınlarında ABD'ye ait F16 düştü",
+   "summary": "ABD'ye ait F-16 savaş uçağının Hürmüz Boğazı yakınlarında düştüğü ve pilotun insansız deniz aracıyla kurtarıldığı iddia edildi.",
+   "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-965505.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2178000/abd-f-16-reu-2178677.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-04T23:18:00+00:00",
+   "url": "/haber/hurmuz-bogazi-yakinlarinda-abd-ye-ait-f16-dustu-4e50072e/"
   },
   {
    "id": "0bacdf9a",
@@ -255,17 +299,6 @@
    "url": "/haber/lineageos-pc-surumu-android-17-ile-guncellendi-9a255b8e/"
   },
   {
-   "id": "ad168639",
-   "title": "Fransa, Rusya'nın Paris maslahatgüzarını Dışişleri Bakanlığına çağırdı",
-   "summary": "Fransa, İngiliz ve Fransız liderleri arasında yapıldığı öne sürülen telefon görüşmesine ilişkin Rusya'nın Paris maslahatgüzarını dışişleri bakanlığına çağırdı.",
-   "link": "https://www.aa.com.tr/tr/dunya/fransa-rusyanin-paris-maslahatguzarini-disisleri-bakanligina-cagirdi/4148411",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T20:22:12+00:00",
-   "url": "/haber/fransa-rusya-nin-paris-maslahatguzarini-disisleri-bakanligina-cagirdi-ad168639/"
-  },
-  {
    "id": "dc854a95",
    "title": "Güneş enerjisi kömürü 2034'te, doğal gazı 2035'te geride bırakacak",
    "summary": "Wood Mackenzie'ye göre güneş enerjisi 2034'te kömürü, 2035'te doğal gazı geride bırakacak. Küresel enerji dönüşümü için 2060'a kadar 189 trilyon dolarlık yatırım gerekecek.",
@@ -286,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T20:01:30+00:00",
    "url": "/haber/hmd-g13-pureview-adini-geri-getirebilir-55ef1ed3/"
-  },
-  {
-   "id": "9c650aa2",
-   "title": "Beşiktaş Fuzul, sahasında Yunanistan ekibi Panathinaikos'a 84-72 yenildi",
-   "summary": "Beşiktaş Fuzul, Basketbol Avrupa Ligi'nin (EuroLeague) 15. haftasında sahasında Yunanistan ekibi Panathinaikos'a 84-72 yenildi.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-fuzul-sahasinda-yunanistan-ekibi-panathinaikosa-84-72-yenildi/4148389",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T19:55:24+00:00",
-   "url": "/haber/besiktas-fuzul-sahasinda-yunanistan-ekibi-panathinaikos-a-84-72-yenild-9c650aa2/"
   },
   {
    "id": "a43e7b40",
@@ -1199,28 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-03T17:50:00+00:00",
    "url": "/haber/gss-borclarinin-silinmesini-ongoren-teklif-tbmm-de-kabul-edildi-93b244cc/"
-  },
-  {
-   "id": "5a21647c",
-   "title": "Baklava ve yoğurt UNESCO İnsanlık Mirası listesine girdi",
-   "summary": "Baklava ve yoğurt, Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Somut Olmayan Kültürel Miras listesine girdi.",
-   "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6923/live/3e13a3c0-ee68-11f1-96aa-933bdc599977.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-03T14:06:08+00:00",
-   "url": "/haber/baklava-ve-yogurt-unesco-insanlik-mirasi-listesine-girdi-5a21647c/"
-  },
-  {
-   "id": "71541fcb",
-   "title": "Gazzede binlerce çadır su altında kaldı",
-   "summary": "Katil İsrail’in Ekim 2023'ten bu yana saldırılarını sürdürdüğü Gazze'de evlerini kaybeden Filistinlilerin sığındığı 22 bin 500 çadırın sular altında kaldığı duyuruldu.",
-   "link": "https://www.trthaber.com/haber/dunya/gazzede-binlerce-cadir-su-altinda-kaldi-965352.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-a-2508473.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-03T13:19:00+00:00",
-   "url": "/haber/gazzede-binlerce-cadir-su-altinda-kaldi-71541fcb/"
   },
   {
    "id": "b7f858cc",
