@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:01:07.321921+00:00",
+ "updated": "2026-12-05T00:30:54.541554+00:00",
  "items": [
   {
    "id": "e717be2b",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-05T00:00:00+00:00",
+   "date": "2026-12-05T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e717be2b/"
+  },
+  {
+   "id": "da07259d",
+   "title": "Hürmüz Boğazı'nda düşen ABD savaş uçağının pilotu kurtarıldı",
+   "summary": "Hürmüz Boğazı'nda 4 Aralık Cuma akşamı düşen ABD'ye ait F-16 savaş uçağının pilotu, insansız bir ABD deniz aracıyla kurtarıldı",
+   "link": "https://www.bbc.com/turkce/articles/cm3wglqe6506o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/867f/live/d1ce7de0-f040-11f1-87e2-4b6f4d70ace7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-05T00:14:26+00:00",
+   "url": "/haber/hurmuz-bogazi-nda-dusen-abd-savas-ucaginin-pilotu-kurtarildi-da07259d/"
+  },
+  {
+   "id": "1c340157",
+   "title": "'Sürprizlere gebe bir seçim olacak': Kıbrıslı Türkler çifte seçim için sandığa gidiyor",
+   "summary": "Kıbrıs'ın kuzeyindeki Türk yönetiminde 6 Aralık Pazar günü milletvekilliği ve belediye seçimleri yapılacak. Seçmenin gündeminde ne var? Hangi partiler yarışa girecek? Uzmanlar ve siyasetçiler seçimlere dair merak…",
+   "link": "https://www.bbc.com/turkce/articles/c5pv97e9zlvjo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c5a6/live/0b104ea0-f03f-11f1-a9ad-2958cc9e1ac3.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-05T00:01:41+00:00",
+   "url": "/haber/surprizlere-gebe-bir-secim-olacak-kibrisli-turkler-cifte-secim-icin-sa-1c340157/"
+  },
+  {
+   "id": "6128c269",
+   "title": "Nidal Hasan kimdir? ABD ordusunun 1961'den bu yana ilk infazı hakkında bilinenler",
+   "summary": "ABD Yüksek Mahkemesi'nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, infazın Cumartesi günü gerçekleştirilmesi planlanıyor.",
+   "link": "https://www.bbc.com/turkce/articles/ckjwjzdlvd05o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c8f/live/2538ed30-c40e-11f1-bc2e-018d645d8d21.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-05T00:01:16+00:00",
+   "url": "/haber/nidal-hasan-kimdir-abd-ordusunun-1961-den-bu-yana-ilk-infazi-hakkinda-6128c269/"
   },
   {
    "id": "42d6931f",
@@ -585,17 +618,6 @@
    "url": "/haber/kgm-fiyat-listesi-aralik-2026-dcc9779d/"
   },
   {
-   "id": "fe0d12c4",
-   "title": "Rusya'da nükleer araştırma merkezindeki kazada beş kişi öldü",
-   "summary": "Rusya'nın orta kesimindeki Sarov kentinde bulunan bir nükleer araştırma tesisinde meydana gelen kazada beş kişinin hayatını kaybettiği açıklandı. Acil Durumlar Bakanlığı, bir sanayi tesisinde yangın çıktığını, ancak…",
-   "link": "https://www.bbc.com/turkce/articles/c5lyk3w1gv80o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19d6/live/46380af0-efd0-11f1-9292-6b87721b96f9.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-04T16:54:10+00:00",
-   "url": "/haber/rusya-da-nukleer-arastirma-merkezindeki-kazada-bes-kisi-oldu-fe0d12c4/"
-  },
-  {
    "id": "d3f7c632",
    "title": "iPhone 18 gecikmesinde Ternus'un payı olabilir",
    "summary": "Standart iPhone 18'in seri üretimindeki gecikmenin arkasında yükselen bellek fiyatları ve Apple CEO'su John Ternus'un kararları olabilir. Telefonun bahar 2027'de tanıtılması bekleniyor.",
@@ -704,17 +726,6 @@
    "category": "gundem",
    "date": "2026-12-04T15:35:55+00:00",
    "url": "/haber/tbmm-izleme-komisyonu-ilk-toplantisini-yapti-yeni-parti-ye-katilim-cag-12367d58/"
-  },
-  {
-   "id": "e504d923",
-   "title": "İngiltere: 'Dexter' gibi cinayet işleyen adli tıp öğrencisine 25 yıl hapis",
-   "summary": "Amerikan televizyon dizisi Dexter'a takıntılı bir adli tıp öğrencisi, Airbnb'den kiraladığı bir evde hazırladığı, plastik örtü kaplı \"cinayet odasında\" bir kadını öldürmekten 25 yıl 8 aydan az olmamak üzere ömür boyu…",
-   "link": "https://www.bbc.com/turkce/articles/c5y4jgzv82jjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a95/live/62a31bd0-c1a4-11f1-a64c-550be9e3c66b.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-04T15:27:21+00:00",
-   "url": "/haber/ingiltere-dexter-gibi-cinayet-isleyen-adli-tip-ogrencisine-25-yil-hapi-e504d923/"
   },
   {
    "id": "3713e6c6",
@@ -1056,17 +1067,6 @@
    "category": "gundem",
    "date": "2026-12-04T11:06:00+00:00",
    "url": "/haber/izleme-komisyonu-ilk-kez-toplandi-9b8c8869/"
-  },
-  {
-   "id": "94dea5e2",
-   "title": "Dünyadaki dolar milyarderlerinin sayısı rekor düzeye çıktı",
-   "summary": "İsviçreli bankacılık devi UBS'e göre yapay zeka şirketlerinin değerindeki artış ve büyük borsaya açılmaların da etkisiyle, dünya genelindeki milyarder sayısı rekor seviyeye ulaştı.",
-   "link": "https://www.bbc.com/turkce/articles/cm782vy6yd0no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-04T10:29:53+00:00",
-   "url": "/haber/dunyadaki-dolar-milyarderlerinin-sayisi-rekor-duzeye-cikti-94dea5e2/"
   },
   {
    "id": "d71aa68b",
