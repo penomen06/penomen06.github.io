@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:01:12.369793+00:00",
+ "updated": "2026-12-05T21:30:54.298914+00:00",
  "items": [
   {
    "id": "8aea2980",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-05T21:00:00+00:00",
+   "date": "2026-12-05T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
+  },
+  {
+   "id": "f3e7119f",
+   "title": "Rabia Naz'ın şüpheli ölümü. Bakan Gürlek: Adaletin tecellisi için hiçbir gayretten kaçınmayacağız",
+   "summary": "Adalet Bakanı Akın Gürlek, 2018 yılında Giresun’un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan'la ilgili bir açıklama yaptı.",
+   "link": "https://www.ntv.com.tr/turkiye/rabia-nazin-supheli-olumu-bakan-gurlek-adaletin-tecellisi-icin-hicbir-gayretten-kacinmayacagiz-1754130",
+   "image": "https://images.ntv.com.tr/images/RABİA-855552.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-05T21:11:10+00:00",
+   "url": "/haber/rabia-naz-in-supheli-olumu-bakan-gurlek-adaletin-tecellisi-icin-hicbir-f3e7119f/"
+  },
+  {
+   "id": "b370b3e9",
+   "title": "Apple TV 4K'ya PS2 emülatörü geldi",
+   "summary": "Consoles 2.0 beta sürümüyle Apple TV 4K'da PS2 emülatörü kullanılabiliyor. Emülatör, beş yıllık Apple TV 4K modelinde bile PlayStation 2 oyunlarını çalıştırıyor.",
+   "link": "https://shiftdelete.net/apple-tv-4k-ps2-emulatoru-consoles",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/apple-tv-4k-oturma-odasi-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T21:03:32+00:00",
+   "url": "/haber/apple-tv-4k-ya-ps2-emulatoru-geldi-b370b3e9/"
   },
   {
    "id": "8375e695",
@@ -211,6 +233,17 @@
    "url": "/haber/istanbul-basaksehir-5-te-5-i-son-dakikalarda-kacirdi-1209f7fb/"
   },
   {
+   "id": "c07f4d99",
+   "title": "R4 Grubu Dışişleri Bakanları Toplantısı sonrası ortak açıklama",
+   "summary": "R4 Grubu ülkelerinin dışişleri bakanları, bölge ülkelerinin egemenlik ve bağımsızlıklarını korurken çıkarlarını ve güvenlik kaygılarını da gözeten siyasi ve diplomatik çözümleri destekleme ile ortak eşgüdüm ve…",
+   "link": "https://www.trthaber.com/haber/gundem/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-965565.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/r4-grubu-disisleri-bakanlari-aa-2508817.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-05T18:33:00+00:00",
+   "url": "/haber/r4-grubu-disisleri-bakanlari-toplantisi-sonrasi-ortak-aciklama-c07f4d99/"
+  },
+  {
    "id": "2729779b",
    "title": "Bakan Fidan, ABD ile İran arasındaki nükleer sorunun çözümüne ilişkin değerlendirmede bulundu",
    "summary": "Bakan Fidan, ABD-İran nükleer anlaşması çabalarını değerlendirerek \"Bence sorun, İran ile ABD arasında yürütülen görüşmelerin niteliği değil. İsrail'in bu konudaki hedefleri ve bu konuya müdahil olması işleri çok daha…",
@@ -363,6 +396,17 @@
    "category": "teknoloji",
    "date": "2026-12-05T17:26:16+00:00",
    "url": "/haber/huawei-ascend-980-384-gb-bellekle-gelebilir-a786d079/"
+  },
+  {
+   "id": "8473cd5b",
+   "title": "İstanbul'a kar geliyor",
+   "summary": "İstanbul'da yarından itibaren hava sıcaklıkları düşecek. Pazar günü kentin yüksek kesimlerinde karla karışık yağmur ve yer yer kar beklenirken pazartesi günü kent genelinde kar yağışı görülmesi bekleniyor.",
+   "link": "https://www.trthaber.com/haber/turkiye/istanbula-kar-geliyor-965563.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2166000/istanbul-kar-aa-2166707.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-05T17:17:00+00:00",
+   "url": "/haber/istanbul-a-kar-geliyor-8473cd5b/"
   },
   {
    "id": "63cdf1fc",
@@ -596,17 +640,6 @@
    "url": "/haber/k2-kamikaze-iha-kamikaze-kullanimina-yeni-bir-boyut-katti-5d3a7af4/"
   },
   {
-   "id": "0a7a1817",
-   "title": "32 yıllık Jeep'e yapay zeka beyni takıldı",
-   "summary": "Yazılım geliştiricisi Muhammad Zulali, 1994 model Jeep Cherokee'sine ESP32 tabanlı bir kontrol kutusu ekledi. ChatGPT, Claude ve diğer yapay zeka ajanları artık motoru çalıştırıp camları ve farları kontrol edebiliyor.",
-   "link": "https://shiftdelete.net/jeep-cherokee-yapay-zeka-chatgpt-claude-kontrol",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/jeep-cherokee-yapay-zeka-kapak-0512.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T13:26:42+00:00",
-   "url": "/haber/32-yillik-jeep-e-yapay-zeka-beyni-takildi-0a7a1817/"
-  },
-  {
    "id": "70ea9dac",
    "title": "Sosyal medyada gündem oldu. Galata'daki martı heykeli kaldırılıyor",
    "summary": "İstanbul Valiliği, Galata'da bir kahve zincirine ait olan binanın dış cephesine yerleştirilen martı heykelinin kaldırılmasına gerekli işlemlerin başlatıldığını bildirdi.",
@@ -715,17 +748,6 @@
    "category": "gundem",
    "date": "2026-12-05T11:19:44+00:00",
    "url": "/haber/istanbul-da-film-gibi-olay-estetik-operasyonla-gocmen-kacakciligi-cb17918d/"
-  },
-  {
-   "id": "bfaa74c0",
-   "title": "Bakan Fidan'dan Doha'da diplomasi trafiği",
-   "summary": "Dışişleri Bakanı Hakan Fidan, Katar'ın başkenti Doha'da düzenlenen 24. Doha Forumu kapsamında diplomasi trafiğini sürdürüyor.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-fidandan-dohada-diplomasi-trafigi-965543.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/hakan-fidan-katar-emiri-seyh-temim-bin-hamed-al-sani-aa-2508803.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-05T10:46:00+00:00",
-   "url": "/haber/bakan-fidan-dan-doha-da-diplomasi-trafigi-bfaa74c0/"
   },
   {
    "id": "52a94344",
@@ -924,17 +946,6 @@
    "category": "gundem",
    "date": "2026-12-05T07:24:11+00:00",
    "url": "/haber/tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-2e90e07e/"
-  },
-  {
-   "id": "f745c015",
-   "title": "İstanbul'da kar yağışı alarmı. AKOM uyardı, kar en yoğun saatte şehir merkezine inecek",
-   "summary": "İstanbul'da kar yağışı pazar gecesi başlayacak. Pazartesi sabahı şehir merkezinde beyaz örtü oluşma ihtimali var.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-kar-yagisi-alarmi-akom-uyardi-kar-en-yogun-saatte-sehir-merkezine-inecek-1754025",
-   "image": "https://images.ntv.com.tr/images/istanbul-kar-uyarısı-476933.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T07:11:07+00:00",
-   "url": "/haber/istanbul-da-kar-yagisi-alarmi-akom-uyardi-kar-en-yogun-saatte-sehir-me-f745c015/"
   },
   {
    "id": "b06c3eaa",
@@ -1188,17 +1199,6 @@
    "category": "gundem",
    "date": "2026-12-04T10:29:00+00:00",
    "url": "/haber/mukaddes-uc-aylar-10-aralik-ta-basliyor-d71aa68b/"
-  },
-  {
-   "id": "74c064dc",
-   "title": "Kış yüzünü gösterdi: Soğuk hava ve kar yağışı geldi",
-   "summary": "Türkiye genelinde soğuk ve yağışlı hava etkisini sürdürüyor. Hafta sonu birçok bölgede kar yağışı beklenirken, İstanbul’da da pazarı pazartesiye bağlayan gece kar görülecek. Peki bu kar ne kadar etkili olacak?",
-   "link": "https://www.trthaber.com/haber/cevre/kis-yuzunu-gosterdi-soguk-hava-ve-kar-yagisi-geldi-965425.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2426000/kar-yagisi-2426778.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-04T07:02:00+00:00",
-   "url": "/haber/kis-yuzunu-gosterdi-soguk-hava-ve-kar-yagisi-geldi-74c064dc/"
   },
   {
    "id": "85960eb9",
