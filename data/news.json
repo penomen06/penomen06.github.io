@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T18:30:55.025557+00:00",
+ "updated": "2026-12-05T19:01:02.830626+00:00",
  "items": [
+  {
+   "id": "2a845f77",
+   "title": "Amazon, Trainium4 için Samsung'a yöneldi",
+   "summary": "Amazon, yeni yapay zeka çipi Trainium4 için Samsung ve SK Hynix ile HBM4 ve HBM4E bellek üzerinde çalışıyor. Trainium4'ün 2027'nin ikinci yarısında kullanıma sunulması planlanıyor.",
+   "link": "https://shiftdelete.net/amazon-trainium4-samsung-sk-hynix-hbm4",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/aws-trainium-cip-hbm-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T18:57:06+00:00",
+   "url": "/haber/amazon-trainium4-icin-samsung-a-yoneldi-2a845f77/"
+  },
+  {
+   "id": "446bcde5",
+   "title": "BM Genel Sekreteri Guterres, İsrail'i komşularında istikrarsızlık istemekle suçladı",
+   "summary": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Orta Doğu'daki sorunların merkezinde Filistin'in yer aldığına işaret ederek, İsrail'i komşu devletlerde istikrarsızlığı sürdürmeye istekli olmakla suçladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-genel-sekreteri-guterres-israili-komsularinda-istikrarsizlik-istemekle-sucladi/4149144",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T18:46:52+00:00",
+   "url": "/haber/bm-genel-sekreteri-guterres-israil-i-komsularinda-istikrarsizlik-istem-446bcde5/"
+  },
+  {
+   "id": "1209f7fb",
+   "title": "İstanbul Başakşehir, 5'te 5'i son dakikalarda kaçırdı",
+   "summary": "İstanbul Başakşehir, Trendyol Süper Lig'in 14. haftasında ağırladığı Fenerbahçe ile 2-2 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-5te-5i-son-dakikalarda-kacirdi/4149136",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T18:38:07+00:00",
+   "url": "/haber/istanbul-basaksehir-5-te-5-i-son-dakikalarda-kacirdi-1209f7fb/"
+  },
+  {
+   "id": "2729779b",
+   "title": "Bakan Fidan, ABD ile İran arasındaki nükleer sorunun çözümüne ilişkin değerlendirmede bulundu",
+   "summary": "Bakan Fidan, ABD-İran nükleer anlaşması çabalarını değerlendirerek \"Bence sorun, İran ile ABD arasında yürütülen görüşmelerin niteliği değil. İsrail'in bu konudaki hedefleri ve bu konuya müdahil olması işleri çok daha…",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-abd-ile-iran-arasindaki-nukleer-sorunun-cozumune-iliskin-degerlendirmede-bulundu/4149125",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T18:30:58+00:00",
+   "url": "/haber/bakan-fidan-abd-ile-iran-arasindaki-nukleer-sorunun-cozumune-iliskin-d-2729779b/"
+  },
+  {
+   "id": "2ae273b6",
+   "title": "Manchester United taraftarları maç öncesi takım otobüsünün önünü kesti",
+   "summary": "İngiltere Premier Lig'in köklü takımlarından Manchester United'ın kötü gidişine tepki gösteren bir grup taraftar, Coventry City maçına giden takım otobüsünün önünü kesti.",
+   "link": "https://www.bbc.com/turkce/articles/cq36g3kz0djpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/798d/live/6398cec0-f0bd-11f1-a018-a520eb14a056.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-05T18:30:28+00:00",
+   "url": "/haber/manchester-united-taraftarlari-mac-oncesi-takim-otobusunun-onunu-kesti-2ae273b6/"
+  },
   {
    "id": "63c2bfa9",
    "title": "Ata Demirer'in yeni filmi Pervaneler'den ilk fragman yayınlandı",
@@ -11,6 +66,17 @@
    "category": "teknoloji",
    "date": "2026-12-05T18:30:00+00:00",
    "url": "/haber/ata-demirer-in-yeni-filmi-pervaneler-den-ilk-fragman-yayinlandi-63c2bfa9/"
+  },
+  {
+   "id": "de12975e",
+   "title": "Anthropic ve OpenAI, internetin kriptografik güvenliğinde zayıflıklar tespit ettiklerini bildirdi",
+   "summary": "ABD merkezli yapay zeka şirketleri Anthropic ve OpenAI, yayımlanmamış modellerini test ederken internetin güvenliğini sağlayan bazı kriptografik sistemlerde zafiyetler tespit ettiklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ve-openai-internetin-kriptografik-guvenliginde-zayifliklar-tespit-ettiklerini-bildirdi/4149124",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T18:28:50+00:00",
+   "url": "/haber/anthropic-ve-openai-internetin-kriptografik-guvenliginde-zayifliklar-t-de12975e/"
   },
   {
    "id": "d5bf8d3a",
@@ -233,17 +299,6 @@
    "url": "/haber/ak-parti-genel-baskan-yardimcisi-zorlu-yozgat-ta-ziyaretlerde-bulundu-3e523c94/"
   },
   {
-   "id": "0025dedf",
-   "title": "D-100 kara yolunun Bolu Dağı geçişinde kar etkili oluyor",
-   "summary": "D-100 kara yolunun Bolu Dağı kesiminde kar yağışı başladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/d-100-kara-yolunun-bolu-dagi-gecisinde-kar-etkili-oluyor/4149069",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T16:17:27+00:00",
-   "url": "/haber/d-100-kara-yolunun-bolu-dagi-gecisinde-kar-etkili-oluyor-0025dedf/"
-  },
-  {
    "id": "8b714f0b",
    "title": "Intel Hyper-Threading hatasını doğruladı",
    "summary": "Intel, Raptor Lake tabanlı 13. ve 14. nesil Core işlemcilerde Hyper-Threading açıkken ortaya çıkan yeni bir hata kaydetti. Hata için donanım düzeltmesi gelmeyecek.",
@@ -266,17 +321,6 @@
    "url": "/haber/amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti-21ad6a11/"
   },
   {
-   "id": "b72b8bce",
-   "title": "Anthropic yatırımcısı Tallinn, \"yapay zeka kontrol altına alınmazsa insanlığın yok olacağı\" uyarısında bulundu",
-   "summary": "ABD merkezli yapay zeka şirketi Anthropic'in başlıca yatırımcılarından Jaan Tallinn, yapay zekanın insan kontrolünü aşmasını engelleyecek herhangi bir önlem alınmazsa gelecek birkaç yıl içinde \"insanlığın yok olacağını\"…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insanligin-yok-olacagi-uyarisinda-bulundu/4149030",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T15:39:32+00:00",
-   "url": "/haber/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-insa-b72b8bce/"
-  },
-  {
    "id": "7bb94967",
    "title": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri beşinci gününde sürüyor",
    "summary": "Lübnan'da Hizbullah'ın çağrısıyla hükümet karşıtı gösteriler düzenleyen Hizbullah destekçileri, ülkenin farklı bölgelerinde yolları trafiğe kapatarak eylemlerini beşinci gününde de sürdürdü.",
@@ -288,17 +332,6 @@
    "url": "/haber/lubnan-da-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-besinc-7bb94967/"
   },
   {
-   "id": "9a97de37",
-   "title": "Erzincanspor'dan Ziraat Türkiye Kupası'ndaki Fenerbahçe maçını Erzincan'da oynama talebi",
-   "summary": "Erzincanspor Kulübü Başkanı Alaattin Yavuz Güneş, Ziraat Türkiye Kupası 5. eleme turunda Fenerbahçe ile karşılaşacakları maçın Erzincan'da oynanmasını istediklerini söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/erzincanspordan-ziraat-turkiye-kupasindaki-fenerbahce-macini-erzincanda-oynama-talebi/4149026",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T15:31:22+00:00",
-   "url": "/haber/erzincanspor-dan-ziraat-turkiye-kupasi-ndaki-fenerbahce-macini-erzinca-9a97de37/"
-  },
-  {
    "id": "43dd1802",
    "title": "Çin'den askeri dengeleri değiştirecek teknoloji: Uydu silahıyla füzeyi vurmayı denedi",
    "summary": "Çin, yörüngedeki bir uydudan fırlattığı mühimmatla Dünya'dan ateşlenen bir füzeyi vurmayı denedi. Teknoloji, başarılı olması halinde savaşın geleceğini değiştirebilecek nitelikte.",
@@ -308,17 +341,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T15:30:00+00:00",
    "url": "/haber/cin-den-askeri-dengeleri-degistirecek-teknoloji-uydu-silahiyla-fuzeyi-43dd1802/"
-  },
-  {
-   "id": "2ae273b6",
-   "title": "Manchester United taraftarları maç öncesi takım otobüsünün önünü kesti",
-   "summary": "İngiltere Premier Lig'in köklü takımlarından Manchester United'ın kötü gidişine tepki gösteren bir grup taraftar, Coventry City maçına giden takım otobüsünün önünü kesti.",
-   "link": "https://www.bbc.com/turkce/articles/cq36g3kz0djpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/798d/live/6398cec0-f0bd-11f1-a018-a520eb14a056.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-05T15:23:36+00:00",
-   "url": "/haber/manchester-united-taraftarlari-mac-oncesi-takim-otobusunun-onunu-kesti-2ae273b6/"
   },
   {
    "id": "55ebd8ee",
@@ -374,17 +396,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T14:42:23+00:00",
    "url": "/haber/vivo-x500-pro-max-safaride-sony-kamerayi-gecti-d5e33160/"
-  },
-  {
-   "id": "0989ee9a",
-   "title": "TDT Aksakallar Konseyi Başkanı Yıldırım: Türk devletleri arasındaki ticaret 1,3 trilyon dolarlık hacmin yüzde 7’si",
-   "summary": "TDT Aksakallar Konseyi Başkanı Yıldırım, \"Bugün Türk devletlerine yapılan ticaretimiz kendi aramızda toplam ticaretimizin yüzde 7'si, yani 1,3 trilyon dolar ticaret yapıyoruz. Sadece 60-70 milyar doları kendi aramızda…",
-   "link": "https://www.aa.com.tr/tr/gundem/tdt-aksakallar-konseyi-baskani-yildirim-turk-devletleri-arasindaki-ticaret-1-3-trilyon-dolarlik-hacmin-yuzde-7-si/4148989",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T14:41:32+00:00",
-   "url": "/haber/tdt-aksakallar-konseyi-baskani-yildirim-turk-devletleri-arasindaki-tic-0989ee9a/"
   },
   {
    "id": "363b6c88",
@@ -649,17 +660,6 @@
    "category": "gundem",
    "date": "2026-12-05T11:19:44+00:00",
    "url": "/haber/istanbul-da-film-gibi-olay-estetik-operasyonla-gocmen-kacakciligi-cb17918d/"
-  },
-  {
-   "id": "b684d912",
-   "title": "WhatsApp gruplar yenileniyor",
-   "summary": "Android için WhatsApp betasında grup açıklaması düzenleyicisine yeni bir araç çubuğu eklendi. Yöneticiler kalın ve italik yazı, liste ve özel metinli bağlantıyı tek dokunuşla ekleyebiliyor.",
-   "link": "https://shiftdelete.net/whatsapp-grup-aciklamasi-bicimlendirme-android",
-   "image": "https://ares.shiftdelete.net/2026/07/IMG_0233.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T11:11:40+00:00",
-   "url": "/haber/whatsapp-gruplar-yenileniyor-b684d912/"
   },
   {
    "id": "edad13e2",
