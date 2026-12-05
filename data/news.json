@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:01:04.809737+00:00",
+ "updated": "2026-12-05T03:30:55.895402+00:00",
  "items": [
   {
    "id": "e717be2b",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-05T03:00:00+00:00",
+   "date": "2026-12-05T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e717be2b/"
+  },
+  {
+   "id": "a19f2006",
+   "title": "Trump, İran'a \"tarihin en başarılı deniz ablukasını\" uyguladıklarını savundu",
+   "summary": "ABD Başkanı Donald Trump, İran'a \"tarihin en başarılı deniz ablukasını\" uyguladıklarını öne sürerek, hala \"Çok hızlı bir şekilde, çok yakında (İran'a) girebileceklerini\" ancak onları beklediklerini savundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-irana-tarihin-en-basarili-deniz-ablukasini-uyguladiklarini-savundu/4148535",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T03:03:21+00:00",
+   "url": "/haber/trump-iran-a-tarihin-en-basarili-deniz-ablukasini-uyguladiklarini-savu-a19f2006/"
   },
   {
    "id": "7498a116",
@@ -297,17 +308,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T20:59:50+00:00",
    "url": "/haber/playerunknown-productions-iflas-etti-67f323e3/"
-  },
-  {
-   "id": "1ffb115a",
-   "title": "Manisa'da apartman bodrumunda çıkan yangında 3 kişi hayatını kaybetti",
-   "summary": "Manisa'nın Akhisar ilçesinde 4 katlı bir apartmanın bodrum katında çıkan yangında 3 kişi yaşamını yitirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/manisada-apartman-bodrumunda-cikan-yanginda-3-kisi-hayatini-kaybetti/4148444",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-04T20:53:06+00:00",
-   "url": "/haber/manisa-da-apartman-bodrumunda-cikan-yanginda-3-kisi-hayatini-kaybetti-1ffb115a/"
   },
   {
    "id": "097669b2",
