@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-05T13:01:08.043028+00:00",
+ "updated": "2026-12-05T13:30:58.499321+00:00",
  "items": [
+  {
+   "id": "b9a47e09",
+   "title": "WhatsApp kullanıcı adları için güvenliği artırıyor",
+   "summary": "WhatsApp, kullanıcıların 6 karakterden oluşan kullanıcı adı anahtarı belirlemesine ve alfanümerik biçime geçmesine olanak tanıyacak. Bu güncelleme, yabancıların WhatsApp'tan yazmasını zorlaştıracak.",
+   "link": "https://www.donanimhaber.com/whatsapp-kullanici-adlari-icin-guvenligi-artiriyor--213783",
+   "image": "https://www.donanimhaber.com/images/images/haber/213783/1200x675whatsapp-kullanici-adlari-icin-guvenligi-artiriyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-05T13:30:00+00:00",
+   "url": "/haber/whatsapp-kullanici-adlari-icin-guvenligi-artiriyor-b9a47e09/"
+  },
+  {
+   "id": "0a7a1817",
+   "title": "32 yıllık Jeep'e yapay zeka beyni takıldı",
+   "summary": "Yazılım geliştiricisi Muhammad Zulali, 1994 model Jeep Cherokee'sine ESP32 tabanlı bir kontrol kutusu ekledi. ChatGPT, Claude ve diğer yapay zeka ajanları artık motoru çalıştırıp camları ve farları kontrol edebiliyor.",
+   "link": "https://shiftdelete.net/jeep-cherokee-yapay-zeka-chatgpt-claude-kontrol",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/jeep-cherokee-yapay-zeka-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T13:26:42+00:00",
+   "url": "/haber/32-yillik-jeep-e-yapay-zeka-beyni-takildi-0a7a1817/"
+  },
+  {
+   "id": "70ea9dac",
+   "title": "Sosyal medyada gündem oldu. Galata'daki martı heykeli kaldırılıyor",
+   "summary": "İstanbul Valiliği, Galata'da bir kahve zincirine ait olan binanın dış cephesine yerleştirilen martı heykelinin kaldırılmasına gerekli işlemlerin başlatıldığını bildirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/sosyal-medyada-gundem-oldu-galatadaki-marti-heykeli-kaldiriliyor-1754100",
+   "image": "https://images.ntv.com.tr/images/martı-896589.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-05T13:22:04+00:00",
+   "url": "/haber/sosyal-medyada-gundem-oldu-galata-daki-marti-heykeli-kaldiriliyor-70ea9dac/"
+  },
+  {
+   "id": "573a9d0a",
+   "title": "İçişleri Bakanlığından bazı iller için \"sarı\" kodlu meteorolojik uyarı",
+   "summary": "İçişleri Bakanlığı, yarın bazı iller için \"sarı\" kodlu meteorolojik uyarıda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4148915",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T13:21:30+00:00",
+   "url": "/haber/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari-573a9d0a/"
+  },
+  {
+   "id": "3b8a71e9",
+   "title": "KKTC'de halk, milletvekilliği ve yerel seçimler için yarın sandık başına gidiyor",
+   "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) halk, Cumhuriyet Meclisinde görev yapacak milletvekilleri ile yerel yöneticileri belirlemek için yarın sandık başına gidecek.",
+   "link": "https://www.aa.com.tr/tr/dunya/kktcde-halk-milletvekilligi-ve-yerel-secimler-icin-yarin-sandik-basina-gidiyor/4148910",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T13:13:36+00:00",
+   "url": "/haber/kktc-de-halk-milletvekilligi-ve-yerel-secimler-icin-yarin-sandik-basin-3b8a71e9/"
+  },
+  {
+   "id": "a8cf2bb3",
+   "title": "TRT Çocuk Sinema Kuşağı, hafta sonları çocukları ve aileleri ekran başına davet ediyor",
+   "summary": "TRT'nin gişede izlenme rekorları kıran sinema filmleri ve sevilen çocuk filmlerinden oluşan \"TRT Çocuk Sinema Kuşağı\", her cumartesi saat 20.05'te ve her pazar saat 10.30'da izleyicilerle buluşacak.",
+   "link": "https://www.aa.com.tr/tr/kultur/trt-cocuk-sinema-kusagi-hafta-sonlari-cocuklari-ve-aileleri-ekran-basina-davet-ediyor/4148902",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T13:04:00+00:00",
+   "url": "/haber/trt-cocuk-sinema-kusagi-hafta-sonlari-cocuklari-ve-aileleri-ekran-basi-a8cf2bb3/"
+  },
   {
    "id": "d5aff5fc",
    "title": "Bilim insanları ışığın zamanda geriye yansımasını ilk kez gözlemledi",
@@ -33,6 +99,17 @@
    "category": "gundem",
    "date": "2026-12-05T12:55:45+00:00",
    "url": "/haber/fransa-nin-vannes-kentinde-polis-gostericilere-tazyikli-su-ve-biber-ga-82bed357/"
+  },
+  {
+   "id": "75032b1a",
+   "title": "GÖKTÜRK-1 uydusu, 10 yılda Dünya'nın etrafında 53 bin 400 tur attı",
+   "summary": "Milli Savunma Bakanlığı (MSB), GÖKTÜRK-1 uydusunun uzaydaki görevi esnasında 10 yılda Dünya'nın etrafında 53 bin 400 tur atarak 127 bin 536 adet görüntü çektiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/gokturk-1-uydusu-10-yilda-dunyanin-etrafinda-53-bin-400-tur-atti/4148891",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T12:51:53+00:00",
+   "url": "/haber/gokturk-1-uydusu-10-yilda-dunya-nin-etrafinda-53-bin-400-tur-atti-75032b1a/"
   },
   {
    "id": "eac0645e",
@@ -310,28 +387,6 @@
    "url": "/haber/bakan-fidan-dan-doha-da-diplomasi-trafigi-bfaa74c0/"
   },
   {
-   "id": "634e3b7f",
-   "title": "İletişim Başkanı Duran: Yatırımların değerini bölgesel kalkınma üzerinden değerlendirmeliyiz",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanı Duran, \"Yatırımların değerini bölgesel kalkınma, insani koşullarda üretim ve doğal kaynakların dikkatli kullanılması üzerinden değerlendirmeliyiz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-yatirimlarin-degerini-bolgesel-kalkinma-uzerinden-degerlendirmeliyiz/4148799",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T10:43:20+00:00",
-   "url": "/haber/iletisim-baskani-duran-yatirimlarin-degerini-bolgesel-kalkinma-uzerind-634e3b7f/"
-  },
-  {
-   "id": "597d3034",
-   "title": "Avrupa'nın en yoğun 10 havalimanından 3'ü Türkiye'de",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Uluslararası Havalimanları Konseyi Avrupa Bölgesinin 2026 yılı ekim ayı hava trafik verilerine göre, İstanbul Havalimanı'nın 7,52 milyon yolcuyla Avrupa'nın en yoğun…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrupanin-en-yogun-10-havalimanindan-3u-turkiyede/4148795",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T10:37:34+00:00",
-   "url": "/haber/avrupa-nin-en-yogun-10-havalimanindan-3-u-turkiye-de-597d3034/"
-  },
-  {
    "id": "6e40596b",
    "title": "Tesla'ya telefon ekranı yansıtma gelebilir",
    "summary": "Elon Musk, Tesla'nın araç ekranına telefon ve dizüstü bilgisayar içeriği yansıtmayı kolaylaştıracağını söyledi. Ancak Tesla'ya özel bir uygulama mağazası şimdilik planlanmıyor.",
@@ -341,17 +396,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T10:36:00+00:00",
    "url": "/haber/tesla-ya-telefon-ekrani-yansitma-gelebilir-6e40596b/"
-  },
-  {
-   "id": "15acf15b",
-   "title": "Küba semalarındaki \"broşürlü uçuş\" Washington-Havana hattında tansiyonu yükseltti",
-   "summary": "ABD'nin Florida eyaletinden havalandığı öne sürülen küçük uçaktan Küba'nın başkenti Havana'ya broşür olduğu belirtilen kağıtların atılması, Washington-Havana hattında tansiyonu yükseltti.",
-   "link": "https://www.aa.com.tr/tr/dunya/kuba-semalarindaki-brosurlu-ucus-washington-havana-hattinda-tansiyonu-yukseltti/4148793",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T10:31:54+00:00",
-   "url": "/haber/kuba-semalarindaki-brosurlu-ucus-washington-havana-hattinda-tansiyonu-15acf15b/"
   },
   {
    "id": "d213a24e",
@@ -374,17 +418,6 @@
    "category": "gundem",
    "date": "2026-12-05T10:27:59+00:00",
    "url": "/haber/naomi-klein-teknoloji-balonu-patladiginda-2008-krizinden-daha-kotu-ola-52a94344/"
-  },
-  {
-   "id": "335b7892",
-   "title": "Dışişleri Bakanı Fidan 24. Doha Forumu kapsamında temaslarda bulunuyor",
-   "summary": "Dışişleri Bakanı Hakan Fidan, 24. Doha Forumu kapsamında ikili görüşmelerde bulunuyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-24-doha-forumu-kapsaminda-temaslarda-bulunuyor/4148789",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T10:26:53+00:00",
-   "url": "/haber/disisleri-bakani-fidan-24-doha-forumu-kapsaminda-temaslarda-bulunuyor-335b7892/"
   },
   {
    "id": "85f3456b",
@@ -772,17 +805,6 @@
    "url": "/haber/tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-2e90e07e/"
   },
   {
-   "id": "92242e05",
-   "title": "Vibe hacking siber saldırı eşiğini düşürüyor",
-   "summary": "Yapay zeka ajanları, akıllı televizyonları kurcalamayı tek bir soruya indirdi. Aynı kolaylık, siber suçluların saldırı hazırlığını da hızlandırıyor.",
-   "link": "https://shiftdelete.net/vibe-hacking-nedir-yapay-zeka-siber-saldiri",
-   "image": "https://shiftdelete.net/static/img/content/26-12/05/vibe-hacking.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T07:19:25+00:00",
-   "url": "/haber/vibe-hacking-siber-saldiri-esigini-dusuruyor-92242e05/"
-  },
-  {
    "id": "f745c015",
    "title": "İstanbul'da kar yağışı alarmı. AKOM uyardı, kar en yoğun saatte şehir merkezine inecek",
    "summary": "İstanbul'da kar yağışı pazar gecesi başlayacak. Pazartesi sabahı şehir merkezinde beyaz örtü oluşma ihtimali var.",
@@ -904,17 +926,6 @@
    "url": "/haber/bir-adam-esini-ve-iki-oglunu-benzin-dokerek-atese-verdi-gozaltina-alin-9ce776fb/"
   },
   {
-   "id": "23ffeaa3",
-   "title": "TikTok’tan 119 kişiyi 10 milyon TL dolandırdılar. 8 kişi tutuklandı",
-   "summary": "Mersin'de siber polisin yaptığı çalışmada TikTok’tan 42 ilde 119 kişiyi yarısı peşin yarısı taksitle motosiklet satışı vaadiyle 10 milyon 457 bin TL dolandıran şebeke çökertildi, 8 şüpheli tutuklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/tiktoktan-119-kisiyi-10-milyon-tl-dolandirdilar-8-kisi-tutuklandi-1753985",
-   "image": "https://images.ntv.com.tr/images/AW847078_03-578250.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-04T21:36:41+00:00",
-   "url": "/haber/tiktok-tan-119-kisiyi-10-milyon-tl-dolandirdilar-8-kisi-tutuklandi-23ffeaa3/"
-  },
-  {
    "id": "b666a2cc",
    "title": "Halk TV soruşturmasında gazeteci Kürşad Oğuz'a ev hapsi",
    "summary": "Halk TV'nin eski haber koordinatörü Kürşad Oğuz hakkında ev hapsi ve yurt dışına çıkış yasağı kararı verildi",
@@ -935,17 +946,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T20:20:00+00:00",
    "url": "/haber/gunes-enerjisi-komuru-2034-te-dogal-gazi-2035-te-geride-birakacak-dc854a95/"
-  },
-  {
-   "id": "1a0d9dcf",
-   "title": "Cloudflare, kuantum sonrası şifrelemeye geçişi 2 yıl öne aldı",
-   "summary": "Cloudflare, kuantum bilgisayarların oluşturabileceği güvenlik risklerine karşı şifreleme altyapısını yeniliyor. Bu kapsamda şirket, kuantum sonrası kriptografiye geçişi 2029'dan 2027'ye çekti.",
-   "link": "https://www.donanimhaber.com/cloudflare-kuantum-sonrasi-sifrelemeye-gecisi-2-yil-one-aldi--213778",
-   "image": "https://www.donanimhaber.com/images/images/haber/213778/1200x675cloudflare-kuantum-sonrasi-sifrelemeye-gecisi-2-yil-one-aldi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-04T19:50:00+00:00",
-   "url": "/haber/cloudflare-kuantum-sonrasi-sifrelemeye-gecisi-2-yil-one-aldi-1a0d9dcf/"
   },
   {
    "id": "62ca41e7",
