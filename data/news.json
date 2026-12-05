@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-05T20:01:01.844302+00:00",
+ "updated": "2026-12-05T20:30:52.486103+00:00",
  "items": [
+  {
+   "id": "569656ae",
+   "title": "OpenAI ve Anthropic araştırmacıları, internetin güvenliğini sağlayan bazı kriptografi yöntemlerinde zayıflıklar keşfetti",
+   "summary": "OpenAI ve Anthropic, bu gece araştırmacılarının internetin güvenliğini sağlayan bazı kriptografi yöntemlerinde zayıflıklar keşfettiğini duyurdu. İki şirketten endişe verici bu konuda yapılan ortak açıklama şöyle oldu:…",
+   "link": "https://www.log.com.tr/openai-ve-anthropic-arastirmacilari-internetin-guvenligini-saglayan-bazi-kriptografi-yontemlerinde-zayifliklar-kesfetti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/openai-sora-2yi-yakinda-chatgptye-de-entegre-edebilir-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-05T20:09:23+00:00",
+   "url": "/haber/openai-ve-anthropic-arastirmacilari-internetin-guvenligini-saglayan-ba-569656ae/"
+  },
+  {
+   "id": "9791af26",
+   "title": "George Hotz yapay zekaya yenildiğini kabul etti",
+   "summary": "İlk iPhone'un kilidini kıran George Hotz, yapay zekanın artık kendisinden daha zeki olduğunu yazdı. Hotz, kod yazmada ve GPU çekirdeği geliştirmede modellerin onu geçtiğini söylüyor.",
+   "link": "https://shiftdelete.net/george-hotz-yapay-zeka-benden-zeki",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/george-hotz-comma-con-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T20:06:36+00:00",
+   "url": "/haber/george-hotz-yapay-zekaya-yenildigini-kabul-etti-9791af26/"
+  },
   {
    "id": "586b8649",
    "title": "3 yaşında okumayı öğrendi, 4 dil biliyor: 8 yaşındaki Mustafa 147 IQ ile \"dahi\" çıktı",
@@ -244,15 +266,15 @@
    "url": "/haber/acik-kaynak-nvidia-windows-surucusu-geliyor-310cdd4a/"
   },
   {
-   "id": "057dea26",
-   "title": "İstanbul'da yarından itibaren soğuk hava ve kar yağışı etkili olacak",
-   "summary": "İstanbul Valiliği, kentte yarından itibaren soğuk ve yağışlı havanın etkili olmasının beklendiğini, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-yarindan-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
+   "id": "c7631838",
+   "title": "İstanbul'da pazar gününden itibaren soğuk hava ve kar yağışı etkili olacak",
+   "summary": "İstanbul Valiliği, kentte pazar gününden itibaren soğuk ve yağışlı havanın etkili olmasının beklendiğini, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-05T17:47:22+00:00",
-   "url": "/haber/istanbul-da-yarindan-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak-057dea26/"
+   "url": "/haber/istanbul-da-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-ol-c7631838/"
   },
   {
    "id": "50a7449d",
@@ -607,17 +629,6 @@
    "url": "/haber/volvo-2026-aralik-fiyat-listesi-3b9a7371/"
   },
   {
-   "id": "d7369642",
-   "title": "Steam ücretsiz oyun dağıtıyor",
-   "summary": "Paradox'un yayıncılığını yaptığı kart tabanlı rol yapma oyunu Across the Obelisk, Steam'de kısa süreliğine ücretsiz oynanabiliyor. Oyunu kalıcı olarak almak isteyenler için de yüzde 65 indirim var.",
-   "link": "https://shiftdelete.net/across-the-obelisk-steam-ucretsiz",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/valve_kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T12:31:17+00:00",
-   "url": "/haber/steam-ucretsiz-oyun-dagitiyor-d7369642/"
-  },
-  {
    "id": "86da1cdc",
    "title": "Kartal'da toprak kayması: Beş katlı binada inceleme başlatıldı",
    "summary": "İstanbul Kartal'da etkili olan sağanak sonrası beş katlı binanın önündeki toprak kaydı.",
@@ -891,17 +902,6 @@
    "category": "gundem",
    "date": "2026-12-05T08:27:51+00:00",
    "url": "/haber/tamir-icin-biraktigi-araci-almaya-gitti-hayatinin-sokunu-yasadi-27f5a067/"
-  },
-  {
-   "id": "a42f9511",
-   "title": "Mad Mike, “drift” için özel bir Formula 1 aracı hazırladı",
-   "summary": "Bildiğiniz üzere Formula 1 araçlarının amacı yola olabildiğince iyi tutunarak virajları yüksek hızda almak. Mad Mike (Michael Brandon Whiddett) tarafından hazırlanan Formula 1 aracının amacı ise tamamen farklı. Alec…",
-   "link": "https://www.log.com.tr/mad-mike-drift-icin-ozel-bir-formula-1-araci-hazirladi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-05_10-42-50_ZytCc-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-05T08:26:59+00:00",
-   "url": "/haber/mad-mike-drift-icin-ozel-bir-formula-1-araci-hazirladi-a42f9511/"
   },
   {
    "id": "2e90e07e",
