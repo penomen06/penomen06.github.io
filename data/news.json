@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:01:01.669406+00:00",
+ "updated": "2026-12-05T04:30:56.023410+00:00",
  "items": [
   {
    "id": "e717be2b",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-05T04:00:00+00:00",
+   "date": "2026-12-05T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e717be2b/"
+  },
+  {
+   "id": "60230ffb",
+   "title": "Android 18 Beta 1 yayınlandı",
+   "summary": "Google, Pixel telefonlar için Android 18 Beta 1 sürümünü dağıtmaya başladı. İlk beta beklenenden çok daha erken geldi ve Pixel 7 serisinden Pixel 11 ailesine kadar uzanan geniş bir cihaz listesini kapsıyor.",
+   "link": "https://shiftdelete.net/android-18-beta-1-yayinlandi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/android-18-beta-1-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T04:06:46+00:00",
+   "url": "/haber/android-18-beta-1-yayinlandi-60230ffb/"
   },
   {
    "id": "a19f2006",
@@ -660,17 +671,6 @@
    "category": "gundem",
    "date": "2026-12-04T16:36:29+00:00",
    "url": "/haber/israil-de-hukumet-kurma-cabalari-eisenkot-iyi-haberler-verebilirim-ded-0f9cefea/"
-  },
-  {
-   "id": "4a4ddfe3",
-   "title": "Yapay zeka araba arızasını sesinden buldu",
-   "summary": "Bir Reddit kullanıcısı, aracından gelen tuhaf sesin kaynağını 2 dakikalık bir ses kaydı ve Claude yardımıyla buldu. Claude'un işaret ettiği arka tekerlek rulmanı arızasını servis de doğruladı.",
-   "link": "https://shiftdelete.net/yapay-zeka-araba-arizasi-claude-ses-kaydi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/04/claude-ses-ariza-kapak-0412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-04T16:31:11+00:00",
-   "url": "/haber/yapay-zeka-araba-arizasini-sesinden-buldu-4a4ddfe3/"
   },
   {
    "id": "d22a3801",
