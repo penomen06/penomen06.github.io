@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:30:54.298914+00:00",
+ "updated": "2026-12-05T22:01:01.880388+00:00",
  "items": [
   {
    "id": "8aea2980",
@@ -9,8 +9,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-05T21:30:00+00:00",
+   "date": "2026-12-05T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
+  },
+  {
+   "id": "6399dd43",
+   "title": "İsrail basını: Nvidia'nın 200 bin işlemci tedariki, İsrail'in elektrik şebekesinde yük oluşturacak",
+   "summary": "İsrail basınına göre, ABD'li çip üreticisi Nvidia'nın, İsrail'de büyük ölçekli tesisler kurmayı planlayan bir grup şirkete 200 bin yapay zeka işlemcisi tedarik etme kararı, ülkenin elektrik şebekesinde büyük bir yük…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/israil-basini-nvidianin-200-bin-islemci-tedariki-israilin-elektrik-sebekesinde-yuk-olusturacak/4149232",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T21:53:12+00:00",
+   "url": "/haber/israil-basini-nvidia-nin-200-bin-islemci-tedariki-israil-in-elektrik-s-6399dd43/"
+  },
+  {
+   "id": "b3d8fca5",
+   "title": "Ekrem İmamoğlu'nun yeni diploması. Bakan Tekin: 30 yıl önceki dersler geçerliyse burada sorun var",
+   "summary": "Milli Eğitim Bakanı Yusuf Tekin, Ekrem İmamoğlu'na Belçika'dan diploma verilmesiyle ilgili, \"Üniversite, minimum 30 yıl önce alınmış dersi sayıyorsa burada bir sorun var demektir.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/ekrem-imamoglunun-yeni-diplomasi-bakan-tekin-30-yil-onceki-dersler-gecerliyse-burada-sorun-var-1754132",
+   "image": "https://images.ntv.com.tr/images/AA-20261204-43265742-43265737-MILLI_EGITIM_BAKANI_TEKIN_MUGLADA_ZIYARETLERDE_BULUNDU-691286.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-05T21:48:17+00:00",
+   "url": "/haber/ekrem-imamoglu-nun-yeni-diplomasi-bakan-tekin-30-yil-onceki-dersler-ge-b3d8fca5/"
+  },
+  {
+   "id": "dd86a29e",
+   "title": "Winhanced 1.0 ücretsiz olarak yayınlandı",
+   "summary": "Winhanced 1.0, Windows 11 el konsollarına konsol benzeri bir arayüz getiriyor. Steam, Xbox, Epic ve GOG gibi kitaplıkları tek yerde toplayan uygulama ücretsiz indirilebiliyor.",
+   "link": "https://shiftdelete.net/winhanced-1-0-windows-el-konsolu-arayuzu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/winhanced-rog-xbox-ally-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-05T21:43:21+00:00",
+   "url": "/haber/winhanced-1-0-ucretsiz-olarak-yayinlandi-dd86a29e/"
+  },
+  {
+   "id": "c9da208d",
+   "title": "Rusya: Ukrayna'nın NATO'ya üye olmasına asla izin vermeyeceğiz",
+   "summary": "Rusya Dışişleri Bakanı Sergey Lavrov, Ukrayna'nın NATO'ya üye olmasına asla izin vermeyeceklerini belirterek, \"Ukrayna asla NATO'ya dahil olamaz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ukraynanin-natoya-uye-olmasina-asla-izin-vermeyecegiz/4149229",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T21:36:05+00:00",
+   "url": "/haber/rusya-ukrayna-nin-nato-ya-uye-olmasina-asla-izin-vermeyecegiz-c9da208d/"
+  },
+  {
+   "id": "bed53c81",
+   "title": "İmamoğlu'nun diploma davası. Bahçeli: Yeni Parti 101. madde için teklif versin",
+   "summary": "Ekrem İmamoğlu'nun Belçika'dan aldığı diploma siyasetin gündeminde. MHP Genel Başkanı Devlet Bahçeli, \"Yeni Parti samimiyse anayasanın 101. maddesi için teklif versin.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/imamoglunun-diploma-davasi-bahceli-yeni-parti-101-madde-icin-teklif-versin-1754131",
+   "image": "https://images.ntv.com.tr/images/bahcelidevletbahçeli-681529(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-05T21:33:38+00:00",
+   "url": "/haber/imamoglu-nun-diploma-davasi-bahceli-yeni-parti-101-madde-icin-teklif-v-bed53c81/"
   },
   {
    "id": "f3e7119f",
@@ -22,6 +77,28 @@
    "category": "gundem",
    "date": "2026-12-05T21:11:10+00:00",
    "url": "/haber/rabia-naz-in-supheli-olumu-bakan-gurlek-adaletin-tecellisi-icin-hicbir-f3e7119f/"
+  },
+  {
+   "id": "76e07792",
+   "title": "Bursa Deniz Otobüslerinin yarınki tüm seferleri iptal edildi",
+   "summary": "Bursa Büyükşehir Belediyesince İstanbul ile Bursa arasında işletilen Bursa Deniz Otobüslerinin (BUDO) yarınki tüm seferleri olumsuz hava koşulları nedeniyle iptal edildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bursa-deniz-otobuslerinin-yarinki-tum-seferleri-iptal-edildi/4149222",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T21:06:45+00:00",
+   "url": "/haber/bursa-deniz-otobuslerinin-yarinki-tum-seferleri-iptal-edildi-76e07792/"
+  },
+  {
+   "id": "c5271186",
+   "title": "Filistinli Hristiyanlar İsrail'in saldırılarına rağmen sevgi ve barış mesajlarıyla Noel'i karşılıyor",
+   "summary": "İşgal altındaki Batı Şeria'nın güneyinde yer alan Beytüllahim kentindeki Filistinli Hristiyanlar, kutsal mekanlara yönelik İsrail saldırılarına rağmen topraklarına bağlılıklarını sürdürerek yaklaşan Noel öncesi sevgi ve…",
+   "link": "https://www.aa.com.tr/tr/dunya/filistinli-hristiyanlar-israilin-saldirilarina-ragmen-sevgi-ve-baris-mesajlariyla-noeli-karsiliyor/4149220",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-05T21:06:02+00:00",
+   "url": "/haber/filistinli-hristiyanlar-israil-in-saldirilarina-ragmen-sevgi-ve-baris-c5271186/"
   },
   {
    "id": "b370b3e9",
@@ -132,17 +209,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T19:34:03+00:00",
    "url": "/haber/gta-6-ya-liberty-city-dlc-si-gelebilir-da306805/"
-  },
-  {
-   "id": "1ca330e8",
-   "title": "Pazartesi İstanbul'da okullar tatil olacak mı? Vali Gül'den kar tatili açıklaması",
-   "summary": "İstanbul Valisi Davut Gül, kentte pazar gecesi başlaması ve pazartesi sabahı etkisini artırması beklenen kar yağışıyla birlikte okulların tatil olup olmayacağına ilişkin açıklama yaptı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-tatili-aciklamasi-1754033",
-   "image": "https://images.ntv.com.tr/images/4431402-413756.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T19:15:18+00:00",
-   "url": "/haber/pazartesi-istanbul-da-okullar-tatil-olacak-mi-vali-gul-den-kar-tatili-1ca330e8/"
   },
   {
    "id": "be66cb24",
@@ -354,28 +420,6 @@
    "url": "/haber/acik-kaynak-nvidia-windows-surucusu-geliyor-310cdd4a/"
   },
   {
-   "id": "c7631838",
-   "title": "İstanbul'da pazar gününden itibaren soğuk hava ve kar yağışı etkili olacak",
-   "summary": "İstanbul Valiliği, kentte pazar gününden itibaren soğuk ve yağışlı havanın etkili olmasının beklendiğini, yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T17:47:22+00:00",
-   "url": "/haber/istanbul-da-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-ol-c7631838/"
-  },
-  {
-   "id": "50a7449d",
-   "title": "Palandöken'de kayak sezonunun resmi açılışı yapıldı",
-   "summary": "Türkiye'nin önemli kış turizm merkezlerinden Erzurum'daki Palandöken Kayak Merkezi'nde kayak sezonunun resmi açılışı etkinliklerle yapıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/palandokende-kayak-sezonunun-resmi-acilisi-yapildi/4149113",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T17:46:03+00:00",
-   "url": "/haber/palandoken-de-kayak-sezonunun-resmi-acilisi-yapildi-50a7449d/"
-  },
-  {
    "id": "4b1fedbe",
    "title": "Kontrolden çıkan yapay zeka ajanları matematikle durdurulacak",
    "summary": "Amazon Web Services (AWS), yapay zeka ajanlarının kontrolsüz işlemler yapmasını önlemek için doğal dildeki talimatları matematiksel kurallara dönüştüren Greenlight aracını duyurdu.",
@@ -407,17 +451,6 @@
    "category": "gundem",
    "date": "2026-12-05T17:17:00+00:00",
    "url": "/haber/istanbul-a-kar-geliyor-8473cd5b/"
-  },
-  {
-   "id": "63cdf1fc",
-   "title": "2. Palandöken Ekonomi Forumu kapsamında \"Türk Dünyası Stratejik İşbirliği Paneli\" düzenlendi",
-   "summary": "Erzurum'da, Türk dünyasının değişen küresel sistem içindeki artan stratejik öneminin kurumsal bütünleşme, ekonomik işbirliği, yatırım, enerji ve dijitalleşme eksenlerinde ele alındığı \"Türk Dünyası Stratejik İşbirliği…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-kapsaminda-turk-dunyasi-stratejik-isbirligi-paneli-duzenlendi/4149089",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T17:05:15+00:00",
-   "url": "/haber/2-palandoken-ekonomi-forumu-kapsaminda-turk-dunyasi-stratejik-isbirlig-63cdf1fc/"
   },
   {
    "id": "5e0316e2",
@@ -484,17 +517,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T16:00:00+00:00",
    "url": "/haber/amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti-21ad6a11/"
-  },
-  {
-   "id": "5656152b",
-   "title": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterilerinde 80'i aşkın asker ve güvenlik görevlisi yaralandı",
-   "summary": "Lübnan Başbakanı Selam, Hizbullah destekçilerinin 5 gündür sürdürdüğü hükümet karşıtı gösterilerid, 1 Aralık'tan bu yana yaşanan olaylarda 60'tan fazla asker ve 20'den fazla güvenlik görevlisinin yaralandığını açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterilerinde-80i-askin-asker-ve-guvenlik-gorevlisi-yaralandi/4149027",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T15:31:38+00:00",
-   "url": "/haber/lubnan-da-hizbullah-destekcilerinin-hukumet-karsiti-gosterilerinde-80-5656152b/"
   },
   {
    "id": "43dd1802",
@@ -572,17 +594,6 @@
    "category": "gundem",
    "date": "2026-12-05T14:28:17+00:00",
    "url": "/haber/komsularinin-haber-alamadigi-yasli-cift-olu-bulundu-774bb116/"
-  },
-  {
-   "id": "6a9585ae",
-   "title": "AMD nöral render üzerinde çalıştığını doğruladı",
-   "summary": "AMD'nin grafik biriminin başındaki Jack Huynh, şirketin nöral render üzerinde çalıştığını söyledi. Huynh ayrıca FSR desteğinin eski ve yeni nesil Radeon kartlara yayılmaya devam edeceğini belirtti.",
-   "link": "https://shiftdelete.net/amd-noral-render-fsr-jack-huynh",
-   "image": "https://ares.shiftdelete.net/2026/10/AMD-Medusa.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T14:04:00+00:00",
-   "url": "/haber/amd-noral-render-uzerinde-calistigini-dogruladi-6a9585ae/"
   },
   {
    "id": "076a2d20",
@@ -935,17 +946,6 @@
    "category": "gundem",
    "date": "2026-12-05T08:27:51+00:00",
    "url": "/haber/tamir-icin-biraktigi-araci-almaya-gitti-hayatinin-sokunu-yasadi-27f5a067/"
-  },
-  {
-   "id": "2e90e07e",
-   "title": "Tek dalı bile hayattan koparabilir. Aile ölümden dönünce uyarılar arttı, dikkat edilmesi gerekenler",
-   "summary": "Baldıran otu nedeniyle bir aile ölümden döndü. Uzmanlar, maydanoz ile çok benzeyen bu bitkiye karşı uyarıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-dikkat-edilmesi-gerekenler-1754020",
-   "image": "https://images.ntv.com.tr/images/AYŞENUR-774968.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T07:24:11+00:00",
-   "url": "/haber/tek-dali-bile-hayattan-koparabilir-aile-olumden-donunce-uyarilar-artti-2e90e07e/"
   },
   {
    "id": "b06c3eaa",
