@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T10:50:52.206007+00:00",
+ "updated": "2026-12-06T11:01:06.314090+00:00",
  "items": [
+  {
+   "id": "c6197e1a",
+   "title": "İkonik Windows XP duvar kağıdının fotoğrafçısı hayatını kaybetti: İşte o karenin hikayesi",
+   "summary": "Windows XP'nin unutulmaz duvar kağıdını fotoğraflayan Charles O'Rear, hayatını kaybetti. Mavi gökyüzü ve yemyeşil tepeyi buluşturan kare, dünyanın en çok görüntülenen fotoğraflarından biri olmuştu.",
+   "link": "https://www.donanimhaber.com/ikonik-windows-xp-duvar-kagidinin-fotografcisi-hayatini-kaybetti--213823",
+   "image": "https://www.donanimhaber.com/images/images/haber/213823/1200x675ikonik-windows-xp-duvar-kagidinin-fotografcisi-hayatini-kaybetti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T11:00:00+00:00",
+   "url": "/haber/ikonik-windows-xp-duvar-kagidinin-fotografcisi-hayatini-kaybetti-iste-c6197e1a/"
+  },
   {
    "id": "b9328be3",
    "title": "İstanbul'da beklenen kar yağışı başladı. Bu akşama dikkat, sıcaklık sıfırın altına düşecek",
@@ -9,8 +20,30 @@
    "image": "https://images.ntv.com.tr/images/AA-20261206-43278246-43278244-ISTANBULUN_BAZI_BOLGELERINDE_KAR_YAGISI_ETKILI_OLUYOR-510576.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T10:48:17+00:00",
+   "date": "2026-12-06T10:57:11+00:00",
    "url": "/haber/istanbul-da-beklenen-kar-yagisi-basladi-bu-aksama-dikkat-sicaklik-sifi-b9328be3/"
+  },
+  {
+   "id": "47bf274f",
+   "title": "Kars'ta ebeler anne ve bebek sağlığı için karlı yolları aşıyor",
+   "summary": "Kars'ta etkili olan soğuk hava ve kar yağışına rağmen görevlerini sürdüren ebeler, karlı dağ yollarını aşarak köylerde yaşayan anne adaylarının ayağına sağlık hizmeti götürüyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/karsta-ebeler-anne-ve-bebek-sagligi-icin-karli-yollari-asiyor/4149455",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T10:55:41+00:00",
+   "url": "/haber/kars-ta-ebeler-anne-ve-bebek-sagligi-icin-karli-yollari-asiyor-47bf274f/"
+  },
+  {
+   "id": "1104679d",
+   "title": "Nvidia sunucu sevkiyatlarını durdurmuş olabilir",
+   "summary": "Nikkei Asia'nın gördüğü belge ve e-postalara göre Nvidia sunucu sevkiyatı yalnız Güneydoğu Asya'da değil, dünya genelinde durdurulmuş olabilir. Daha önce onaylanan siparişler bile yeniden incelemeye giriyor.",
+   "link": "https://shiftdelete.net/nvidia-sunucu-sevkiyati-durdurma-nikkei",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/nvidia-sunucu-sevkiyat-gb200-0612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T10:54:10+00:00",
+   "url": "/haber/nvidia-sunucu-sevkiyatlarini-durdurmus-olabilir-1104679d/"
   },
   {
    "id": "e77ca709",
@@ -286,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T09:30:00+00:00",
    "url": "/haber/bim-marketler-recineli-3d-yazici-ve-kurleme-cihazi-satacak-cd02a84d/"
-  },
-  {
-   "id": "4aa1e654",
-   "title": "Kanadı ampute edilen leylek \"Turunç\" koruma altına alındı",
-   "summary": "Antalya'da yaralı sol kanadı ampute edildiği için uçamayan ve \"Turunç\" adı verilen leylek, Antalya Doğal Yaşam Parkı'nda koruma altına alındı.",
-   "link": "https://www.aa.com.tr/tr/gundem/kanadi-ampute-edilen-leylek-turunc-koruma-altina-alindi/4149402",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T09:29:08+00:00",
-   "url": "/haber/kanadi-ampute-edilen-leylek-turunc-koruma-altina-alindi-4aa1e654/"
   },
   {
    "id": "1319903d",
@@ -684,17 +706,6 @@
    "url": "/haber/apple-tv-4k-ya-ps2-emulatoru-geldi-b370b3e9/"
   },
   {
-   "id": "bbb2be6f",
-   "title": "Windows oyunları Mac'te Wine olmadan çalışıyor",
-   "summary": "Ücretsiz ve açık kaynaklı DAISY, Windows oyunlarının kodunu bir kez yeniden yazarak onları Mac uygulamasına çeviriyor. Yeni sürümle dönüştürülen oyunlar Apple Silicon'da doğrudan çalışıyor.",
-   "link": "https://shiftdelete.net/windows-oyunlari-macte-daisy-apple-silicon",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/windows-oyunlari-mac-daisy-kapak-0512.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T20:39:14+00:00",
-   "url": "/haber/windows-oyunlari-mac-te-wine-olmadan-calisiyor-bbb2be6f/"
-  },
-  {
    "id": "f6512907",
    "title": "Dispatch'in devam oyunu geliyor: Resmi açıklama geldi",
    "summary": "Süper kahraman temalı bir animasyon dizisini andıran Dispatch, yakında yeni hikâyelerle geri dönecek. Dispatch'in merakla beklenen devam oyunu resmi olarak duyuruldu.",
@@ -836,17 +847,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T16:30:00+00:00",
    "url": "/haber/atmosfer-uydular-icin-sinirsiz-yakita-donusuyor-yeni-nesil-itki-sistem-1e3cf139/"
-  },
-  {
-   "id": "21ad6a11",
-   "title": "Amazon, Samsung'un HBM4 bellek çipleri için harekete geçti",
-   "summary": "Amazon, 2027 yılında piyasaya sürülmesi planlanan Trainium4 yapay zeka hızlandırıcısı için Samsung ve SK Hynix ile bellek tedariğine yönelik görüşmeler yürütüyor.",
-   "link": "https://www.donanimhaber.com/amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti--213808",
-   "image": "https://www.donanimhaber.com/images/images/haber/213808/1200x675amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-05T16:00:00+00:00",
-   "url": "/haber/amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti-21ad6a11/"
   },
   {
    "id": "774bb116",
