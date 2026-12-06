@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:01:00.255539+00:00",
+ "updated": "2026-12-06T21:30:54.742098+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T21:00:00+00:00",
+   "date": "2026-12-06T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "ead352fb",
+   "title": "ABD ordusu: Hürmüz Boğazı yakınlarında düşen F-16, başka bir ABD uçağının \"yanlış hedeflemesi\" sonucu düştü",
+   "summary": "ABD ordusu, Hürmüz Boğazı yakınlarında 4 Aralık’ta düşen F-16 savaş uçağının, başka bir Amerikan hava aracının \"yanlış hedefleme\" yapması sonucu düştüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucaginin-yanlis-hedeflemesi-sonucu-dustu/4149934",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T21:25:39+00:00",
+   "url": "/haber/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucagini-ead352fb/"
+  },
+  {
+   "id": "53cdcc3e",
+   "title": "Birçok il ve ilçede eğitime kar engeli",
+   "summary": "Beklenen kuvvetli kar yağışı nedeniyle birçok ilin tamamında ya da bazı ilçelerinde okullarda ve eğitim kurumlarında eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236",
+   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T21:18:03+00:00",
+   "url": "/haber/bircok-il-ve-ilcede-egitime-kar-engeli-53cdcc3e/"
+  },
+  {
+   "id": "2608774b",
+   "title": "Kar yağışı: İstanbul'da önlemler; bazı illerde eğitime ara verildi",
+   "summary": "Türkiye'nin çeşitli bölgelerinde etkili olan kar yağışı ve buzlanma nedeniyle Erzurum ve Kocaeli dahil bazı illerde 7 Aralık Pazartesi günü eğitime tamamen veya kısmen ara verildi. İstanbul Valiliği kent genelinde kar…",
+   "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50f3/live/87ba9750-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-06T21:06:09+00:00",
+   "url": "/haber/kar-yagisi-istanbul-da-onlemler-bazi-illerde-egitime-ara-verildi-2608774b/"
   },
   {
    "id": "e8ca8e7e",
@@ -66,17 +99,6 @@
    "category": "gundem",
    "date": "2026-12-06T20:44:55+00:00",
    "url": "/haber/eisenkot-israil-cumhurbaskani-na-hukumeti-kurmaya-hazir-oldugunu-soyle-86597b2e/"
-  },
-  {
-   "id": "53cdcc3e",
-   "title": "Birçok il ve ilçede eğitime kar engeli",
-   "summary": "Beklenen kuvvetli kar yağışı nedeniyle birçok ilin tamamında ya da bazı ilçelerinde okullarda ve eğitim kurumlarında yarın eğitime bir gün ara verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236",
-   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T20:42:03+00:00",
-   "url": "/haber/bircok-il-ve-ilcede-egitime-kar-engeli-53cdcc3e/"
   },
   {
    "id": "e0f9ab9b",
@@ -233,17 +255,6 @@
    "url": "/haber/binance-kuantum-tehdidine-karsi-fon-ayirdi-4e79dc56/"
   },
   {
-   "id": "2608774b",
-   "title": "Kar yağışı: İstanbul'da önlemler; bazı illerde eğitime ara verildi",
-   "summary": "Türkiye'nin çeşitli bölgelerinde etkili olan kar yağışı ve buzlanma nedeniyle Erzurum ve Kocaeli dahil bazı illerde 7 Aralık Pazartesi günü eğitime tamamen veya kısmen ara verildi. İstanbul Valiliği kent genelinde kar…",
-   "link": "https://www.bbc.com/turkce/articles/cqwy4d9x1ewro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/50f3/live/87ba9750-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-06T19:19:00+00:00",
-   "url": "/haber/kar-yagisi-istanbul-da-onlemler-bazi-illerde-egitime-ara-verildi-2608774b/"
-  },
-  {
    "id": "6128c269",
    "title": "ABD ordusunda 65 yıl sonra bir ilk: Nidal Hasan idam mangasıyla infaz edildi",
    "summary": "ABD Yüksek Mahkemesi'nin infazı durdurma yönündeki acil talebi reddetmesinin ardından, Nidal Hasan 5 Aralık Cumartesi günü kurşuna dizilerek idam edildi.",
@@ -297,17 +308,6 @@
    "category": "gundem",
    "date": "2026-12-06T18:56:21+00:00",
    "url": "/haber/badminton-milli-takimi-avrupa-sampiyonasi-finallerine-yukseldi-885a055e/"
-  },
-  {
-   "id": "b8ab570d",
-   "title": "İrlanda, AB’nin çocukları koruma düzenlemesi kapsamında sosyal medyaya gece kısıtlaması getirilmesini önerdi",
-   "summary": "İrlanda’nın Avrupa Birliği’nin (AB) çocukları çevrim içi ortamda korumayı amaçlayan düzenlemesi kapsamında çocukların ve gençlerin sosyal medya ve video platformlarına gece erişiminin kısıtlanmasını önerdiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/irlanda-ab-nin-cocuklari-koruma-duzenlemesi-kapsaminda-sosyal-medyaya-gece-kisitlamasi-getirilmesini-onerdi/4149809",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T18:49:42+00:00",
-   "url": "/haber/irlanda-ab-nin-cocuklari-koruma-duzenlemesi-kapsaminda-sosyal-medyaya-b8ab570d/"
   },
   {
    "id": "8e458b94",
@@ -708,7 +708,7 @@
   {
    "id": "8dc7f9b5",
    "title": "Birçok ilde eğitime kar engeli",
-   "summary": "20 ilde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
+   "summary": "22 ilde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
    "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
    "source": "TRT Haber Manşet Haberleri",
