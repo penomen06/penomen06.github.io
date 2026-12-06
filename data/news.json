@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T12:30:59.490827+00:00",
+ "updated": "2026-12-06T13:01:01.457429+00:00",
  "items": [
+  {
+   "id": "edc8f53f",
+   "title": "Micron mobil NAND pazarından çekildi: Daha kârlı veri merkezlerine yöneldi",
+   "summary": "Micron CEO'su Sanjay Mehrotra, şirketin mobil NAND üretimini neredeyse tamamen sonlandırdığını açıkladı. Şirket, üretim kapasitesini daha yüksek kâr marjı sunan veri merkezi SSD'lerine yönlendiriyor.",
+   "link": "https://www.donanimhaber.com/micron-mobil-nand-pazarindan-cekildi-veri-merkezlerine-yoneldi--213804",
+   "image": "https://www.donanimhaber.com/images/images/haber/213804/1200x675micron-mobil-nand-pazarindan-cekildi-veri-merkezlerine-yoneldi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T13:00:00+00:00",
+   "url": "/haber/micron-mobil-nand-pazarindan-cekildi-daha-karli-veri-merkezlerine-yone-edc8f53f/"
+  },
   {
    "id": "8aea2980",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 06 Aralık 2026",
@@ -9,8 +20,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T12:30:00+00:00",
+   "date": "2026-12-06T13:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
+  },
+  {
+   "id": "3859fd38",
+   "title": "Türkiye'den Suriye'ye 500 megavat elektrik sağlayacak iletim hattı Halep'te açıldı",
+   "summary": "Türkiye'nin Suriye'ye 500 megavat elektrik ihracatını sağlayacak iletim hattı projesi, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Suriye Enerji Bakanı Muhammed el-Beşir'in katılımıyla Halep'te düzenlenen…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T12:46:18+00:00",
+   "url": "/haber/turkiye-den-suriye-ye-500-megavat-elektrik-saglayacak-iletim-hatti-hal-3859fd38/"
+  },
+  {
+   "id": "8fe57223",
+   "title": "MHP'li Celal Adan: Terörsüz Türkiye ne bir pazarlıktır, ne de örtülü bir aftır",
+   "summary": "TBMM Başkanvekili ve MHP İstanbul Milletvekili Celal Adan, \"Hiç kimse bulanık suda balık avlamaya kalkmasın. Terörsüz Türkiye ne bir pazarlıktır ne bir tavizdir ne de örtülü bir aftır.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/mhpli-celal-adan-terorsuz-turkiye-ne-bir-pazarliktir-ne-de-ortulu-bir-aftir-1754226",
+   "image": "https://images.ntv.com.tr/images/celaladan-163136",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T12:44:37+00:00",
+   "url": "/haber/mhp-li-celal-adan-terorsuz-turkiye-ne-bir-pazarliktir-ne-de-ortulu-bir-8fe57223/"
+  },
+  {
+   "id": "1cc61877",
+   "title": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
+   "summary": "Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, \"Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T12:23:20+00:00",
+   "url": "/haber/asya-kalkinma-bankasi-bugune-kadar-turkiye-ye-3-1-milyar-dolar-finansm-1cc61877/"
   },
   {
    "id": "ec3e98df",
@@ -255,17 +299,6 @@
    "url": "/haber/ikonik-windows-xp-duvar-kagidinin-fotografcisi-hayatini-kaybetti-iste-c6197e1a/"
   },
   {
-   "id": "d03110e8",
-   "title": "AK Parti'li Yenişehirlioğlu'nun \"Hünkarım\" romanı Malaycaya çevrildi",
-   "summary": "AK Parti Grup Başkanvekili Bahadır Yenişehirlioğlu'nun Tahsin Paşa'yı konu alan \"Hünkarım\" romanı, Güneydoğu Asya'da konuşulan \"Malayca\" diline çevrildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ak-partili-yenisehirlioglunun-hunkarim-romani-malaycaya-cevrildi/4149456",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T10:57:42+00:00",
-   "url": "/haber/ak-parti-li-yenisehirlioglu-nun-hunkarim-romani-malaycaya-cevrildi-d03110e8/"
-  },
-  {
    "id": "b9328be3",
    "title": "İstanbul'da beklenen kar yağışı başladı. Bu akşama dikkat, sıcaklık sıfırın altına düşecek",
    "summary": "İstanbul'da bazı ilçelerde öğle saatlerinden itibaren kar yağışı etkili oluyor. Peki hangi ilçelere kar yağacak, ne kadar sürecek?",
@@ -330,17 +363,6 @@
    "category": "gundem",
    "date": "2026-12-06T10:27:17+00:00",
    "url": "/haber/izmir-de-korkutan-kaza-belediye-otobusu-yokustan-asagi-kaydi-708ac486/"
-  },
-  {
-   "id": "adc634c1",
-   "title": "2. Palandöken Ekonomi Forumu'nda \"Türk Dünyası Ekonomi ve Yatırım Oturumu\" düzenlendi",
-   "summary": "AA Yönetim Kurulu Başkanı ve Genel Müdürü Serdar Karagöz, \"Anadolu Ajansı olarak Türk dünyasındaki bütün gelişmeleri hem Türk dünyasına hem de uluslararası arenaya duyurmaktan büyük bir memnuniyet duyuyoruz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turk-dunyasi-ekonomi-ve-yatirim-oturumu-duzenlendi/4149431",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T10:24:00+00:00",
-   "url": "/haber/2-palandoken-ekonomi-forumu-nda-turk-dunyasi-ekonomi-ve-yatirim-oturum-adc634c1/"
   },
   {
    "id": "04d867e8",
@@ -805,17 +827,6 @@
    "url": "/haber/3-yasinda-okumayi-ogrendi-4-dil-biliyor-8-yasindaki-mustafa-147-iq-ile-586b8649/"
   },
   {
-   "id": "0d834c4f",
-   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 24 Ağustos 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-   "summary": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1754123",
-   "image": "https://images.ntv.com.tr/images/sayisal-loto-cekilis-362132.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T19:07:44+00:00",
-   "url": "/haber/sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-24-agu-0d834c4f/"
-  },
-  {
    "id": "fb9be179",
    "title": "İnce titanyum kasalı Huawei Watch Air satış rekoru kırdı!",
    "summary": "Huawei'nin incecik titanyum kasasıyla dikkat çeken yeni akıllı saati Huawei Watch Air, Çin'de satış rekoru kırdı. 16 Aralık'ta küresel olarak satışa sunulacak saat, yüksek fiyat etiketine sahip.",
@@ -869,17 +880,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T18:00:00+00:00",
    "url": "/haber/bombardier-global-8000-en-hizli-yolcu-ucagi-unvanini-elde-etti-96b97b90/"
-  },
-  {
-   "id": "4b1fedbe",
-   "title": "Kontrolden çıkan yapay zeka ajanları matematikle durdurulacak",
-   "summary": "Amazon Web Services (AWS), yapay zeka ajanlarının kontrolsüz işlemler yapmasını önlemek için doğal dildeki talimatları matematiksel kurallara dönüştüren Greenlight aracını duyurdu.",
-   "link": "https://www.donanimhaber.com/kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak--213799",
-   "image": "https://www.donanimhaber.com/images/images/haber/213799/1200x675kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-05T17:30:00+00:00",
-   "url": "/haber/kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak-4b1fedbe/"
   },
   {
    "id": "8473cd5b",
