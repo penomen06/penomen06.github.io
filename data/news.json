@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T07:01:02.315448+00:00",
+ "updated": "2026-12-06T07:30:54.675347+00:00",
  "items": [
+  {
+   "id": "51e4a53e",
+   "title": "12, 13 ve 14. nesil Intel işlemcilerinde yeni hata ortaya çıktı",
+   "summary": "Intel, 12, 13 ve 14. nesil işlemciler ile bazı Core Ultra modellerini etkileyen yeni bir Hyper-Threading hatasını belgeledi. Şirket, şimdilik resmi bir düzeltme sunmuyor.",
+   "link": "https://www.donanimhaber.com/birden-fazla-intel-islemcide-donanim-hatasi-ortaya-cikti--213811",
+   "image": "https://www.donanimhaber.com/images/images/haber/213811/1200x675birden-fazla-intel-islemcide-donanim-hatasi-ortaya-cikti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T07:30:00+00:00",
+   "url": "/haber/12-13-ve-14-nesil-intel-islemcilerinde-yeni-hata-ortaya-cikti-51e4a53e/"
+  },
   {
    "id": "8aea2980",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 06 Aralık 2026",
@@ -9,8 +20,74 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T07:00:00+00:00",
+   "date": "2026-12-06T07:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
+  },
+  {
+   "id": "acfeec88",
+   "title": "SpaceX, ABD'nin istihbarat uydu ağını genişletmek için NROL-132 görevini gerçekleştirdi",
+   "summary": "ABD merkezli uzay şirketi SpaceX, ABD'nin istihbarat, gözetleme ve keşif kabiliyetlerini güçlendirmeyi amaçlayan uydu ağını desteklemek üzere NROL-132 görevini Falcon 9 roketiyle fırlattı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-abdnin-istihbarat-uydu-agini-genisletmek-icin-nrol-132-gorevini-gerceklestirdi/4149313",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T07:22:19+00:00",
+   "url": "/haber/spacex-abd-nin-istihbarat-uydu-agini-genisletmek-icin-nrol-132-gorevin-acfeec88/"
+  },
+  {
+   "id": "50dbf84b",
+   "title": "Arap Koalisyonu: Husilerin Riyad'a gönderdiği bir İHA daha imha edildi",
+   "summary": "Yemen'deki meşru hükümeti destekleyen Arap Koalisyonu, Husiler tarafından Suudi Arabistan'ın başkenti Riyad'a gönderilen bir insansız hava aracının (İHA) daha hava savunma sistemlerince engellenerek imha edildiğini…",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-riyada-gonderdigi-bir-iha-daha-imha-edildi/4149310",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T07:20:01+00:00",
+   "url": "/haber/arap-koalisyonu-husilerin-riyad-a-gonderdigi-bir-iha-daha-imha-edildi-50dbf84b/"
+  },
+  {
+   "id": "54929960",
+   "title": "Jensen Huang 138 kez \"hatırlamıyorum\" dedi",
+   "summary": "Nvidia CEO'su Jensen Huang'ın Kongre'de yemin altında verdiği ifadenin tam tutanağı yayınlandı. Tutanakta güvenlik izni, Megaspeed ve Çin'e çip satışı sorularına verilen yanıtlar yer alıyor.",
+   "link": "https://shiftdelete.net/jensen-huang-138-kez-hatirlamiyorum-kongre-ifadesi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/jensen-huang-nvidia-sahne-kapak-0512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T07:19:55+00:00",
+   "url": "/haber/jensen-huang-138-kez-hatirlamiyorum-dedi-54929960/"
+  },
+  {
+   "id": "88f6faff",
+   "title": "Makas attığı otomobiliyle savruldu; yaptığı manevrayla kazadan kurtuldu",
+   "summary": "Bursa'da trafikte sürücüsünün makas attığı otomobil, kontrolden çıkarak savruldu. Sürücü, son anda yaptığı manevrayla kazadan kurtulurken, o anlar araç kamerasına yansıdı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-makas-attigi-otomobiliyle-savruldu-yaptigi-manevrayla-kazadan-kurtuldu-1754166",
+   "image": "https://images.ntv.com.tr/images/MAKAS-ATTIGI-OTOMOBILIYLE-SAVRULDU-YAPT_1643826_488796-203994.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T07:10:00+00:00",
+   "url": "/haber/makas-attigi-otomobiliyle-savruldu-yaptigi-manevrayla-kazadan-kurtuldu-88f6faff/"
+  },
+  {
+   "id": "9da33cf3",
+   "title": "A Milli Kadın Hentbol Takımı, Avrupa Şampiyonası'nda yarın İspanya ile karşılaşacak",
+   "summary": "A Milli Kadın Hentbol Takımı, 2026 Avrupa Şampiyonası'nda ev sahipliği yaptığı C Grubu'ndaki üçüncü ve son maçında yarın İspanya ile karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasinda-yarin-ispanya-ile-karsilasacak/4149305",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T07:06:17+00:00",
+   "url": "/haber/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasi-nda-yarin-ispanya-ile-9da33cf3/"
+  },
+  {
+   "id": "c1e48667",
+   "title": "Antalya’da düzenlenen 35. Golf Mad Pro-Am Golf Turnuvası sona erdi",
+   "summary": "Turnuvada İngiliz golfçü Simon John Dyson şampiyon oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/antalya-da-duzenlenen-35-golf-mad-pro-am-golf-turnuvasi-sona-erdi/4149300",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T06:56:18+00:00",
+   "url": "/haber/antalya-da-duzenlenen-35-golf-mad-pro-am-golf-turnuvasi-sona-erdi-c1e48667/"
   },
   {
    "id": "1c4ceec9",
@@ -134,6 +211,17 @@
    "url": "/haber/instagram-da-gencler-algoritmayi-kapatabiliyor-63058871/"
   },
   {
+   "id": "350ee13d",
+   "title": "\"Osmanlı Yıldız Sarayı Albümünde Endonezya Fotoğrafları\" kitabı Cakarta'da tanıtıldı",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanlığı ve Cakarta Büyükelçiliği işbirliğiyle hazırlanan \"Osmanlı Yıldız Sarayı Albümünde Endonezya Fotoğrafları (1876-1909)\" kitabının tanıtımı ve sergisinin açılışı Cakarta'da yapıldı.",
+   "link": "https://www.aa.com.tr/tr/kultur/osmanli-yildiz-sarayi-albumunde-endonezya-fotograflari-kitabi-cakartada-tanitildi/4149273",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T06:07:02+00:00",
+   "url": "/haber/osmanli-yildiz-sarayi-albumunde-endonezya-fotograflari-kitabi-cakarta-350ee13d/"
+  },
+  {
    "id": "2608c17d",
    "title": "İsrail'in ateşkese rağmen Gazze kentinde apartmana düzenlediği saldırıda 3 Filistinli hayatını kaybetti",
    "summary": "İsrail ordusunun, ateşkese rağmen Gazze kentinde apartmana düzenlediği hava saldırısında 3 Filistinli yaşamını yitirdi, aralarında çocukların da bulunduğu 9 kişi yaralandı.",
@@ -211,17 +299,6 @@
    "url": "/haber/zonguldak-ve-kahramanmaras-ta-kar-yagisi-etkili-oldu-1b852612/"
   },
   {
-   "id": "4cf269da",
-   "title": "İsrail'de eski Başbakan Bennett ile yollarını ayıran 6 milletvekili Eisenkot'un partisine katıldı",
-   "summary": "İsrail'de, eski Başbakan Naftali Bennett ile anlaşmazlık yaşayan Birlikte Listesi milletvekilleri, hükümet kurma çalışmalarını sürdüren Gadi Eisenkot'un Yashar Partisi'ne katılma kararı aldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-eski-basbakan-bennett-ile-yollarini-ayiran-6-milletvekili-eisenkotun-partisine-katildi/4149243",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T23:24:36+00:00",
-   "url": "/haber/israil-de-eski-basbakan-bennett-ile-yollarini-ayiran-6-milletvekili-ei-4cf269da/"
-  },
-  {
    "id": "f3e7119f",
    "title": "Rabia Naz'ın şüpheli ölümü. Bakan Gürlek: Adaletin tecellisi için hiçbir gayretten kaçınmayacağız",
    "summary": "2018 yılında Giresun’un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan dosyası yeniden açılıyor. Adalet Bakanı Akın Gürlek, \"Tüm bilgi, belge ve deliller yeniden değerlendirilmektedir.\" dedi.",
@@ -264,50 +341,6 @@
    "category": "gundem",
    "date": "2026-12-05T21:33:38+00:00",
    "url": "/haber/imamoglu-nun-diploma-davasi-bahceli-yeni-parti-101-madde-icin-teklif-v-bed53c81/"
-  },
-  {
-   "id": "8fe4ee57",
-   "title": "Bebeklerde iri göz, göz tansiyonu belirtisi olabilir",
-   "summary": "Türk Oftalmoloji Derneği Glokom Birimi Başkanı Prof. Dr. Tekin Yaşar, bebeklerde normalden büyük göz veya iki göz arasında belirgin asimetri bulunmasının doğuştan glokom (göz tansiyonu) belirtisi olabileceğine dikkati…",
-   "link": "https://www.aa.com.tr/tr/gundem/bebeklerde-iri-goz-goz-tansiyonu-belirtisi-olabilir/4149226",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T21:08:28+00:00",
-   "url": "/haber/bebeklerde-iri-goz-goz-tansiyonu-belirtisi-olabilir-8fe4ee57/"
-  },
-  {
-   "id": "c267c531",
-   "title": "Fransız yazar Eric-Emmanuel Schmitt: Sözcükler aracılığıyla tanıdığım bir masalın içine girmiş gibi hissediyorum",
-   "summary": "24. Ankara Kitap Fuarı'nın uluslararası onur konuğu Fransız romancı, oyun yazarı ve sinema yönetmeni Eric-Emmanuel Schmitt, Türkiye'ye geldiğinde sözcükler aracılığıyla tanıdığı masalın içine girmiş gibi hissettiğini…",
-   "link": "https://www.aa.com.tr/tr/kultur/fransiz-yazar-eric-emmanuel-schmitt-sozcukler-araciligiyla-tanidigim-bir-masalin-icine-girmis-gibi-hissediyorum/4149225",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T21:08:06+00:00",
-   "url": "/haber/fransiz-yazar-eric-emmanuel-schmitt-sozcukler-araciligiyla-tanidigim-b-c267c531/"
-  },
-  {
-   "id": "1e1cb4db",
-   "title": "Uzmanından kansızlıkta bilinçsiz demir ilacı kullanımı uyarısı",
-   "summary": "Türk Hematoloji Derneği Araştırma Sekreteri Prof. Dr. Ahmet Emre Eşkazan, kansızlığın yalnızca demir eksikliğinden kaynaklanmayabileceğini belirterek, mide ve kalın bağırsak kanseri gibi ciddi hastalıkların da anemiye…",
-   "link": "https://www.aa.com.tr/tr/gundem/uzmanindan-kansizlikta-bilincsiz-demir-ilaci-kullanimi-uyarisi/4149224",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T21:07:51+00:00",
-   "url": "/haber/uzmanindan-kansizlikta-bilincsiz-demir-ilaci-kullanimi-uyarisi-1e1cb4db/"
-  },
-  {
-   "id": "88c5620c",
-   "title": "Çocuklarda sağlıksız beslenme diyabet riskini artırıyor",
-   "summary": "Prof. Dr. İsmail Özkaya, işlenmiş gıda tüketimi ve stresin diyabet görülme sıklığını artırdığını belirterek özellikle çocukluk çağında sağlıklı beslenme alışkanlıklarının kazandırılmasının önemine dikkati çekti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cocuklarda-sagliksiz-beslenme-diyabet-riskini-artiriyor/4149223",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T21:07:23+00:00",
-   "url": "/haber/cocuklarda-sagliksiz-beslenme-diyabet-riskini-artiriyor-88c5620c/"
   },
   {
    "id": "b370b3e9",
@@ -530,17 +563,6 @@
    "url": "/haber/kontrolden-cikan-yapay-zeka-ajanlari-matematikle-durdurulacak-4b1fedbe/"
   },
   {
-   "id": "a786d079",
-   "title": "Huawei Ascend 980 384 GB bellekle gelebilir",
-   "summary": "Huawei Ascend 980 yapay zeka çipinin özellikleri ortaya çıktı. 2029'da gelmesi planlanan çip, bellek tarafında Nvidia Rubin'i geride bırakabilir.",
-   "link": "https://shiftdelete.net/huawei-ascend-980-384-gb-hbm-ascend-960dt",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/huawei-connect-2026-ascend-960-kapak-0512.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T17:26:16+00:00",
-   "url": "/haber/huawei-ascend-980-384-gb-bellekle-gelebilir-a786d079/"
-  },
-  {
    "id": "8473cd5b",
    "title": "İstanbul'a kar geliyor",
    "summary": "İstanbul'da yarından itibaren hava sıcaklıkları düşecek. Pazar günü kentin yüksek kesimlerinde karla karışık yağmur ve yer yer kar beklenirken pazartesi günü kent genelinde kar yağışı görülmesi bekleniyor.",
@@ -695,17 +717,6 @@
    "url": "/haber/sosyal-medyada-gundem-oldu-galata-daki-marti-heykeli-kaldiriliyor-70ea9dac/"
   },
   {
-   "id": "d5aff5fc",
-   "title": "Bilim insanları ışığın zamanda geriye yansımasını ilk kez gözlemledi",
-   "summary": "Bİlim insanları, Işığın yalnızca fiziksel yüzeylerden değil, zamanda oluşturulan sınırlardan da yansıyabildiği öne süren 70 yıllık teoriyi ilk kaz kanıtladı.",
-   "link": "https://www.donanimhaber.com/bilim-insanlari-isigin-zamanda-geriye-yansimasini-ilk-kez-gozleml--213785",
-   "image": "https://www.donanimhaber.com/images/images/haber/213785/1200x675bilim-insanlari-isigin-zamanda-geriye-yansimasini-ilk-kez-gozleml.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-05T13:00:00+00:00",
-   "url": "/haber/bilim-insanlari-isigin-zamanda-geriye-yansimasini-ilk-kez-gozlemledi-d5aff5fc/"
-  },
-  {
    "id": "c2a09478",
    "title": "Rojin Kabaiş'in ailesinden feth-i kabir başvurusu: Mezarı açılabilir",
    "summary": "Van'da cansız bedeni bulunan Rojin Kabaiş'in ölümüne ilişkin soruşturmada cesedin bulunduğu köyde daraltılmış baz çalışması yapılacak. Ayrıca aile fethi kabir işlemi yapılması için başvuru yapacak.",
@@ -814,17 +825,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T10:02:24+00:00",
    "url": "/haber/youtube-sonunda-android-auto-ya-gelmeye-basladi-9969fd72/"
-  },
-  {
-   "id": "e1d5016d",
-   "title": "Cumhurbaşkanı Erdoğan: Küresel ekonominin güçlü aktörü olmak için çalışıyoruz",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye Yüzyılı vizyonu doğrultusunda üretimi, yatırımı, istihdamı ve ihracatı merkeze alan bir politika yürüttüklerini söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kuresel-ekonominin-guclu-aktoru-olmak-icin-calisiyoruz-1754056",
-   "image": "https://images.ntv.com.tr/images/cumhurbaskanıerdogan-289364.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T09:51:40+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-kuresel-ekonominin-guclu-aktoru-olmak-icin-calis-e1d5016d/"
   },
   {
    "id": "70d5380a",
