@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T19:01:05.692341+00:00",
+ "updated": "2026-12-06T19:14:11.887802+00:00",
  "items": [
+  {
+   "id": "b141c19d",
+   "title": "Fethiye'de öğrenci yurdunda çıkan yangına müdahale ediliyor",
+   "summary": "Muğla'nın Fethiye ilçesindeki bir öğrenci yurdunda çıkan yangına itfaiye ekipleri müdahale ediyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/fethiyede-ogrenci-yurdunda-cikan-yangina-mudahale-ediliyor/4149822",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T19:09:07+00:00",
+   "url": "/haber/fethiye-de-ogrenci-yurdunda-cikan-yangina-mudahale-ediliyor-b141c19d/"
+  },
   {
    "id": "1e7ebcef",
    "title": "Ugreen'den Apple AirTag'e güçlü rakip: Ekranlı ve şarj edilebiliyor!",
@@ -11,6 +22,17 @@
    "category": "teknoloji",
    "date": "2026-12-06T19:00:00+00:00",
    "url": "/haber/ugreen-den-apple-airtag-e-guclu-rakip-ekranli-ve-sarj-edilebiliyor-1e7ebcef/"
+  },
+  {
+   "id": "751c7d3e",
+   "title": "Hugging Face CEO'sundan kriptografik sistemlerdeki zafiyetlere \"oldukça riskli\" uyarısı",
+   "summary": "Hugging Face'in Üst Yöneticisi (CEO) Delangue, Anthropic ve OpenAI'ın, dijital verilerin güvenliğini sağlamak amacıyla kullanılan bazı kriptografik sistemlerde zafiyet tespit edilmesi durumunun \"oldukça riskli\" olduğunu…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/hugging-face-ceosundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-riskli-uyarisi/4149814",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T18:57:37+00:00",
+   "url": "/haber/hugging-face-ceo-sundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-751c7d3e/"
   },
   {
    "id": "885a055e",
@@ -398,17 +420,6 @@
    "url": "/haber/cin-in-uzay-araci-dunya-nin-yari-uydusundan-ilk-ornekleri-topladi-4a9de907/"
   },
   {
-   "id": "482a7713",
-   "title": "Gazze Şeridi Kış Acil Durum Komitesi: Yerinden edilmiş Filistinlilerin sığındığı kamplar afet bölgesine dönüştü",
-   "summary": "Gazze Şeridi Kış Acil Durum Komitesi, bölgede etkili olan alçak basınç sistemlerinin yol açtığı yağışlar nedeniyle yerinden edilmiş Filistinlilerin kaldığı kampların afet bölgesine dönüştüğünü belirterek, acil önlem…",
-   "link": "https://www.aa.com.tr/tr/dunya/gazze-seridi-kis-acil-durum-komitesi-yerinden-edilmis-filistinlilerin-sigindigi-kamplar-afet-bolgesine-donustu/4149707",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T16:26:44+00:00",
-   "url": "/haber/gazze-seridi-kis-acil-durum-komitesi-yerinden-edilmis-filistinlilerin-482a7713/"
-  },
-  {
    "id": "94eb4aa3",
    "title": "Avrupa aşırı sağının Roma buluşması: Meloni, Le Pen, Abascal aynı festivalde",
    "summary": "İtalya Başbakanı Giorgia Meloni'nin partisi İtalya'nın Kardeşleri (FdI) tarafından her yıl düzenlenen \"Atreju\" festivali bu yıl Avrupa'nın büyük ülkelerinde yükselen aşırı sağın buluşmasına sahne oluyor.",
@@ -418,17 +429,6 @@
    "category": "gundem",
    "date": "2026-12-06T16:14:18+00:00",
    "url": "/haber/avrupa-asiri-saginin-roma-bulusmasi-meloni-le-pen-abascal-ayni-festiva-94eb4aa3/"
-  },
-  {
-   "id": "44386b78",
-   "title": "2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu",
-   "summary": "Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu kapsamında enerji güvenliği, iklim hedefleri, yeşil dönüşümün finansmanı ve ekonomik maliyetlerin adil paylaşımı ele alındı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-enerji-guvenligi-ve-iklim-hedefleri-konusuldu/4149697",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T16:12:21+00:00",
-   "url": "/haber/2-palandoken-ekonomi-forumu-nda-enerji-guvenligi-ve-iklim-hedefleri-ko-44386b78/"
   },
   {
    "id": "9e7add05",
@@ -565,7 +565,7 @@
   {
    "id": "8dc7f9b5",
    "title": "Birçok ilde eğitime kar engeli",
-   "summary": "9 ilde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
+   "summary": "10 ilde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
    "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
    "source": "TRT Haber Manşet Haberleri",
