@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:01:05.255940+00:00",
+ "updated": "2026-12-06T06:30:55.030147+00:00",
  "items": [
   {
    "id": "8aea2980",
@@ -9,8 +9,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T06:00:00+00:00",
+   "date": "2026-12-06T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
+  },
+  {
+   "id": "24486082",
+   "title": "WSJ: ABD, Hürmüz Boğazı yakınlarında F-16'nın \"dost ateşi\" sonucu düşüp düşmediğini araştırıyor",
+   "summary": "ABD'nin, Hürmüz Boğazı yakınlarında F-16 savaş uçağının \"dost ateşi sonucu\" düşüp düşmediğini araştırdığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/wsj-abd-hurmuz-bogazi-yakinlarinda-f-16nin-dost-atesi-sonucu-dusup-dusmedigini-arastiriyor/4149280",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T06:22:43+00:00",
+   "url": "/haber/wsj-abd-hurmuz-bogazi-yakinlarinda-f-16-nin-dost-atesi-sonucu-dusup-du-24486082/"
+  },
+  {
+   "id": "6af00fa0",
+   "title": "İstanbul'da kar yağışı; Sarıyer'de sokaklar beyaza büründü",
+   "summary": "İstanbul'da kar yağışı başladı. Sarıyer'de gecenin ilerleyen saatlerinde sokaklar beyaza büründü.",
+   "link": "https://www.ntv.com.tr/turkiye/video-istanbulda-kar-yagisi-sariyerde-sokaklar-beyaza-burundu-1754157",
+   "image": "https://images.ntv.com.tr/images/ISTANBULDA-KAR-YAGISI-SARIYERDE-SOKAK_1643845_488801-585138.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T06:21:04+00:00",
+   "url": "/haber/istanbul-da-kar-yagisi-sariyer-de-sokaklar-beyaza-burundu-6af00fa0/"
+  },
+  {
+   "id": "69b99612",
+   "title": "TİGEM 375 reforme küçükbaş satacak",
+   "summary": "Tarım İşletmeleri Genel Müdürlüğü (TİGEM) Ulaş Tarım İşletmesi Müdürlüğü, 375 reforme küçükbaş satışı için ihale açtı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tigem-375-reforme-kucukbas-satacak/4149278",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T06:13:51+00:00",
+   "url": "/haber/tigem-375-reforme-kucukbas-satacak-69b99612/"
+  },
+  {
+   "id": "211a9b24",
+   "title": "KKTC'de milletvekilliği ve yerel seçimler için halk sandık başında",
+   "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC), Cumhuriyet Meclisinde görev yapacak milletvekilleri ile yerel yöneticilerin belirlenmesi için düzenlenen seçimlerde oy verme işlemi başladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/kktcde-milletvekilligi-ve-yerel-secimler-icin-halk-sandik-basinda/4149277",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T06:12:20+00:00",
+   "url": "/haber/kktc-de-milletvekilligi-ve-yerel-secimler-icin-halk-sandik-basinda-211a9b24/"
+  },
+  {
+   "id": "63058871",
+   "title": "Instagram'da gençler algoritmayı kapatabiliyor",
+   "summary": "Instagram, ABD'deki genç kullanıcılara öneri içermeyen bir akış sunmaya başladı. Yeni Instagram algoritma ayarıyla Ana Sayfa ve Reels yalnızca takip edilen hesapların paylaşımlarını en yeniden eskiye gösteriyor.",
+   "link": "https://shiftdelete.net/instagram-algoritma-kapatma-gencler-abd",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/instagram-genc-oneri-akisi-kapak-0612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T06:08:23+00:00",
+   "url": "/haber/instagram-da-gencler-algoritmayi-kapatabiliyor-63058871/"
   },
   {
    "id": "2608c17d",
@@ -22,6 +77,17 @@
    "category": "gundem",
    "date": "2026-12-06T05:57:27+00:00",
    "url": "/haber/israil-in-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldiri-2608c17d/"
+  },
+  {
+   "id": "1a0a4d56",
+   "title": "Beyaza bürünen Yıldız Dağları ve Balkan köyleri havadan görüntülendi",
+   "summary": "Kırklareli'nde yoğun kar yağışının ardından beyaza bürünen Yıldız Dağları, Istranca ormanları ve çevresindeki Balkan köyleri dronla görüntülendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/beyaza-burunen-yildiz-daglari-ve-balkan-koyleri-havadan-goruntulendi/4149268",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T05:52:05+00:00",
+   "url": "/haber/beyaza-burunen-yildiz-daglari-ve-balkan-koyleri-havadan-goruntulendi-1a0a4d56/"
   },
   {
    "id": "b65426c4",
@@ -233,17 +299,6 @@
    "url": "/haber/apple-tv-4k-ya-ps2-emulatoru-geldi-b370b3e9/"
   },
   {
-   "id": "8375e695",
-   "title": "2. Palandöken Ekonomi Forumu'nda Türkiye-Arap devletleri arasındaki ekonomik işbirliği konuşuldu",
-   "summary": "Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu kapsamında, Türkiye ile Arap Devletleri Ligi üyesi ülkeler arasındaki ekonomik ilişkilerin yatırım, finans, enerji, tarım, teknoloji ve lojistik alanlarında…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-turkiye-arap-devletleri-arasindaki-ekonomik-isbirligi-konusuldu/4149204",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T20:43:29+00:00",
-   "url": "/haber/2-palandoken-ekonomi-forumu-nda-turkiye-arap-devletleri-arasindaki-eko-8375e695/"
-  },
-  {
    "id": "bbb2be6f",
    "title": "Windows oyunları Mac'te Wine olmadan çalışıyor",
    "summary": "Ücretsiz ve açık kaynaklı DAISY, Windows oyunlarının kodunu bir kez yeniden yazarak onları Mac uygulamasına çeviriyor. Yeni sürümle dönüştürülen oyunlar Apple Silicon'da doğrudan çalışıyor.",
@@ -264,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T20:31:21+00:00",
    "url": "/haber/dispatch-in-devam-oyunu-geliyor-resmi-aciklama-geldi-f6512907/"
-  },
-  {
-   "id": "e71d0fdd",
-   "title": "Bakan Tekin: (İmamoğlu'na Belçika'dan diploma verilmesi) YÖK'ün bunu mutlaka teyit etmesi lazım",
-   "summary": "Bakan Tekin, İmamoğlu'na Belçika'dan diploma verilmesiyle ilgili, \"YÖK o listede dahi olsa bir üniversitenin diplomasıyla ilgili kişi bu diplomayı gerçekten hak etmiş mi yoksa sahte bir diploma mı bize getirdi? Bunu…",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-tekin-imamogluna-belcikadan-diploma-verilmesi-yokun-bunu-mutlaka-teyit-etmesi-lazim/4149198",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T20:23:31+00:00",
-   "url": "/haber/bakan-tekin-imamoglu-na-belcika-dan-diploma-verilmesi-yok-un-bunu-mutl-e71d0fdd/"
   },
   {
    "id": "569656ae",
@@ -310,17 +354,6 @@
    "url": "/haber/3-yasinda-okumayi-ogrendi-4-dil-biliyor-8-yasindaki-mustafa-147-iq-ile-586b8649/"
   },
   {
-   "id": "a52e3a10",
-   "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı",
-   "summary": "2 Aile Arasında filminin Ankara galası, oyuncular Gülse Birsel, Devin Özgür Çınar ve Derya Karadaş'ın katılımıyla gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T19:38:41+00:00",
-   "url": "/haber/2-aile-arasinda-filminin-ankara-galasi-yapildi-a52e3a10/"
-  },
-  {
    "id": "da306805",
    "title": "GTA 6'ya Liberty City DLC'si gelebilir",
    "summary": "Bir modcu, GTA 6'daki zombi mini oyununun haritasını açıp serbestçe gezdi. New York'u andıran ayrıntılı sokaklar, oyuncuları Liberty City DLC'si beklentisine soktu.",
@@ -330,17 +363,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T19:34:03+00:00",
    "url": "/haber/gta-6-ya-liberty-city-dlc-si-gelebilir-da306805/"
-  },
-  {
-   "id": "be66cb24",
-   "title": "Taraftar protestosu nedeniyle geç başlayan maçta kazanan Manchester United oldu",
-   "summary": "İngiltere Premier Lig'de güne damgasını vuran maçta Manchester United, sahasında Coventry City'yi 3-1 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/taraftar-protestosu-nedeniyle-gec-baslayan-macta-kazanan-manchester-united-oldu/4149160",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-05T19:14:44+00:00",
-   "url": "/haber/taraftar-protestosu-nedeniyle-gec-baslayan-macta-kazanan-manchester-un-be66cb24/"
   },
   {
    "id": "c7f8605d",
@@ -539,17 +561,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T16:30:00+00:00",
    "url": "/haber/atmosfer-uydular-icin-sinirsiz-yakita-donusuyor-yeni-nesil-itki-sistem-1e3cf139/"
-  },
-  {
-   "id": "8b714f0b",
-   "title": "Intel Hyper-Threading hatasını doğruladı",
-   "summary": "Intel, Raptor Lake tabanlı 13. ve 14. nesil Core işlemcilerde Hyper-Threading açıkken ortaya çıkan yeni bir hata kaydetti. Hata için donanım düzeltmesi gelmeyecek.",
-   "link": "https://shiftdelete.net/intel-hyper-threading-hatasi-13-14-nesil-rpl081",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/intel-core-14-nesil-kapak-0512.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T16:12:12+00:00",
-   "url": "/haber/intel-hyper-threading-hatasini-dogruladi-8b714f0b/"
   },
   {
    "id": "21ad6a11",
@@ -836,17 +847,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T09:40:10+00:00",
    "url": "/haber/take-two-gta-6-yi-pc-ye-tasimaya-yonelik-projeleri-hedef-almaya-devam-95eeaaa7/"
-  },
-  {
-   "id": "e0281d77",
-   "title": "ASELSAN'ın geliştirdiği yerli mühimmatlar hedefleri tam isabetle vurdu",
-   "summary": "Milli Savunma Bakanlığı, ASELSAN tarafından geliştirilen HGK-82 ve LGK-82 mühimmatlarının Konya Karapınar atış sahasındaki hedefleri tam isabetle vurduğunu duyurdu.",
-   "link": "https://www.ntv.com.tr/turkiye/aselsanin-gelistirdigi-yerli-muhimmatlar-hedefleri-tam-isabetle-vurdu-1754051",
-   "image": "https://images.ntv.com.tr/images/HAVA-KUVVETLERI-HGK-82-VE-LGK-82-MUHIMM_1642812_488490-929046.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T09:35:35+00:00",
-   "url": "/haber/aselsan-in-gelistirdigi-yerli-muhimmatlar-hedefleri-tam-isabetle-vurdu-e0281d77/"
   },
   {
    "id": "867dccd3",
