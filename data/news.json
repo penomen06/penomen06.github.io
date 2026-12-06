@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-06T17:30:52.074293+00:00",
+ "updated": "2026-12-06T18:01:01.710538+00:00",
  "items": [
+  {
+   "id": "53cdcc3e",
+   "title": "Birçok il ve ilçede eğitime kar engeli",
+   "summary": "Beklenen kuvvetli kar yağışı nedeniyle birçok ilin tamamında ya da bazı ilçelerinde okullarda ve eğitim kurumlarında yarın eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236",
+   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T18:00:22+00:00",
+   "url": "/haber/bircok-il-ve-ilcede-egitime-kar-engeli-53cdcc3e/"
+  },
+  {
+   "id": "c3bc8f5e",
+   "title": "Dünyanın en büyük yüzer rüzgar santraline onay çıktı: 6 milyon eve elektrik sağlayacak",
+   "summary": "İskoçya hükümeti, 3,6 GW kurulu güce ulaşması planlanan Ossian açık deniz rüzgar santraline onay verdi. 265 yüzer türbinden oluşacak proje, yılda 6 milyon hanenin elektrik ihtiyacını karşılayabilecek.",
+   "link": "https://www.donanimhaber.com/dunyanin-en-buyuk-yuzer-ruzgar-santraline-onay-cikti--213807",
+   "image": "https://www.donanimhaber.com/images/images/haber/213807/1200x675dunyanin-en-buyuk-yuzer-ruzgar-santraline-onay-cikti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T18:00:00+00:00",
+   "url": "/haber/dunyanin-en-buyuk-yuzer-ruzgar-santraline-onay-cikti-6-milyon-eve-elek-c3bc8f5e/"
+  },
+  {
+   "id": "02f3a28a",
+   "title": "Türkiye'nin EURO 2028 elemelerindeki rakipleri belli oldu",
+   "summary": "A Milli Futbol Takımı, 2028 Avrupa Şampiyonası (EURO 2028) elemeleri I Grubu'nda Belçika-Almanya eşleşmesinin kaybedeni, Slovakya, San Marino ve Azerbaycan ile eşleşti.",
+   "link": "https://www.aa.com.tr/tr/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu/4149766",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T17:55:21+00:00",
+   "url": "/haber/turkiye-nin-euro-2028-elemelerindeki-rakipleri-belli-oldu-02f3a28a/"
+  },
+  {
+   "id": "b9328be3",
+   "title": "İstanbul'da kar yağışı etkili. Sıcaklık sıfırın altına düşecek",
+   "summary": "İstanbul'da bazı ilçelerde kar yağışı etkili oluyor. Peki hangi ilçelere kar yağacak, ne kadar sürecek?",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-beklenen-kar-yagisi-basladi-bu-aksama-dikkat-sicaklik-sifirin-altina-dusecek-1754201",
+   "image": "https://images.ntv.com.tr/images/PENDIK-AYDOS-ORMANINDA-KAR-YAGISI---3-_1644379_488921-941388.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T17:45:00+00:00",
+   "url": "/haber/istanbul-da-kar-yagisi-etkili-sicaklik-sifirin-altina-dusecek-b9328be3/"
+  },
+  {
+   "id": "d5789e6f",
+   "title": "Japon sanatçı 600 milyon sahte veri sızdırıyor",
+   "summary": "Japon medya sanatçısı Sogen Handa, yapay zekayla ürettiği 600 milyon sahte veri kaydını bilerek açık bırakılmış bir sunucuya koydu. Amaç, çalınan kişisel verilerin değerini düşürmek.",
+   "link": "https://shiftdelete.net/japon-sanatci-600-milyon-sahte-veri-leakrash",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/leakrash-sogen-handa-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T17:36:57+00:00",
+   "url": "/haber/japon-sanatci-600-milyon-sahte-veri-sizdiriyor-d5789e6f/"
+  },
   {
    "id": "93b84e1e",
    "title": "Baykar kamikaze İHA'lara yeni bir boyut kazandırdı: Hedefi vurup geri döndü",
@@ -22,17 +77,6 @@
    "category": "gundem",
    "date": "2026-12-06T17:14:39+00:00",
    "url": "/haber/ezidilerin-kutsal-mekani-seyh-hevinda-ziyareti-yeniden-acildi-b8b847b5/"
-  },
-  {
-   "id": "c55c94d0",
-   "title": "Üç ilde eğitime kar engeli",
-   "summary": "Beklenen kuvvetli kar yağışı nedeniyle Kocaeli ve Erzurum'da tüm okullarda ve eğitim kurumlarında yarın eğitime bir gün ara verildi. Sakarya'da ise taşımalı eğitim yapılmayacak.",
-   "link": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1754236",
-   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T17:10:36+00:00",
-   "url": "/haber/uc-ilde-egitime-kar-engeli-c55c94d0/"
   },
   {
    "id": "74422cf0",
@@ -167,17 +211,6 @@
    "url": "/haber/bakan-fidan-iran-ve-ukrayna-savasinin-sona-ermesini-istiyoruz-b73af045/"
   },
   {
-   "id": "b9328be3",
-   "title": "İstanbul'da beklenen kar yağışı başladı. Bu akşama dikkat, sıcaklık sıfırın altına düşecek",
-   "summary": "İstanbul'da bazı ilçelerde kar yağışı etkili oluyor. Peki hangi ilçelere kar yağacak, ne kadar sürecek?",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-beklenen-kar-yagisi-basladi-bu-aksama-dikkat-sicaklik-sifirin-altina-dusecek-1754201",
-   "image": "https://images.ntv.com.tr/images/PENDIK-AYDOS-ORMANINDA-KAR-YAGISI---3-_1644379_488921-941388.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T16:12:34+00:00",
-   "url": "/haber/istanbul-da-beklenen-kar-yagisi-basladi-bu-aksama-dikkat-sicaklik-sifi-b9328be3/"
-  },
-  {
    "id": "44386b78",
    "title": "2. Palandöken Ekonomi Forumu'nda enerji güvenliği ve iklim hedefleri konuşuldu",
    "summary": "Erzurum'da düzenlenen 2. Palandöken Ekonomi Forumu kapsamında enerji güvenliği, iklim hedefleri, yeşil dönüşümün finansmanı ve ekonomik maliyetlerin adil paylaşımı ele alındı.",
@@ -244,15 +277,15 @@
    "url": "/haber/oneplus-16r-geekbench-te-gorundu-b3e489a1/"
   },
   {
-   "id": "233ccfd2",
-   "title": "Arap Koalisyonu: Suudi Arabistan’ın başkenti Riyad’daki bir gökdelen belirlenemeyen mühimmatla hedef alındı",
+   "id": "c84928e6",
+   "title": "Arap Koalisyonu: Suudi Arabistan'ın başkenti Riyad'daki bir gökdelen belirlenemeyen mühimmatla hedef alındı",
    "summary": "Yemen'deki meşru hükümeti destekleyen Arap Koalisyonu, Suudi Arabistan'ın başkenti Riyad'daki bir gökdelenin Husiler tarafından belirlenemeyen mühimmatla hedef alındığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistan-in-baskenti-riyad-daki-bir-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi/4149681",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-baskenti-riyaddaki-bir-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi/4149681",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-06T15:50:26+00:00",
-   "url": "/haber/arap-koalisyonu-suudi-arabistan-in-baskenti-riyad-daki-bir-gokdelen-be-233ccfd2/"
+   "url": "/haber/arap-koalisyonu-suudi-arabistan-in-baskenti-riyad-daki-bir-gokdelen-be-c84928e6/"
   },
   {
    "id": "96425f57",
@@ -365,15 +398,15 @@
    "url": "/haber/tika-baskani-eren-irak-taki-temaslarini-ve-yuruttukleri-projeleri-aa-y-1c272869/"
   },
   {
-   "id": "cb4fc246",
-   "title": "Kocaeli, Erzurum ve Sakarya'da kar nedeniyle eğitime bir gün ara verildi",
-   "summary": "Kocaeli'de beklenen kuvvetli kar nedeniyle 7 Aralık Pazartesi günü eğitime bir gün ara verildi. Erzurum, Sakarya ve Mersin'in Gülnar ilçesinde de olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kocaeli-erzurum-ve-sakaryada-kar-nedeniyle-egitime-bir-gun-ara-verildi/4149640",
+   "id": "c1165be1",
+   "title": "Bazı illerde kar nedeniyle eğitime bir gün ara verildi",
+   "summary": "Kocaeli, Erzurum, Sakarya, Düzce, Kastamonu ve Mersin'de olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-nedeniyle-egitime-bir-gun-ara-verildi/4149640",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-06T14:47:07+00:00",
-   "url": "/haber/kocaeli-erzurum-ve-sakarya-da-kar-nedeniyle-egitime-bir-gun-ara-verild-cb4fc246/"
+   "url": "/haber/bazi-illerde-kar-nedeniyle-egitime-bir-gun-ara-verildi-c1165be1/"
   },
   {
    "id": "308b5eb9",
@@ -385,17 +418,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T14:40:52+00:00",
    "url": "/haber/turkiye-de-uretilen-dacia-striker-inceleme-308b5eb9/"
-  },
-  {
-   "id": "3fdb169a",
-   "title": "AK Parti Genel Başkan Yardımcısı Zorlu'dan Batı Trakya Türklerine verilen cezaya tepki",
-   "summary": "AK Parti Genel Başkan Yardımcısı Zorlu, Batı Trakya'nın İskeçe kentindeki Çınar Camisi davasında 4 Batı Trakya Türk azınlığı mensubu hakkında verilen 17'şer aylık hapis cezalarının para cezasına çevrilerek istinaf…",
-   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-bati-trakya-turklerine-verilen-cezaya-tepki/4149636",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T14:39:25+00:00",
-   "url": "/haber/ak-parti-genel-baskan-yardimcisi-zorlu-dan-bati-trakya-turklerine-veri-3fdb169a/"
   },
   {
    "id": "25188dee",
@@ -706,17 +728,6 @@
    "url": "/haber/izmir-de-korkutan-kaza-belediye-otobusu-yokustan-asagi-kaydi-708ac486/"
   },
   {
-   "id": "04d867e8",
-   "title": "Otomobilde yıl sonu fırsatları: İşte 17 markanın aralık kampanyaları",
-   "summary": "Otomobil markaları, 2026'nın son ayında yeni araç almak isteyenlere özel kampanyalarını açıkladı. İşte 18 markanın sunduğu sıfır faizli kredi, nakit indirimi ve takas desteği fırsatları.",
-   "link": "https://www.donanimhaber.com/otomobilde-yil-sonu-firsatlari-17-markanin-aralik-kampanyalari--213821",
-   "image": "https://www.donanimhaber.com/images/images/haber/213821/1200x675otomobilde-yil-sonu-firsatlari-17-markanin-aralik-kampanyalari.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-06T10:15:00+00:00",
-   "url": "/haber/otomobilde-yil-sonu-firsatlari-iste-17-markanin-aralik-kampanyalari-04d867e8/"
-  },
-  {
    "id": "ffe08582",
    "title": "Nvidia CEO’su Jensen Huang’ın komite oturumunun özeti “hatırlamıyorum” ve “bilmiyorum” oldu",
    "summary": "Ortaya çıkan gelişmelerin ardından Nvidia CEO’luğundan istifa eden ancak daha sonra yeniden şirketin başına getirilen Jensen Huang, kısa süre önce ABD Temsilciler Meclisi Dış İlişkiler Komitesi (House Foreign Affairs…",
@@ -759,17 +770,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T09:41:44+00:00",
    "url": "/haber/youtube-artik-tamamen-yapay-zekayla-uretilen-sarkilara-abonelik-gelirl-2f68ade5/"
-  },
-  {
-   "id": "cb59f646",
-   "title": "Microsoft bu yıl 6 ürünün fişini çekti",
-   "summary": "2026'da desteği biten ya da satıştan kalkan Microsoft ürünleri arasında Windows 11 SE, Office 2021, Publisher ve Xbox Series X 2 TB de var. Hangi ürünün ne zaman bittiğini ve yerine ne kullanabileceğinizi derledik.",
-   "link": "https://shiftdelete.net/microsoft-2026-kapattigi-urunler",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/windows-11-se-baslat-menusu-0612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T09:32:44+00:00",
-   "url": "/haber/microsoft-bu-yil-6-urunun-fisini-cekti-cb59f646/"
   },
   {
    "id": "1319903d",
