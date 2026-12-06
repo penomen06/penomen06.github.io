@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:01:00.878411+00:00",
+ "updated": "2026-12-06T12:30:59.490827+00:00",
  "items": [
   {
    "id": "8aea2980",
@@ -9,8 +9,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T12:00:00+00:00",
+   "date": "2026-12-06T12:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
+  },
+  {
+   "id": "ec3e98df",
+   "title": "DualSense Edge sessizce yenilendi",
+   "summary": "Sony, yeni DualSense Edge modelini duyuru yapmadan satışa sundu. CFI-ZCP2 model numaralı sürüm, USB-C'den USB-C'ye kablo ve yenilenen taşıma çantasıyla geliyor.",
+   "link": "https://shiftdelete.net/yeni-dualsense-edge-cfi-zcp2",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/yeni-dualsense-edge-cfi-zcp2-kapak-0612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T12:23:04+00:00",
+   "url": "/haber/dualsense-edge-sessizce-yenilendi-ec3e98df/"
+  },
+  {
+   "id": "ec61b971",
+   "title": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı",
+   "summary": "Türkiye otomotiv endüstrisi, geçen ay 3 milyar 420 milyon dolarlık ihracata imza attı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T12:20:36+00:00",
+   "url": "/haber/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti-ec61b971/"
+  },
+  {
+   "id": "c7135173",
+   "title": "Kabine yarın toplanıyor. Asgari ücret ve emekli aylıklarına planlanan zam ele alınacak",
+   "summary": "Cumhurbaşkanlığı Kabinesi yarın toplanıyor. Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığındaki toplantının ana gündem başlıkları terörsüz Türkiye süreci ve ekonomi olacak.",
+   "link": "https://www.ntv.com.tr/turkiye/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-ayliklarina-planlanan-zam-ele-alinacak-1754213",
+   "image": "https://images.ntv.com.tr/images/AA-20261123-43158264-43158255-CUMHURBASKANLIGI_KABINESI_TOPLANDI-588444.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T12:04:31+00:00",
+   "url": "/haber/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-ayliklarina-planlanan-z-c7135173/"
+  },
+  {
+   "id": "739acfe6",
+   "title": "YouTube, yapay zekayla üretilen müziklerin gelirini kesiyor",
+   "summary": "YouTube, yapay zeka ile üretilen müziklerin Premium gelirlerinden pay almasını engelleyecek. Platform ayrıca sanatçıların seslerini taklit eden AI şarkıları tespit edecek bir sistem geliştiriyor.",
+   "link": "https://www.donanimhaber.com/youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor--213795",
+   "image": "https://www.donanimhaber.com/images/images/haber/213795/1200x675youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T12:00:00+00:00",
+   "url": "/haber/youtube-yapay-zekayla-uretilen-muziklerin-gelirini-kesiyor-739acfe6/"
+  },
+  {
+   "id": "13a80c2f",
+   "title": "Orta Koridor'un gelişmesiyle Erzurum'da yatırım ve istihdamın artması bekleniyor",
+   "summary": "Prof. Dr. Mustafa Ilıcalı, \"Zengezur Koridoru, Kalkınma Yolu Projesi bunlar gerçekleştiğinde Orta Koridor'daki talepler arttıkça bu bölgeye bu iş olarak, istihdam olarak, üretim olarak gelecek.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/orta-koridorun-gelismesiyle-erzurumda-yatirim-ve-istihdamin-artmasi-bekleniyor/4149513",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T11:59:15+00:00",
+   "url": "/haber/orta-koridor-un-gelismesiyle-erzurum-da-yatirim-ve-istihdamin-artmasi-13a80c2f/"
   },
   {
    "id": "448337c4",
@@ -22,17 +77,6 @@
    "category": "gundem",
    "date": "2026-12-06T11:57:36+00:00",
    "url": "/haber/yirmi-metreyi-asan-dev-dalgalar-nazare-kasabasinin-gecim-kaynagini-sag-448337c4/"
-  },
-  {
-   "id": "c7135173",
-   "title": "Kabine yarın toplanıyor. Asgari ücret ve emekli aylıklarına planlanan zam ele alınacak",
-   "summary": "Cumhurbaşkanlığı Kabinesi yarın toplanıyor. Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığındaki toplantının ana gündem başlıkları terörsüz Türkiye süreci ve ekonomi olacak.",
-   "link": "https://www.ntv.com.tr/turkiye/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-ayliklarina-planlanan-zam-ele-alinacak-1754213",
-   "image": "https://images.ntv.com.tr/images/AA-20261123-43158264-43158255-CUMHURBASKANLIGI_KABINESI_TOPLANDI-588444.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T11:49:17+00:00",
-   "url": "/haber/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-ayliklarina-planlanan-z-c7135173/"
   },
   {
    "id": "f5b97c7d",
@@ -233,17 +277,6 @@
    "url": "/haber/istanbul-da-beklenen-kar-yagisi-basladi-bu-aksama-dikkat-sicaklik-sifi-b9328be3/"
   },
   {
-   "id": "47bf274f",
-   "title": "Kars'ta ebeler anne ve bebek sağlığı için karlı yolları aşıyor",
-   "summary": "Kars'ta etkili olan soğuk hava ve kar yağışına rağmen görevlerini sürdüren ebeler, karlı dağ yollarını aşarak köylerde yaşayan anne adaylarının ayağına sağlık hizmeti götürüyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/karsta-ebeler-anne-ve-bebek-sagligi-icin-karli-yollari-asiyor/4149455",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T10:55:41+00:00",
-   "url": "/haber/kars-ta-ebeler-anne-ve-bebek-sagligi-icin-karli-yollari-asiyor-47bf274f/"
-  },
-  {
    "id": "1104679d",
    "title": "Nvidia sunucu sevkiyatlarını durdurmuş olabilir",
    "summary": "Nikkei Asia'nın gördüğü belge ve e-postalara göre Nvidia sunucu sevkiyatı yalnız Güneydoğu Asya'da değil, dünya genelinde durdurulmuş olabilir. Daha önce onaylanan siparişler bile yeniden incelemeye giriyor.",
@@ -264,17 +297,6 @@
    "category": "gundem",
    "date": "2026-12-06T10:50:48+00:00",
    "url": "/haber/nazi-liderlerinin-zihinlerini-inceleyen-ve-bulduklari-karsisinda-dehse-b5950bfe/"
-  },
-  {
-   "id": "93c708a0",
-   "title": "İngiliz polisi, Palestine Action eylemcilerine gözaltına alınmaktan kaçınmanın yolunu gösterdi",
-   "summary": "İngiltere'de İsrail'le çalışan şirketlere eylemleri sonrası yasaklanan Palestine Action'a destek gösterisinde polis, pankartlarda küçük değişiklik yapılırsa Terörizm Yasası gereği gözaltı olmayabileceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiliz-polisi-palestine-action-eylemcilerine-gozaltina-alinmaktan-kacinmanin-yolunu-gosterdi/4149437",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T10:36:22+00:00",
-   "url": "/haber/ingiliz-polisi-palestine-action-eylemcilerine-gozaltina-alinmaktan-kac-93c708a0/"
   },
   {
    "id": "1755453a",
@@ -706,17 +728,6 @@
    "url": "/haber/tap-to-share-xiaomi-oppo-ve-motorola-ya-geldi-866b1863/"
   },
   {
-   "id": "a3c8af53",
-   "title": "OpenAI ve Anthropic şifrelemede zayıflık buldu",
-   "summary": "OpenAI ve Anthropic, henüz yayımlanmamış yapay zeka modellerini test ederken interneti koruyan kriptografide şifreleme zayıflığı bulduklarını duyurdu. Şirketlere göre bu durum kamu için acil bir tehdit oluşturmuyor.",
-   "link": "https://shiftdelete.net/openai-anthropic-sifreleme-zayifligi-ortak-aciklama",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/anthropic-sifreleme-anahtar-kapak-0612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T04:09:26+00:00",
-   "url": "/haber/openai-ve-anthropic-sifrelemede-zayiflik-buldu-a3c8af53/"
-  },
-  {
    "id": "bf2b5b5e",
    "title": "KKTC sandık başında",
    "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde halk, milletvekilliği genel seçimi ve yerel yöneticileri belirlemek için sandık başında. Ülke tarihinde ilk kez iki seçim birlikte gerçekleştiriliyor.",
@@ -880,17 +891,6 @@
    "category": "gundem",
    "date": "2026-12-05T17:17:00+00:00",
    "url": "/haber/istanbul-a-kar-geliyor-8473cd5b/"
-  },
-  {
-   "id": "5e0316e2",
-   "title": "OnePlus Turbo 7 Pro performans testinde ortaya çıktı",
-   "summary": "OnePlus Turbo 7 Pro, Snapdragon 8 Gen 5 işlemcisi ve 185 Hz oyun desteğiyle gündeme geldi. Geekbench sonuçları, Aralık ayında tanıtılacak akıllı telefonun performansına ışık tutuyor.",
-   "link": "https://www.donanimhaber.com/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti--213809",
-   "image": "https://www.donanimhaber.com/images/images/haber/213809/1200x675oneplus-turbo-7-pro-performans-testinde-ortaya-cikti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-05T17:00:00+00:00",
-   "url": "/haber/oneplus-turbo-7-pro-performans-testinde-ortaya-cikti-5e0316e2/"
   },
   {
    "id": "253ebef2",
