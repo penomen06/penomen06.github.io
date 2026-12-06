@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-06T17:01:03.272626+00:00",
+ "updated": "2026-12-06T17:30:52.074293+00:00",
  "items": [
+  {
+   "id": "93b84e1e",
+   "title": "Baykar kamikaze İHA'lara yeni bir boyut kazandırdı: Hedefi vurup geri döndü",
+   "summary": "Baykar'ın K2 Kamikaze İHA'sı, MKE üretimi AZAK E6 mühimmatıyla hedefi tam isabetle vurduktan sonra üsse döndü. Test, kamikaze İHA'larda yeniden kullanım kabiliyetini ortaya koydu.",
+   "link": "https://www.donanimhaber.com/baykar-k2-kamikaze-iha-hedefi-vurup-usse-dondu--213817",
+   "image": "https://www.donanimhaber.com/images/images/haber/213817/1200x675baykar-k2-kamikaze-iha-hedefi-vurup-usse-dondu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T17:30:00+00:00",
+   "url": "/haber/baykar-kamikaze-iha-lara-yeni-bir-boyut-kazandirdi-hedefi-vurup-geri-d-93b84e1e/"
+  },
+  {
+   "id": "b8b847b5",
+   "title": "Ezidilerin kutsal mekânı 'Şeyh Hevinda Ziyareti' yeniden açıldı",
+   "summary": "Batman'da restore edilen ve Ezidilerin kutsal mekânlarından biri olan tarihi Şeyh Hevinda Ziyaretgahı yeniden ziyarete açıldı.",
+   "link": "https://www.bbc.com/turkce/articles/cm0qj3kv780yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4279/live/4a2e2430-f158-11f1-bd3b-e523f043f3c5.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-06T17:14:39+00:00",
+   "url": "/haber/ezidilerin-kutsal-mekani-seyh-hevinda-ziyareti-yeniden-acildi-b8b847b5/"
+  },
+  {
+   "id": "c55c94d0",
+   "title": "Üç ilde eğitime kar engeli",
+   "summary": "Beklenen kuvvetli kar yağışı nedeniyle Kocaeli ve Erzurum'da tüm okullarda ve eğitim kurumlarında yarın eğitime bir gün ara verildi. Sakarya'da ise taşımalı eğitim yapılmayacak.",
+   "link": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1754236",
+   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T17:10:36+00:00",
+   "url": "/haber/uc-ilde-egitime-kar-engeli-c55c94d0/"
+  },
+  {
+   "id": "74422cf0",
+   "title": "Kartepe'de teleferik durdu, yolcular havada mahsur kaldı",
+   "summary": "Kocaeli'de Kartepe teleferik hattında yaşanan elektrik kesintisinin ardından seferler yaklaşık yarım saat durdu. Kabinlerde bulunan yolcular yedek enerji kaynakları kullanılarak tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/kartepede-teleferik-durdu-yolcular-havada-mahsur-kaldi-1754243",
+   "image": "https://images.ntv.com.tr/images/kartepe-438303.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T17:06:13+00:00",
+   "url": "/haber/kartepe-de-teleferik-durdu-yolcular-havada-mahsur-kaldi-74422cf0/"
+  },
   {
    "id": "92f306e4",
    "title": "Galaxy S27 Ultra, ekran parlaklığında önemli bir artış sunabilir",
@@ -22,6 +66,17 @@
    "category": "teknoloji",
    "date": "2026-12-06T16:59:09+00:00",
    "url": "/haber/vivo-s70-flagship-edition-periskopla-geliyor-d100df23/"
+  },
+  {
+   "id": "2ed93e3b",
+   "title": "İngiltere Premier Ligi, Manchester City hakkındaki 958 sayfalık gerekçeli kararı yayımladı",
+   "summary": "İngiltere Premier Lig yönetimi, Manchester City hakkındaki 958 sayfalık gerekçeli kararı kamuoyuyla paylaştı.",
+   "link": "https://www.aa.com.tr/tr/spor/ingiltere-premier-ligi-manchester-city-hakkindaki-958-sayfalik-gerekceli-karari-yayimladi/4149725",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T16:53:27+00:00",
+   "url": "/haber/ingiltere-premier-ligi-manchester-city-hakkindaki-958-sayfalik-gerekce-2ed93e3b/"
   },
   {
    "id": "a738a453",
@@ -312,24 +367,13 @@
   {
    "id": "cb4fc246",
    "title": "Kocaeli, Erzurum ve Sakarya'da kar nedeniyle eğitime bir gün ara verildi",
-   "summary": "Kocaeli'de beklenen kuvvetli kar nedeniyle 7 Aralık Pazartesi günü eğitime bir gün ara verildi. Erzurum ve Sakarya'da da olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.",
+   "summary": "Kocaeli'de beklenen kuvvetli kar nedeniyle 7 Aralık Pazartesi günü eğitime bir gün ara verildi. Erzurum, Sakarya ve Mersin'in Gülnar ilçesinde de olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.",
    "link": "https://www.aa.com.tr/tr/gundem/kocaeli-erzurum-ve-sakaryada-kar-nedeniyle-egitime-bir-gun-ara-verildi/4149640",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-06T14:47:07+00:00",
    "url": "/haber/kocaeli-erzurum-ve-sakarya-da-kar-nedeniyle-egitime-bir-gun-ara-verild-cb4fc246/"
-  },
-  {
-   "id": "9cf74637",
-   "title": "Kocaeli'de okullara kar tatili. Eğitime bir gün ara verildi",
-   "summary": "Kocaeli'de beklenen kuvvetli kar yağışı nedeniyle il genelindeki tüm okullarda ve eğitim kurumlarında yarın eğitime bir gün ara verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/kocalelide-okullara-kar-tatili-1754236",
-   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T14:46:13+00:00",
-   "url": "/haber/kocaeli-de-okullara-kar-tatili-egitime-bir-gun-ara-verildi-9cf74637/"
   },
   {
    "id": "308b5eb9",
@@ -451,17 +495,6 @@
    "category": "gundem",
    "date": "2026-12-06T13:46:59+00:00",
    "url": "/haber/mhp-li-celal-adan-terorsuz-turkiye-ne-bir-pazarliktir-ne-de-ortulu-bir-8fe57223/"
-  },
-  {
-   "id": "68b3baf8",
-   "title": "Rosatom: Sarov'daki kazanın nükleer teknolojilerle ilgisi yok",
-   "summary": "Rusya Devlet Nükleer Enerji Kuruluşu Rosatom'un Genel Müdürü Aleksey Likhachev, Rusya'nın Sarov kentindeki nükleer merkezde 5 kişinin hayatını kaybettiği kazanın nükleer teknolojilerle ilgisi olmadığını söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rosatom-sarovdaki-kazanin-nukleer-teknolojilerle-ilgisi-yok/4149578",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T13:31:55+00:00",
-   "url": "/haber/rosatom-sarov-daki-kazanin-nukleer-teknolojilerle-ilgisi-yok-68b3baf8/"
   },
   {
    "id": "d8fb6ced",
@@ -695,17 +728,6 @@
    "url": "/haber/nvidia-ceo-su-jensen-huang-in-komite-oturumunun-ozeti-hatirlamiyorum-v-ffe08582/"
   },
   {
-   "id": "6d0e23b4",
-   "title": "Netflix, 300 Spartalı dizisi üzerinde çalışıyor",
-   "summary": "Netflix'in 300 Spartalı filminin öncesini anlatacak yeni bir diziye onay verdiği bildirildi. Projenin yapımcıları arasında orijinal filmin yönetmeni Zack Snyder da yer alıyor.",
-   "link": "https://www.donanimhaber.com/netflix-300-spartali-dizisi-uzerinde-calisiyor--213816",
-   "image": "https://www.donanimhaber.com/images/images/haber/213816/1200x675netflix-300-spartali-dizisi-uzerinde-calisiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-06T10:00:00+00:00",
-   "url": "/haber/netflix-300-spartali-dizisi-uzerinde-calisiyor-6d0e23b4/"
-  },
-  {
    "id": "b9843ae8",
    "title": "Beyin cerrahları çok dilli hastaların dil becerilerini nasıl koruyor?",
    "summary": "Çok dilli hastalar beyin ameliyatı sırasında dillerini kaybetme riskiyle karşı karşıya. Ancak cerrahlar, bu hastaların dil yetilerini korumak için bazı yöntemler geliştirdiler.",
@@ -715,17 +737,6 @@
    "category": "gundem",
    "date": "2026-12-06T09:57:16+00:00",
    "url": "/haber/beyin-cerrahlari-cok-dilli-hastalarin-dil-becerilerini-nasil-koruyor-b9843ae8/"
-  },
-  {
-   "id": "b8b847b5",
-   "title": "Ezidilerin kutsal mekânı 'Şeyh Hevinda Ziyareti' yeniden açıldı",
-   "summary": "Batman'da restore edilen ve Ezidilerin kutsal mekânlarından biri olan tarihi Şeyh Hevinda Ziyaretgahı yeniden ziyarete açıldı.",
-   "link": "https://www.bbc.com/turkce/articles/cm0qj3kv780yo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4279/live/4a2e2430-f158-11f1-bd3b-e523f043f3c5.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-06T09:42:15+00:00",
-   "url": "/haber/ezidilerin-kutsal-mekani-seyh-hevinda-ziyareti-yeniden-acildi-b8b847b5/"
   },
   {
    "id": "46440cc1",
@@ -880,17 +891,6 @@
    "category": "gundem",
    "date": "2026-12-06T06:27:00+00:00",
    "url": "/haber/bir-dusunce-insani-teoman-durali-a4f39695/"
-  },
-  {
-   "id": "6af00fa0",
-   "title": "İstanbul'da kar yağışı; Sarıyer'de sokaklar beyaza büründü",
-   "summary": "İstanbul'da kar yağışı başladı. Sarıyer'de gecenin ilerleyen saatlerinde sokaklar beyaza büründü.",
-   "link": "https://www.ntv.com.tr/turkiye/video-istanbulda-kar-yagisi-sariyerde-sokaklar-beyaza-burundu-1754157",
-   "image": "https://images.ntv.com.tr/images/ISTANBULDA-KAR-YAGISI-SARIYERDE-SOKAK_1643845_488801-585138.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T06:21:04+00:00",
-   "url": "/haber/istanbul-da-kar-yagisi-sariyer-de-sokaklar-beyaza-burundu-6af00fa0/"
   },
   {
    "id": "569656ae",
