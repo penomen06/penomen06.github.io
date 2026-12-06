@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:01:01.103613+00:00",
+ "updated": "2026-12-06T22:30:58.071781+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T22:00:00+00:00",
+   "date": "2026-12-06T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "80c68c74",
+   "title": "İsrail'de Eisenkot'un yeni hükümet duyurusu Netanyahu liderliğindeki aşırı sağcı blokta tepkiye yol açtı",
+   "summary": "İsrail’de \"Değişim Bloku\" ve Yashar Partisi lideri Gadi Eisenkot'un hükümet kurmayı başardığını duyurması, geçici Başbakan Binyamin Netanyahu liderliğindeki aşırı sağcı blok tarafından sert tepkiyle karşılandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkotun-yeni-hukumet-duyurusu-netanyahu-liderligindeki-asiri-sagci-blokta-tepkiye-yol-acti/4149955",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T22:02:48+00:00",
+   "url": "/haber/israil-de-eisenkot-un-yeni-hukumet-duyurusu-netanyahu-liderligindeki-a-80c68c74/"
   },
   {
    "id": "86597b2e",
@@ -308,17 +319,6 @@
    "category": "gundem",
    "date": "2026-12-06T18:57:37+00:00",
    "url": "/haber/hugging-face-ceo-sundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-751c7d3e/"
-  },
-  {
-   "id": "885a055e",
-   "title": "Badminton Milli Takımı, Avrupa Şampiyonası finallerine yükseldi",
-   "summary": "Badminton Milli Takımı, 2027 Avrupa Karışık Takımlar Badminton Şampiyonası elemelerinde Ukrayna'yı 3-2 mağlup ederek finallere katılma hakkı kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/badminton-milli-takimi-avrupa-sampiyonasi-finallerine-yukseldi/4149813",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T18:56:21+00:00",
-   "url": "/haber/badminton-milli-takimi-avrupa-sampiyonasi-finallerine-yukseldi-885a055e/"
   },
   {
    "id": "8e458b94",
