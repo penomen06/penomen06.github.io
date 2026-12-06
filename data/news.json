@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-06T14:30:55.173087+00:00",
+ "updated": "2026-12-06T15:01:04.598851+00:00",
  "items": [
+  {
+   "id": "e118817e",
+   "title": "OpenAI ve Anthropic, şifreleme sistemlerinde zayıflık keşfetti",
+   "summary": "Yapay zeka devlerinden OpenAI ve Anthropic, internet güvenliğini sağlayan şifreleme sistemlerinde matematiksel zayıflıklar keşfetti. İşte yeni bulguların ayrıntıları:",
+   "link": "https://www.donanimhaber.com/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti--213826",
+   "image": "https://www.donanimhaber.com/images/images/haber/213826/1200x675openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-06T15:00:00+00:00",
+   "url": "/haber/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti-e118817e/"
+  },
+  {
+   "id": "d239567e",
+   "title": "Apple Çin'de 11.11 döneminin birincisi oldu",
+   "summary": "Apple Çin pazarında 11.11 alışveriş döneminin en çok satan markası oldu. Pazar yüzde 17 küçülürken en çok satan beş akıllı telefonun tamamı iPhone oldu.",
+   "link": "https://shiftdelete.net/apple-cin-11-11-satis-birincisi-counterpoint",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/apple-cin-11-11-kapak-0612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T14:59:19+00:00",
+   "url": "/haber/apple-cin-de-11-11-doneminin-birincisi-oldu-d239567e/"
+  },
+  {
+   "id": "1c272869",
+   "title": "TİKA Başkanı Eren, Irak'taki temaslarını ve yürüttükleri projeleri AA'ya değerlendirdi",
+   "summary": "Türk İşbirliği ve Koordinasyon Ajansı (TİKA) Başkanı Abdullah Eren, Irak'ın Bağdat, Kerkük ve Erbil kentlerini kapsayan üç günlük ziyaretinin ilk gününde Bağdat'ta çeşitli temaslarda bulunduklarını ve bölgedeki…",
+   "link": "https://www.aa.com.tr/tr/gundem/tika-baskani-eren-iraktaki-temaslarini-ve-yuruttukleri-projeleri-aaya-degerlendirdi/4149646",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T14:57:15+00:00",
+   "url": "/haber/tika-baskani-eren-irak-taki-temaslarini-ve-yuruttukleri-projeleri-aa-y-1c272869/"
+  },
+  {
+   "id": "c8fe9eb4",
+   "title": "Kocaeli'de kar nedeniyle eğitime bir gün ara verildi",
+   "summary": "Kocaeli'de beklenen kuvvetli kar nedeniyle 7 Aralık Pazartesi günü eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kocaelide-kar-nedeniyle-egitime-bir-gun-ara-verildi/4149640",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T14:47:07+00:00",
+   "url": "/haber/kocaeli-de-kar-nedeniyle-egitime-bir-gun-ara-verildi-c8fe9eb4/"
+  },
+  {
+   "id": "9cf74637",
+   "title": "Kocaeli'de okullara kar tatili. Eğitime bir gün ara verildi",
+   "summary": "Kocaeli'de beklenen kuvvetli kar yağışı nedeniyle il genelindeki tüm okullarda ve eğitim kurumlarında yarın eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/kocalelide-okullara-kar-tatili-1754236",
+   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T14:46:13+00:00",
+   "url": "/haber/kocaeli-de-okullara-kar-tatili-egitime-bir-gun-ara-verildi-9cf74637/"
+  },
+  {
+   "id": "308b5eb9",
+   "title": "Türkiye’de üretilen Dacia Striker inceleme",
+   "summary": "Bursa’da üretilen Dacia Striker’ın hibrit ve LPG’li motorlarını, donanım paketlerini ve Türkiye fiyatlarını inceliyoruz.",
+   "link": "https://shiftdelete.net/turkiyede-uretilen-dacia-striker-inceleme-671715",
+   "image": "https://shiftdelete.net/static/img/content/26-12/06/dacia-striker-inceleme.jpeg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T14:40:52+00:00",
+   "url": "/haber/turkiye-de-uretilen-dacia-striker-inceleme-308b5eb9/"
+  },
+  {
+   "id": "3fdb169a",
+   "title": "AK Parti Genel Başkan Yardımcısı Zorlu'dan Batı Trakya Türklerine verilen cezaya tepki",
+   "summary": "AK Parti Genel Başkan Yardımcısı Zorlu, Batı Trakya'nın İskeçe kentindeki Çınar Camisi davasında 4 Batı Trakya Türk azınlığı mensubu hakkında verilen 17'şer aylık hapis cezalarının para cezasına çevrilerek istinaf…",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorludan-bati-trakya-turklerine-verilen-cezaya-tepki/4149636",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T14:39:25+00:00",
+   "url": "/haber/ak-parti-genel-baskan-yardimcisi-zorlu-dan-bati-trakya-turklerine-veri-3fdb169a/"
+  },
   {
    "id": "25188dee",
    "title": "YouTube Android Auto'ya geliyor ancak kısıtlamalarla!",
@@ -266,28 +343,6 @@
    "url": "/haber/60-saniyede-bugun-06-aralik-2026-0ae0e87f/"
   },
   {
-   "id": "3859fd38",
-   "title": "Türkiye'den Suriye'ye 500 megavat elektrik sağlayacak iletim hattı Halep'te açıldı",
-   "summary": "Türkiye'nin Suriye'ye 500 megavat elektrik ihracatını sağlayacak iletim hattı projesi, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Suriye Enerji Bakanı Muhammed el-Beşir'in katılımıyla Halep'te düzenlenen…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-halepte-acildi/4149539",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T12:46:18+00:00",
-   "url": "/haber/turkiye-den-suriye-ye-500-megavat-elektrik-saglayacak-iletim-hatti-hal-3859fd38/"
-  },
-  {
-   "id": "1cc61877",
-   "title": "Asya Kalkınma Bankası bugüne kadar Türkiye'ye 3,1 milyar dolar finansman sağladı",
-   "summary": "Asya Kalkınma Bankası Türkiye Direktörü Keiju Mitsuhashi, Türkiye'ye sağladıkları finansmana ilişkin, \"Şu ana kadar kamu ve özel sektörleri içeren 3,1 milyar dolar finansman sağladık.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/asya-kalkinma-bankasi-bugune-kadar-turkiyeye-3-1-milyar-dolar-finansman-sagladi/4149526",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T12:23:20+00:00",
-   "url": "/haber/asya-kalkinma-bankasi-bugune-kadar-turkiye-ye-3-1-milyar-dolar-finansm-1cc61877/"
-  },
-  {
    "id": "ec3e98df",
    "title": "DualSense Edge sessizce yenilendi",
    "summary": "Sony, yeni DualSense Edge modelini duyuru yapmadan satışa sundu. CFI-ZCP2 model numaralı sürüm, USB-C'den USB-C'ye kablo ve yenilenen taşıma çantasıyla geliyor.",
@@ -297,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T12:23:04+00:00",
    "url": "/haber/dualsense-edge-sessizce-yenilendi-ec3e98df/"
-  },
-  {
-   "id": "ec61b971",
-   "title": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı",
-   "summary": "Türkiye otomotiv endüstrisi, geçen ay 3 milyar 420 milyon dolarlık ihracata imza attı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti/4149522",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T12:20:36+00:00",
-   "url": "/haber/otomotiv-endustrisinin-kasim-ihracati-3-4-milyar-dolari-asti-ec61b971/"
   },
   {
    "id": "c7135173",
@@ -739,17 +783,6 @@
    "url": "/haber/12-13-ve-14-nesil-intel-islemcilerinde-yeni-hata-ortaya-cikti-51e4a53e/"
   },
   {
-   "id": "54929960",
-   "title": "Jensen Huang 138 kez \"hatırlamıyorum\" dedi",
-   "summary": "Nvidia CEO'su Jensen Huang'ın Kongre'de yemin altında verdiği ifadenin tam tutanağı yayınlandı. Tutanakta güvenlik izni, Megaspeed ve Çin'e çip satışı sorularına verilen yanıtlar yer alıyor.",
-   "link": "https://shiftdelete.net/jensen-huang-138-kez-hatirlamiyorum-kongre-ifadesi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/02/jensen-huang-nvidia-vera-rubin-kapak-0212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T07:19:55+00:00",
-   "url": "/haber/jensen-huang-138-kez-hatirlamiyorum-dedi-54929960/"
-  },
-  {
    "id": "88f6faff",
    "title": "Makas attığı otomobiliyle savruldu; yaptığı manevrayla kazadan kurtuldu",
    "summary": "Bursa'da trafikte sürücüsünün makas attığı otomobil, kontrolden çıkarak savruldu. Sürücü, son anda yaptığı manevrayla kazadan kurtulurken, o anlar araç kamerasına yansıdı.",
@@ -759,17 +792,6 @@
    "category": "gundem",
    "date": "2026-12-06T07:10:00+00:00",
    "url": "/haber/makas-attigi-otomobiliyle-savruldu-yaptigi-manevrayla-kazadan-kurtuldu-88f6faff/"
-  },
-  {
-   "id": "98ee03fd",
-   "title": "Grok Bot artık Apple Sağlık verilerini okuyor",
-   "summary": "Grok Bot, iPhone uygulamasına gelen güncellemeyle Apple Sağlık bağlantısı kazandı. Yapay zeka ajanları artık izin verdiğiniz adım, uyku ve antrenman verilerine bakarak sorularınızı yanıtlayabiliyor.",
-   "link": "https://shiftdelete.net/grok-bot-apple-saglik-baglantisi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/grok-bot-apple-saglik-kapak-0612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T06:51:28+00:00",
-   "url": "/haber/grok-bot-artik-apple-saglik-verilerini-okuyor-98ee03fd/"
   },
   {
    "id": "6f7db4f5",
@@ -827,17 +849,6 @@
    "url": "/haber/kktc-sandik-basinda-bf2b5b5e/"
   },
   {
-   "id": "f3e7119f",
-   "title": "Rabia Naz'ın şüpheli ölümü. Bakan Gürlek: Adaletin tecellisi için hiçbir gayretten kaçınmayacağız",
-   "summary": "2018 yılında Giresun’un Eynesil ilçesinde hayatını kaybeden Rabia Naz Vatan dosyası yeniden açılıyor. Adalet Bakanı Akın Gürlek, \"Tüm bilgi, belge ve deliller yeniden değerlendirilmektedir.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/rabia-nazin-supheli-olumu-bakan-gurlek-adaletin-tecellisi-icin-hicbir-gayretten-kacinmayacagiz-1754130",
-   "image": "https://images.ntv.com.tr/images/RABİA-855552.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-05T22:55:38+00:00",
-   "url": "/haber/rabia-naz-in-supheli-olumu-bakan-gurlek-adaletin-tecellisi-icin-hicbir-f3e7119f/"
-  },
-  {
    "id": "b3d8fca5",
    "title": "Ekrem İmamoğlu'nun yeni diploması. Bakan Tekin: 30 yıl önceki dersler geçerliyse burada sorun var",
    "summary": "Milli Eğitim Bakanı Yusuf Tekin, Ekrem İmamoğlu'na Belçika'dan diploma verilmesiyle ilgili, \"Üniversite, minimum 30 yıl önce alınmış dersi sayıyorsa burada bir sorun var demektir.\" dedi.",
@@ -858,17 +869,6 @@
    "category": "gundem",
    "date": "2026-12-05T21:33:38+00:00",
    "url": "/haber/imamoglu-nun-diploma-davasi-bahceli-yeni-parti-101-madde-icin-teklif-v-bed53c81/"
-  },
-  {
-   "id": "f6512907",
-   "title": "Dispatch'in devam oyunu geliyor: Resmi açıklama geldi",
-   "summary": "Süper kahraman temalı bir animasyon dizisini andıran Dispatch, yakında yeni hikâyelerle geri dönecek. Dispatch'in merakla beklenen devam oyunu resmi olarak duyuruldu.",
-   "link": "https://www.donanimhaber.com/dispatch-in-devam-oyunu-geliyor--213812",
-   "image": "https://www.donanimhaber.com/images/images/haber/213812/1200x675dispatch-in-devam-oyunu-geliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-05T20:31:21+00:00",
-   "url": "/haber/dispatch-in-devam-oyunu-geliyor-resmi-aciklama-geldi-f6512907/"
   },
   {
    "id": "569656ae",
