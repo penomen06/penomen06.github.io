@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:30:54.742098+00:00",
+ "updated": "2026-12-06T22:01:01.103613+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T21:30:00+00:00",
+   "date": "2026-12-06T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "86597b2e",
+   "title": "Eisenkot, İsrail Cumhurbaşkanı'na hükümeti kurmaya hazır olduğunu söyledi",
+   "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot, İsrail Cumhurbaşkanı Isaac Herzog'a hükümeti kurmaya hazır olduğunu bildirdi. \"Sayın Cumhurbaşkanı, İsrail Devleti'nin 38. hükümetini onay…",
+   "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a97/live/29f05e00-f1b1-11f1-b362-953270927c05.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-06T21:51:51+00:00",
+   "url": "/haber/eisenkot-israil-cumhurbaskani-na-hukumeti-kurmaya-hazir-oldugunu-soyle-86597b2e/"
+  },
+  {
+   "id": "53cdcc3e",
+   "title": "Birçok il ve ilçede eğitime kar engeli",
+   "summary": "Beklenen kuvvetli kar yağışı nedeniyle birçok ilin tamamında ya da bazı ilçelerinde okullarda ve eğitim kurumlarında eğitime bir gün ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236",
+   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T21:51:38+00:00",
+   "url": "/haber/bircok-il-ve-ilcede-egitime-kar-engeli-53cdcc3e/"
+  },
+  {
+   "id": "6ca6f18a",
+   "title": "Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ulaşımda aksamalar yaşanıyor",
+   "summary": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-kurtardi-1754254",
+   "image": "https://images.ntv.com.tr/images/AA-20261206-43282369-43282361-KONYA_AFYONKARAHISAR_VE_KARAMANDA_KAR_YAGISI_ETKISINI_SURDURUYOR-141657.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-06T21:46:30+00:00",
+   "url": "/haber/yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ulasimda-a-6ca6f18a/"
+  },
+  {
+   "id": "b3c98720",
+   "title": "Dışişleri Bakanlığı: Ana vatan ve garantör Türkiye olarak yeni KKTC hükümetiyle de eş güdüm ve istişareyi sürdüreceğiz",
+   "summary": "Dışişleri Bakanlığı, KKTC'deki genel ve yerel seçimlerin Kıbrıslı Türklere hayırlı olmasını dileyerek ana vatan ve garantör Türkiye'nin, kurulacak yeni KKTC hükümetiyle yakın eş güdüm ve istişare içinde çalışmayı…",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-ana-vatan-ve-garantor-turkiye-olarak-yeni-kktc-hukumetiyle-de-es-gudum-ve-istisareyi-surdurecegiz/4149937",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T21:28:12+00:00",
+   "url": "/haber/disisleri-bakanligi-ana-vatan-ve-garantor-turkiye-olarak-yeni-kktc-huk-b3c98720/"
   },
   {
    "id": "ead352fb",
@@ -22,17 +66,6 @@
    "category": "gundem",
    "date": "2026-12-06T21:25:39+00:00",
    "url": "/haber/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucagini-ead352fb/"
-  },
-  {
-   "id": "53cdcc3e",
-   "title": "Birçok il ve ilçede eğitime kar engeli",
-   "summary": "Beklenen kuvvetli kar yağışı nedeniyle birçok ilin tamamında ya da bazı ilçelerinde okullarda ve eğitim kurumlarında eğitime bir gün ara verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/bircok-il-ve-ilcede-egitime-kar-engeli-1754236",
-   "image": "https://images.ntv.com.tr/images/KARRR2-410023.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T21:18:03+00:00",
-   "url": "/haber/bircok-il-ve-ilcede-egitime-kar-engeli-53cdcc3e/"
   },
   {
    "id": "2608774b",
@@ -90,17 +123,6 @@
    "url": "/haber/eyupsultan-baskanvekili-secimi-neden-tartisiliyor-taraflar-ne-diyor-d521dd33/"
   },
   {
-   "id": "86597b2e",
-   "title": "Eisenkot, İsrail Cumhurbaşkanı'na hükümeti kurmaya hazır olduğunu söyledi",
-   "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot, İsrail Cumhurbaşkanı Isaac Herzog'a hükümeti kurmaya hazır olduğunu bildirdi. \"Sayın Cumhurbaşkanı, İsrail Devleti'nin 38. hükümetini onay…",
-   "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6a97/live/29f05e00-f1b1-11f1-b362-953270927c05.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-06T20:44:55+00:00",
-   "url": "/haber/eisenkot-israil-cumhurbaskani-na-hukumeti-kurmaya-hazir-oldugunu-soyle-86597b2e/"
-  },
-  {
    "id": "e0f9ab9b",
    "title": "Amazon, yeni Boys dizisi Vought Rising'in fragmanını ve yayın tarihini paylaştı",
    "summary": "Amazon, The Boys dizisiyle aynı evrende geçen Vought Rising dizisini tanıttı. Geçmişte geçen dizide Soldier Boy ve Stormfront gibi ana diziden tanıdığımız karakterler de yer alıyor.",
@@ -143,17 +165,6 @@
    "category": "gundem",
    "date": "2026-12-06T20:06:00+00:00",
    "url": "/haber/adana-da-daglik-alanda-mahsur-kalan-36-kisi-bulundu-05df74af/"
-  },
-  {
-   "id": "6ca6f18a",
-   "title": "Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ekipler kurtardı",
-   "summary": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-kurtardi-1754254",
-   "image": "https://images.ntv.com.tr/images/AA-20261206-43282369-43282361-KONYA_AFYONKARAHISAR_VE_KARAMANDA_KAR_YAGISI_ETKISINI_SURDURUYOR-141657.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T20:01:46+00:00",
-   "url": "/haber/yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-ku-6ca6f18a/"
   },
   {
    "id": "caf5c205",
@@ -341,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T18:44:26+00:00",
    "url": "/haber/chatgpt-ozel-gpt-ler-11-aralik-ta-kapaniyor-50992ef2/"
-  },
-  {
-   "id": "441e9676",
-   "title": "Milli tenisçi İpek Öz, Quito Açık'ta şampiyon oldu",
-   "summary": "Milli tenisçi İpek Öz, Ekvador'da düzenlenen WTA 125 düzeyindeki Quito Açık Kadınlar Turnuvası'nda tekler şampiyonluğuna ulaştı.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-tenisci-ipek-oz-quito-acikta-sampiyon-oldu/4149795",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T18:31:30+00:00",
-   "url": "/haber/milli-tenisci-ipek-oz-quito-acik-ta-sampiyon-oldu-441e9676/"
   },
   {
    "id": "64b27c54",
@@ -708,7 +708,7 @@
   {
    "id": "8dc7f9b5",
    "title": "Birçok ilde eğitime kar engeli",
-   "summary": "22 ilde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
+   "summary": "Bazı il ve ilçelerde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
    "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
    "source": "TRT Haber Manşet Haberleri",
