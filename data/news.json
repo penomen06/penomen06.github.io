@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-06T04:01:00.881453+00:00",
+ "updated": "2026-12-06T04:30:52.262990+00:00",
  "items": [
+  {
+   "id": "a3c8af53",
+   "title": "OpenAI ve Anthropic şifrelemede zayıflık buldu",
+   "summary": "OpenAI ve Anthropic, henüz yayımlanmamış yapay zeka modellerini test ederken interneti koruyan kriptografide şifreleme zayıflığı bulduklarını duyurdu. Şirketlere göre bu durum kamu için acil bir tehdit oluşturmuyor.",
+   "link": "https://shiftdelete.net/openai-anthropic-sifreleme-zayifligi-ortak-aciklama",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/anthropic-sifreleme-anahtar-kapak-0612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-06T04:09:26+00:00",
+   "url": "/haber/openai-ve-anthropic-sifrelemede-zayiflik-buldu-a3c8af53/"
+  },
   {
    "id": "8aea2980",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 06 Aralık 2026",
@@ -9,7 +20,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T03:30:00+00:00",
+   "date": "2026-12-06T04:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8aea2980/"
   },
   {
@@ -561,17 +572,6 @@
    "category": "teknoloji",
    "date": "2026-12-05T15:00:00+00:00",
    "url": "/haber/samsung-galaxy-s27-serisinin-batarya-ozellikleri-ortaya-cikti-7997ad1d/"
-  },
-  {
-   "id": "d5e33160",
-   "title": "vivo X500 Pro Max safaride Sony kamerayı geçti",
-   "summary": "vivo X500 Pro Max, Kenya'daki bir safari testinde 5.000 dolarlık Sony fotoğraf makinesiyle karşılaştırıldı. Telefon, ZEISS telefoto genişleticiyle en beğenilen kareleri yakaladı.",
-   "link": "https://shiftdelete.net/vivo-x500-pro-max-kamera-safari-sony-testi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/05/vivo-x500-pro-max-kamera-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-05T14:42:23+00:00",
-   "url": "/haber/vivo-x500-pro-max-safaride-sony-kamerayi-gecti-d5e33160/"
   },
   {
    "id": "363b6c88",
