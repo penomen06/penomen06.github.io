@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:01:09.792436+00:00",
+ "updated": "2026-12-07T21:30:55.217858+00:00",
  "items": [
   {
    "id": "ae008e84",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T21:00:00+00:00",
+   "date": "2026-12-07T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ae008e84/"
+  },
+  {
+   "id": "4c8087b7",
+   "title": "Volkswagen Golf 9, Golf IV'ten ilham alabilir",
+   "summary": "Volkswagen Golf 9 için geliştirme çalışmaları başladı. Benzinli ve hibrit motorlarla gelecek yeni nesil, tasarımda 1997 çıkışlı Golf IV'ü örnek alabilir; kabinde ise fiziksel tuşlar geri dönüyor.",
+   "link": "https://shiftdelete.net/volkswagen-golf-9-tasarim-golf-iv-hibrit-gti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/volkswagen-golf-9-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T21:23:23+00:00",
+   "url": "/haber/volkswagen-golf-9-golf-iv-ten-ilham-alabilir-4c8087b7/"
   },
   {
    "id": "fdd4a96b",
@@ -125,7 +136,7 @@
   {
    "id": "f6090ae5",
    "title": "Galatasaray Teknik Direktörü Okan Buruk: Zor bir atmosfer olacak",
-   "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasında yarın Yunanistan ekibi AEK'e konuk olacak Galatasaray'da teknik direktör Okan Buruk, kendilerini zor bir atmosferin beklediğini söyledi.",
+   "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasında Yunanistan ekibi AEK'e konuk olacak Galatasaray'da teknik direktör Okan Buruk, kendilerini zor bir atmosferin beklediğini söyledi.",
    "link": "https://www.aa.com.tr/tr/spor/galatasaray-teknik-direktoru-okan-buruk-zor-bir-atmosfer-olacak/4151106",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
@@ -409,15 +420,15 @@
    "url": "/haber/konya-daki-bakimevinde-oglunu-kaybeden-baba-evladimi-boynundan-baglami-faf3de6c/"
   },
   {
-   "id": "7c192aa4",
-   "title": "İstanbul'da yarın okullarda eğitim öğretime devam edilecek",
-   "summary": "İstanbul Valisi Davut Gül, meteorolojik veriler doğrultusunda yarın kentteki 39 ilçede okulların açık olacağını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-yarin-okullarda-egitim-ogretime-devam-edilecek/4150976",
+   "id": "b66545e9",
+   "title": "İstanbul'da okullarda eğitim öğretime devam edilecek",
+   "summary": "İstanbul Valisi Davut Gül, meteorolojik veriler doğrultusunda kentteki 39 ilçede okulların açık olacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-okullarda-egitim-ogretime-devam-edilecek/4150976",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-07T18:07:24+00:00",
-   "url": "/haber/istanbul-da-yarin-okullarda-egitim-ogretime-devam-edilecek-7c192aa4/"
+   "url": "/haber/istanbul-da-okullarda-egitim-ogretime-devam-edilecek-b66545e9/"
   },
   {
    "id": "2e37a1ee",
@@ -660,17 +671,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T15:53:06+00:00",
    "url": "/haber/yenilenen-audi-a3-un-turkiye-fiyati-belli-oldu-3791d6ee/"
-  },
-  {
-   "id": "2756d3e2",
-   "title": "Exchange Server açığı saldırılarda kullanılıyor",
-   "summary": "Microsoft, Outlook Web Access üzerinden istismar edilen kritik bir Exchange Server açığı için uyarı yayımladı. CVSS puanı 9.3 olan açığın kalıcı yaması henüz yok, ancak sunucuları koruyan geçici bir önlem devrede.",
-   "link": "https://shiftdelete.net/exchange-server-acigi-cve-2026-145693-owa",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/exchange-microsoft-veri-merkezi-kapak-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T15:37:21+00:00",
-   "url": "/haber/exchange-server-acigi-saldirilarda-kullaniliyor-2756d3e2/"
   },
   {
    "id": "1c1d7d10",
