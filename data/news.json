@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-07T20:01:08.184908+00:00",
+ "updated": "2026-12-07T20:30:57.889697+00:00",
  "items": [
+  {
+   "id": "651defa1",
+   "title": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (7 Aralık 2026)",
+   "summary": "Yapay zekâ dünyasında bu hafta neler yaşandı; yeni neler tanıtıldı? \"AI Günlükleri\" serimizde, hızla büyüyen bu alanda neler olup bittiğini haftalık olarak kayıt altına almaya devam ediyoruz.",
+   "link": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-7-aralik-2026--213870",
+   "image": "https://www.donanimhaber.com/images/images/haber/213870/1200x675yapay-zeka-dunyasinda-bu-hafta-7-aralik-2026.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T20:30:00+00:00",
+   "url": "/haber/ai-gunlukleri-yapay-zeka-dunyasinda-bu-hafta-7-aralik-2026-651defa1/"
+  },
+  {
+   "id": "f3dabad5",
+   "title": "Windows 11 görev çubuğu tablette akıcılaşıyor",
+   "summary": "Microsoft, Windows 11 görev çubuğunun otomatik gizleme özelliğini tablet duruşu desteğiyle yeniden test ediyor. Yeni Insider derlemeleri, Büyüteç aracına dokunmatik ekran ve dokunmatik yüzey hareketlerini de getiriyor.",
+   "link": "https://shiftdelete.net/windows-11-gorev-cubugu-tablet-otomatik-gizleme",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/windows-11-tablet-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T20:21:31+00:00",
+   "url": "/haber/windows-11-gorev-cubugu-tablette-akicilasiyor-f3dabad5/"
+  },
+  {
+   "id": "1a7ff0f7",
+   "title": "Samsung Galaxy A58'in tasarımı ortaya çıktı: Key Island dönemi bitiyor",
+   "summary": "Samsung, Galaxy A58 ile orta segment telefonlarının tasarımında değişikliğe hazırlanıyor. Sızdırılan görseller, şirketin seride kullandığı Key Island tasarımını kaldıracağını gösteriyor.",
+   "link": "https://www.donanimhaber.com/samsung-galaxy-a58-in-tasarimi-ortaya-cikti--213877",
+   "image": "https://www.donanimhaber.com/images/images/haber/213877/1200x675samsung-galaxy-a58-in-tasarimi-ortaya-cikti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T20:10:00+00:00",
+   "url": "/haber/samsung-galaxy-a58-in-tasarimi-ortaya-cikti-key-island-donemi-bitiyor-1a7ff0f7/"
+  },
+  {
+   "id": "84a7ec34",
+   "title": "Kayseri'de mobilya imalathanesinde çıkan yangına müdahale ediliyor",
+   "summary": "Kayseri Organize Sanayi Bölgesi'nde faaliyet gösteren mobilya imalathanesinde çıkan yangına ekipler müdahale ediyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/kayseride-mobilya-imalathanesinde-cikan-yangina-mudahale-ediliyor/4151112",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T20:06:27+00:00",
+   "url": "/haber/kayseri-de-mobilya-imalathanesinde-cikan-yangina-mudahale-ediliyor-84a7ec34/"
+  },
+  {
+   "id": "f6090ae5",
+   "title": "Galatasaray Teknik Direktörü Okan Buruk: Zor bir atmosfer olacak",
+   "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasında yarın Yunanistan ekibi AEK'e konuk olacak Galatasaray'da teknik direktör Okan Buruk, kendilerini zor bir atmosferin beklediğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-teknik-direktoru-okan-buruk-zor-bir-atmosfer-olacak/4151106",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T20:03:17+00:00",
+   "url": "/haber/galatasaray-teknik-direktoru-okan-buruk-zor-bir-atmosfer-olacak-f6090ae5/"
+  },
   {
    "id": "76e40957",
    "title": "Honor geniş ekranlı telefon 9.000 mAh alabilir",
@@ -11,6 +66,17 @@
    "category": "teknoloji",
    "date": "2026-12-07T19:59:20+00:00",
    "url": "/haber/honor-genis-ekranli-telefon-9-000-mah-alabilir-76e40957/"
+  },
+  {
+   "id": "9f174fe0",
+   "title": "NATO Genel Sekreteri Rutte: Yapay zeka ittifakın şifreleme sistemlerini beklenenden daha erken kırabilir",
+   "summary": "NATO Genel Sekreteri Mark Rutte, yapay zekadaki hızlı gelişmelerin ittifakın askeri iletişim ve istihbarat bilgilerinin korunmasında kullanılan şifreleme sistemlerini beklenenden erken kırabileceği uyarısını \"son derece…",
+   "link": "https://www.aa.com.tr/tr/dunya/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-beklenenden-daha-erken-kirabilir/4151093",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T19:53:37+00:00",
+   "url": "/haber/nato-genel-sekreteri-rutte-yapay-zeka-ittifakin-sifreleme-sistemlerini-9f174fe0/"
   },
   {
    "id": "823cd840",
@@ -88,6 +154,17 @@
    "category": "gundem",
    "date": "2026-12-07T19:31:42+00:00",
    "url": "/haber/trendyol-super-lig-de-gorunum-2059b0c0/"
+  },
+  {
+   "id": "cb493465",
+   "title": "Netanyahu'dan Eisenkot'un partisindeki milletvekillerine hükümete güvenoyu vermeyin çağrısı",
+   "summary": "Geçici İsrail Başbakanı Binyamin Netanyahu, yeni koalisyon hükümetini kurduğunu açıklayan Gadi Eisenkot'un Yashar Partisi'ndeki milletvekillerine hükümete güvenoyu vermeme çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-eisenkotun-partisindeki-milletvekillerine-hukumete-guvenoyu-vermeyin-cagrisi/4151065",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T19:31:03+00:00",
+   "url": "/haber/netanyahu-dan-eisenkot-un-partisindeki-milletvekillerine-hukumete-guve-cb493465/"
   },
   {
    "id": "375ed632",
@@ -299,17 +376,6 @@
    "url": "/haber/banksy-nin-michael-caine-e-ithaf-ettigi-yeni-eseriyle-ilgili-neler-bil-d19d78b1/"
   },
   {
-   "id": "d39b06d4",
-   "title": "Bingöl'de yolcu otobüsü ile minibüs çarpıştı, 1 kişi öldü, 9 kişi yaralandı",
-   "summary": "Bingöl'de yolcu otobüsü ile minibüsün çarpışması sonucu 1 kişi hayatını kaybetti, 2'si ağır 9 kişi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/bingolde-yolcu-otobusu-ile-minibus-carpisti-1-kisi-oldu-9-kisi-yaralandi/4150941",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T17:41:55+00:00",
-   "url": "/haber/bingol-de-yolcu-otobusu-ile-minibus-carpisti-1-kisi-oldu-9-kisi-yarala-d39b06d4/"
-  },
-  {
    "id": "c92ccbb9",
    "title": "Mercedes çalışanları aynı maaşla daha fazla çalışacak",
    "summary": "Mercedes, Almanya'daki fabrikalarının kapanmasını önlemek için çalışan temsilcileriyle anlaşmaya vardı. Şirket 7 milyar euroyu aşan yatırım taahhüdünde bulunurken çalışanlar daha fazla mesai yapacak.",
@@ -343,17 +409,6 @@
    "url": "/haber/israil-saldirilari-altindaki-gazze-de-yagis-ve-soguk-hava-nedeniyle-ha-8462f5d3/"
   },
   {
-   "id": "cbb651fa",
-   "title": "Bartın'da özel maden ocağında parlama sonucu göçük meydana geldi",
-   "summary": "Bartın'ın Amasra ilçesinde maden ocağında parlama sonucu göçük meydana geldi.",
-   "link": "https://www.aa.com.tr/tr/gundem/bartinda-ozel-maden-ocaginda-parlama-sonucu-gocuk-meydana-geldi/4150928",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T17:20:42+00:00",
-   "url": "/haber/bartin-da-ozel-maden-ocaginda-parlama-sonucu-gocuk-meydana-geldi-cbb651fa/"
-  },
-  {
    "id": "0765d325",
    "title": "Yeni Örümcek-Adam filmi geliyor: Spider-Man: Beyond the Spider-Verse tanıtıldı",
    "summary": "İlk iki filmiyle epey beğeni kazanan animasyon Örümcek-Adam serisi krize geri dönüyor. Merakla beklenen Spider-Man: Beyond the Spider-Verse'ün fragmanı ve yeni detayları paylaşıldı.",
@@ -374,17 +429,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T17:11:48+00:00",
    "url": "/haber/porsche-14-bin-araci-geri-cagiriyor-77aba81a/"
-  },
-  {
-   "id": "d5026dcb",
-   "title": "NYU profesöründen \"2027'de yapay genel zekaya ulaşılamayacak\" öngörüsü",
-   "summary": "New York Üniversitesi Psikoloji ve Sinir Bilimleri Profesörü Gary Marcus, yapay zeka şirketlerinin sürdürülemez değerlemelerle karşı karşıya olduğunu ve 2027'de yapay genel zekaya (AGI) ulaşılamayacağını söyledi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nyu-profesorunden-2027de-yapay-genel-zekaya-ulasilamayacak-ongorusu/4150918",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T17:08:22+00:00",
-   "url": "/haber/nyu-profesorunden-2027-de-yapay-genel-zekaya-ulasilamayacak-ongorusu-d5026dcb/"
   },
   {
    "id": "ff92c223",
@@ -475,17 +519,6 @@
    "url": "/haber/apple-resmen-duyurdu-taksidi-odenmeyen-iphone-a-kisitlama-977229eb/"
   },
   {
-   "id": "72a73448",
-   "title": "New York Times, Letterboxd film platformunu 330 milyon dolara satın alıyor",
-   "summary": "ABD merkezli medya kuruluşu The New York Times Company, dünya genelindeki sinemaseverleri bir araya getiren Letterboxd platformunu 330 milyon dolar nakit karşılığında satın almak üzere anlaşmaya vardığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/new-york-times-letterboxd-film-platformunu-330-milyon-dolara-satin-aliyor/4150883",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T16:31:52+00:00",
-   "url": "/haber/new-york-times-letterboxd-film-platformunu-330-milyon-dolara-satin-ali-72a73448/"
-  },
-  {
    "id": "78a39e5b",
    "title": "Birçok ilde eğitime kar molası",
    "summary": "Yoğun kar yağışı ve soğuk hava nedeniyle birçok ilde eğitim öğretime yarın ara verildi.",
@@ -563,17 +596,6 @@
    "url": "/haber/israil-de-gadi-eisenkot-koalisyonunu-genisletmeye-calisiyor-86597b2e/"
   },
   {
-   "id": "83cb6cff",
-   "title": "Çin, Mach 5 hızında uzay önleme uçağını sergiledi: Uzaylı teknolojisi gibi!",
-   "summary": "Çin, Mach 5 hıza ulaşması hedeflenen Jinwu önleme uçağını ve dikey kalkış yapabilen Hanguang Type B platformunu tanıttı. Her iki araç da ülkenin fütüristik tasarımlarıyla dikkat çekiyor.",
-   "link": "https://www.donanimhaber.com/cin-den-mach-5-hizinda-uzay-onleme-ucagi-uzayli-teknolojisi--213871",
-   "image": "https://www.donanimhaber.com/images/images/haber/213871/1200x675cin-den-mach-5-hizinda-uzay-onleme-ucagi-uzayli-teknolojisi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-07T15:54:00+00:00",
-   "url": "/haber/cin-mach-5-hizinda-uzay-onleme-ucagini-sergiledi-uzayli-teknolojisi-gi-83cb6cff/"
-  },
-  {
    "id": "3791d6ee",
    "title": "Yenilenen Audi A3'ün Türkiye fiyatı belli oldu",
    "summary": "Yenilenen Audi A3 ailesi Türkiye fiyat listesine girdi. Audi A3 fiyatı, Sportback Advanced sürümü için 4.278.864 TL'den başlıyor; S3 ve RS 3 de listede.",
@@ -594,17 +616,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T15:37:21+00:00",
    "url": "/haber/exchange-server-acigi-saldirilarda-kullaniliyor-2756d3e2/"
-  },
-  {
-   "id": "f39a1ae3",
-   "title": "Tarihin en büyük şirket birleşmesi olmayacak: Tesla ve SpaceX vazgeçti",
-   "summary": "Tesla ve SpaceX, 3,6 trilyon doları aşabilecek dev birleşme planından vazgeçti. Şirketler, özellikle değerleme konusunda anlaşmaya varamayınca görüşmeleri sonlandırdı.",
-   "link": "https://www.donanimhaber.com/tesla-ve-spacex-birlesme-planindan-vazgecti--213867",
-   "image": "https://www.donanimhaber.com/images/images/haber/213867/1200x675tesla-ve-spacex-birlesme-planindan-vazgecti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-07T15:34:00+00:00",
-   "url": "/haber/tarihin-en-buyuk-sirket-birlesmesi-olmayacak-tesla-ve-spacex-vazgecti-f39a1ae3/"
   },
   {
    "id": "1c1d7d10",
@@ -770,17 +781,6 @@
    "category": "gundem",
    "date": "2026-12-07T14:50:00+00:00",
    "url": "/haber/son-dakika-van-da-deprem-mi-oldu-az-once-deprem-van-da-nerede-oldu-van-a38e3374/"
-  },
-  {
-   "id": "bb353190",
-   "title": "Tesla Şanghay fabrikası 5 milyon aracı aştı",
-   "summary": "Tesla Şanghay fabrikası 5 milyonuncu aracını üretti. Giga Shanghai, Tesla'nın dünya genelindeki teslimatlarının neredeyse yarısını tek başına karşılıyor.",
-   "link": "https://shiftdelete.net/tesla-sanghay-fabrikasi-5-milyon-arac",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/tesla-sanghay-fabrikasi-uretim-hatti-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T14:48:41+00:00",
-   "url": "/haber/tesla-sanghay-fabrikasi-5-milyon-araci-asti-bb353190/"
   },
   {
    "id": "fd02eb9d",
