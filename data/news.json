@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-07T15:01:12.301251+00:00",
+ "updated": "2026-12-07T15:31:03.487682+00:00",
  "items": [
+  {
+   "id": "e9cf3baf",
+   "title": "Borsa günü düşüşle tamamladı",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,11 değer kaybederek 10.692,37 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4150732",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T15:25:58+00:00",
+   "url": "/haber/borsa-gunu-dususle-tamamladi-e9cf3baf/"
+  },
+  {
+   "id": "1c1d7d10",
+   "title": "Ülkelerin Garip Otomobil Yasakları",
+   "summary": "Dünyanın farklı ülkelerinde uygulanan en garip otomobil kurallarını Webtekno'da inceliyoruz!",
+   "link": "https://www.webtekno.com/ulkelerin-garip-otomobil-yasaklari-h229594.html",
+   "image": "https://imgrosetta.webtekno.com/file/699127/699127-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:21:15+00:00",
+   "url": "/haber/ulkelerin-garip-otomobil-yasaklari-1c1d7d10/"
+  },
+  {
+   "id": "88dcf05b",
+   "title": "ChatGPT’nin Yeni Mobil Arayüzü Tepki Çekiyor: \"Sanki Farklı Bir Uygulama Kullanmaya Başladım\"",
+   "summary": "OpenAI'ın yenilenen ChatGPT mobil arayüzü karmaşıklaşan menüleri, kısıtlanan özelleştirme seçenekleri ve yazılım hatalarıyla tepki toplamaya başladı.",
+   "link": "https://www.webtekno.com/chatgpt-yeni-mobil-arayuzu-tepki-cekiyor-h230137.html",
+   "image": "https://imgrosetta.webtekno.com/file/700291/700291-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:21:02+00:00",
+   "url": "/haber/chatgpt-nin-yeni-mobil-arayuzu-tepki-cekiyor-sanki-farkli-bir-uygulama-88dcf05b/"
+  },
+  {
+   "id": "8d6c76cd",
+   "title": "OpenAI’ın Baş Bilim İnsanından Uyarı: \"Yapay Zekâ Gelişimine Sınır Koymalıyız\"",
+   "summary": "OpenAI baş bilim insanı Jakub Pachocki, kontrolsüz yapay zekâ yarışını durdurmak için şirketlerin ortak bir gelişim sınırı belirlemesi gerektiğini belirtti.",
+   "link": "https://www.webtekno.com/openai-bas-bilim-insanindan-uyari-h230131.html",
+   "image": "https://imgrosetta.webtekno.com/file/700285/700285-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:20:51+00:00",
+   "url": "/haber/openai-in-bas-bilim-insanindan-uyari-yapay-zeka-gelisimine-sinir-koyma-8d6c76cd/"
+  },
+  {
+   "id": "31cabebc",
+   "title": "DC Hayranlarına Çifte Müjde: Yeni Batman: Arkham'ın Çıkış Tarihi ve Superman Projesi Ortaya Çıktı!",
+   "summary": "Rocksteady’nin yeni bir Batman Arkham oyunu üzerinde çalıştığı ve çıkış için 2028’i hedeflediği öne sürüldü. İddia doğru çıkarsa oyuncular, Arkham Knight’tan 13 yıl sonra Rocksteady’nin yeni Batman oyunuyla Gotham’a…",
+   "link": "https://www.webtekno.com/yeni-batman-arkham-cikis-tarihi-superman-oyunu-h230128.html",
+   "image": "https://imgrosetta.webtekno.com/file/700294/700294-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:20:30+00:00",
+   "url": "/haber/dc-hayranlarina-cifte-mujde-yeni-batman-arkham-in-cikis-tarihi-ve-supe-31cabebc/"
+  },
+  {
+   "id": "b9022a34",
+   "title": "GTA 7'ye Dair İlk Easter Egg Bulunmuş Olabilir [Video]",
+   "summary": "GTA 6 çıkışının üzerinden henüz iki hafta geçmişken oyundaki bir Liberty City kartpostalının GTA 7'ye gönderme olduğu düşünülüyor.",
+   "link": "https://www.webtekno.com/gta-7-ilk-easter-egg-bulunmus-olabilir-video-h230140.html",
+   "image": "https://imgrosetta.webtekno.com/file/700333/700333-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:19:59+00:00",
+   "url": "/haber/gta-7-ye-dair-ilk-easter-egg-bulunmus-olabilir-video-b9022a34/"
+  },
+  {
+   "id": "bd962d7b",
+   "title": "Yeni Volkswagen ‘Golf 9’ Geliyor: İşte İlk Detaylar",
+   "summary": "Golf’ün bir sonraki neslinin tamamen elektrikli olacağı konuşuluyordu ama Volkswagen, benzinli ve hibrit seçenekleri de korumaya karar verdi.",
+   "link": "https://www.webtekno.com/yeni-volkswagen-golf-9-geliyor-iste-ilk-detaylar-h230143.html",
+   "image": "https://imgrosetta.webtekno.com/file/700330/700330-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:19:37+00:00",
+   "url": "/haber/yeni-volkswagen-golf-9-geliyor-iste-ilk-detaylar-bd962d7b/"
+  },
+  {
+   "id": "6c0bb01f",
+   "title": "Huawei Nova 18 telefotoda 200 MP'ye geçebilir",
+   "summary": "Yeni bir sızıntıya göre Huawei Nova 18 telefoto kamera tarafında 200 MP sensöre geçebilir ve amiral gemilerindeki bu özelliği orta-üst segmente taşıyabilir. Test cihazlarında geniş ekran ve kare ön kamera da bulunuyor.",
+   "link": "https://shiftdelete.net/huawei-nova-18-200-mp-telefoto-kamera",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/huawei-nova-18-200mp-telefoto-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:19:10+00:00",
+   "url": "/haber/huawei-nova-18-telefotoda-200-mp-ye-gecebilir-6c0bb01f/"
+  },
+  {
+   "id": "9c399ecc",
+   "title": "Bitcoin toparlanıyor ama kayıplar çok büyük",
+   "summary": "Geçen hafta yaşanan büyük düşüş esnasında kurumsal yatırımcıların da büyük kaçışı gündem oldu. Bir haftada ETF fonlarında 27 milyar dolar hacim yaşandı.",
+   "link": "https://www.donanimhaber.com/kurumsallar-bitcoin-satisini-arttirdi--213868",
+   "image": "https://www.donanimhaber.com/images/images/haber/213868/1200x675kurumsallar-bitcoin-satisini-arttirdi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:15:00+00:00",
+   "url": "/haber/bitcoin-toparlaniyor-ama-kayiplar-cok-buyuk-9c399ecc/"
+  },
+  {
+   "id": "025d0bbd",
+   "title": "2Plan Terminal'i gezdik: ikinci elde yeni dönem",
+   "summary": "Etiler'deki 2Plan Terminal'i gezdik. Sekiz katlı binada ikinci el otomobil alım satımı, ihale, ekspertiz ve klasik otomobil koleksiyonu aynı çatı altında buluşuyor.",
+   "link": "https://shiftdelete.net/2plan-terminal-istanbul-ikinci-el-deneyim-merkezi",
+   "image": "https://shiftdelete.net/static/img/content/26-12/07/fb943e51-5dfe-4bd5-a745-75773f0ae178.png",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:13:01+00:00",
+   "url": "/haber/2plan-terminal-i-gezdik-ikinci-elde-yeni-donem-025d0bbd/"
+  },
+  {
+   "id": "08391565",
+   "title": "İran Cumhurbaşkanı Pezeşkiyan'dan komşu ülkelerle ilişkileri koruma çağrısı",
+   "summary": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkesinin ihtiyaçlarının karşılanmasında komşu ülkelerin önemli bir tedarik kanalı olduğuna dikkati çekerek komşularla çatışmaya girilmemesi gerektiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyandan-komsu-ulkelerle-iliskileri-koruma-cagrisi/4150701",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T15:10:43+00:00",
+   "url": "/haber/iran-cumhurbaskani-pezeskiyan-dan-komsu-ulkelerle-iliskileri-koruma-ca-08391565/"
+  },
+  {
+   "id": "ced89775",
+   "title": "İran ordusu: Hürmüz Boğazı’nın doğusunda mayına çarpan petrol tankeri alev aldı",
+   "summary": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi/4150697",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T15:08:34+00:00",
+   "url": "/haber/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-petrol-tankeri-a-ced89775/"
+  },
+  {
+   "id": "6441b2d3",
+   "title": "TDT Genel Sekreteri Azimov, Türk dünyasında akademik hareketliliği artırmayı hedeflediklerini söyledi",
+   "summary": "Türk Devletleri Teşkilatı (TDT) Genel Sekreteri Mirvahid Azimov, Türk dünyasında öğrenci ve akademisyen hareketliliğini sağlayan Orhun Değişim Programı'ndaki katılımcı sayısını 10 bine çıkarmayı hedeflediklerini…",
+   "link": "https://www.aa.com.tr/tr/gundem/tdt-genel-sekreteri-azimov-turk-dunyasinda-akademik-hareketliligi-artirmayi-hedeflediklerini-soyledi/4150692",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T15:02:18+00:00",
+   "url": "/haber/tdt-genel-sekreteri-azimov-turk-dunyasinda-akademik-hareketliligi-arti-6441b2d3/"
+  },
+  {
+   "id": "232e2542",
+   "title": "AK Parti Genel Başkan Yardımcısı Zorlu: Türk devletleriyle dış ticarette hedefimiz 60 milyar dolar",
+   "summary": "AK Parti Genel Başkan Yardımcısı Zorlu, Türkiye'nin Türk devletleriyle dış ticaretinde 60 milyar dolarlık hedefin yüzde 40'ının gerçekleştiğini belirterek orta vadede bu hedefe rahatlıkla ulaşabileceklerine…",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-zorlu-turk-devletleriyle-dis-ticarette-hedefimiz-60-milyar-dolar/4150690",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T15:00:06+00:00",
+   "url": "/haber/ak-parti-genel-baskan-yardimcisi-zorlu-turk-devletleriyle-dis-ticarett-232e2542/"
+  },
   {
    "id": "6dbc6b21",
    "title": "Tarihin En Büyük Ortaklığı Başlamadan Bitti: SpaceX ve Tesla Birleşmesi İptal",
@@ -94,7 +248,7 @@
    "title": "'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odyssey'e dokuz adaylık",
    "summary": "Christopher Nolan'ın gişe rekortmeni filmi \"The Odyssey\", Altın Küre Ödülleri'nde dokuz dalda aday gösterildi. Böylece film Mart ayındaki Oscar töreni öncesinde iddialı bir konuma geldi.",
    "link": "https://www.bbc.com/turkce/articles/c6792jrg718qo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6650/live/de0b6100-f24c-11f1-9dd6-fbf6818d6ef3.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0acc/live/3decfc10-f251-11f1-a094-5fdc692f3e33.png",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-07T14:45:44+00:00",
@@ -266,17 +420,6 @@
    "url": "/haber/filistinliler-netanyahu-nun-gitmesi-disinda-eisenkot-hukumetinin-buyuk-4bf216ea/"
   },
   {
-   "id": "9d3a1343",
-   "title": "Süper Kupa'da yer alacak takımlardan centilmenlik ve kupa mesajı",
-   "summary": "Turkcell Süper Kupa'da mücadele edecek 4 takımın temsilcileri, centilmenlik vurgusunda bulunarak şampiyonluğa ulaşmak istediklerini söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/super-kupada-yer-alacak-takimlardan-centilmenlik-ve-kupa-mesaji/4150605",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T13:57:12+00:00",
-   "url": "/haber/super-kupa-da-yer-alacak-takimlardan-centilmenlik-ve-kupa-mesaji-9d3a1343/"
-  },
-  {
    "id": "c6e97642",
    "title": "Milli Savunma Bakanlığı: “Eurofighter Typhoon uçaklarının envanterimize kazandırılmasına yönelik hazırlık faaliyetlerimiz planlandığı şekilde devam ediyor.”",
    "summary": "Milli Savunma Bakanlığı bugün X üzerinden yaptığı resmi açıklamada, “Hava Kuvvetlerimizin muharip gücünü ve harekat kabiliyetini artıracak Eurofighter Typhoon uçaklarının envanterimize kazandırılmasına yönelik eğitim ve…",
@@ -299,17 +442,6 @@
    "url": "/haber/minimax-m4-acik-yapay-zeka-modelleri-arasinda-zirveyi-aldi-ustelik-nvi-2f0fcf88/"
   },
   {
-   "id": "da71685c",
-   "title": "Eurofighter Typhoon eğitimine devam eden Türk pilot, ilk yalnız uçuşunu başarıyla tamamladı",
-   "summary": "Milli Savunma Bakanlığı (MSB), Birleşik Krallık'ta Eurofighter Typhoon eğitimine devam eden Türk pilotun ilk yalnız uçuşunu başarıyla tamamladığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/eurofighter-typhoon-egitimine-devam-eden-turk-pilot-ilk-yalniz-ucusunu-basariyla-tamamladi/4150596",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T13:48:01+00:00",
-   "url": "/haber/eurofighter-typhoon-egitimine-devam-eden-turk-pilot-ilk-yalniz-ucusunu-da71685c/"
-  },
-  {
    "id": "3e13cee3",
    "title": "Windows XP’deki ikonik fotoğrafı çeken Charles O’Rear hayatını kaybetti",
    "summary": "Windows XP’nin ana duvar kağıdı olarak ünlenen fotoğrafı çeken Charles O’Rear, aktarıldığı kadarıyla 84 yaşında hayatını kaybetti. Eşi Daphne Larkin’in açıklamasına göre kanserle mücadele eden O’Rear, 17 Kasım’da…",
@@ -330,17 +462,6 @@
    "category": "gundem",
    "date": "2026-12-07T13:45:03+00:00",
    "url": "/haber/ukrayna-devlet-baskani-zelenskiy-rusya-nin-ingiltere-den-nefret-ettigi-fd93865f/"
-  },
-  {
-   "id": "d4af6bb9",
-   "title": "Suudi Arabistan, 13 milyar doları aşacak yatırımla yeni bir liman şirketi kurduğunu duyurdu",
-   "summary": "Suudi Arabistan Kamu Yatırım Fonu (PIF), ülkenin küresel liman ve ticaret koridorlarıyla bağlantısını güçlendirmek ve \"her türlü koşulda\" tedarik zinciri esnekliğini sağlamak amacıyla Küresel Limanlar ve Lojistik…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/suudi-arabistan-13-milyar-dolari-asacak-yatirimla-yeni-bir-liman-sirketi-kurdugunu-duyurdu/4150586",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T13:44:29+00:00",
-   "url": "/haber/suudi-arabistan-13-milyar-dolari-asacak-yatirimla-yeni-bir-liman-sirke-d4af6bb9/"
   },
   {
    "id": "e7d9ca2b",
@@ -374,50 +495,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T13:34:57+00:00",
    "url": "/haber/openai-in-yillik-geliri-belli-oldu-durma-noktasina-geldi-5563ea61/"
-  },
-  {
-   "id": "47707cc5",
-   "title": "Volkswagen Aralık 2026 Fiyat Listesi, İndirimli Otomobiller ve Kredi Kampanyaları",
-   "summary": "Volkswagen Aralık 2026 güncel fiyat listesini indirimli modelleri ve tüm kredi kampanyalarını inceliyoruz.",
-   "link": "https://www.webtekno.com/volkswagen-aralik-2026-fiyat-indirim-kredi-kampanya-h230116.html",
-   "image": "https://imgrosetta.webtekno.com/file/700271/700271-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-07T13:33:55+00:00",
-   "url": "/haber/volkswagen-aralik-2026-fiyat-listesi-indirimli-otomobiller-ve-kredi-ka-47707cc5/"
-  },
-  {
-   "id": "07117b05",
-   "title": "Filistin Devlet Başkanı Abbas'tan \"İsrail'e yaptırım uygulanması ve savaş suçlularının yargılanması\" çağrısı",
-   "summary": "Filistin Devlet Başkanı Mahmud Abbas, İsrail'e yaptırım uygulanması, silah sevkiyatının durdurulması ve Filistin halkına karşı işlenen savaş suçlarına ve soykırım eylemlerine doğrudan ya da dolaylı karışan herkesin…",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-devlet-baskani-abbastan-israile-yaptirim-uygulanmasi-ve-savas-suclularinin-yargilanmasi-cagrisi/4150563",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T13:33:31+00:00",
-   "url": "/haber/filistin-devlet-baskani-abbas-tan-israil-e-yaptirim-uygulanmasi-ve-sav-07117b05/"
-  },
-  {
-   "id": "01b1a4a2",
-   "title": "Togg Aralık 2026 Sıfır Araç Fiyat Listesi: T10X, T10F Kampanyaları ve Kredi Fırsatları",
-   "summary": "Togg Aralık 2026 sıfır araç fiyatları, kampanyaları ve faiz oranları güncel listesi Webtekno'da!",
-   "link": "https://www.webtekno.com/togg-aralik-2026-fiyat-indirim-kredi-kampanya-h230110.html",
-   "image": "https://imgrosetta.webtekno.com/file/700270/700270-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-07T13:32:27+00:00",
-   "url": "/haber/togg-aralik-2026-sifir-arac-fiyat-listesi-t10x-t10f-kampanyalari-ve-kr-01b1a4a2/"
-  },
-  {
-   "id": "b29cc721",
-   "title": "İsrail'in saldırıları ve ablukası altındaki Gazzeliler, İsrail'de kurulacak yeni hükümete temkinli yaklaşıyor",
-   "summary": "İsrail'de \"Değişim Bloku\" lideri Gadi Eisenkot'un yeni hükümeti güvenoyu için gün sayarken Filistinliler, söz konusu siyasi değişimin sahadaki insani felakete etkisini temkinli bir yaklaşım ve acil çözüm beklentisiyle…",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-saldirilari-ve-ablukasi-altindaki-gazzeliler-israilde-kurulacak-yeni-hukumete-temkinli-yaklasiyor/4150559",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T13:32:23+00:00",
-   "url": "/haber/israil-in-saldirilari-ve-ablukasi-altindaki-gazzeliler-israil-de-kurul-b29cc721/"
   },
   {
    "id": "f768e4e1",
@@ -552,17 +629,6 @@
    "url": "/haber/tcl-goruntu-kalitesini-iyilestiren-npu-birimine-sahip-bir-oyuncu-monit-a0a69893/"
   },
   {
-   "id": "7356acf6",
-   "title": "Elektrikli araçlar için kablosuz şarj engeli kalkıyor: Milimetrik park sistemi tanıtıldı!",
-   "summary": "Japon araştırmacılar, elektrikli otomobillerin kablosuz şarj pedine doğru hizalanmasını sağlayan UWB tabanlı bir sistem geliştirdi. Teknoloji testlerde 2,32 mm hata payına ulaştı.",
-   "link": "https://www.donanimhaber.com/elektrikli-araclar-icin-kablosuz-sarj-engeli-kalkiyor--213852",
-   "image": "https://www.donanimhaber.com/images/images/haber/213852/1200x675elektrikli-araclar-icin-kablosuz-sarj-engeli-kalkiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-07T13:00:30+00:00",
-   "url": "/haber/elektrikli-araclar-icin-kablosuz-sarj-engeli-kalkiyor-milimetrik-park-7356acf6/"
-  },
-  {
    "id": "af263bf8",
    "title": "Huawei OSTA O1 tasarımı belli oldu",
    "summary": "Huawei OSTA O1, kardeşi O1 Pro'daki düz ekran yerine dört kenarı hafif kavisli bir panelle gelebilir. Sızıntılara göre telefonda 7 inç OLED ekran ve IP69 dayanıklılık sertifikası da yer alacak.",
@@ -649,28 +715,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T12:32:49+00:00",
    "url": "/haber/tesla-ile-spacex-birlesmesinde-anlasma-saglanamadi-e8e304d2/"
-  },
-  {
-   "id": "43b96b90",
-   "title": "Volkswagen Aralık 2026 Fiyat Listesi",
-   "summary": "Volkswagen Taigo, T-Cross, Golf, Yeni T-Roc, Tiguan, Tayron, Passat, Golf GTI ve Golf R modellerinin Aralık 2026 fiyatları Webtekno’da!",
-   "link": "https://www.webtekno.com/volkswagen-aralik-2026-fiyat-listesi-h230086.html",
-   "image": "https://imgrosetta.webtekno.com/file/700237/700237-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-07T12:29:31+00:00",
-   "url": "/haber/volkswagen-aralik-2026-fiyat-listesi-43b96b90/"
-  },
-  {
-   "id": "7a7b990e",
-   "title": "Jeep Aralık 2026 Fiyat Listesi",
-   "summary": "Jeep Aralık 2026 güncel fiyat listesini açıkladı. Avenger, Compass ve diğer modellerin güncel fiyatlarını inceliyoruz.",
-   "link": "https://www.webtekno.com/jeep-aralik-2026-fiyat-listesi-h230072.html",
-   "image": "https://imgrosetta.webtekno.com/file/700231/700231-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-07T12:29:17+00:00",
-   "url": "/haber/jeep-aralik-2026-fiyat-listesi-7a7b990e/"
   },
   {
    "id": "d4e8d9bf",
@@ -838,28 +882,6 @@
    "url": "/haber/oyun-laptopunda-ekranin-her-noktasi-ayni-parlaklikta-mi-casper-excalib-77f57411/"
   },
   {
-   "id": "ace94663",
-   "title": "MG Aralık 2026 Fiyat Listesi",
-   "summary": "MG Aralık 2026 fiyat listesi açıklandı. MG ZS Hybrid+, HS Hybrid+, HS ve MG7 modellerinin güncel fiyatları Webtekno'da!",
-   "link": "https://www.webtekno.com/mg-aralik-2026-fiyat-listesi-h230044.html",
-   "image": "https://imgrosetta.webtekno.com/file/700132/700132-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-07T11:12:27+00:00",
-   "url": "/haber/mg-aralik-2026-fiyat-listesi-ace94663/"
-  },
-  {
-   "id": "fe1f5402",
-   "title": "Araç Kiralama Sektöründe Yeni Dönem 1 Ocak 2027'de Başlıyor: İşte Değişiklikler!",
-   "summary": "Ticaret Bakanlığı, depozito sınırından yetki belgesi zorunluluğuna kadar pek çok yenilik getiren araç kiralama yönetmeliğinin 1 Ocak 2027'de başlayacağını duyurdu.",
-   "link": "https://www.webtekno.com/arac-kiralama-sektorunde-yeni-donem-basliyor-h230071.html",
-   "image": "https://imgrosetta.webtekno.com/file/700159/700159-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-07T11:12:03+00:00",
-   "url": "/haber/arac-kiralama-sektorunde-yeni-donem-1-ocak-2027-de-basliyor-iste-degis-fe1f5402/"
-  },
-  {
    "id": "effdad29",
    "title": "PC pazarında bellek krizi artıyor: Ucuz PC dönemi sona erebilir",
    "summary": "Yapay zeka veri merkezlerinin bellek talebi, bilgisayar pazarında arz sıkıntısı ve fiyat artışlarına yol açıyor. Analistler, PC sevkiyatlarında sert düşüş bekliyor.",
@@ -959,17 +981,6 @@
    "url": "/haber/istanbul-da-yarin-okullar-tatil-mi-hangi-illerde-okullar-tatil-edildi-3258cb38/"
   },
   {
-   "id": "3ab6040c",
-   "title": "Galaxy A18 5G kendini gösterdi",
-   "summary": "Galaxy A18 5G renkleri ortaya çıktı. Telefonun Mavi, Siyah ve Gümüş seçenekleriyle gelmesi bekleniyor. Bu renkler, Türkiye'de satılan Galaxy A18 4G modelle büyük ölçüde örtüşüyor.",
-   "link": "https://shiftdelete.net/galaxy-a18-5g-renkleri-sizdi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/galaxy-a18-5g-renkler-kapak-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T09:44:36+00:00",
-   "url": "/haber/galaxy-a18-5g-kendini-gosterdi-3ab6040c/"
-  },
-  {
    "id": "10cabc2b",
    "title": "ASELSAN, 100 ülkede Türk mühendisliğinin imzasını taşıyor",
    "summary": "ASELSAN'ın ürün ve sistemlerini ihraç ettiği ülke sayısı 100'e yükseldi. Şirket, yüksek teknolojiye dayalı ürünleriyle küresel pazardaki varlığını genişletirken bazı ileri teknoloji sistemlerinde kilogram başına ihracat…",
@@ -979,17 +990,6 @@
    "category": "gundem",
    "date": "2026-12-07T09:28:00+00:00",
    "url": "/haber/aselsan-100-ulkede-turk-muhendisliginin-imzasini-tasiyor-10cabc2b/"
-  },
-  {
-   "id": "9c3cbd64",
-   "title": "Micron mobil NAND pazarından çekildi",
-   "summary": "Micron, akıllı telefonlarda kullanılan mobil NAND depolama pazarından büyük ölçüde çekildi. Şirket, NAND üretimini yapay zeka veri merkezleri için SSD'lere kaydırıyor.",
-   "link": "https://shiftdelete.net/micron-mobil-nand-cekildi-telefon-depolama-ufs",
-   "image": "https://shiftdelete.net/static/img/content/26-12/07/micron-cip-2048550.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T09:19:22+00:00",
-   "url": "/haber/micron-mobil-nand-pazarindan-cekildi-9c3cbd64/"
   },
   {
    "id": "16b10045",
