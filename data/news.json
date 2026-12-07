@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:01:02.966008+00:00",
+ "updated": "2026-12-07T04:30:56.063039+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T04:00:00+00:00",
+   "date": "2026-12-07T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "ed6cef41",
+   "title": "SIPRI Top 100'de silah geliri rekor kırdı",
+   "summary": "SIPRI Top 100 listesine göre dünyanın en büyük 100 silah şirketinin geliri 2025'te 766 milyar dolara çıktı. Listede beş Türk şirketi var, ASELSAN 45. sırada.",
+   "link": "https://shiftdelete.net/sipri-top-100-silah-sanayi-geliri-rekor-2025",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/sipri-top-100-silah-sanayi-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T04:29:31+00:00",
+   "url": "/haber/sipri-top-100-de-silah-geliri-rekor-kirdi-ed6cef41/"
   },
   {
    "id": "58e447b7",
@@ -803,17 +814,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T14:00:00+00:00",
    "url": "/haber/cebe-sigan-dokunmatik-ekranli-mini-pc-tanitildi-tenku-pico-5-neler-sun-de6eaf75/"
-  },
-  {
-   "id": "92f0c48c",
-   "title": "BİM'de 3D yazıcı satışa çıkıyor",
-   "summary": "BİM 3D yazıcı satışına başlıyor. Anycubic Photon Mono M7 reçineli yazıcı, Wash & Cure 3 yıkama ve kürleme cihazıyla birlikte set halinde 28.000 TL fiyatla satılacak.",
-   "link": "https://shiftdelete.net/bim-3d-yazici-anycubic-photon-mono-m7",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/bim-3d-yazici-photon-mono-m7-kapak-0612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T13:58:02+00:00",
-   "url": "/haber/bim-de-3d-yazici-satisa-cikiyor-92f0c48c/"
   },
   {
    "id": "d8fb6ced",
