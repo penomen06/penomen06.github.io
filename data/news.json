@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:30:56.999141+00:00",
+ "updated": "2026-12-07T00:01:03.260120+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-06T23:30:00+00:00",
+   "date": "2026-12-07T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "d68f4ce2",
+   "title": "KKTC Başbakanı Üstel: Halkımızın verdiği karara saygılıyız",
+   "summary": "Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Başbakanı ve Ulusal Birlik Partisi (UBP) Genel Başkanı Ünal Üstel, ülkesinde yapılan genel ve mahalli seçimlerin sonuçlarının hayırlı olmasını dileyerek, \"Halkımızın verdiği karara…",
+   "link": "https://www.aa.com.tr/tr/dunya/kktc-basbakani-ustel-halkimizin-verdigi-karara-saygiliyiz/4149966",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-06T23:42:33+00:00",
+   "url": "/haber/kktc-basbakani-ustel-halkimizin-verdigi-karara-saygiliyiz-d68f4ce2/"
   },
   {
    "id": "53cdcc3e",
@@ -319,17 +330,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T19:00:00+00:00",
    "url": "/haber/ugreen-den-apple-airtag-e-guclu-rakip-ekranli-ve-sarj-edilebiliyor-1e7ebcef/"
-  },
-  {
-   "id": "751c7d3e",
-   "title": "Hugging Face CEO'sundan kriptografik sistemlerdeki zafiyetlere \"oldukça riskli\" uyarısı",
-   "summary": "Hugging Face'in Üst Yöneticisi (CEO) Delangue, Anthropic ve OpenAI'ın, dijital verilerin güvenliğini sağlamak amacıyla kullanılan bazı kriptografik sistemlerde zafiyet tespit edilmesi durumunun \"oldukça riskli\" olduğunu…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/hugging-face-ceosundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-riskli-uyarisi/4149814",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T18:57:37+00:00",
-   "url": "/haber/hugging-face-ceo-sundan-kriptografik-sistemlerdeki-zafiyetlere-oldukca-751c7d3e/"
   },
   {
    "id": "8e458b94",
