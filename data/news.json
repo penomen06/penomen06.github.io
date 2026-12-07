@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:01:03.268616+00:00",
+ "updated": "2026-12-07T09:31:06.633133+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,195 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T09:00:00+00:00",
+   "date": "2026-12-07T09:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "61930fe7",
+   "title": "Quiz 10. hafta başlıyor: DH uygulamasına Quiz desteği geldi",
+   "summary": "DonanımHaber'in ödüllü bilgi yarışması DH Quiz, 10. haftasıyla devam ediyor ve testler artık iOS ve Android uygulamalarından da çözülebiliyor. Yeni haftanın test takvimi ve ödülleri haberimizde.",
+   "link": "https://www.donanimhaber.com/quiz-10-hafta-basliyor-dh-uygulamasina-quiz-destegi-geldi--213851",
+   "image": "https://www.donanimhaber.com/images/images/haber/213851/1200x675quiz-10-hafta-basliyor-dh-uygulamasina-quiz-destegi-geldi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T09:28:00+00:00",
+   "url": "/haber/quiz-10-hafta-basliyor-dh-uygulamasina-quiz-destegi-geldi-61930fe7/"
+  },
+  {
+   "id": "48559b21",
+   "title": "Spider-Man: Beyond the Spider-Verse filminden ilk fragman geldi [Video]",
+   "summary": "Tamamı IMAX için çekilen ilk animasyon filmi olarak geçen “Spider-Man: Beyond the Spider-Verse” için ilk resmi fragman paylaşıldı. İlk fragmanı, “Bir seçim yapmak zorundasın; yoksa seçim seni şekillendirir”…",
+   "link": "https://www.log.com.tr/spider-man-beyond-the-spider-verse-filminden-ilk-fragman-geldi-video/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-07_12-19-17_WHT1Q-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-07T09:26:00+00:00",
+   "url": "/haber/spider-man-beyond-the-spider-verse-filminden-ilk-fragman-geldi-video-48559b21/"
+  },
+  {
+   "id": "3258cb38",
+   "title": "İstanbul'da yarın okullar tatil mi, hangi illerde okullar tatil edildi? 8 Aralık tatil olan iller",
+   "summary": "İstanbul'da devam eden kar yağışı, kentin bazı ilçeleriyle yüksek kesimlerinde etkisini sürdürmeye devam ederken, gözler kar tatili haberlerine çevrildi. Öğrenciler ve veliler 8 Aralık Salı gününün tatil olup…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-yarin-okullar-tatil-mi-hangi-illerde-okullar-tatil-edildi-8-aralik-tatil-olan-iller-1754332",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_43fa05324f33e82f6d9bc9d64d3858dd-938699.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-07T09:23:38+00:00",
+   "url": "/haber/istanbul-da-yarin-okullar-tatil-mi-hangi-illerde-okullar-tatil-edildi-3258cb38/"
+  },
+  {
+   "id": "03526ec7",
+   "title": "Rusya \"dost olmayan\" ülkeler için para transferi kısıtlamalarını uzattı",
+   "summary": "Rusya Merkez Bankası, \"dost olmayan ülkeler\" olarak sınıflandırılan ülkelerden Rusya'da yerleşik olmayan kişi ve şirketlerin yurt dışına para transferine yönelik kısıtlamaları 7 Haziran 2027'ye kadar uzattı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusya-dost-olmayan-ulkeler-icin-para-transferi-kisitlamalarini-uzatti/4150251",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:23:23+00:00",
+   "url": "/haber/rusya-dost-olmayan-ulkeler-icin-para-transferi-kisitlamalarini-uzatti-03526ec7/"
+  },
+  {
+   "id": "9c3cbd64",
+   "title": "Micron mobil NAND pazarından çekildi",
+   "summary": "Micron, akıllı telefonlarda kullanılan mobil NAND depolama pazarından büyük ölçüde çekildi. Şirket, NAND üretimini yapay zeka veri merkezleri için SSD'lere kaydırıyor.",
+   "link": "https://shiftdelete.net/micron-mobil-nand-cekildi-telefon-depolama-ufs",
+   "image": "https://shiftdelete.net/static/img/content/26-12/07/micron-cip-2048550.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T09:19:22+00:00",
+   "url": "/haber/micron-mobil-nand-pazarindan-cekildi-9c3cbd64/"
+  },
+  {
+   "id": "81b3502b",
+   "title": "NSA devreye girdi: Google, OpenAI ve Anthropic şifre kırma araştırmalarını durdurdu",
+   "summary": "Google, OpenAI ve Anthropic, NSA'nın talebi üzerine yapay zeka destekli şifre kırma araştırmalarını durdurdu. ABD, kriptografi çalışmalarına güvenlik izni ve denetim şartı getirmeyi değerlendiriyor.",
+   "link": "https://www.donanimhaber.com/nsa-devreye-girdi-google-openai-ve-anthropic-frene-basti--213840",
+   "image": "https://www.donanimhaber.com/images/images/haber/213840/1200x675nsa-devreye-girdi-google-openai-ve-anthropic-frene-basti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T09:18:00+00:00",
+   "url": "/haber/nsa-devreye-girdi-google-openai-ve-anthropic-sifre-kirma-arastirmalari-81b3502b/"
+  },
+  {
+   "id": "dcd00a6f",
+   "title": "Yunanistan'da enformasyon sistemlerine yönelik siber saldırı nedeniyle vatandaşlara şifre değiştirme tavsiyesi",
+   "summary": "Enformasyon Sistemleri Genel Sekreterliğinin geçen hafta siber saldırıya uğradığı Yunanistan'da dijital vatandaşlık hizmetlerinin verildiği platforma girişte kullanılan şifrelerin sık sık değiştirilmesi tavsiye edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-enformasyon-sistemlerine-yonelik-siber-saldiri-nedeniyle-vatandaslara-sifre-degistirme-tavsiyesi/4150241",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:15:22+00:00",
+   "url": "/haber/yunanistan-da-enformasyon-sistemlerine-yonelik-siber-saldiri-nedeniyle-dcd00a6f/"
+  },
+  {
+   "id": "fc2fff49",
+   "title": "TOKİ 883 arsayı açık artırmayla satışa çıkaracak",
+   "summary": "Toplam 22 milyar 108 milyon 800 bin lira tahmini bedelle satışa sunulacak arsalar, yüzde 25 peşinat ve 48 ay vadeyle alınabilecek, peşin alımlarda ise yüzde 15 indirim uygulanacak.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/toki-883-arsayi-acik-artirmayla-satisa-cikaracak/4150237",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:12:58+00:00",
+   "url": "/haber/toki-883-arsayi-acik-artirmayla-satisa-cikaracak-fc2fff49/"
+  },
+  {
+   "id": "5905e664",
+   "title": "Kuzey Kore'nin savaş gemisi inşası için mobil uygulamayla bağış topladığı iddia edildi",
+   "summary": "Kuzey Kore'nin donanmasını güçlendirme çalışmaları kapsamında savaş gemisi inşasını finanse etmek amacıyla vatandaşlardan akıllı telefon uygulaması üzerinden bağış topladığı ileri sürüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuzey-korenin-savas-gemisi-insasi-icin-mobil-uygulamayla-bagis-topladigi-iddia-edildi/4150236",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:12:43+00:00",
+   "url": "/haber/kuzey-kore-nin-savas-gemisi-insasi-icin-mobil-uygulamayla-bagis-toplad-5905e664/"
+  },
+  {
+   "id": "f1168817",
+   "title": "Bazı illerde kar ve soğuk etkili oluyor",
+   "summary": "Bazı illerde kar ve soğuk hayatı olumsuz etkiliyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-ve-soguk-etkili-oluyor/4150233",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:10:22+00:00",
+   "url": "/haber/bazi-illerde-kar-ve-soguk-etkili-oluyor-f1168817/"
+  },
+  {
+   "id": "16b10045",
+   "title": "İran'da başörtü koşuluyla kadınlara motosiklet ehliyeti hakkı",
+   "summary": "İran'da kadınların başörtüsü kuralına uyması ve belirlenen motor hacminde araç kullanması durumunda motor ehliyeti almasına izin verildi.",
+   "link": "https://www.bbc.com/turkce/articles/ckjwj8778x3vo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/910c/live/0292ecc0-f21e-11f1-805c-8fbfca3a3de6.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-07T09:10:16+00:00",
+   "url": "/haber/iran-da-basortu-kosuluyla-kadinlara-motosiklet-ehliyeti-hakki-16b10045/"
+  },
+  {
+   "id": "4a11089e",
+   "title": "TÜİK, 2025 yılına ilişkin \"Türkiye Spor Kültürü Araştırması\" bültenini yarın yayımlayacak",
+   "summary": "Türkiye İstatistik Kurumu (TÜİK), 2025 yılına ilişkin \"Türkiye Spor Kültürü Araştırması\" haber bülteninin yarın yayımlanacağını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/spor/tuik-2025-yilina-iliskin-turkiye-spor-kulturu-arastirmasi-bultenini-yarin-yayimlayacak/4150229",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:09:00+00:00",
+   "url": "/haber/tuik-2025-yilina-iliskin-turkiye-spor-kulturu-arastirmasi-bultenini-ya-4a11089e/"
+  },
+  {
+   "id": "4d0bd028",
+   "title": "ASELSAN'ın ihracat yaptığı ülke sayısı 100'e ulaştı",
+   "summary": "ASELSAN'ın ürün ve sistemlerini ihraç ettiği ülke sayısı 100'e yükseldi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/aselsanin-ihracat-yaptigi-ulke-sayisi-100e-ulasti/4150228",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:08:59+00:00",
+   "url": "/haber/aselsan-in-ihracat-yaptigi-ulke-sayisi-100-e-ulasti-4d0bd028/"
+  },
+  {
+   "id": "fe0e8c40",
+   "title": "Okçulukta 2026 Salon Türkiye Şampiyonası ve Kış Ligi Yarışması Samsun'da başladı",
+   "summary": "Türkiye Okçuluk Federasyonunca düzenlenen 2026 Salon Türkiye Şampiyonası ve Kış Ligi Yarışması, Samsun'da başladı.",
+   "link": "https://www.aa.com.tr/tr/spor/okculukta-2026-salon-turkiye-sampiyonasi-ve-kis-ligi-yarismasi-samsunda-basladi/4150223",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:05:05+00:00",
+   "url": "/haber/okculukta-2026-salon-turkiye-sampiyonasi-ve-kis-ligi-yarismasi-samsun-fe0e8c40/"
+  },
+  {
+   "id": "e5f7c889",
+   "title": "Volkan Demirel, Gaziantep FK'de kariyerinin en kötü başlangıcını yaptı",
+   "summary": "Gaziantep FK'nin başında çıktığı 3 lig maçını da kaybeden Volkan Demirel, teknik direktörlük kariyerinde ilk kez bir takımın başındaki ilk 3 karşılaşmasından puan çıkaramadı.",
+   "link": "https://www.aa.com.tr/tr/spor/volkan-demirel-gaziantep-fkde-kariyerinin-en-kotu-baslangicini-yapti/4150221",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T09:02:41+00:00",
+   "url": "/haber/volkan-demirel-gaziantep-fk-de-kariyerinin-en-kotu-baslangicini-yapti-e5f7c889/"
+  },
+  {
+   "id": "cef0a332",
+   "title": "OnePlus Pad Go 2r'nin özellikleri ortaya çıktı",
+   "summary": "OnePlus Pad Go 2r özellikleri belli oldu; tablet 9 Aralık'ta Hindistan'da tanıtılacak. Ayrıca 12,61 inç 2.4K ekran, 11.000 mAh pil ve kutudan çıkan Smart Stylus kalem öne çıkıyor.",
+   "link": "https://shiftdelete.net/oneplus-pad-go-2r-ozellikleri-ortaya-cikti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/oneplus-pad-go-2r-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T09:02:37+00:00",
+   "url": "/haber/oneplus-pad-go-2r-nin-ozellikleri-ortaya-cikti-cef0a332/"
+  },
+  {
+   "id": "1d3fc5af",
+   "title": "Neyden Üretileceğini Duyunca Bir Duraksayabilirsiniz: Apple, Deriye Alternatif Yeni Kılıf Malzemesi Geliştiriyor",
+   "summary": "Apple’ın deri aksesuarlara alternatif olarak sunduğu geçmiş denemeler, kullanıcıların beklentisini tam olarak karşılayamadı. Ortaya çıkan son iddialara göre teknoloji devi, gelecekteki iPhone kılıfları için bu kez…",
+   "link": "https://www.webtekno.com/apple-mantar-tabanli-yeni-iphone-kilifi-miselyum-h230068.html",
+   "image": "https://imgrosetta.webtekno.com/file/700174/700174-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T08:59:51+00:00",
+   "url": "/haber/neyden-uretilecegini-duyunca-bir-duraksayabilirsiniz-apple-deriye-alte-1d3fc5af/"
   },
   {
    "id": "e2ac2eff",
@@ -35,6 +222,17 @@
    "url": "/haber/alfa-romeo-aralik-2026-fiyat-listesi-230334b0/"
   },
   {
+   "id": "c45043d2",
+   "title": "Dünyanın en büyük 100 savunma şirketi listesindeki 5 Türk firmasının toplam geliri 14,5 milyar dolara ulaştı",
+   "summary": "Stockholm Uluslararası Barış Araştırmaları Enstitüsünün (SIPRI) 2025 yılı verilerine göre, dünyanın en büyük 100 savunma sanayisi şirketi listesinde yer alan 5 Türk firmasının toplam geliri 14,5 milyar dolara yükseldi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/dunyanin-en-buyuk-100-savunma-sirketi-listesindeki-5-turk-firmasinin-toplam-geliri-14-5-milyar-dolara-ulasti/4150217",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T08:58:56+00:00",
+   "url": "/haber/dunyanin-en-buyuk-100-savunma-sirketi-listesindeki-5-turk-firmasinin-t-c45043d2/"
+  },
+  {
    "id": "1ceb37be",
    "title": "Sürücüsüz Taksiler Türkiye'ye Geliyor: İşte Yeni Anlaşma!",
    "summary": "Tripy Mobility, Çinli CalmCar ile imzaladığı anlaşmayla dördüncü seviye otonom sürüş teknolojisine sahip sürücüsüz taksileri Türkiye'ye getiriyor.",
@@ -55,17 +253,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T08:57:48+00:00",
    "url": "/haber/android-auto-ya-youtube-destegi-geldi-ama-onemli-bir-sarti-var-c92908c5/"
-  },
-  {
-   "id": "9364e8c0",
-   "title": "Bursaspor, golcüsüyle zirve yolculuğunu sürdürüyor",
-   "summary": "Ligde topladığı 39 puanla liderliğini sürdüren yeşil-beyazlılarda Nijeryalı forvet Kelechi Iheanacho, oynadığı 17 maçta toplam 21 gol attı.",
-   "link": "https://www.aa.com.tr/tr/spor/bursaspor-golcusuyle-zirve-yolculugunu-surduruyor/4150213",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:57:30+00:00",
-   "url": "/haber/bursaspor-golcusuyle-zirve-yolculugunu-surduruyor-9364e8c0/"
   },
   {
    "id": "d6c21bfb",
@@ -101,37 +288,15 @@
    "url": "/haber/istanbul-da-suruculerin-zor-anlari-kar-nedeniyle-bazi-araclar-yolda-ka-307346d2/"
   },
   {
-   "id": "15f4e50f",
-   "title": "Kocaelispor'un yenilmezlik serisi 6 maça çıktı",
-   "summary": "Süper Lig'in 14. haftasında deplasmanda Erzurumspor FK ile 2-2 berabere kalan yeşil-siyahlı ekip, son 6 maçında 3 galibiyet ve 3 beraberlik yaşadı.",
-   "link": "https://www.aa.com.tr/tr/spor/kocaelisporun-yenilmezlik-serisi-6-maca-cikti/4150203",
+   "id": "475bb611",
+   "title": "İsrail'de Eisenkot liderliğindeki hükümet en erken perşembe günü yemin edecek",
+   "summary": "İsrail'de \"Değişim Bloku\" lideri Gadi Eisenkot'un duyurduğu yeni koalisyon hükümetinin yemin töreninin en erken perşembe günü yapılacağı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-liderligindeki-hukumet-en-erken-persembe-gunu-yemin-edecek/4150205",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-07T08:49:00+00:00",
-   "url": "/haber/kocaelispor-un-yenilmezlik-serisi-6-maca-cikti-15f4e50f/"
-  },
-  {
-   "id": "80a5c377",
-   "title": "Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki alan sayısı 22'ye yükseldi",
-   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2000'li yılların başında Türkiye'nin UNESCO Dünya Mirası Listesi'nde 9 olan miras alanı sayısını 22'ye, Geçici Liste'deki varlık sayısını ise 18'den 80'e yükselttiklerini…",
-   "link": "https://www.aa.com.tr/tr/kultur/turkiyenin-unesco-dunya-mirasi-listesindeki-alan-sayisi-22ye-yukseldi/4150195",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:43:13+00:00",
-   "url": "/haber/turkiye-nin-unesco-dunya-mirasi-listesi-ndeki-alan-sayisi-22-ye-yuksel-80a5c377/"
-  },
-  {
-   "id": "185f4cce",
-   "title": "Beşiktaş'tan Italiano ile son 10 sezonun en iyi performansı",
-   "summary": "Beşiktaş, teknik direktör Vincenzo Italiano yönetiminde Trendyol Süper Lig'de 14. haftalar itibarıyla son 10 sezonda en çok puan topladığı dönemi yaşıyor.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktastan-italiano-ile-son-10-sezonun-en-iyi-performansi/4150193",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:42:50+00:00",
-   "url": "/haber/besiktas-tan-italiano-ile-son-10-sezonun-en-iyi-performansi-185f4cce/"
+   "date": "2026-12-07T08:51:23+00:00",
+   "url": "/haber/israil-de-eisenkot-liderligindeki-hukumet-en-erken-persembe-gunu-yemin-475bb611/"
   },
   {
    "id": "54512be2",
@@ -143,6 +308,17 @@
    "category": "gundem",
    "date": "2026-12-07T08:42:42+00:00",
    "url": "/haber/imamoglu-nun-yeni-diplomasi-3-kisi-ifadeye-cagrildi-54512be2/"
+  },
+  {
+   "id": "373428c4",
+   "title": "Almanya'da dış istihbaratın Ukrayna hazırlığı iddiası ve iç istihbaratın \"Noviçok\" uyarısı gündemde",
+   "summary": "Alman Federal İstihbarat Servisinin (BND) Ukrayna'da operasyonel görev almaya hazırlandığı, iç istihbaratın ise Rusya'nın ülkede sinir gazı saldırısı düzenleyebileceği uyarısında bulunduğu bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyada-dis-istihbaratin-ukrayna-hazirligi-iddiasi-ve-ic-istihbaratin-novicok-uyarisi-gundemde/4150191",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T08:41:49+00:00",
+   "url": "/haber/almanya-da-dis-istihbaratin-ukrayna-hazirligi-iddiasi-ve-ic-istihbarat-373428c4/"
   },
   {
    "id": "bcb02b05",
@@ -167,37 +343,15 @@
    "url": "/haber/tesla-da-zamlandi-2-2-5-milyon-tl-arasi-hangi-elektrikli-otomobiller-a-41a2aeeb/"
   },
   {
-   "id": "359a6042",
-   "title": "Türk mobilya sektörü küresel pazarda rekabetini artırmak için sürdürülebilir üretime odaklanıyor",
-   "summary": "Esnek üretim, tasarım ve hızlı teslimatla küresel rekabette öne çıkan Türk mobilya sektörü, konumunu güçlendirmek için sürdürülebilirlik, ürün izlenebilirliği ve çevresel belgelendirme süreçlerinde destek bekliyor.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turk-mobilya-sektoru-kuresel-pazarda-rekabetini-artirmak-icin-surdurulebilir-uretime-odaklaniyor/4150188",
+   "id": "3f773486",
+   "title": "G42 Üst Yöneticisi Xiao: Yapay zekada insan denetimi her zamankinden daha hayati önem taşıyor",
+   "summary": "Teknoloji grubu G42'nin Üst Yöneticisi Xiao, yapay zeka modellerinin insan müdahalesi olmaksızın kendilerinden sonraki modelleri tasarladığını ve bu sebeple insan denetiminin her zamankinden daha hayati önem taşıdığını…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/g42-ust-yoneticisi-xiao-yapay-zekada-insan-denetimi-her-zamankinden-daha-hayati-onem-tasiyor/4150182",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-07T08:39:23+00:00",
-   "url": "/haber/turk-mobilya-sektoru-kuresel-pazarda-rekabetini-artirmak-icin-surdurul-359a6042/"
-  },
-  {
-   "id": "ca873e77",
-   "title": "Siber suçlarla mücadele operasyonlarında 94 şüpheli tutuklandı",
-   "summary": "İçişleri Bakanlığı, siber suçlarla mücadele kapsamında düzenlenen operasyonlarda yakalanan 221 şüpheliden 94'ünün tutuklandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/siber-suclarla-mucadele-operasyonlarinda-94-supheli-tutuklandi/4150185",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:37:49+00:00",
-   "url": "/haber/siber-suclarla-mucadele-operasyonlarinda-94-supheli-tutuklandi-ca873e77/"
-  },
-  {
-   "id": "d7b127fd",
-   "title": "Galatasaray, Şampiyonlar Ligi'nde bir ilki başarmaya çok yakın",
-   "summary": "Sarı-kırmızılı ekip, yarın AEK'i mağlup etmesi halinde Şampiyonlar Ligi'nde aynı sezonda üst üste 4 maç kazanan ilk Türk takımı olacak.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-sampiyonlar-liginde-bir-ilki-basarmaya-cok-yakin/4150183",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:36:20+00:00",
-   "url": "/haber/galatasaray-sampiyonlar-ligi-nde-bir-ilki-basarmaya-cok-yakin-d7b127fd/"
+   "date": "2026-12-07T08:35:21+00:00",
+   "url": "/haber/g42-ust-yoneticisi-xiao-yapay-zekada-insan-denetimi-her-zamankinden-da-3f773486/"
   },
   {
    "id": "a6eea7b5",
@@ -209,39 +363,6 @@
    "category": "gundem",
    "date": "2026-12-07T08:34:26+00:00",
    "url": "/haber/disisleri-bakani-hakan-fidan-irak-a-gidiyor-a6eea7b5/"
-  },
-  {
-   "id": "d396b50a",
-   "title": "Türkiye'den 2 kulübün katılacağı CEV Erkekler Şampiyonlar Ligi'nin 68. sezonu başlıyor",
-   "summary": "Geçen sezonun CEV Şampiyonlar Ligi 3'üncüsü Ziraat Bankkart B Grubu'nda, Galatasaray ise A Grubu'nda tur atlamaya çalışacak.",
-   "link": "https://www.aa.com.tr/tr/spor/turkiyeden-2-kulubun-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor/4150178",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:32:48+00:00",
-   "url": "/haber/turkiye-den-2-kulubun-katilacagi-cev-erkekler-sampiyonlar-ligi-nin-68-d396b50a/"
-  },
-  {
-   "id": "569902eb",
-   "title": "Türkiye havacılık diplomasisiyle uçuş haklarını ve bağlantı kapasitesini güçlendiriyor",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Kıtaların kesişme noktasında, geçmişten bugüne medeniyetlerin beşiği ve köprüsü olan Türkiye, bugün de gökyüzü köprüleriyle dünyayı birbirine bağlıyor.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-havacilik-diplomasisiyle-ucus-haklarini-ve-baglanti-kapasitesini-guclendiriyor/4150170",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:27:19+00:00",
-   "url": "/haber/turkiye-havacilik-diplomasisiyle-ucus-haklarini-ve-baglanti-kapasitesi-569902eb/"
-  },
-  {
-   "id": "c26aba53",
-   "title": "Trabzonspor, Thomas Reis ile \"iddialı\"",
-   "summary": "Bordo-mavililer, Alman teknik adamın göreve gelmesinin ardından 9 lig maçını da kazandı ve zirve yarışında iddialı hale geldi.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-thomas-reis-ile-iddiali/4150168",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:26:10+00:00",
-   "url": "/haber/trabzonspor-thomas-reis-ile-iddiali-c26aba53/"
   },
   {
    "id": "f2811499",
@@ -288,28 +409,6 @@
    "url": "/haber/tcl-p80-ultra-ve-p80-turkiye-ye-geliyor-49186a37/"
   },
   {
-   "id": "89f5fe26",
-   "title": "Barcelona, LaLiga'da farkı 8 puana çıkardı",
-   "summary": "Celta Vigo'yu 4-1 yenen lider Barcelona, LaLiga'da üst üste 6. galibiyetini aldı.",
-   "link": "https://www.aa.com.tr/tr/spor/barcelona-laligada-farki-8-puana-cikardi/4150161",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:20:05+00:00",
-   "url": "/haber/barcelona-laliga-da-farki-8-puana-cikardi-89f5fe26/"
-  },
-  {
-   "id": "6c8c2932",
-   "title": "TBMM Genel Kurulunda 2027 yılı bütçe görüşmeleri başladı",
-   "summary": "TBMM Genel Kurulunda, 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi'nin görüşmelerine başlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/tbmm-genel-kurulunda-2027-yili-butce-gorusmeleri-basladi/4150156",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:14:59+00:00",
-   "url": "/haber/tbmm-genel-kurulunda-2027-yili-butce-gorusmeleri-basladi-6c8c2932/"
-  },
-  {
    "id": "052a28d6",
    "title": "Ekrem İmamoğlu'na ikinci diploma soruşturmasında 3 kişi ifadeye çağrıldı",
    "summary": "Ekrem İmamoğlu'na yönelik ikinci diploma soruşturmasında 3 kişi bilgi sahibi sıfatıyla ifadeye çağrıldı.",
@@ -343,37 +442,15 @@
    "url": "/haber/apple-ios-i-sifirdan-yazacak-mi-b72f1b9c/"
   },
   {
-   "id": "52f48246",
-   "title": "Esed rejiminin \"insan mezbahasında\" 5 yıl tutulan Suriyeli, Sednaya'daki akılalmaz işkenceleri AA'ya anlattı",
-   "summary": "Suriye'de devrik Beşşar Esed rejiminin \"insan mezbahası\" olarak da bilinen Sednaya Hapishanesi'nde yaklaşık 5 yıl tutulan ve 8 Aralık 2024'te özgürlüğüne kavuşan Muhenned el-Gandur, \"Sednaya'da günlük rutinin adı,…",
-   "link": "https://www.aa.com.tr/tr/dunya/esed-rejiminin-insan-mezbahasinda-5-yil-tutulan-suriyeli-sednayadaki-akilalmaz-iskenceleri-aaya-anlatti/4150141",
+   "id": "cf484885",
+   "title": "Geleneksel ve tamamlayıcı tıp uygulamaları 10 ayda 480 bine ulaştı",
+   "summary": "Sağlık Bakan Yardımcısı Nurullah Okumuş, Türkiye'de geleneksel ve tamamlayıcı tıp uygulamalarına yönelik talebin giderek arttığını, bu yıl 10 ayda gerçekleştirilen uygulama sayısının 480 bine ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/geleneksel-ve-tamamlayici-tip-uygulamalari-10-ayda-480-bine-ulasti/4150143",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-07T08:05:48+00:00",
-   "url": "/haber/esed-rejiminin-insan-mezbahasinda-5-yil-tutulan-suriyeli-sednaya-daki-52f48246/"
-  },
-  {
-   "id": "dfbaf477",
-   "title": "Alexandria Troas Antik Kenti'ndeki \"podyumlu salon\"un sergi alanı olabileceği düşünülüyor",
-   "summary": "Çanakkale'deki Troas Antik Kenti'nde 2009'da ortaya çıkarılan kare planlı 143 metrekarelik yapının üzerinde yeniden çalışan arkeologlar, bu yapının 1950 yıllık bir sergi salonu olabileceğini değerlendiriyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/alexandria-troas-antik-kentindeki-podyumlu-salonun-sergi-alani-olabilecegi-dusunuluyor/4150135",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:01:56+00:00",
-   "url": "/haber/alexandria-troas-antik-kenti-ndeki-podyumlu-salon-un-sergi-alani-olabi-dfbaf477/"
-  },
-  {
-   "id": "b94c2f46",
-   "title": "Beddavi Mülteci Kampı'nda dar sokaklar ve yoksulluk yaşamı zorlaştırıyor",
-   "summary": "Lübnan'ın Trablusşam kentindeki Beddavi Mülteci Kampı'nda Filistinli mülteciler, dar sokaklar, birbirine bitişik binalar, güneş ışığı girmeyen evler, yoksulluk ve yetersiz sağlık hizmetlerinin gölgesinde yaşam…",
-   "link": "https://www.aa.com.tr/tr/dunya/beddavi-multeci-kampinda-dar-sokaklar-ve-yoksulluk-yasami-zorlastiriyor/4150130",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T08:00:52+00:00",
-   "url": "/haber/beddavi-multeci-kampi-nda-dar-sokaklar-ve-yoksulluk-yasami-zorlastiriy-b94c2f46/"
+   "date": "2026-12-07T08:07:20+00:00",
+   "url": "/haber/geleneksel-ve-tamamlayici-tip-uygulamalari-10-ayda-480-bine-ulasti-cf484885/"
   },
   {
    "id": "17321345",
@@ -550,6 +627,17 @@
    "category": "teknoloji",
    "date": "2026-12-07T07:10:06+00:00",
    "url": "/haber/bayraktar-akinci-dev-sovyet-kargo-ucagini-vurdu-d52979b1/"
+  },
+  {
+   "id": "7b9d2297",
+   "title": "Dubai'deki GITEX Zirvesi'nde yapay zeka, enerji kısıtları ve siber güvenlik ele alındı",
+   "summary": "BAE'nin Dubai kentinde başlayan GITEX Zirvesi, yapay zeka, enerji kısıtları, siber güvenlik ve biyoteknoloji konularını ele almak üzere politika yapıcılarını, teknoloji şirketlerinin yöneticilerini ve yatırımcıları bir…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/dubaideki-gitex-zirvesinde-yapay-zeka-enerji-kisitlari-ve-siber-guvenlik-ele-alindi/4150071",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T07:07:43+00:00",
+   "url": "/haber/dubai-deki-gitex-zirvesi-nde-yapay-zeka-enerji-kisitlari-ve-siber-guve-7b9d2297/"
   },
   {
    "id": "5e40b60f",
@@ -750,17 +838,6 @@
    "url": "/haber/fbi-yapay-zeka-saldirilarina-karsi-uyardi-bb67113b/"
   },
   {
-   "id": "1f72abf2",
-   "title": "Ticaret Bakanlığı: “Motorlu Kara Taşıtlarının Kiralanmasına İlişkin Yönetmelik 1 Ocak 2027 itibarıyla yürürlüğe giriyor.”",
-   "summary": "Ticaret Bakanlığı, bugün Motorlu Kara Taşıtlarının Kiralanmasına İlişkin Yönetmeliğin 1 Ocak 2027 itibarıyla yürürlüğe gireceğini hatırlattı. Bu konuda yapılan resmi açıklamada, “Ticaret Bakanlığı olarak, otomotiv…",
-   "link": "https://www.log.com.tr/ticaret-bakanligi-motorlu-kara-tasitlarinin-kiralanmasina-iliskin-yonetmelik-1-ocak-2027-itibariyla-yururluge-giriyor/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-07_08-44-06_O3WxW-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-07T05:45:55+00:00",
-   "url": "/haber/ticaret-bakanligi-motorlu-kara-tasitlarinin-kiralanmasina-iliskin-yone-1f72abf2/"
-  },
-  {
    "id": "fc722650",
    "title": "Jason ve Lucia'yı anlamak: GTA 6 bize ne anlatıyor?",
    "summary": "Sosyolog Erdal Sarıçam, GTA 6'nın başrolündeki Jason ve Lucia'yı sosyoloji, psikoloji ve felsefe penceresinden inceliyor. Aşk, suç, güven ve hayatta kalma mücadelesi, iki karakterin geçmişi üzerinden ele alınıyor.",
@@ -805,28 +882,6 @@
    "url": "/haber/dayanikli-hmd-xr30-6-200-mah-pille-gelebilir-baad9f03/"
   },
   {
-   "id": "ed6cef41",
-   "title": "SIPRI Top 100'de silah geliri rekor kırdı",
-   "summary": "SIPRI Top 100 listesine göre dünyanın en büyük 100 silah şirketinin geliri 2025'te 766 milyar dolara çıktı. Listede beş Türk şirketi var, ASELSAN 45. sırada.",
-   "link": "https://shiftdelete.net/sipri-top-100-silah-sanayi-geliri-rekor-2025",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/sipri-top-100-silah-sanayi-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T04:29:31+00:00",
-   "url": "/haber/sipri-top-100-de-silah-geliri-rekor-kirdi-ed6cef41/"
-  },
-  {
-   "id": "58e447b7",
-   "title": "SK Hynix 24 GB telefon RAM'i üretmeyecek",
-   "summary": "SK Hynix, akıllı telefonlarda kullanılan 24 GB RAM paketini 2027'de üretmeyecek. Samsung ise DDR5 bellek alt tabanlarına bu yıl ikinci kez zam yapmayı kabul etti.",
-   "link": "https://shiftdelete.net/sk-hynix-24-gb-ram-uretimi-samsung-bellek-alt-tabani-zam",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/sk-hynix-24-gb-lpddr5x-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T03:57:45+00:00",
-   "url": "/haber/sk-hynix-24-gb-telefon-ram-i-uretmeyecek-58e447b7/"
-  },
-  {
    "id": "d5de9cac",
    "title": "Kabine yoğun gündemle Beştepe'de toplanacak",
    "summary": "Kabine, Cumhurbaşkanı Recep Tayyip Erdoğan'ın başkanlığında Beştepe'de toplanacak. Toplantının öncelikli gündemi Terörsüz Türkiye ve bölge hedefi için atılan adımlar olacak. Bölgesel ve küresel gelişmeler ile fon…",
@@ -847,17 +902,6 @@
    "category": "gundem",
    "date": "2026-12-06T22:45:29+00:00",
    "url": "/haber/adana-da-mahsur-kalan-36-dagciya-ulasildi-e8ca8e7e/"
-  },
-  {
-   "id": "6ca6f18a",
-   "title": "Yurdun birçok noktasında yoğun kar var. Araçlar mahsur kaldı, ulaşımda aksamalar yaşanıyor",
-   "summary": "Yurdun hem doğusu hem de batısı kar altında. Yoğun kar birçok noktada ulaşımda aksamalara neden oluyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ekipler-kurtardi-1754254",
-   "image": "https://images.ntv.com.tr/images/AA-20261206-43282369-43282361-KONYA_AFYONKARAHISAR_VE_KARAMANDA_KAR_YAGISI_ETKISINI_SURDURUYOR-141657.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T21:46:30+00:00",
-   "url": "/haber/yurdun-bircok-noktasinda-yogun-kar-var-araclar-mahsur-kaldi-ulasimda-a-6ca6f18a/"
   },
   {
    "id": "8dc7f9b5",
@@ -1058,17 +1102,6 @@
    "url": "/haber/kktc-de-oy-kullanma-islemleri-tamamlandi-9e7add05/"
   },
   {
-   "id": "f3be4d8c",
-   "title": "Samsung 4 nm optik motoruyla yapay zeka altyapısını yeniliyor",
-   "summary": "Samsung, 4 nm tabanlı yeni CPO optik motoruyla yapay zeka veri merkezlerindeki veri aktarım hızını artırmayı, enerji tüketimini azaltmayı ve bağlantı darboğazlarını gidermeyi hedefliyor.",
-   "link": "https://www.donanimhaber.com/samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor--213830",
-   "image": "https://www.donanimhaber.com/images/images/haber/213830/1200x675samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-06T16:00:00+00:00",
-   "url": "/haber/samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor-f3be4d8c/"
-  },
-  {
    "id": "187f4bfd",
    "title": "Agatha Christie'nin 11 günlük kayboluşu nasıl en büyük gizemi haline geldi?",
    "summary": "Roman yazarı Agatha Christie, Aralık 1926'da ortadan kaybolduktan sonra Harrogate'deki bir otelde bulundu.",
@@ -1078,17 +1111,6 @@
    "category": "gundem",
    "date": "2026-12-06T15:30:53+00:00",
    "url": "/haber/agatha-christie-nin-11-gunluk-kaybolusu-nasil-en-buyuk-gizemi-haline-g-187f4bfd/"
-  },
-  {
-   "id": "10454516",
-   "title": "MI6 Başkanı'ndan ürküten yapay zeka uyarısı: “Tehlike gerçek”",
-   "summary": "MI6 Başkanı Blaise Metreweli, yapay zekanın küresel güvenlik için eşi görülmemiş tehditler oluşturabileceği uyarısıyla Batı ve Çin arasında kriz hattı kurulmasını istedi.",
-   "link": "https://www.donanimhaber.com/mi6-baskani-ndan-yapay-zeka-uyarisi-tehlike-gercek--213819",
-   "image": "https://www.donanimhaber.com/images/images/haber/213819/1200x675mi6-baskani-ndan-yapay-zeka-uyarisi-tehlike-gercek.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-06T15:30:00+00:00",
-   "url": "/haber/mi6-baskani-ndan-urkuten-yapay-zeka-uyarisi-tehlike-gercek-10454516/"
   },
   {
    "id": "40f59e5c",
@@ -1212,17 +1234,6 @@
    "url": "/haber/volvo-2026-aralik-fiyat-listesi-3b9a7371/"
   },
   {
-   "id": "52a94344",
-   "title": "Naomi Klein: Teknoloji balonu patladığında 2008 krizinden daha kötü olacak",
-   "summary": "Kapitalizmi eleştiren Kanadalı yazar dünyanın, kârı değil insanların temel ihtiyaçlarını karşılamayı önceliklendiren bir ekonomiye ihtiyaç duyduğuna inanıyor.",
-   "link": "https://www.bbc.com/turkce/articles/cwn70jgnk3vvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4a8/live/4eabf160-e8d7-11f1-a3b9-79c60ec9ab33.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-05T10:27:59+00:00",
-   "url": "/haber/naomi-klein-teknoloji-balonu-patladiginda-2008-krizinden-daha-kotu-ola-52a94344/"
-  },
-  {
    "id": "62ca41e7",
    "title": "Chery Fiyat Listesi - Aralık 2026",
    "summary": "Chery Aralık 2026 fiyat listesi açıklandı. TIGGO8 ve TIGGO7 modellerinin güncel fiyatlarını inceliyoruz.",
@@ -1254,17 +1265,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T17:00:35+00:00",
    "url": "/haber/mini-aralik-2026-fiyat-listesi-b71da55a/"
-  },
-  {
-   "id": "dcc9779d",
-   "title": "KGM Fiyat Listesi - Aralık 2026",
-   "summary": "KGM SsangYong Torres EVX, Musso EV, Torres, Actyon, Musso Grand, Musso Grand ve Korando modellerinin Aralık 2026 fiyatlarını inceliyoruz.",
-   "link": "https://www.webtekno.com/kgm-ssangyong-aralik-2026-fiyat-listesi-h229802.html",
-   "image": "https://imgrosetta.webtekno.com/file/699598/699598-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-04T17:00:14+00:00",
-   "url": "/haber/kgm-fiyat-listesi-aralik-2026-dcc9779d/"
   }
  ]
 }
