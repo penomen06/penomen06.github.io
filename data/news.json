@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-07T15:31:03.487682+00:00",
+ "updated": "2026-12-07T16:01:06.658318+00:00",
  "items": [
+  {
+   "id": "86597b2e",
+   "title": "İsrail'de Gadi Eisenkot koalisyonunu genişletmeye çalışıyor",
+   "summary": "İsrail'de Yashar Partisi lideri Gadi Eisenkot, parlamentoda yapılacak kritik güven oylaması öncesinde koalisyon hükümetini genişletme çabalarını hızlandırıyor.",
+   "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3547/live/d75196c0-f22b-11f1-9783-c7064e7ae82a.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-07T15:58:34+00:00",
+   "url": "/haber/israil-de-gadi-eisenkot-koalisyonunu-genisletmeye-calisiyor-86597b2e/"
+  },
+  {
+   "id": "7bba568e",
+   "title": "Cumhurbaşkanı Erdoğan: Önümüzdeki dönemde sürecin biraz daha ivme kazanacağına inanıyorum",
+   "summary": "Cumhurbaşkanı Erdoğan, Terörsüz Türkiye sürecine ilişkin ''Önümüzdeki dönemde sürecin biraz daha ivme kazanacağına inanıyorum.'' dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/kabine-toplantisi-sonra-erdi-cumhurbaskani-erdogan-konusuyor-1754393",
+   "image": "https://images.ntv.com.tr/images/AA-20261123-43160381-43160376-TURKISH_PRESIDENT_RECEP_TAYYIP_ERDOGAN-971702.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-07T15:57:20+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-onumuzdeki-donemde-surecin-biraz-daha-ivme-kazan-7bba568e/"
+  },
+  {
+   "id": "83cb6cff",
+   "title": "Çin, Mach 5 hızında uzay önleme uçağını sergiledi: Uzaylı teknolojisi gibi!",
+   "summary": "Çin, Mach 5 hıza ulaşması hedeflenen Jinwu önleme uçağını ve dikey kalkış yapabilen Hanguang Type B platformunu tanıttı. Her iki araç da ülkenin fütüristik tasarımlarıyla dikkat çekiyor.",
+   "link": "https://www.donanimhaber.com/cin-den-mach-5-hizinda-uzay-onleme-ucagi-uzayli-teknolojisi--213871",
+   "image": "https://www.donanimhaber.com/images/images/haber/213871/1200x675cin-den-mach-5-hizinda-uzay-onleme-ucagi-uzayli-teknolojisi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:54:00+00:00",
+   "url": "/haber/cin-mach-5-hizinda-uzay-onleme-ucagini-sergiledi-uzayli-teknolojisi-gi-83cb6cff/"
+  },
+  {
+   "id": "3791d6ee",
+   "title": "Yenilenen Audi A3'ün Türkiye fiyatı belli oldu",
+   "summary": "Yenilenen Audi A3 ailesi Türkiye fiyat listesine girdi. Audi A3 fiyatı, Sportback Advanced sürümü için 4.278.864 TL'den başlıyor; S3 ve RS 3 de listede.",
+   "link": "https://shiftdelete.net/yenilenen-audi-a3-turkiye-fiyati",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/yeni-audi-a3-turkiye-fiyati-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:53:06+00:00",
+   "url": "/haber/yenilenen-audi-a3-un-turkiye-fiyati-belli-oldu-3791d6ee/"
+  },
+  {
+   "id": "5c719923",
+   "title": "İki ilde eğitime kar engeli",
+   "summary": "Ordu'nun 18, Bingöl'ün 2 ilçesinde kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/iki-ilde-egitime-kar-engeli/4150741",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T15:40:11+00:00",
+   "url": "/haber/iki-ilde-egitime-kar-engeli-5c719923/"
+  },
+  {
+   "id": "2756d3e2",
+   "title": "Exchange Server açığı saldırılarda kullanılıyor",
+   "summary": "Microsoft, Outlook Web Access üzerinden istismar edilen kritik bir Exchange Server açığı için uyarı yayımladı. CVSS puanı 9.3 olan açığın kalıcı yaması henüz yok, ancak sunucuları koruyan geçici bir önlem devrede.",
+   "link": "https://shiftdelete.net/exchange-server-acigi-cve-2026-145693-owa",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/exchange-owa-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:37:21+00:00",
+   "url": "/haber/exchange-server-acigi-saldirilarda-kullaniliyor-2756d3e2/"
+  },
+  {
+   "id": "f39a1ae3",
+   "title": "Tarihin en büyük şirket birleşmesi olmayacak: Tesla ve SpaceX vazgeçti",
+   "summary": "Tesla ve SpaceX, 3,6 trilyon doları aşabilecek dev birleşme planından vazgeçti. Şirketler, özellikle değerleme konusunda anlaşmaya varamayınca görüşmeleri sonlandırdı.",
+   "link": "https://www.donanimhaber.com/tesla-ve-spacex-birlesme-planindan-vazgecti--213867",
+   "image": "https://www.donanimhaber.com/images/images/haber/213867/1200x675tesla-ve-spacex-birlesme-planindan-vazgecti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-07T15:34:00+00:00",
+   "url": "/haber/tarihin-en-buyuk-sirket-birlesmesi-olmayacak-tesla-ve-spacex-vazgecti-f39a1ae3/"
+  },
   {
    "id": "e9cf3baf",
    "title": "Borsa günü düşüşle tamamladı",
@@ -134,6 +211,17 @@
    "url": "/haber/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-petrol-tankeri-a-ced89775/"
   },
   {
+   "id": "fedfaaae",
+   "title": "Cumhurbaşkanı Erdoğan konuşuyor",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kabine toplantısının ardından açıklamalarda bulunuyor.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-965734.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/canli-yayin-canli-2027973.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-07T15:03:00+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-konusuyor-fedfaaae/"
+  },
+  {
    "id": "6441b2d3",
    "title": "TDT Genel Sekreteri Azimov, Türk dünyasında akademik hareketliliği artırmayı hedeflediklerini söyledi",
    "summary": "Türk Devletleri Teşkilatı (TDT) Genel Sekreteri Mirvahid Azimov, Türk dünyasında öğrenci ve akademisyen hareketliliğini sağlayan Orhun Değişim Programı'ndaki katılımcı sayısını 10 bine çıkarmayı hedeflediklerini…",
@@ -245,7 +333,7 @@
   },
   {
    "id": "fd02eb9d",
-   "title": "'Oscar'ın habercisi' Altın Küre Adayları açıklandı: The Odyssey'e dokuz adaylık",
+   "title": "'Oscar'ın habercisi' Altın Küre adayları açıklandı: The Odyssey'e dokuz adaylık",
    "summary": "Christopher Nolan'ın gişe rekortmeni filmi \"The Odyssey\", Altın Küre Ödülleri'nde dokuz dalda aday gösterildi. Böylece film Mart ayındaki Oscar töreni öncesinde iddialı bir konuma geldi.",
    "link": "https://www.bbc.com/turkce/articles/c6792jrg718qo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0acc/live/3decfc10-f251-11f1-a094-5fdc692f3e33.png",
@@ -310,6 +398,17 @@
    "url": "/haber/dev-fuar-kapilarini-acti-cin-en-yeni-savas-ucaklarini-ve-silahlarini-s-c10b531e/"
   },
   {
+   "id": "870aa762",
+   "title": "İngiltere'de çocukların sosyal medya hesapları, diğer kullanıcıların arkadaş listelerinde görünmeyecek",
+   "summary": "İngiltere'de Facebook ve Instagram kullanan 13-17 yaş grubundaki çocukların hesapları diğer kullanıcılara arkadaş olarak önerilmeyecek, arkadaş listelerinde gösterilmeyecek ve takip listeleri görüntülenemeyecek.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilterede-cocuklarin-sosyal-medya-hesaplari-diger-kullanicilarin-arkadas-listelerinde-gorunmeyecek/4150643",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T14:24:07+00:00",
+   "url": "/haber/ingiltere-de-cocuklarin-sosyal-medya-hesaplari-diger-kullanicilarin-ar-870aa762/"
+  },
+  {
    "id": "04cfd470",
    "title": "Trustia otonom sürüş v4.7 yayınlandı",
    "summary": "17 yaşındaki Murat Furkan Bayram'ın kurduğu Trustia, Seviye-4 otonom sürüş yazılımının v4.7 sürümünü gerçek LiDAR verisi ve 10 bin senaryoluk güvenlik testiyle denedi.",
@@ -332,6 +431,28 @@
    "url": "/haber/coloros-17-alacak-oneplus-telefonlar-belli-oldu-97e43a64/"
   },
   {
+   "id": "f35636e7",
+   "title": "CANLI - Cumhurbaşkanı Erdoğan konuşuyor",
+   "summary": "Cumhurbaşkanı Erdoğan, Cumhurbaşkanlığı Külliyesi'nde Kabine Toplantısı'nın ardından açıklamalarda bulunuyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4150642",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T14:20:32+00:00",
+   "url": "/haber/canli-cumhurbaskani-erdogan-konusuyor-f35636e7/"
+  },
+  {
+   "id": "2b63a139",
+   "title": "Yemen'de kontrol alanları sabit kalırken 7 vilayette çatışmalar şiddetleniyor",
+   "summary": "Yemen'de ordu güçlerinin Taiz, Marib, Lahic, Cevf ve Dali vilayetlerinde Husilere ait mevzilere hava, füze ve topçu saldırıları düzenlediğini duyurmasının ardından ülkedeki askeri hareketlilik arttı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemende-kontrol-alanlari-sabit-kalirken-7-vilayette-catismalar-siddetleniyor/4150639",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T14:19:54+00:00",
+   "url": "/haber/yemen-de-kontrol-alanlari-sabit-kalirken-7-vilayette-catismalar-siddet-2b63a139/"
+  },
+  {
    "id": "ef571942",
    "title": "Kocaeli'de lojistik deposunda çıkan yangına müdahale ediliyor",
    "summary": "Kocaeli'nin Çayırova ilçesinde bir lojistik deposunda çıkan yangına ekipler müdahale ediyor.",
@@ -352,17 +473,6 @@
    "category": "gundem",
    "date": "2026-12-07T14:14:23+00:00",
    "url": "/haber/anket-abd-li-secmenlerin-sadece-yuzde-10-u-cin-in-ekonomik-ve-askeri-g-4f81f88f/"
-  },
-  {
-   "id": "f98e6172",
-   "title": "Öğrenci affı için başvurular 9 Aralık'ta sona eriyor",
-   "summary": "Yükseköğretim Kurulu (YÖK), çeşitli nedenlerle öğrencilik hakkını kaybeden ve aftan yararlanmak isteyenler için başvuru süresinin 9 Aralık'ta sona ereceği uyarısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/ogrenci-affi-icin-basvurular-9-aralikta-sona-eriyor/4150629",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T14:12:51+00:00",
-   "url": "/haber/ogrenci-affi-icin-basvurular-9-aralik-ta-sona-eriyor-f98e6172/"
   },
   {
    "id": "941cc752",
@@ -407,17 +517,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T14:05:57+00:00",
    "url": "/haber/porsche-tam-14-bin-aracini-geri-cagiriyor-sorun-kritik-d5643629/"
-  },
-  {
-   "id": "4bf216ea",
-   "title": "Filistinliler, Netanyahu'nun gitmesi dışında Eisenkot hükümetinin büyük bir değişiklik getireceğine inanmıyor",
-   "summary": "İşgal altındaki Doğu Kudüs'teki Filistinliler, İsrail'de \"Değişim Bloku\" lideri Gadi Eisenkot'un kuracağı hükümetin, geçici Başbakan Binyamin Netanyahu'nun görevinden gitmesi dışında, \"büyük bir değişim ve fayda\"…",
-   "link": "https://www.aa.com.tr/tr/dunya/filistinliler-netanyahunun-gitmesi-disinda-eisenkot-hukumetinin-buyuk-bir-degisiklik-getirecegine-inanmiyor/4150614",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T14:02:45+00:00",
-   "url": "/haber/filistinliler-netanyahu-nun-gitmesi-disinda-eisenkot-hukumetinin-buyuk-4bf216ea/"
   },
   {
    "id": "c6e97642",
@@ -761,28 +860,6 @@
    "url": "/haber/kibris-in-kuzeyindeki-secimde-sila-usar-incirli-liderligindeki-ctp-zaf-28d8a363/"
   },
   {
-   "id": "3b3d5b13",
-   "title": "60 saniyede ekonomide bugün (07 Aralık 2026)",
-   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-07-aralik-2026/4150471",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T12:15:19+00:00",
-   "url": "/haber/60-saniyede-ekonomide-bugun-07-aralik-2026-3b3d5b13/"
-  },
-  {
-   "id": "e71e1660",
-   "title": "60 saniyede bugün (07 Aralık 2026)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-07-aralik-2026/4150469",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T12:14:47+00:00",
-   "url": "/haber/60-saniyede-bugun-07-aralik-2026-e71e1660/"
-  },
-  {
    "id": "24aca872",
    "title": "Beş elektrikli sedan karşı karşıya: Menzil ve verimlilikte zirve farklı",
    "summary": "BMW i3, Tesla Model 3, Mercedes C-Serisi, Volkswagen ID.7 ve BYD Seal kış şartlarında menzil testine çıktı. BMW i3, 666 kilometreyle rekor kırarken Tesla verimlilikte rakiplerini geride bıraktı.",
@@ -849,28 +926,6 @@
    "url": "/haber/istanbul-da-kar-ne-zaman-bitecek-sicaklik-artacak-ancak-yeni-haftaya-d-e2f13e71/"
   },
   {
-   "id": "9c47f2e0",
-   "title": "Resmi: Koç Holding, Alman soğutma devi Güntner’i satın alıyor",
-   "summary": "Koç Holding, Almanya merkezli soğutma teknolojileri şirketi Güntner’in yüzde 75 hissesini 1,685 milyar euro değerleme üzerinden satın almak için anlaşma imzaladı.",
-   "link": "https://www.donanimhaber.com/resmi-koc-holding-alman-sogutma-devi-guntner-i-satin-aliyor--213853",
-   "image": "https://www.donanimhaber.com/images/images/haber/213853/1200x675resmi-koc-holding-alman-sogutma-devi-guntner-i-satin-aliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-07T11:23:00+00:00",
-   "url": "/haber/resmi-koc-holding-alman-sogutma-devi-guntner-i-satin-aliyor-9c47f2e0/"
-  },
-  {
-   "id": "86597b2e",
-   "title": "İsrail'de Gadi Eisenkot, hükümet kurmaya hazır olduğunu söyledi",
-   "summary": "İsrail'de Yashar Partisi lideri Gadi Eisenkot, İsrail Cumhurbaşkanı Isaac Herzog'a hükümeti kurmaya hazır olduğunu bildirdi. Eisenkot'un bazı partilerin dışarıdan desteğini alarak azınlık hükümeti kurması bekleniyor.",
-   "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3547/live/d75196c0-f22b-11f1-9783-c7064e7ae82a.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-07T11:20:39+00:00",
-   "url": "/haber/israil-de-gadi-eisenkot-hukumet-kurmaya-hazir-oldugunu-soyledi-86597b2e/"
-  },
-  {
    "id": "77f57411",
    "title": "Oyun Laptopunda Ekranın Her Noktası Aynı Parlaklıkta mı?: Casper Excalibur G870",
    "summary": "Casper Ar-Ge'nin dokuz noktalı ölçümünde Casper Excalibur G870'in ekranı merkezde 281 nit, sol üst köşede 265 nit verdi. Dokuz noktanın ortalaması yuvarlanmış olarak 275 nit çıktı.",
@@ -880,17 +935,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T11:14:47+00:00",
    "url": "/haber/oyun-laptopunda-ekranin-her-noktasi-ayni-parlaklikta-mi-casper-excalib-77f57411/"
-  },
-  {
-   "id": "effdad29",
-   "title": "PC pazarında bellek krizi artıyor: Ucuz PC dönemi sona erebilir",
-   "summary": "Yapay zeka veri merkezlerinin bellek talebi, bilgisayar pazarında arz sıkıntısı ve fiyat artışlarına yol açıyor. Analistler, PC sevkiyatlarında sert düşüş bekliyor.",
-   "link": "https://www.donanimhaber.com/pc-pazarinda-bellek-krizi-artiyor-ucuz-pc-donemi-sona-erebilir--213849",
-   "image": "https://www.donanimhaber.com/images/images/haber/213849/1200x675pc-pazarinda-bellek-krizi-artiyor-ucuz-pc-donemi-sona-erebilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-07T11:02:00+00:00",
-   "url": "/haber/pc-pazarinda-bellek-krizi-artiyor-ucuz-pc-donemi-sona-erebilir-effdad29/"
   },
   {
    "id": "8c4aacd0",
@@ -937,17 +981,6 @@
    "url": "/haber/bahceli-nin-cagrisina-ozgur-ozel-den-yanit-diplomanin-gecerli-oldugunu-a5e9b158/"
   },
   {
-   "id": "793c20dc",
-   "title": "Çin'in UX2 helikopteri hız rekoru kırdı",
-   "summary": "Çin, kuyruk rotoru olmayan UX2 helikopterini Zhuhai'deki havacılık fuarında sergiliyor. İnsansız model, saatte 400 kilometreye yakın hıza ulaşarak yerli helikopterler için yeni bir rekor kırdı.",
-   "link": "https://shiftdelete.net/ux2-helikopteri-cin-en-hizli-helikopter",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/ux2-yuksek-hizli-insansiz-helikopter-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T10:17:00+00:00",
-   "url": "/haber/cin-in-ux2-helikopteri-hiz-rekoru-kirdi-793c20dc/"
-  },
-  {
    "id": "faf3de6c",
    "title": "Konya'daki bakımevinde oğlunu kaybeden baba: 'Evladımı boynundan bağlamışlar'",
    "summary": "Konya'nın Akşehir ilçesinde bulunan özel bir bakımevinde 16 yaşındaki Umut Erol'un ölümüyle ilgili soruşturma başlatıldı. Erol'un babası BBC Türkçe'ye yaptığı açıklamada oğlunun boynundan bağlandığını söyledi.",
@@ -957,17 +990,6 @@
    "category": "gundem",
    "date": "2026-12-07T10:04:54+00:00",
    "url": "/haber/konya-daki-bakimevinde-oglunu-kaybeden-baba-evladimi-boynundan-baglami-faf3de6c/"
-  },
-  {
-   "id": "0f49a4af",
-   "title": "Xiaomi AI Glasses Pro, 4K kamerayla geliyor",
-   "summary": "Xiaomi AI Glasses Pro'nun ilk özellikleri resmi olarak paylaşıldı. Yeni akıllı gözlük; 1/2,75 inç kamera sensörü, 4K video kaydı ve göz takibiyle 10 Aralık Perşembe akşamı tanıtılacak.",
-   "link": "https://shiftdelete.net/xiaomi-ai-glasses-pro-ozellikleri-4k-kamera",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/xiaomi-ai-glasses-pro-kapak-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T10:01:34+00:00",
-   "url": "/haber/xiaomi-ai-glasses-pro-4k-kamerayla-geliyor-0f49a4af/"
   },
   {
    "id": "3258cb38",
@@ -1067,17 +1089,6 @@
    "category": "gundem",
    "date": "2026-12-07T07:53:52+00:00",
    "url": "/haber/anayasa-mahkemesi-nde-yeni-baskan-9-aralik-ta-belirlenecek-773b2d0b/"
-  },
-  {
-   "id": "5f42cf6b",
-   "title": "Iğdır’da kent merkezine inen kurt kebapçıya girdi",
-   "summary": "Iğdır’da bir kebap salonuna giren kurt, iş yerinde kısa süre dolaştıktan sonra uzaklaştı",
-   "link": "https://www.ntv.com.tr/turkiye/video-igdirda-kent-merkezine-inen-kurt-kebapciya-girdi-1754308",
-   "image": "https://images.ntv.com.tr/images/IGDIR’DA-KENT-MERKEZINE-INEN-KURT-KEBAPC_1645393_489239-883424.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-07T07:23:00+00:00",
-   "url": "/haber/igdir-da-kent-merkezine-inen-kurt-kebapciya-girdi-5f42cf6b/"
   },
   {
    "id": "f3ae93e5",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-06T09:57:16+00:00",
    "url": "/haber/beyin-cerrahlari-cok-dilli-hastalarin-dil-becerilerini-nasil-koruyor-b9843ae8/"
-  },
-  {
-   "id": "cb8cdc83",
-   "title": "Dünya turizminde Türkiye zirveye yaklaştı",
-   "summary": "Küresel turizmde son 25 yılda yaşanan değişimle Türkiye, 2000 yılında ilk 15 ülke arasında dahi yer almazken 2025'te 62 milyon uluslararası ziyaretçiyle dünyanın en çok turist ağırlayan 4. ülkesi oldu.",
-   "link": "https://www.trthaber.com/haber/ekonomi/dunya-turizminde-turkiye-zirveye-yaklasti-965596.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2422000/turkiye-turizm-istanbul-ve-antalya-2422746.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-06T08:41:00+00:00",
-   "url": "/haber/dunya-turizminde-turkiye-zirveye-yaklasti-cb8cdc83/"
   },
   {
    "id": "a4f39695",
