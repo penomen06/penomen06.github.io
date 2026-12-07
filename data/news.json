@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:01:00.068272+00:00",
+ "updated": "2026-12-07T05:30:55.228253+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T05:00:00+00:00",
+   "date": "2026-12-07T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "1184bb4e",
+   "title": "Corsair bu soğutucu satışını durdurdu: Sebebi sıvı sızıyor",
+   "summary": "Corsair Nautilus II sıvı soğutucularda sızıntı sorununu doğruladı ve seriyi sevkiyattan çekti. Şirket, tüm kullanıcılara ücretsiz yeni montaj aparatı gönderiyor.",
+   "link": "https://shiftdelete.net/corsair-nautilus-ii-sevkiyati-durduruldu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/corsair-nautilus-ii-sizinti-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T05:27:36+00:00",
+   "url": "/haber/corsair-bu-sogutucu-satisini-durdurdu-sebebi-sivi-siziyor-1184bb4e/"
+  },
+  {
+   "id": "b26af59a",
+   "title": "BM ve ortakları, 2027'de 148 milyon kişi için 37 milyar dolarlık yardım çağrısı başlattı",
+   "summary": "Birleşmiş Milletler (BM) ve ortakları, 2027'de 148 milyon kişiye hayat kurtarıcı yardım ulaştırmak amacıyla 37 milyar dolarlık yardım çağrısı başlattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-ve-ortaklari-2027de-148-milyon-kisi-icin-37-milyar-dolarlik-yardim-cagrisi-baslatti/4149991",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T05:11:16+00:00",
+   "url": "/haber/bm-ve-ortaklari-2027-de-148-milyon-kisi-icin-37-milyar-dolarlik-yardim-b26af59a/"
   },
   {
    "id": "baad9f03",
@@ -112,15 +134,15 @@
    "url": "/haber/kktc-de-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-9c18eb2e/"
   },
   {
-   "id": "a7ca5541",
-   "title": "İçişleri Bakanı Çiftçi eğitime ara verilen il ve ilçeleri açıkladı",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, olumsuz hava koşulları nedeniyle 11 ilin tamamında, 19 ilin çeşitli ilçelerinde eğitime 1 gün ara verildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-egitime-ara-verilen-il-ve-ilceleri-acikladi/4149971",
+   "id": "282aae48",
+   "title": "Birçok il ve ilçede eğitime 1 gün ara verildi",
+   "summary": "Olumsuz hava koşulları nedeniyle İstanbul'un Çatalca ve Silivri ilçelerinin yanı sıra birçok il ve ilçede eğitime 1 gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bircok-il-ve-ilcede-egitime-1-gun-ara-verildi/4149971",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-06T23:57:26+00:00",
-   "url": "/haber/icisleri-bakani-ciftci-egitime-ara-verilen-il-ve-ilceleri-acikladi-a7ca5541/"
+   "url": "/haber/bircok-il-ve-ilcede-egitime-1-gun-ara-verildi-282aae48/"
   },
   {
    "id": "3a8d815f",
@@ -330,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T19:56:37+00:00",
    "url": "/haber/windows-11-e-2026-da-11-buyuk-yenilik-geldi-bbd0951d/"
-  },
-  {
-   "id": "2f61ea00",
-   "title": "Adana'da dağda mahsur kalan 36 kişi bulundu",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, Adana'nın Pozantı ve Karaisalı ilçeleri arasında yollarını kaybeden 36 kişilik dağcı ekibinin yürütülen titiz çalışmalar sonucunda sağ salim bulunduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T19:40:40+00:00",
-   "url": "/haber/adana-da-dagda-mahsur-kalan-36-kisi-bulundu-2f61ea00/"
   },
   {
    "id": "76a5b8d7",
@@ -770,17 +781,6 @@
    "category": "gundem",
    "date": "2026-12-06T14:44:00+00:00",
    "url": "/haber/bircok-ilde-egitime-kar-engeli-8dc7f9b5/"
-  },
-  {
-   "id": "308b5eb9",
-   "title": "Türkiye’de üretilen Dacia Striker inceleme",
-   "summary": "Bursa’da üretilen Dacia Striker’ın hibrit ve LPG’li motorlarını, donanım paketlerini ve Türkiye fiyatlarını inceliyoruz.",
-   "link": "https://shiftdelete.net/turkiyede-uretilen-dacia-striker-inceleme-671715",
-   "image": "https://shiftdelete.net/static/img/content/26-12/06/dacia-striker-inceleme.jpeg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T14:40:52+00:00",
-   "url": "/haber/turkiye-de-uretilen-dacia-striker-inceleme-308b5eb9/"
   },
   {
    "id": "25188dee",
