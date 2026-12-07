@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:01:07.751192+00:00",
+ "updated": "2026-12-07T23:30:54.296622+00:00",
  "items": [
   {
    "id": "ae008e84",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T23:00:00+00:00",
+   "date": "2026-12-07T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ae008e84/"
+  },
+  {
+   "id": "5cf83740",
+   "title": "NASA'nın yeni nesil teleskobundan uzayın ilk görüntüleri",
+   "summary": "NASA'nın süper güçlü Nancy Grace Roman teleskobunun evrenimizden çektiği ilk fotoğraflar.",
+   "link": "https://www.bbc.com/turkce/articles/c3ly7x50yldvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-07T23:23:20+00:00",
+   "url": "/haber/nasa-nin-yeni-nesil-teleskobundan-uzayin-ilk-goruntuleri-5cf83740/"
+  },
+  {
+   "id": "1540c5ae",
+   "title": "Terkos Gölü’nde tekne alabora oldu. Balık tutmaya giden 3 kişiden birinin cansız bedeni bulundu",
+   "summary": "Balık tutmak amacıyla Terkos Gölü’ne giden 3 kişiden haber alınamaması üzerine ekipler harekete geçti. Tekneleri alabora olan gruptan bir kişinin cansız bedenine ulaşıldı, bir kişi sağ kurtarıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/terkos-golunde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birinin-cansiz-bedeni-bulundu-1754415",
+   "image": "https://images.ntv.com.tr/images/AW849258_03-101849.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-07T23:23:00+00:00",
+   "url": "/haber/terkos-golu-nde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birin-1540c5ae/"
+  },
+  {
+   "id": "dcae999c",
+   "title": "Mevlana'nın öğretileri asırlardır insanlığa rehber oluyor",
+   "summary": "İslam aleminin büyük mutasavvıflarından Mevlana Celaleddin-i Rumi'nin öğretileri, asırlardır insanlığa rehber oluyor.",
+   "link": "https://www.aa.com.tr/tr/kultur/mevlananin-ogretileri-asirlardir-insanliga-rehber-oluyor/4151228",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T23:08:26+00:00",
+   "url": "/haber/mevlana-nin-ogretileri-asirlardir-insanliga-rehber-oluyor-dcae999c/"
   },
   {
    "id": "375ed632",
@@ -20,19 +53,8 @@
    "image": "https://images.ntv.com.tr/images/AA-20261207-43292213-43292202-ER-606909.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T22:56:18+00:00",
+   "date": "2026-12-07T23:02:16+00:00",
    "url": "/haber/egitime-kar-molasi-valilikler-tatil-kararlarini-duyurdu-375ed632/"
-  },
-  {
-   "id": "6facfa65",
-   "title": "Terkos Gölü’ne balık tutmaya giden 3 kişi aranıyor",
-   "summary": "İstanbul’un Arnavutköy ilçesinde balık tutmak amacıyla Terkos Gölü’ne giden 3 kişiden haber alınamaması üzerine ekipler harekete geçti.",
-   "link": "https://www.ntv.com.tr/turkiye/terkos-golune-balik-tutmaya-giden-3-kisi-araniyor-1754415",
-   "image": "https://images.ntv.com.tr/images/AW849258_03-101849.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-07T22:36:57+00:00",
-   "url": "/haber/terkos-golu-ne-balik-tutmaya-giden-3-kisi-araniyor-6facfa65/"
   },
   {
    "id": "d3ea61b3",
@@ -77,6 +99,17 @@
    "category": "gundem",
    "date": "2026-12-07T21:49:17+00:00",
    "url": "/haber/brezilya-amazonlarinda-kasitli-yanginlar-yasa-disi-arazi-isgalini-arti-3c5ee54c/"
+  },
+  {
+   "id": "6b8c9fbb",
+   "title": "Lübnan ile İsrail arasındaki görüşmelerin iki ay aradan sonra bu hafta yeniden başlayacağı iddia edildi",
+   "summary": "İsrail ve Lübnan arasında ABD arabuluculuğunda yürütülen askeri ve güvenlik görüşmelerinin yaklaşık iki aylık bir aranın ardından bu hafta çevrim içi olarak yeniden başlayacağı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-ile-israil-arasindaki-gorusmelerin-iki-ay-aradan-sonra-bu-hafta-yeniden-baslayacagi-iddia-edildi/4151210",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T21:48:36+00:00",
+   "url": "/haber/lubnan-ile-israil-arasindaki-gorusmelerin-iki-ay-aradan-sonra-bu-hafta-6b8c9fbb/"
   },
   {
    "id": "d6c66687",
@@ -420,28 +453,6 @@
    "url": "/haber/samsung-galaxy-a18-5g-qualcomm-islemciyle-gelecek-iste-beklenen-ozelli-0ab45fac/"
   },
   {
-   "id": "8fd5aacd",
-   "title": "UCM'ye taraf devletler, yaptırımlar konusunda ABD ile diyalog kapısını açık bıraktı",
-   "summary": "Uluslararası Ceza Mahkemesi (UCM) Taraf Devletler Meclisi, mahkemeye üye olmayan ülkelerle \"yapıcı ve kapsayıcı diyaloğu\" teşvik eden kararı oybirliğiyle kabul ederek ABD yaptırımları konusunda diyaloğa kapıyı açık…",
-   "link": "https://www.aa.com.tr/tr/dunya/ucmye-taraf-devletler-yaptirimlar-konusunda-abd-ile-diyalog-kapisini-acik-birakti/4151030",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T18:55:24+00:00",
-   "url": "/haber/ucm-ye-taraf-devletler-yaptirimlar-konusunda-abd-ile-diyalog-kapisini-8fd5aacd/"
-  },
-  {
-   "id": "f3430bba",
-   "title": "BM Genel Kurulu 11'e karşı 148 oyla UNRWA'nın faaliyetlerine desteğini teyit etti",
-   "summary": "Birleşmiş Milletler Genel Kurulu, UNRWA'nın görev süresinin 2029'a kadar uzatılmasına destek veren ve Ekim 2023'ten bu yana Gazze'de yaklaşık 400 ajans çalışanının öldürülmesini kınayan tasarıyı 11'e karşı 148 oyla…",
-   "link": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-11e-karsi-148-oyla-unrwanin-faaliyetlerine-destegini-teyit-etti/4151025",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T18:54:25+00:00",
-   "url": "/haber/bm-genel-kurulu-11-e-karsi-148-oyla-unrwa-nin-faaliyetlerine-destegini-f3430bba/"
-  },
-  {
    "id": "d172f40b",
    "title": "Android Auto'nun yeni tasarımı yakında gelebilir",
    "summary": "Android Auto yeni tasarım güncellemesi yayına yaklaşıyor olabilir. Son beta sürümünde açılan arayüz; tam açık tema, hızlı ayarlar ve altı widget desteğiyle neredeyse hazır görünüyor.",
@@ -605,17 +616,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T16:49:57+00:00",
    "url": "/haber/iron-man-turkce-dublaj-ile-geliyor-b91a16ba/"
-  },
-  {
-   "id": "d426f52a",
-   "title": "Asgari ücret görüşmeleri 9 Aralık'ta başlıyor",
-   "summary": "Asgari ücretin belirlenmesi için meclis bünyesinde kurulan komisyon ilk toplantısını 9 Aralık'ta yapacak. Emekli maaşlarında yapılacağı duyurulan iyileştirmelerle ilgili düzenlemelerin de yıl sonuna kadar tamamlanması…",
-   "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/128e/live/5434dd30-f242-11f1-99b6-a35a62fa4264.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-07T16:48:44+00:00",
-   "url": "/haber/asgari-ucret-gorusmeleri-9-aralik-ta-basliyor-d426f52a/"
   },
   {
    "id": "84115a3d",
