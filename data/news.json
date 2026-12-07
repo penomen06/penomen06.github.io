@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:01:04.920447+00:00",
+ "updated": "2026-12-07T22:30:54.511432+00:00",
  "items": [
   {
    "id": "ae008e84",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T22:00:00+00:00",
+   "date": "2026-12-07T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ae008e84/"
+  },
+  {
+   "id": "45c83e17",
+   "title": "Nvidia RTX 30 kartlara ücretsiz DLSS modu geldi",
+   "summary": "Açık kaynaklı RTX 30 DLSS modu, Ray Reconstruction ve Super Resolution işlemlerini INT8 ile hızlandırıyor. Geliştiricinin testlerinde ışın izleme açıkken FPS artışı yüzde 15'e yaklaşıyor.",
+   "link": "https://shiftdelete.net/nvidia-rtx-30-dlss-modu-int8-fps-artisi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/nvidia-rtx-30-dlss-mod-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T22:04:23+00:00",
+   "url": "/haber/nvidia-rtx-30-kartlara-ucretsiz-dlss-modu-geldi-45c83e17/"
+  },
+  {
+   "id": "0a8ce96e",
+   "title": "Trump'tan Kongre'ye askeri mühimmat için kaynak vermeye isteksiz olduğu eleştirisi",
+   "summary": "ABD Başkanı Donald Trump, Kongre’nin ABD askeri mühimmat için kaynak ve destek sağlamaya isteksiz olduğu eleştirisinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/trumptan-kongreye-askeri-muhimmat-icin-kaynak-vermeye-isteksiz-oldugu-elestirisi/4151215",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T22:01:14+00:00",
+   "url": "/haber/trump-tan-kongre-ye-askeri-muhimmat-icin-kaynak-vermeye-isteksiz-oldug-0a8ce96e/"
   },
   {
    "id": "375ed632",
@@ -22,6 +44,28 @@
    "category": "gundem",
    "date": "2026-12-07T21:56:35+00:00",
    "url": "/haber/egitime-kar-molasi-valilikler-tatil-kararlarini-duyurdu-375ed632/"
+  },
+  {
+   "id": "3c5ee54c",
+   "title": "Brezilya Amazonlarında kasıtlı yangınlar yasa dışı arazi işgalini artırıyor",
+   "summary": "Brezilya'daki Amazon yağmur ormanlarında kasıtlı çıkarılan yangınların, kamu arazilerinin yasa dışı yollarla ele geçirilmesinde kullanıldığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/brezilya-amazonlarinda-kasitli-yanginlar-yasa-disi-arazi-isgalini-artiriyor/4151211",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T21:49:17+00:00",
+   "url": "/haber/brezilya-amazonlarinda-kasitli-yanginlar-yasa-disi-arazi-isgalini-arti-3c5ee54c/"
+  },
+  {
+   "id": "d6c66687",
+   "title": "OpenAI, Nvidia ve Microsoft yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği yapacak",
+   "summary": "OpenAI, Nvidia, Microsoft ve Notion, kullanıcıların bilgi ve bağlamlarını farklı yapay zeka ajanları arasında paylaşabilmesini sağlayacak standartların geliştirilmesi için işbirliği yapma taahhüdünde bulundu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-yapacak/4151208",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T21:48:30+00:00",
+   "url": "/haber/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilir-d6c66687/"
   },
   {
    "id": "2b82156b",
@@ -44,6 +88,17 @@
    "category": "teknoloji",
    "date": "2026-12-07T21:43:55+00:00",
    "url": "/haber/apple-macbook-pro-pwm-sikayetlerini-topluyor-3bd1c0d8/"
+  },
+  {
+   "id": "b6c6e1a5",
+   "title": "Bolu Dağı’nda ağır tonajlı araçların İstanbul istikametine geçişine izin verilmiyor",
+   "summary": "D-100 kara yolunun Bolu Dağı kesiminde etkili olan kar yağışı ve buzlanma nedeniyle ağır tonajlı araçların İstanbul istikametine geçişine izin verilmiyor. Bölgede kar kalınlığı 30 santimetreye yaklaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/bolu-dagi-nda-agir-tonajli-araclarin-istanbul-istikametine-gecisine-izin-verilmiyor/4151207",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T21:43:41+00:00",
+   "url": "/haber/bolu-dagi-nda-agir-tonajli-araclarin-istanbul-istikametine-gecisine-iz-b6c6e1a5/"
   },
   {
    "id": "4c8087b7",
@@ -167,15 +222,15 @@
    "url": "/haber/samsung-galaxy-a58-in-tasarimi-ortaya-cikti-key-island-donemi-bitiyor-1a7ff0f7/"
   },
   {
-   "id": "84a7ec34",
-   "title": "Kayseri'de mobilya imalathanesinde çıkan yangına müdahale ediliyor",
-   "summary": "Kayseri Organize Sanayi Bölgesi'nde faaliyet gösteren mobilya imalathanesinde çıkan yangına ekipler müdahale ediyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/kayseride-mobilya-imalathanesinde-cikan-yangina-mudahale-ediliyor/4151112",
+   "id": "5cb9c20f",
+   "title": "Kayseri'de mobilya imalathanesinde çıkan yangın söndürüldü",
+   "summary": "Kayseri Organize Sanayi Bölgesi'nde faaliyet gösteren mobilya imalathanesinde çıkan yangın söndürüldü.",
+   "link": "https://www.aa.com.tr/tr/gundem/kayseride-mobilya-imalathanesinde-cikan-yangin-sonduruldu/4151112",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-07T20:06:27+00:00",
-   "url": "/haber/kayseri-de-mobilya-imalathanesinde-cikan-yangina-mudahale-ediliyor-84a7ec34/"
+   "url": "/haber/kayseri-de-mobilya-imalathanesinde-cikan-yangin-sonduruldu-5cb9c20f/"
   },
   {
    "id": "f6090ae5",
@@ -398,17 +453,6 @@
    "url": "/haber/gizli-fon-davasinda-secil-erzan-in-cezasi-belli-oldu-48-yil-hapis-yata-6173947c/"
   },
   {
-   "id": "0ff8ceca",
-   "title": "TBMM Başkanvekili Beyazıt, Uluslararası Kırım Platformu Zirvesi'ne katıldı",
-   "summary": "TBMM Başkanvekili Yusuf Beyazıt, Londra'da düzenlenen Uluslararası Kırım Platformu 5. Parlamenter Zirvesi'nde konuştu.",
-   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskanvekili-beyazit-uluslararasi-kirim-platformu-zirvesine-katildi/4150985",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T18:23:14+00:00",
-   "url": "/haber/tbmm-baskanvekili-beyazit-uluslararasi-kirim-platformu-zirvesi-ne-kati-0ff8ceca/"
-  },
-  {
    "id": "2b87bed2",
    "title": "Henry Cavill'li Highlander filmi beklenenden daha geç gelecek",
    "summary": "İskoçyalı'nın beyaz perdeye dönüşü beklenenden uzun sürecek. Henry Cavill'in başrolünü üstlendiği yeni Highlander filminin ne zaman sinemaseverlerle buluşacağına dair yeni detaylar ortaya çıktı.",
@@ -453,17 +497,6 @@
    "url": "/haber/konya-daki-bakimevinde-oglunu-kaybeden-baba-evladimi-boynundan-baglami-faf3de6c/"
   },
   {
-   "id": "b66545e9",
-   "title": "İstanbul'da okullarda eğitim öğretime devam edilecek",
-   "summary": "İstanbul Valisi Davut Gül, meteorolojik veriler doğrultusunda kentteki 39 ilçede okulların açık olacağını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-okullarda-egitim-ogretime-devam-edilecek/4150976",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T18:07:24+00:00",
-   "url": "/haber/istanbul-da-okullarda-egitim-ogretime-devam-edilecek-b66545e9/"
-  },
-  {
    "id": "2e37a1ee",
    "title": "Apple, yapay zeka ajanları için App Store kurabilir",
    "summary": "Apple, uygulamalarla birlikte yapay zeka ajanlarının da indirilebileceği yeni bir App Store modeli üzerinde çalışıyor. Şirket, kullanıcılar adına işlem yapabilen ajanlara geçiş yapabilir.",
@@ -473,17 +506,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T18:00:00+00:00",
    "url": "/haber/apple-yapay-zeka-ajanlari-icin-app-store-kurabilir-2e37a1ee/"
-  },
-  {
-   "id": "0c6a845a",
-   "title": "Kasımpaşa ile Göztepe berabere kaldı",
-   "summary": "Trendyol Süper Lig'de 14. haftanın kapanış maçında Kasımpaşa ile Göztepe, 1-1 berabere kaldı.",
-   "link": "https://www.aa.com.tr/tr/spor/kasimpasa-ile-goztepe-berabere-kaldi/4150951",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T17:51:53+00:00",
-   "url": "/haber/kasimpasa-ile-goztepe-berabere-kaldi-0c6a845a/"
   },
   {
    "id": "d19d78b1",
@@ -517,17 +539,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T17:36:07+00:00",
    "url": "/haber/android-zararli-yazilim-sifirlamayla-silinmiyor-cff9632a/"
-  },
-  {
-   "id": "8462f5d3",
-   "title": "İsrail saldırıları altındaki Gazze'de yağış ve soğuk hava nedeniyle hastalık ve can kaybı uyarısı",
-   "summary": "Gazze Hükümeti Medya Ofisi Genel Müdürü İsmail es-Sevabite, alçak basınç dalgalarının etkilerinin çadırları su basmasının ötesine geçerek bulaşıcı hastalıkların yayılmasına yol açtığı, yeni can kayıplarına da neden…",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-saldirilari-altindaki-gazzede-yagis-ve-soguk-hava-nedeniyle-hastalik-ve-can-kaybi-uyarisi/4150936",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-07T17:35:34+00:00",
-   "url": "/haber/israil-saldirilari-altindaki-gazze-de-yagis-ve-soguk-hava-nedeniyle-ha-8462f5d3/"
   },
   {
    "id": "0765d325",
@@ -638,17 +649,6 @@
    "category": "gundem",
    "date": "2026-12-07T16:23:00+00:00",
    "url": "/haber/bircok-ilde-egitime-kar-molasi-78a39e5b/"
-  },
-  {
-   "id": "ef0350af",
-   "title": "Eurofighter'da Türk pilot ilk kez yalnız uçtu",
-   "summary": "Birleşik Krallık'ta Eurofighter Typhoon eğitimi alan Türk pilot, ilk yalnız uçuşunu başarıyla tamamladı. Milli Savunma Bakanlığı, uçakların envantere girmesine yönelik hazırlıkların planlandığı gibi sürdüğünü bildirdi.",
-   "link": "https://shiftdelete.net/turk-pilot-eurofighter-typhoon-ilk-yalniz-ucus",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/eurofighter-typhoon-turk-pilot-ilk-yalniz-ucus-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T16:16:25+00:00",
-   "url": "/haber/eurofighter-da-turk-pilot-ilk-kez-yalniz-uctu-ef0350af/"
   },
   {
    "id": "6abba2b9",
