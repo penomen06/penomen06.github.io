@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:00:59.215666+00:00",
+ "updated": "2026-12-07T06:31:02.186469+00:00",
  "items": [
   {
    "id": "6ac25e8c",
@@ -9,8 +9,118 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-07T06:00:00+00:00",
+   "date": "2026-12-07T06:30:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-6ac25e8c/"
+  },
+  {
+   "id": "de2403b8",
+   "title": "Apple, yapay zeka ajanlarına özel bir App Store oluşturmayı değerlendiriyor",
+   "summary": "Bloomberg’den Mark Gurman’a göre Apple, yapay zeka ajanlarına özel bir “App Store” oluşturmayı değerlendiriyor. Bu konuda yaptığı açıklamada, “Süreçle alakalı ele alınan senaryolardan birine göre kullanıcılar,…",
+   "link": "https://www.log.com.tr/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendiriyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/apple-in-ios-27-ozelinde-siri-ve-klavye-icin-yeni-planlari-ortaya-cikti-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-07T06:28:53+00:00",
+   "url": "/haber/apple-yapay-zeka-ajanlarina-ozel-bir-app-store-olusturmayi-degerlendir-de2403b8/"
+  },
+  {
+   "id": "40a0fb6f",
+   "title": "Eczacıbaşı Peron İstanbul, Kulüpler Dünya Şampiyonası'nda yarın ilk maçına çıkacak",
+   "summary": "Turuncu-beyazlılar, A Grubu'nda Japonya'nın NEC Red Rockets Kawasaki takımıyla karşılaşacak.",
+   "link": "https://www.aa.com.tr/tr/spor/eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasinda-yarin-ilk-macina-cikacak/4150027",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T06:25:55+00:00",
+   "url": "/haber/eczacibasi-peron-istanbul-kulupler-dunya-sampiyonasi-nda-yarin-ilk-mac-40a0fb6f/"
+  },
+  {
+   "id": "1b2e3307",
+   "title": "ABD Adalet Bakanı Blanche, Nvidia CEO'sunun suç işlediğine ilişkin kanıt bulunmadığını söyledi",
+   "summary": "ABD Adalet Bakanı Todd Blanche, Nvidia Üst Yöneticisi (CEO) Jensen Huang'ın ABD yasalarını ihlal ettiğine ilişkin kanıt bulunmadığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-adalet-bakani-blanche-nvidia-ceosunun-suc-isledigine-iliskin-kanit-bulunmadigini-soyledi/4150025",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T06:23:17+00:00",
+   "url": "/haber/abd-adalet-bakani-blanche-nvidia-ceo-sunun-suc-isledigine-iliskin-kani-1b2e3307/"
+  },
+  {
+   "id": "7f97d84e",
+   "title": "Kasım 2026 Tesla Fiyat Listesi",
+   "summary": "Tesla Aralık 2026 fiyat listesi açıklandı. Model Y'nin Arkadan Çekiş, Premium Long Range ve Performance versiyonlarının güncel fiyatlarını açıklıyoruz.",
+   "link": "https://www.webtekno.com/tesla-aralik-2026-fiyat-listesi-h230035.html",
+   "image": "https://imgrosetta.webtekno.com/file/700121/700121-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T06:21:50+00:00",
+   "url": "/haber/kasim-2026-tesla-fiyat-listesi-7f97d84e/"
+  },
+  {
+   "id": "86056512",
+   "title": "Land Rover Aralık 2026 Fiyat Listesi",
+   "summary": "Land Rover Aralık 2026 fiyat listesi açıklandı. Range Rover Evoque, Defender, Discovery ve diğer modellerin güncel fiyatlarını inceliyoruz.",
+   "link": "https://www.webtekno.com/land-rover-aralik-2026-fiyat-listesi-h230032.html",
+   "image": "https://imgrosetta.webtekno.com/file/700120/700120-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-07T06:21:27+00:00",
+   "url": "/haber/land-rover-aralik-2026-fiyat-listesi-86056512/"
+  },
+  {
+   "id": "889f14df",
+   "title": "Xiaomi 18 tanıtım tarihi belli oldu",
+   "summary": "Xiaomi 18 tanıtım tarihi kesinleşti; telefon 10 Aralık akşamı Çin'de tanıtılacak ve mor renkle gelecek. Xiaomi Başkanı Lu Weibing ise bellek zammı yüzünden telefon fiyatlarının artmaya devam edeceğini söyledi.",
+   "link": "https://shiftdelete.net/xiaomi-18-tanitim-tarihi-10-aralik-fiyat-artisi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/xiaomi-18-tanitim-tarihi-kapak-0712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-07T06:18:02+00:00",
+   "url": "/haber/xiaomi-18-tanitim-tarihi-belli-oldu-889f14df/"
+  },
+  {
+   "id": "4143c196",
+   "title": "AK Parti Sözcüsü Çelik'ten KKTC'deki seçimlere ilişkin açıklama",
+   "summary": "AK Parti Sözcüsü Ömer Çelik, KKTC'de gerçekleştirilen genel ve yerel seçimlere ilişkin, \"KKTC demokrasisi bir kere daha işleyen bir demokrasi olduğunu ve olgunluğunu göstermiştir.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/ak-parti-sozcusu-celikten-kktcdeki-secimlere-iliskin-aciklama-1754285",
+   "image": "https://images.ntv.com.tr/images/AA-20261203-43254952-43254945-AK_PARTI_SOZCUSU_CELIK_MKYK_TOPLANTISINA_ILISKIN_ACIKLAMALARDA_BULUNDU-201972(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-07T06:16:53+00:00",
+   "url": "/haber/ak-parti-sozcusu-celik-ten-kktc-deki-secimlere-iliskin-aciklama-4143c196/"
+  },
+  {
+   "id": "04baca06",
+   "title": "Galatasaray, Şampiyonlar Ligi'nde yarın AEK ile deplasmanda karşılaşacak",
+   "summary": "AEK Arena'da TSİ 23.00'te başlayacak maçı İsviçreli hakem Sandro Scharer yönetecek.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-sampiyonlar-liginde-yarin-aek-ile-deplasmanda-karsilasacak/4150017",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T06:14:59+00:00",
+   "url": "/haber/galatasaray-sampiyonlar-ligi-nde-yarin-aek-ile-deplasmanda-karsilasaca-04baca06/"
+  },
+  {
+   "id": "bcc7e21a",
+   "title": "Apple, TechWoven’ın yerini alacak yeni bir kılıf malzemesi geliştiriyor",
+   "summary": "Bloomberg’den Mark Gurman’ın aktardığına göre Apple, şu anda TechWoven’ın yerini alacak yeni bir kılıf malzemesi geliştiriyor. Çok eleştirilen FineWoven’ın ardından TechWoven’a geçen teknoloji devinin bu kez iPhone…",
+   "link": "https://www.log.com.tr/apple-techwovenin-yerini-alacak-yeni-bir-kilif-malzemesi-gelistiriyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-07_09-00-58_KmQbP-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-07T06:09:30+00:00",
+   "url": "/haber/apple-techwoven-in-yerini-alacak-yeni-bir-kilif-malzemesi-gelistiriyor-bcc7e21a/"
+  },
+  {
+   "id": "25a6458d",
+   "title": "Küresel piyasalar yeni haftaya satış baskısıyla başladı",
+   "summary": "Küresel piyasalar, Nvidia kaynaklı yapay zeka temasına ilişkin endişelerin yatırımcı güvenini olumsuz etkilemeye devam etmesiyle haftaya satış baskısıyla başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-yeni-haftaya-satis-baskisiyla-basladi/4150010",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-07T06:02:48+00:00",
+   "url": "/haber/kuresel-piyasalar-yeni-haftaya-satis-baskisiyla-basladi-25a6458d/"
   },
   {
    "id": "ab5570fa",
@@ -222,15 +332,15 @@
    "url": "/haber/kar-yagisi-istanbul-da-iki-ilcede-11-ilin-tamaminda-egitime-ara-verild-2608774b/"
   },
   {
-   "id": "4db557ee",
-   "title": "Sarıyer'de kuru yük gemisi karaya oturdu",
+   "id": "f1b204ca",
+   "title": "Sarıyer'de karaya oturan kuru yük gemisine müdahale ediliyor",
    "summary": "Sarıyer Kilyos açıklarında olumsuz hava koşulları nedeniyle sürüklenen Komorlar bayraklı kuru yük gemisi karaya oturdu.",
-   "link": "https://www.aa.com.tr/tr/gundem/sariyerde-kuru-yuk-gemisi-karaya-oturdu/4149976",
+   "link": "https://www.aa.com.tr/tr/gundem/sariyerde-karaya-oturan-kuru-yuk-gemisine-mudahale-ediliyor-/4149976",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-07T01:02:44+00:00",
-   "url": "/haber/sariyer-de-kuru-yuk-gemisi-karaya-oturdu-4db557ee/"
+   "url": "/haber/sariyer-de-karaya-oturan-kuru-yuk-gemisine-mudahale-ediliyor-f1b204ca/"
   },
   {
    "id": "9c18eb2e",
@@ -343,26 +453,15 @@
    "url": "/haber/disisleri-bakanligi-ana-vatan-ve-garantor-turkiye-olarak-yeni-kktc-huk-b3c98720/"
   },
   {
-   "id": "ead352fb",
-   "title": "ABD ordusu: Hürmüz Boğazı yakınlarında düşen F-16, başka bir ABD uçağının \"yanlış hedeflemesi\" sonucu düştü",
-   "summary": "ABD ordusu, Hürmüz Boğazı yakınlarında 4 Aralık’ta düşen F-16 savaş uçağının, başka bir Amerikan hava aracının \"yanlış hedefleme\" yapması sonucu düştüğünü bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucaginin-yanlis-hedeflemesi-sonucu-dustu/4149934",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
+   "id": "8dc7f9b5",
+   "title": "Birçok ilde eğitime kar engeli",
+   "summary": "Bazı il ve ilçelerde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-12-06T21:25:39+00:00",
-   "url": "/haber/abd-ordusu-hurmuz-bogazi-yakinlarinda-dusen-f-16-baska-bir-abd-ucagini-ead352fb/"
-  },
-  {
-   "id": "d336c5cf",
-   "title": "KKTC'de CTP Genel Başkanı İncirli: Türkiye ile KKTC arasındaki ilişkiler yaşamsal ilişkilerdir",
-   "summary": "KKTC'de genel seçimlerde ilk sonuçlara göre yarışı önde götüren ana muhalefetteki Cumhuriyetçi Türk Partisi (CTP) Genel Başkanı Sıla Usar İncirli, \"Türkiye ile Kuzey Kıbrıs Türk Cumhuriyeti arasındaki ilişkiler yaşamsal…",
-   "link": "https://www.aa.com.tr/tr/dunya/kktcde-ctp-genel-baskani-incirli-turkiye-ile-kktc-arasindaki-iliskiler-yasamsal-iliskilerdir/4149916",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T20:52:43+00:00",
-   "url": "/haber/kktc-de-ctp-genel-baskani-incirli-turkiye-ile-kktc-arasindaki-iliskile-d336c5cf/"
+   "date": "2026-12-06T21:04:00+00:00",
+   "url": "/haber/bircok-ilde-egitime-kar-engeli-8dc7f9b5/"
   },
   {
    "id": "a1e2e697",
@@ -407,17 +506,6 @@
    "category": "gundem",
    "date": "2026-12-06T20:29:05+00:00",
    "url": "/haber/marmara-da-firtina-feribot-seferlerinde-iptaller-var-8a1fc34a/"
-  },
-  {
-   "id": "76cbd8b5",
-   "title": "ABD kamuoyunun yüzde 60’ı İran'la savaşa destek vermiyor",
-   "summary": "ABD’de kamuoyunun büyük bölümünün İran’a yönelik askeri müdahaleye karşı tutumu devam ederken, Amerikalıların yüzde 60’ının savaşa karşı çıktığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-kamuoyunun-yuzde-60-i-iranla-savasa-destek-vermiyor/4149896",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T20:25:50+00:00",
-   "url": "/haber/abd-kamuoyunun-yuzde-60-i-iran-la-savasa-destek-vermiyor-76cbd8b5/"
   },
   {
    "id": "05df74af",
@@ -695,17 +783,6 @@
    "url": "/haber/vivo-s70-flagship-edition-periskopla-geliyor-d100df23/"
   },
   {
-   "id": "22d92aac",
-   "title": "2. Palandöken Ekonomi Forumu'nda sermayede insanın konumu konuşuldu",
-   "summary": "Güney Afrika eski Ticaret, Sanayi ve Rekabet Bakanı Ebrahim Patel, \"Özellikle dünyada doğum oranları düşerken Afrika dünyaya genç insan eklemeye devam ediyor. İnsanlar bu sayede çalışabilir. Yani dünya nüfusu giderek…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumunda-sermayede-insanin-konumu-konusuldu/4149728",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-06T16:57:45+00:00",
-   "url": "/haber/2-palandoken-ekonomi-forumu-nda-sermayede-insanin-konumu-konusuldu-22d92aac/"
-  },
-  {
    "id": "a738a453",
    "title": "Ticimax Koruncuk Vakfı için bağışa başladı",
    "summary": "Ticimax, kazandığı her yeni müşteriyi Koruncuk Vakfı aracılığıyla kız çocuklarına desteğe dönüştürüyor. Bağışlar bir yıl boyunca her ay vakfa aktarılacak.",
@@ -750,17 +827,6 @@
    "url": "/haber/kktc-de-oy-kullanma-islemleri-tamamlandi-9e7add05/"
   },
   {
-   "id": "974f5bb0",
-   "title": "6 il için turuncu kod. AFAD'dan vatandaşlara SMS'li uyarı",
-   "summary": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), turuncu kodlu meteorolojik uyarı verilen altı ildeki vatandaşlara bilgilendirme SMS'i gönderdi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-6-il-icin-turuncu-kod-afaddan-vatandaslara-smsli-uyari-1754240",
-   "image": "https://images.ntv.com.tr/images/AA-20261206-43281303-43281302-ADANA_VE_MERSININ_YUKSEK_KESIMLERINDE_KAR_YAGISI_ETKILI_OLUYOR-745355.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-06T16:07:27+00:00",
-   "url": "/haber/6-il-icin-turuncu-kod-afad-dan-vatandaslara-sms-li-uyari-974f5bb0/"
-  },
-  {
    "id": "f3be4d8c",
    "title": "Samsung 4 nm optik motoruyla yapay zeka altyapısını yeniliyor",
    "summary": "Samsung, 4 nm tabanlı yeni CPO optik motoruyla yapay zeka veri merkezlerindeki veri aktarım hızını artırmayı, enerji tüketimini azaltmayı ve bağlantı darboğazlarını gidermeyi hedefliyor.",
@@ -770,17 +836,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T16:00:00+00:00",
    "url": "/haber/samsung-4-nm-optik-motoruyla-yapay-zeka-altyapisini-yeniliyor-f3be4d8c/"
-  },
-  {
-   "id": "b3e489a1",
-   "title": "OnePlus 16R Geekbench'te göründü",
-   "summary": "OnePlus 16R olduğu öne sürülen PYP110 model numaralı telefon Geekbench'te göründü. Test kaydı, telefonun Snapdragon 8 Gen 5 işlemci, 12 GB RAM ve Android 17 ile geleceğine işaret ediyor.",
-   "link": "https://shiftdelete.net/oneplus-16r-geekbench-snapdragon-8-gen-5",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/06/oneplus-16r-geekbench-kapak-0612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-06T15:56:08+00:00",
-   "url": "/haber/oneplus-16r-geekbench-te-gorundu-b3e489a1/"
   },
   {
    "id": "187f4bfd",
@@ -814,17 +869,6 @@
    "category": "teknoloji",
    "date": "2026-12-06T15:00:00+00:00",
    "url": "/haber/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti-e118817e/"
-  },
-  {
-   "id": "8dc7f9b5",
-   "title": "Birçok ilde eğitime kar engeli",
-   "summary": "Bazı il ve ilçelerde beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-965626.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1990000/kar-tatili-aa-1990486.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-06T14:44:00+00:00",
-   "url": "/haber/bircok-ilde-egitime-kar-engeli-8dc7f9b5/"
   },
   {
    "id": "25188dee",
@@ -992,17 +1036,6 @@
    "url": "/haber/cin-in-kokleri-soguk-savas-a-uzanan-nadir-element-stratejisi-8d424e44/"
   },
   {
-   "id": "0747c32a",
-   "title": "8.000 mAh bataryalı OPPO A7 Pro, Türkiye’de satışa sunuldu",
-   "summary": "OPPO A7 Pro, Türkiye’de 6 GB RAM + 128 GB depolamalı sürümüyle 36.999 TL’den, 6 GB RAM + 256 GB depolamalı sürümüyle ise 40.999 TL’den satışa sunuldu. 45W şarj destekli 8.000 mAh’lik bataryayla donatılan A7 Pro, 6,57…",
-   "link": "https://www.log.com.tr/8-000-mah-bataryali-oppo-a7-pro-turkiyede-satisa-sunuldu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-06_12-02-34_MZ68R-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-06T09:04:43+00:00",
-   "url": "/haber/8-000-mah-bataryali-oppo-a7-pro-turkiye-de-satisa-sunuldu-0747c32a/"
-  },
-  {
    "id": "cb8cdc83",
    "title": "Dünya turizminde Türkiye zirveye yaklaştı",
    "summary": "Küresel turizmde son 25 yılda yaşanan değişimle Türkiye, 2000 yılında ilk 15 ülke arasında dahi yer almazken 2025'te 62 milyon uluslararası ziyaretçiyle dünyanın en çok turist ağırlayan 4. ülkesi oldu.",
@@ -1034,17 +1067,6 @@
    "category": "gundem",
    "date": "2026-12-06T06:27:00+00:00",
    "url": "/haber/bir-dusunce-insani-teoman-durali-a4f39695/"
-  },
-  {
-   "id": "569656ae",
-   "title": "OpenAI ve Anthropic araştırmacıları, internetin güvenliğini sağlayan bazı kriptografi yöntemlerinde zayıflıklar keşfetti",
-   "summary": "OpenAI ve Anthropic, bu gece araştırmacılarının internetin güvenliğini sağlayan bazı kriptografi yöntemlerinde zayıflıklar keşfettiğini duyurdu. İki şirketten endişe verici bu konuda yapılan ortak açıklama şöyle oldu:…",
-   "link": "https://www.log.com.tr/openai-ve-anthropic-arastirmacilari-internetin-guvenligini-saglayan-bazi-kriptografi-yontemlerinde-zayifliklar-kesfetti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/openai-sora-2yi-yakinda-chatgptye-de-entegre-edebilir-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-05T20:09:23+00:00",
-   "url": "/haber/openai-ve-anthropic-arastirmacilari-internetin-guvenligini-saglayan-ba-569656ae/"
   },
   {
    "id": "c07f4d99",
@@ -1243,28 +1265,6 @@
    "category": "teknoloji",
    "date": "2026-12-04T15:06:05+00:00",
    "url": "/haber/leapmotor-b03-avrupa-da-satisa-cikti-iste-fiyati-ve-ozellikleri-c2615aa3/"
-  },
-  {
-   "id": "ade52a1a",
-   "title": "Bill Gates: \"Yapay Zekâ İnsan Zihninin Yerini Alacak, Önlem Almak Zorundayız\"",
-   "summary": "Bill Gates'e göre yapay zekâ, insan bilişinin yerini alarak tarihteki bütün teknolojik kırılmalardan ayrılıyor. Hukuktan tıbba pek çok mesleği dönüştürecek bu bilişsel devrim karşısında Gates, robot vergisinden \"insana…",
-   "link": "https://www.webtekno.com/bill-gates-yapay-zeka-bilissel-donusum-uyarisi-h230026.html",
-   "image": "https://imgrosetta.webtekno.com/file/700112/700112-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-04T15:05:46+00:00",
-   "url": "/haber/bill-gates-yapay-zeka-insan-zihninin-yerini-alacak-onlem-almak-zorunda-ade52a1a/"
-  },
-  {
-   "id": "686c1ada",
-   "title": "Otomobiller İçin Dünyanın İlk Seri Üretim Isıtmalı Emniyet Kemeri: Peki Nasıl Çalışıyor?",
-   "summary": "ZF Lifetec, dokumasına ısıtıcı iletkenler entegre edilen ve 40 dereceye kadar ısınabilen yeni nesil emniyet kemerinin seri üretimine başladı.",
-   "link": "https://www.webtekno.com/dunyanin-ilk-seri-uretim-isitmali-emniyet-kemeri-h230023.html",
-   "image": "https://imgrosetta.webtekno.com/file/700099/700099-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-04T15:04:52+00:00",
-   "url": "/haber/otomobiller-icin-dunyanin-ilk-seri-uretim-isitmali-emniyet-kemeri-peki-686c1ada/"
   }
  ]
 }
