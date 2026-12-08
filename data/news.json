@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:30:58.504044+00:00",
+ "updated": "2026-12-08T22:01:12.934805+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,19 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-08T21:30:00+00:00",
+   "date": "2026-12-08T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
+  },
+  {
+   "id": "52c039a7",
+   "title": "Yapay zekalar insanların anlayamadığı bir dil yarattı: Neuralese nedir, risk neden yüksek?",
+   "summary": "Yapay zekanın kontrolünü kaybetme endişeleri yeniden gündemde. Modeller, insanların anlayamadığı Neuralese olarak ifade edilen bir dil ile kendi aralarında iletişim kurmaya başladı.",
+   "link": "https://www.donanimhaber.com/yapay-zeka-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese--213934",
+   "image": "https://www.donanimhaber.com/images/images/haber/213934/1200x675yapay-zeka-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-08T21:57:33+00:00",
+   "url": "/haber/yapay-zekalar-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese-nedir-52c039a7/"
   },
   {
    "id": "13032618",
    "title": "Şampiyonlar Ligi: Galatasaray AEK deplasmanında",
    "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı hafta maçında Yunan temsilcisi AEK ile deplasmanda oynayacak",
    "link": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8ef9/live/b5f524a0-f349-11f1-85b3-b3e77eab7443.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/278c/live/a2a1ba70-f34f-11f1-8968-a1a462b8c8fa.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2026-12-08T21:20:33+00:00",
+   "date": "2026-12-08T21:57:12+00:00",
    "url": "/haber/sampiyonlar-ligi-galatasaray-aek-deplasmaninda-13032618/"
+  },
+  {
+   "id": "f44d4d79",
+   "title": "Çinli CXMT, HBM3E belleklerin seri üretimine başladı: Ancak büyük bir sorun var",
+   "summary": "Çin, yapay zeka çiplerinde yaşanan bellek ihtiyacını karşılamak için HBM yarışına katılıyor. Ülkenin önde gelen üreticisi CXMT’nin HBM3E üretimine başladığı bildirildi.",
+   "link": "https://www.donanimhaber.com/cinli-cxmt-hbm3e-belleklerin-seri-uretimine-basladi--213911",
+   "image": "https://www.donanimhaber.com/images/images/haber/213911/1200x675cinli-cxmt-hbm3e-belleklerin-seri-uretimine-basladi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-08T21:40:00+00:00",
+   "url": "/haber/cinli-cxmt-hbm3e-belleklerin-seri-uretimine-basladi-ancak-buyuk-bir-so-f44d4d79/"
+  },
+  {
+   "id": "243c33bf",
+   "title": "Arap Koalisyonu: Husilerin Suudi Arabistan'a füze ve İHA saldırıları engellendi",
+   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Suudi Arabistan'a yönelik füze ve insansız hava araçları (İHA) saldırılarının engellendiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistana-fuze-ve-iha-saldirilari-engellendi/4152498",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T21:25:19+00:00",
+   "url": "/haber/arap-koalisyonu-husilerin-suudi-arabistan-a-fuze-ve-iha-saldirilari-en-243c33bf/"
   },
   {
    "id": "1b994ee0",
@@ -33,6 +66,17 @@
    "category": "teknoloji",
    "date": "2026-12-08T21:20:00+00:00",
    "url": "/haber/hdd-kapasitesini-ikiye-katlayacak-yeni-malzeme-kesfedildi-1b994ee0/"
+  },
+  {
+   "id": "d9c90f79",
+   "title": "İran Reform Cephesi: NPT'den çıkış ve nükleer silah üretimi çağrıları ulusal çıkarlara aykırı",
+   "summary": "İran'da reformistleri temsil eden İran Reform Cephesi, Nükleer Silahların Yayılmasının Önlenmesi Antlaşması'ndan çıkılması ve nükleer silah üretilmesi yönündeki çağrıların ülkenin uzun vadeli güvenlik ve ulusal…",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-reform-cephesi-nptden-cikis-ve-nukleer-silah-uretimi-cagrilari-ulusal-cikarlara-aykiri/4152493",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T21:19:02+00:00",
+   "url": "/haber/iran-reform-cephesi-npt-den-cikis-ve-nukleer-silah-uretimi-cagrilari-u-d9c90f79/"
   },
   {
    "id": "acc5ac55",
@@ -310,17 +354,6 @@
    "url": "/haber/epic-games-te-iki-oyun-daha-ucretsiz-oldu-d1bb91c7/"
   },
   {
-   "id": "d381b5f7",
-   "title": "Çamlıca Kulesi Suriye bayrağının renkleriyle ışıklandırıldı",
-   "summary": "İstanbul'un simge yapılarından Çamlıca Kulesi, Suriye bayrağının renkleriyle ışıklandırıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/camlica-kulesi-suriye-bayraginin-renkleriyle-isiklandirildi/4152373",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:29:07+00:00",
-   "url": "/haber/camlica-kulesi-suriye-bayraginin-renkleriyle-isiklandirildi-d381b5f7/"
-  },
-  {
    "id": "1e8d0f3c",
    "title": "Süper Loto çekiliş sonuçları belli oldu: 8 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
    "summary": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de…",
@@ -330,17 +363,6 @@
    "category": "gundem",
    "date": "2026-12-08T19:28:41+00:00",
    "url": "/haber/super-loto-cekilis-sonuclari-belli-oldu-8-aralik-2026-mpi-super-loto-k-1e8d0f3c/"
-  },
-  {
-   "id": "3788fe43",
-   "title": "SPK'den borçlanma aracı ve kira sertifikası ihraçlarına onay",
-   "summary": "Sermaye Piyasası Kurulu (SPK), çeşitli şirketlerin borçlanma aracı ihracı ile kira sertifikası ve varlığa dayalı menkul kıymet (VDMK) ihracı başvurularını onayladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/spkden-borclanma-araci-ve-kira-sertifikasi-ihraclarina-onay/4152372",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:26:38+00:00",
-   "url": "/haber/spk-den-borclanma-araci-ve-kira-sertifikasi-ihraclarina-onay-3788fe43/"
   },
   {
    "id": "503a0770",
@@ -539,28 +561,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T17:14:07+00:00",
    "url": "/haber/galaxy-s27-ye-dynamic-island-tarzi-ada-gelebilir-703883f8/"
-  },
-  {
-   "id": "c6a096b9",
-   "title": "Huawei akıllı saatler için şarj çoklayıcı",
-   "summary": "Baseus EnerCore CD11 şarj çoklayıcı dizüstü ve mobil cihazlarınızın yanı sıra Huawei akıllı saatlerine uyum sağlayan bir kablosuz şarj matı da barındırıyor.",
-   "link": "https://www.donanimhaber.com/baseus-enercore-cd11-tanitildi-iste-ozellikleri-ve-fiyati--213904",
-   "image": "https://www.donanimhaber.com/images/images/haber/213904/1200x675baseus-enercore-cd11-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-08T17:14:00+00:00",
-   "url": "/haber/huawei-akilli-saatler-icin-sarj-coklayici-c6a096b9/"
-  },
-  {
-   "id": "90f494ec",
-   "title": "İddia: Putin gizlice 104 milyon dolar değerinde Nvidia AI çipi aldı",
-   "summary": "Rusya'nın yaptırımları aşıp yapay zekâ çiplerine nasıl eriştiği ortaya çıktı. Yeni araştırmaya göre Nvidia ürünleri, yüzlerce aracı şirket üzerinden Rusya'ya ulaştırılıyor.",
-   "link": "https://www.donanimhaber.com/iddia-putin-gizlice-104-milyon-dolarlik-nvidia-ai-cipi-aldi--213923",
-   "image": "https://www.donanimhaber.com/images/images/haber/213923/1200x675iddia-putin-gizlice-104-milyon-dolarlik-nvidia-ai-cipi-aldi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-08T17:07:00+00:00",
-   "url": "/haber/iddia-putin-gizlice-104-milyon-dolar-degerinde-nvidia-ai-cipi-aldi-90f494ec/"
   },
   {
    "id": "b75aa9fb",
