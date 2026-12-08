@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-08T18:01:02.260291+00:00",
+ "updated": "2026-12-08T18:30:53.463476+00:00",
  "items": [
+  {
+   "id": "c90345b0",
+   "title": "BM'den Gazze'de selden etkilenen yerlerdeki koşulların daha da kötüleştiği uyarısı",
+   "summary": "BM, Gazze'de yağmurlarla oluşan selden etkilenen, yerinden edilmiş kişilerin bulunduğu yerlerdeki koşulların daha da kötüleştiği uyarısında bulunarak İsrail'e Gazze'ye acil insani yardım malzemelerinin girişini…",
+   "link": "https://www.aa.com.tr/tr/dunya/bmden-gazzede-selden-etkilenen-yerlerdeki-kosullarin-daha-da-kotulestigi-uyarisi-/4152313",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T18:22:57+00:00",
+   "url": "/haber/bm-den-gazze-de-selden-etkilenen-yerlerdeki-kosullarin-daha-da-kotules-c90345b0/"
+  },
+  {
+   "id": "f09bb7b2",
+   "title": "SpaceX'in 1 milyon uydu planı rafa kalkabilir! İşte nedeni",
+   "summary": "SpaceX'in uzayda yapay zeka veri merkezleri kurmak için planladığı 1 milyon uyduluk Starmind ağı, çarpışma riski ve hukuki itirazlarla karşı karşıya. İşte detaylar...",
+   "link": "https://www.donanimhaber.com/spacex-in-1-milyon-uydu-plani-rafa-kalkabilir-iste-nedeni--213902",
+   "image": "https://www.donanimhaber.com/images/images/haber/213902/1200x675spacex-in-1-milyon-uydu-plani-rafa-kalkabilir-iste-nedeni.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-08T18:13:00+00:00",
+   "url": "/haber/spacex-in-1-milyon-uydu-plani-rafa-kalkabilir-iste-nedeni-f09bb7b2/"
+  },
+  {
+   "id": "38863026",
+   "title": "Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti ile görüşecek",
+   "summary": "Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti'ni yarın saat 15.00'te partisinin genel merkezinde kabul edecek.",
+   "link": "https://www.ntv.com.tr/turkiye/yeni-parti-genel-baskani-ozgur-ozel-dem-parti-imrali-heyeti-ile-gorusecek-1754568",
+   "image": "https://images.ntv.com.tr/images/özgür-özel-716010.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-08T18:08:01+00:00",
+   "url": "/haber/yeni-parti-genel-baskani-ozgur-ozel-dem-parti-imrali-heyeti-ile-goruse-38863026/"
+  },
+  {
+   "id": "67ef53f1",
+   "title": "ABD'de 3 kişi Nvidia teknolojisi içeren sunucuları yasa dışı yollarla Çin'e aktarmakla suçlandı",
+   "summary": "ABD Adalet Bakanlığı; aralarında Singapur merkezli Megaspeed bağlantılı bir ismin de bulunduğu 3 kişiyi, ABD ihracat kontrol yasalarını ihlal ederek Nvidia çipli yüksek performanslı sunucuları Çin'e aktarma komplosu…",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-cine-aktarmakla-suclandi/4152303",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T18:04:52+00:00",
+   "url": "/haber/abd-de-3-kisi-nvidia-teknolojisi-iceren-sunuculari-yasa-disi-yollarla-67ef53f1/"
+  },
   {
    "id": "7885b5fb",
    "title": "2 milyon TL'lik Dacia Striker ön inceleme | En pahalısı, en iyisi mi?",
@@ -387,17 +431,6 @@
    "url": "/haber/ingiltere-dunyanin-en-sert-sosyal-medya-yasaklarindan-birini-baslatiyo-64a29501/"
   },
   {
-   "id": "b4467b08",
-   "title": "Gazeteci-yazar Esra Elönü, Gazze'de yaşananların unutulmamasında şiirin rolünü anlattı",
-   "summary": "Gazze'de yaşananlar, yalnızca şehrin yıkımı, yerinden edilen insanlar ve kayıplarla değil, geride kalanların hafızasında açtığı derin yaralarla da tarihe geçiyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/gazeteci-yazar-esra-elonu-gazzede-yasananlarin-unutulmamasinda-siirin-rolunu-anlatti/4152188",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T16:19:14+00:00",
-   "url": "/haber/gazeteci-yazar-esra-elonu-gazze-de-yasananlarin-unutulmamasinda-siirin-b4467b08/"
-  },
-  {
    "id": "ae2f77ab",
    "title": "TeamViewer güvenlik açığı için acil güncelleme",
    "summary": "Uzaktan erişim yazılımındaki açık zinciri, saldırganın şifre gerekmeden cihazda kod çalıştırmasına imkan tanıyabiliyor. Düzeltilmiş sürümler masaüstü ve mobil platformların tamamında yayında.",
@@ -407,17 +440,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T16:13:08+00:00",
    "url": "/haber/teamviewer-guvenlik-acigi-icin-acil-guncelleme-ae2f77ab/"
-  },
-  {
-   "id": "1837064d",
-   "title": "Diyarbakır'da KADEM Kadın Destek Merkezi'nin açılışı yapıldı",
-   "summary": "Diyarbakır'da Kadın ve Demokrasi Vakfı (KADEM) Kadın Destek Merkezi'nin açılışı gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/diyarbakirda-kadem-kadin-destek-merkezinin-acilisi-yapildi/4152185",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T16:10:23+00:00",
-   "url": "/haber/diyarbakir-da-kadem-kadin-destek-merkezi-nin-acilisi-yapildi-1837064d/"
   },
   {
    "id": "b79312a8",
@@ -583,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T14:34:26+00:00",
    "url": "/haber/yeni-huawei-ruiying-genis-diyafram-alabilir-1408f96f/"
-  },
-  {
-   "id": "df6e378b",
-   "title": "Yenilenebilir enerjiyi depolamak için sıra dışı yöntem: Demir tozu",
-   "summary": "Güneş ve rüzgâr enerjisini aylar boyunca depolamak için demir tozundan yararlanılabilir. Almanya'da yapılan araştırma, bu sıra dışı yöntemin milyarlarca euroluk tasarruf sağlayabileceğini gösteriyor.",
-   "link": "https://www.donanimhaber.com/yenilenebilir-enerjiyi-depolamak-icin-sira-disi-metot-demir-tozu--213908",
-   "image": "https://www.donanimhaber.com/images/images/haber/213908/1200x675yenilenebilir-enerjiyi-depolamak-icin-sira-disi-metot-demir-tozu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-08T14:15:00+00:00",
-   "url": "/haber/yenilenebilir-enerjiyi-depolamak-icin-sira-disi-yontem-demir-tozu-df6e378b/"
   },
   {
    "id": "654816c7",
@@ -990,17 +1001,6 @@
    "category": "gundem",
    "date": "2026-12-08T09:50:58+00:00",
    "url": "/haber/sabiha-gokcen-havalimani-nda-usulsuzluk-iddiasi-f06c7917/"
-  },
-  {
-   "id": "8322227f",
-   "title": "Test yapmadan \"temiz\" raporu vermişler. 3 veteriner açığa alındı",
-   "summary": "Bursa'da büyükbaş hayvan tesislerine yönelik denetimde 24 işletmenin ari belgesi iptal edildi. Ayrıca müfettiş raporunun ardından 3 veteriner açığa alındı, 17 kişi hakkında suç duyurusunda bulunuldu.",
-   "link": "https://www.ntv.com.tr/turkiye/test-yapmadan-temiz-raporu-vermisler-3-veteriner-aciga-alindi-1754502",
-   "image": "https://images.ntv.com.tr/images/AW849608_01-391146.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-08T09:26:28+00:00",
-   "url": "/haber/test-yapmadan-temiz-raporu-vermisler-3-veteriner-aciga-alindi-8322227f/"
   },
   {
    "id": "db0c07e5",
