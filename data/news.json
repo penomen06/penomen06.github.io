@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-08T05:01:08.412793+00:00",
+ "updated": "2026-12-08T05:31:06.677879+00:00",
  "items": [
+  {
+   "id": "e39d1e05",
+   "title": "SON DAKİKA: Bekir Bozdağ hayatını kaybetti",
+   "summary": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ hayatını kaybetti.",
+   "link": "https://www.ntv.com.tr/turkiye/bekir-bozdag-hayatini-kaybetti-1754429",
+   "image": "https://images.ntv.com.tr/images/bekir-bozdağ-866644.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-08T05:30:35+00:00",
+   "url": "/haber/son-dakika-bekir-bozdag-hayatini-kaybetti-e39d1e05/"
+  },
   {
    "id": "ae008e84",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 08 Aralık 2026",
@@ -9,8 +20,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-08T05:00:00+00:00",
+   "date": "2026-12-08T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ae008e84/"
+  },
+  {
+   "id": "b91f5a39",
+   "title": "Roman Uzay Teleskobu ilk görüntülerini gönderdi",
+   "summary": "NASA, Roman Uzay Teleskobu ile çekilen ilk yedi görüntüyü paylaştı. En büyüğü 10 milyar pikseli aşan görüntüler, Orion Bulutsusu'ndan Samanyolu'nun merkezine kadar uzanıyor.",
+   "link": "https://shiftdelete.net/roman-uzay-teleskobu-ilk-goruntuler",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/roman-teleskobu-orion-kapak-0812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-08T05:02:38+00:00",
+   "url": "/haber/roman-uzay-teleskobu-ilk-goruntulerini-gonderdi-b91f5a39/"
   },
   {
    "id": "49f503a0",
@@ -50,7 +72,7 @@
    "title": "TSMC 2027'de çip fiyatlarını iki kez artırabilir",
    "summary": "TSMC'nin 2027 başındaki zammın ardından yıl ortasında ikinci bir fiyat artışı için müşterileriyle görüştüğü öne sürüldü. Bu gelişme, amiral gemisi telefonların fiyatlarını da etkileyebilir.",
    "link": "https://shiftdelete.net/tsmc-2027-cip-fiyatlari-iki-kez-zam",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/tsmc-genel-merkez-lobi-kapak-0812.jpg",
+   "image": "https://ares.shiftdelete.net/2026/09/TSMC-1.4nm-.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-08T03:44:54+00:00",
@@ -145,15 +167,15 @@
    "url": "/haber/nasa-nancy-grace-roman-uzay-teleskobu-nun-elde-ettigi-ilk-goruntuleri-46bd210d/"
   },
   {
-   "id": "cb9b58db",
-   "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, artık farklı bir lige doğru yürür durumda. Bu üst ligde kalıcı olmak durumunda",
+   "id": "90c8c7ae",
+   "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, kritik bir eşiğe geldi, artık farklı bir lige doğru yürür durumda",
    "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye, kritik bir eşiğe geldi. Artık farklı bir lige doğru yürür durumda. Türkiye, bu üst ligde kalıcı olmak durumunda. Kalıcı olmasının şartı da niteliksel değişimleri de…",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-artik-farkli-bir-lige-dogru-yurur-durumda-bu-ust-ligde-kalici-olmak-durumunda/4151232",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-kritik-bir-esige-geldi-artik-farkli-bir-lige-dogru-yurur-durumda/4151232",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-07T23:46:53+00:00",
-   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-turkiye-artik-farkli-bir-lige-dogru-yu-cb9b58db/"
+   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-turkiye-kritik-bir-esige-geldi-artik-f-90c8c7ae/"
   },
   {
    "id": "5cf83740",
@@ -596,17 +618,6 @@
    "url": "/haber/henry-cavill-li-highlander-filmi-beklenenden-daha-gec-gelecek-2b87bed2/"
   },
   {
-   "id": "6bb8cad1",
-   "title": "Telefon fiyatları 2028'e kadar artabilir",
-   "summary": "Bellek krizi telefon fiyatları üzerindeki baskıyı artırıyor. IDC, ortalama akıllı telefon fiyatının 2027'de 682 dolara çıkmasını ve artışın 2028'in ikinci çeyreğine kadar sürmesini bekliyor.",
-   "link": "https://shiftdelete.net/telefon-fiyatlari-ram-krizi-2028-idc-tahmini",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/samsung-lpddr5x-bellek-ram-krizi-kapak-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-07T18:14:33+00:00",
-   "url": "/haber/telefon-fiyatlari-2028-e-kadar-artabilir-6bb8cad1/"
-  },
-  {
    "id": "faf3de6c",
    "title": "Konya'daki bakımevinde oğlunu kaybeden baba: 'Evladımı boynundan bağlamışlar'",
    "summary": "Konya'nın Akşehir ilçesinde bulunan özel bir bakımevinde 16 yaşındaki Umut Erol'un ölümüyle ilgili soruşturma başlatıldı. Erol'un babası BBC Türkçe'ye yaptığı açıklamada oğlunun boynundan bağlandığını söyledi.",
@@ -979,17 +990,6 @@
    "category": "teknoloji",
    "date": "2026-12-07T13:35:27+00:00",
    "url": "/haber/xiaomi-baskani-uyardi-telefon-fiyatlarinda-dusus-beklemeyin-42e6a4b6/"
-  },
-  {
-   "id": "b00c7c44",
-   "title": "Eurofighter Typhoon eğitimi alan Türk pilotu ilk yalnız uçuşunu gerçekleştirdi",
-   "summary": "Türk Hava Kuvvetleri'nin envanterine katılması planlanan Eurofighter Typhoon uçaklarına yönelik eğitimler sürüyor. Birleşik Krallık'ta eğitim alan Türk pilotu ilk yalnız uçuşunu tamamladı.",
-   "link": "https://www.ntv.com.tr/turkiye/eurofighter-typhoon-egitimi-alan-turk-pilotu-ilk-yalniz-ucusunu-gerceklestirdi-1754380",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-07162023-430689.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-07T13:29:54+00:00",
-   "url": "/haber/eurofighter-typhoon-egitimi-alan-turk-pilotu-ilk-yalniz-ucusunu-gercek-b00c7c44/"
   },
   {
    "id": "289fd0d4",
