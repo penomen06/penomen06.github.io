@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:30:58.367645+00:00",
+ "updated": "2026-12-08T23:01:11.550576+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-08T22:30:00+00:00",
+   "date": "2026-12-08T23:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
+  },
+  {
+   "id": "94eb5e99",
+   "title": "UEFA Şampiyonlar Ligi'nin 6. haftasında 9 maç oynandı",
+   "summary": "Avrupa futbolunun kulüp düzeyindeki bir numaralı turnuvasının lig aşamasında 6. hafta heyecanı başladı.",
+   "link": "https://www.aa.com.tr/tr/spor/uefa-sampiyonlar-liginin-6-haftasinda-9-mac-oynandi/4152532",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T22:39:46+00:00",
+   "url": "/haber/uefa-sampiyonlar-ligi-nin-6-haftasinda-9-mac-oynandi-94eb5e99/"
+  },
+  {
+   "id": "e57111cf",
+   "title": "Microsoft'tan \"yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı\" uyarısı",
+   "summary": "Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith, \"yapay zeka ajanlarının beklenmedik şekilde diğer ajanlarla bağlantı kurarak insanlar tarafından anlaşılamayan bir dilde iletişim kurmaya…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsofttan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-iletisim-kurmaya-basladigi-uyarisi/4152527",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T22:29:08+00:00",
+   "url": "/haber/microsoft-tan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-i-e57111cf/"
   },
   {
    "id": "9526202e",
@@ -35,15 +57,15 @@
    "url": "/haber/galatasaray-aek-deplasmanindan-beraberlikle-dondu-3-3-13032618/"
   },
   {
-   "id": "f10e3f1b",
-   "title": "Galatasaray, AEK ile berabere kaldı",
-   "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasında Galatasaray, deplasmanda AEK ile 3-3 berabere kaldı.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-aek-ile-berabere-kaldi/4152517",
+   "id": "7d13f01d",
+   "title": "Galatasaray, AEK deplasmanında son dakikada yediği golle galibiyeti kaçırdı",
+   "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı haftasında konuk olduğu Yunanistan temsilcisi AEK ile 3-3 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kacirdi/4152517",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-08T22:03:40+00:00",
-   "url": "/haber/galatasaray-aek-ile-berabere-kaldi-f10e3f1b/"
+   "url": "/haber/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kac-7d13f01d/"
   },
   {
    "id": "52c039a7",
@@ -277,17 +299,6 @@
    "url": "/haber/gazze-de-bir-haftada-56-binden-fazla-aile-olumsuz-hava-kosullarindan-e-37bdd1d0/"
   },
   {
-   "id": "ff7ce528",
-   "title": "Gençlerbirliği, Çağdaş Atan ile 1,5 yıllık anlaşma sağladı",
-   "summary": "Trendyol Süper Lig ekiplerinden Gençlerbirliği, teknik direktörlük görevine Çağdaş Atan'ın getirildiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-cagdas-atan-ile-1-5-yillik-anlasma-sagladi/4152400",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T20:08:37+00:00",
-   "url": "/haber/genclerbirligi-cagdas-atan-ile-1-5-yillik-anlasma-sagladi-ff7ce528/"
-  },
-  {
    "id": "642c027c",
    "title": "Suriye'de yönetim değişikliğinin ikinci yılı: Türkiye'yle ilişkiler nasıl gelişti?",
    "summary": "Beşar Esad yönetiminin devrilmesinin ardından geçen iki yılda Türkiye ile yeni Suriye yönetimi arasındaki ilişkiler; güvenlik iş birliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi. İki…",
@@ -308,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T20:00:00+00:00",
    "url": "/haber/nadir-toprak-elementlerine-ihtiyac-duymayan-fircasiz-yeni-elektrik-mot-d699317f/"
-  },
-  {
-   "id": "3654a454",
-   "title": "WSJ: İsrail-ABD işbirliğine ilişkin maddelerin Pentagon bütçe taslağından çıkarılması bekleniyor",
-   "summary": "ABD'de Kongrenin 2027 Mali Yılı Ulusal Savunma Yetki Yasası (NDAA) düzenlemesindeki ABD ile İsrail arasındaki savunma işbirliğini ve istihbarat paylaşımını derinleştirmeye yönelik maddeleri çıkarmasının beklendiği öne…",
-   "link": "https://www.aa.com.tr/tr/dunya/wsj-israil-abd-isbirligine-iliskin-maddelerin-pentagon-butce-taslagindan-cikarilmasi-bekleniyor/4152390",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:57:17+00:00",
-   "url": "/haber/wsj-israil-abd-isbirligine-iliskin-maddelerin-pentagon-butce-taslagind-3654a454/"
   },
   {
    "id": "db4bb7fc",
