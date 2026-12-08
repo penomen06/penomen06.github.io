@@ -1,16 +1,126 @@
 {
- "updated": "2026-12-08T13:01:10.006600+00:00",
+ "updated": "2026-12-08T13:30:56.950834+00:00",
  "items": [
+  {
+   "id": "999ca8c6",
+   "title": "Matematikte yapay zeka depremi sürüyor: Levent Alpöge yeni problemleri çözdü",
+   "summary": "Anthropic matematikçisi Levent Alpöge, Claude'un yardımıyla abc sanısı ve Riemann Hipotezi dahil sayı teorisinin önemli problemlerine çözüm bulduklarını öne sürdü.",
+   "link": "https://www.donanimhaber.com/matematikte-deprem-suruyor-levent-alpoge-yeni-problemleri-cozdu--213899",
+   "image": "https://www.donanimhaber.com/images/images/haber/213899/1200x675matematikte-deprem-suruyor-levent-alpoge-yeni-problemleri-cozdu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-08T13:28:55+00:00",
+   "url": "/haber/matematikte-yapay-zeka-depremi-suruyor-levent-alpoge-yeni-problemleri-999ca8c6/"
+  },
   {
    "id": "f9728d9a",
    "title": "AK Parti Sözcüsü Çelik: Bekir Bozdağ 15 Temmuz'da milletin kürsüsünü sahiplendi",
-   "summary": "AK Parti Parti Sözcüsü Ömer Çelik, vefat eden Bekir Bozdağ için \"15 Temmuz gecesi Ömer Halisdemir nasıl silahını kullandıysa Bekir Bozdağ kardeşimiz de milletin kürsüsünü sahiplendi.\" dedi.",
+   "summary": "AK Parti Sözcüsü Ömer Çelik, vefat eden Bekir Bozdağ için \"15 Temmuz gecesi Ömer Halisdemir şehidimiz nasıl silahını kullandıysa Bekir Bozdağ kardeşimiz de milletin kürsüsünü sahiplendi.\" dedi.",
    "link": "https://www.ntv.com.tr/turkiye/ak-parti-sozcusu-celik-bekir-bozdag-15-temmuzda-milletin-kursusunu-sahiplendi-1754554",
    "image": "https://images.ntv.com.tr/images/22-107299(2).png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-08T12:58:01+00:00",
+   "date": "2026-12-08T13:25:29+00:00",
    "url": "/haber/ak-parti-sozcusu-celik-bekir-bozdag-15-temmuz-da-milletin-kursusunu-sa-f9728d9a/"
+  },
+  {
+   "id": "8986763c",
+   "title": "İstanbul için lodos ve kuvvetli rüzgar uyarısı",
+   "summary": "İstanbul Valiliği, kentte bu akşam ve gece saatlerinde lodosun etkili olmasının beklendiğini belirterek soba ve doğal gaz kaynaklı zehirlenmelere karşı dikkatli olunması uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-icin-lodos-ve-kuvvetli-ruzgar-uyarisi/4151949",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T13:23:27+00:00",
+   "url": "/haber/istanbul-icin-lodos-ve-kuvvetli-ruzgar-uyarisi-8986763c/"
+  },
+  {
+   "id": "55d8628f",
+   "title": "Bakan Fidan, Erbil'de KYB Başkanı Talabani ile görüştü",
+   "summary": "Dışişleri Bakanı Hakan Fidan, Irak ziyareti kapsamında Kürdistan Yurtseverler Birliği (KYB) Başkanı Bafel Talabani ile bir araya geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-erbilde-kyb-baskani-talabani-ile-gorustu/4151948",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T13:22:35+00:00",
+   "url": "/haber/bakan-fidan-erbil-de-kyb-baskani-talabani-ile-gorustu-55d8628f/"
+  },
+  {
+   "id": "42c4cbc0",
+   "title": "AA belgeseli, 2. Uluslararası Amasya Film Festivali'nde gösterilecek",
+   "summary": "Türkiye'den ve Avrupa'nın çeşitli ülkelerinden 815 filmin başvurduğu 2. Uluslararası Amasya Film Festivali, 10-13 Aralık'ta sinemaseverlerle buluşacak.",
+   "link": "https://www.aa.com.tr/tr/kurumsal-haberler/aa-belgeseli-2-uluslararasi-amasya-film-festivalinde-gosterilecek/4151944",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T13:18:39+00:00",
+   "url": "/haber/aa-belgeseli-2-uluslararasi-amasya-film-festivali-nde-gosterilecek-42c4cbc0/"
+  },
+  {
+   "id": "e944dccf",
+   "title": "İBB Genel Sekreteri dahil 32 kişi hakkında gözaltı kararı",
+   "summary": "İstanbul Büyükşehir Belediyesi'ne (İBB) yönelik soruşturmalar kapsamında yeni bir operasyon düzenlendi. Kripto para platformları üzerinden yurtdışına para aktarıldığı iddiasıyla aralarında İBB Genel Sekreteri Volkan…",
+   "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09e2/live/b61efa90-f2d7-11f1-b7a1-91c5c8f82ed0.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-08T13:12:40+00:00",
+   "url": "/haber/ibb-genel-sekreteri-dahil-32-kisi-hakkinda-gozalti-karari-e944dccf/"
+  },
+  {
+   "id": "13d28283",
+   "title": "Türkiye'nin Girişimci Kadınları Adana'da buluştu",
+   "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Hepsiburada'nın kadın girişimcilere yönelik e-ticaret eğitimleri beş şehirde 1.000'e yakın kişiye ulaştı.",
+   "link": "https://shiftdelete.net/turkiyenin-girisimci-kadinlari-adana-hepsiburada",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/turkiyenin-girisimci-kadinlari-adana-hepsiburada-0812-ab4adf-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-08T13:12:31+00:00",
+   "url": "/haber/turkiye-nin-girisimci-kadinlari-adana-da-bulustu-13d28283/"
+  },
+  {
+   "id": "a2ae4eb5",
+   "title": "Google MedGemma 2 internetsiz çalışabiliyor",
+   "summary": "Google, sağlık alanındaki en gelişmiş açık yapay zeka modeli MedGemma 2'yi kullanıma sundu. Küçük sürüm telefon, tablet ve dizüstü bilgisayarlarda tamamen çevrim dışı çalışabiliyor.",
+   "link": "https://shiftdelete.net/google-medgemma-2-cevrim-disi-tibbi-yapay-zeka",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/medgemma-2-google-ekip-kapak-0812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-08T13:12:09+00:00",
+   "url": "/haber/google-medgemma-2-internetsiz-calisabiliyor-a2ae4eb5/"
+  },
+  {
+   "id": "780c8801",
+   "title": "Hakan Fidan, Erbil-Bağdat geriliminde Irak'ta temaslarda bulundu",
+   "summary": "Dışişleri Bakanı Hakan Fidan, Irak ziyaretinin ilk gününde Cumhurbaşkanı Nizar Ahmedi ve Başbakan Ali el-Zeydi ile görüşmesinin ardından, ikinci gününde de Irak Kürdistan Bölgesel Yönetimi (IKBY) Başbakanı Mesrur…",
+   "link": "https://www.bbc.com/turkce/articles/cqgm3pvy0ymxo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5cc4/live/26f480a0-f305-11f1-b77b-4144a083dc41.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-08T13:02:25+00:00",
+   "url": "/haber/hakan-fidan-erbil-bagdat-geriliminde-irak-ta-temaslarda-bulundu-780c8801/"
+  },
+  {
+   "id": "a5be7a64",
+   "title": "TRT ortak yapımı filmler Altın Küre Ödülleri'nde altı dalda aday gösterildi",
+   "summary": "TRT ortak yapımı \"All of a Sudden\" ve \"Minotaur\" filmleri, 84. Altın Küre Ödülleri'nde altı dalda aday gösterildi.",
+   "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-filmler-altin-kure-odullerinde-alti-dalda-aday-gosterildi/4151920",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T13:01:36+00:00",
+   "url": "/haber/trt-ortak-yapimi-filmler-altin-kure-odulleri-nde-alti-dalda-aday-goste-a5be7a64/"
+  },
+  {
+   "id": "64273519",
+   "title": "AB: Suriye ile siyasi ve ekonomik bağları derinleştirmede kararlıyız",
+   "summary": "AB Yüksek Temsilcisi Kaja Kallas ile AB Komisyonu üyeleri Dubravka Šuica ve Hadja Lahbib, Suriye'de Baas rejiminin devrilmesinin 2. yılında Birliğin bu ülkeyle siyasi ve ekonomik bağlarını derinleştirmede kararlı…",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-suriye-ile-siyasi-ve-ekonomik-baglari-derinlestirmede-kararliyiz/4151918",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T13:00:41+00:00",
+   "url": "/haber/ab-suriye-ile-siyasi-ve-ekonomik-baglari-derinlestirmede-kararliyiz-64273519/"
   },
   {
    "id": "eac401ad",
@@ -114,7 +224,7 @@
   {
    "id": "0eb4e0ac",
    "title": "Yeni Audi A3 Sedan ve A3 Sportback, Türkiye’de satışa sunuldu",
-   "summary": "Yeni Audi A3 Sedan 4 milyon 416 bin TL, yeni A3 Sportback ise 5 milyon 345 bin TL başlangıç fiyatlarıyla Türkiye’de satışa sunuldu. Şirketin açıklamasına göre Audi Connect ile araçların yakıt seviyesi, kilometre ve…",
+   "summary": "Yeni Audi A3 Sedan 4 milyon 416 bin TL, yeni A3 Sportback ise 4 milyon 278 bin TL başlangıç fiyatlarıyla Türkiye’de satışa sunuldu. Şirketin açıklamasına göre Audi Connect ile araçların yakıt seviyesi, kilometre ve…",
    "link": "https://www.log.com.tr/yeni-audi-a3-sedan-ve-a3-sportback-turkiyede-satisa-sunuldu/",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-08_15-23-06_vASwR-660x371.jpg",
    "source": "LOG Teknoloji Haberleri",
@@ -288,17 +398,6 @@
    "url": "/haber/dmm-turk-f-16-larinin-somali-de-hava-saldirisi-gerceklestirdigi-iddias-1eedd22f/"
   },
   {
-   "id": "e944dccf",
-   "title": "İBB Genel Sekreteri dahil 32 kişi hakkında gözaltı kararı",
-   "summary": "İstanbul Büyükşehir Belediyesi'ne (İBB) yönelik soruşturmalar kapsamında yeni bir operasyon düzenlendi. Kripto para platformları üzerinden yurtdışına para aktarıldığı iddiasıyla aralarında İBB Genel Sekreteri Volkan…",
-   "link": "https://www.bbc.com/turkce/articles/ckedqp1136jwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09e2/live/b61efa90-f2d7-11f1-b7a1-91c5c8f82ed0.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-08T12:00:08+00:00",
-   "url": "/haber/ibb-genel-sekreteri-dahil-32-kisi-hakkinda-gozalti-karari-e944dccf/"
-  },
-  {
    "id": "15f501f4",
    "title": "Türk ve Gürcü polisinin ortak operasyonunda 8'i kırmızı bültenle aranan 19 şüpheli yakalandı",
    "summary": "İçişleri Bakanı Mustafa Çiftçi, Türk ve Gürcü polisinin Gürcistan'da düzenlediği ortak operasyonda 8'i kırmızı bültenle aranan 19 şüphelinin yakalandığını bildirdi.",
@@ -387,50 +486,6 @@
    "url": "/haber/2027-de-cikacak-yeni-simpsons-filminden-ilk-fragman-geldi-7252caeb/"
   },
   {
-   "id": "edbf3023",
-   "title": "İsrail'de Birleşik Tevrat Yahudiliği dini lideri, Yashar'la koalisyon görüşmelerinin ilerletilmesini istedi",
-   "summary": "İsrail'de Ultra-Ortodoks \"Birleşik Tevrat Yahudiliği\"nin dini liderlerinden Haham Dov Lando, hükümeti kurduğunu duyuran Gadi Eisenkot liderliğindeki koalisyon görüşmelerini ilerletme talimatı verdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-birlesik-tevrat-yahudiligi-dini-lideri-yasharla-koalisyon-gorusmelerinin-ilerletilmesini-istedi/4151809",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T11:39:28+00:00",
-   "url": "/haber/israil-de-birlesik-tevrat-yahudiligi-dini-lideri-yashar-la-koalisyon-g-edbf3023/"
-  },
-  {
-   "id": "923b8635",
-   "title": "TFF'den \"Riva'da saldırı\" açıklaması",
-   "summary": "Türkiye Futbol Federasyonu (TFF), Riva'daki Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri'ne gelen bir grubun taşkınlık çıkardığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/spor/tffden-rivada-saldiri-aciklamasi/4151803",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T11:35:10+00:00",
-   "url": "/haber/tff-den-riva-da-saldiri-aciklamasi-923b8635/"
-  },
-  {
-   "id": "4504d95a",
-   "title": "Beşiktaş'ta Agbadou'nun sağ ayak bileğinde kırık tespit edildi",
-   "summary": "Beşiktaş Kulübü, savunma oyuncusu Emmanuel Agbadou'nun evinde geçirdiği bir kazanın ardından sağ ayak bileğinde kırık tespit edildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktasta-agbadounun-sag-ayak-bileginde-kirik-tespit-edildi/4151791",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T11:28:49+00:00",
-   "url": "/haber/besiktas-ta-agbadou-nun-sag-ayak-bileginde-kirik-tespit-edildi-4504d95a/"
-  },
-  {
-   "id": "a92531fb",
-   "title": "Cumhurbaşkanı Erdoğan: Türkiye olarak Suriye'yi her alanda güçlü bir şekilde desteklemeye devam edeceğiz",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türkiye olarak Suriye'yi, Suriyeli kardeşlerimizi savunma, ulaştırma ve enerji başta olmak üzere her alanda güçlü bir şekilde desteklemeye devam edeceğiz.\" ifadesini kullandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-olarak-suriyeyi-her-alanda-guclu-bir-sekilde-desteklemeye-devam-edecegiz/4151786",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T11:25:57+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-turkiye-olarak-suriye-yi-her-alanda-guclu-bir-se-a92531fb/"
-  },
-  {
    "id": "fd7a1054",
    "title": "Araç kiralamada yeni dönem: Depozitoya sınır, hasara yeni kurallar",
    "summary": "Türkiye'de araç kiralama sektöründe 1 Ocak'tan itibaren yeni bir dönem başlıyor. Depozito tutarlarına sınır getirilirken hasar, sigorta, rezervasyon iptali ve araç iadesine ilişkin kurallar değişiyor.",
@@ -440,17 +495,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T11:25:00+00:00",
    "url": "/haber/arac-kiralamada-yeni-donem-depozitoya-sinir-hasara-yeni-kurallar-fd7a1054/"
-  },
-  {
-   "id": "7df74c47",
-   "title": "Kanada'nın Toronto kentinde artan maymun çiçeği vakaları nedeniyle salgın ilan edildi",
-   "summary": "Kanada'nın Ontario eyaletine bağlı Toronto şehrinde, maymun çiçeği vakalarının artması nedeniyle kent çapında salgın ilan edildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/kanadanin-toronto-kentinde-artan-maymun-cicegi-vakalari-nedeniyle-salgin-ilan-edildi/4151777",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T11:21:42+00:00",
-   "url": "/haber/kanada-nin-toronto-kentinde-artan-maymun-cicegi-vakalari-nedeniyle-sal-7df74c47/"
   },
   {
    "id": "b87fccb0",
@@ -528,17 +572,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T11:00:31+00:00",
    "url": "/haber/bmw-aralik-2026-fiyat-listesi-guncel-kampanyalar-ve-kredi-firsatlari-8d7184b8/"
-  },
-  {
-   "id": "f6d906d8",
-   "title": "Teknoloji fuarı GITEX Global Dubai'de kapılarını açtı",
-   "summary": "Dünyanın önde gelen teknoloji ve girişimcilik fuarlarından GITEX Global, bu yıl 46. kez Birleşik Arap Emirlikleri'nin (BAE) Dubai kentinde kapılarını açtı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/teknoloji-fuari-gitex-global-dubaide-kapilarini-acti/4151741",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T11:00:20+00:00",
-   "url": "/haber/teknoloji-fuari-gitex-global-dubai-de-kapilarini-acti-f6d906d8/"
   },
   {
    "id": "8b2ba017",
@@ -926,28 +959,6 @@
    "url": "/haber/artik-mevcut-apple-veya-google-hesaplariyla-yeni-bir-xbox-hesabi-acila-603042a2/"
   },
   {
-   "id": "1dd5a805",
-   "title": "Bu yılın Altın Küre adayları belli oldu",
-   "summary": "2027 Altın Küre adayları açıklandı. Christopher Nolan imzalı The Odyssey, dokuz adaylıkla bu yılın öne çıkan filmi olurken, TV tarafında en çok adaylığı Beef aldı. İşte bu yılın adayları:",
-   "link": "https://www.donanimhaber.com/2027-altin-kure-adaylari-belli-oldu--213886",
-   "image": "https://www.donanimhaber.com/images/images/haber/213886/1200x6752027-altin-kure-adaylari-belli-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-08T08:42:00+00:00",
-   "url": "/haber/bu-yilin-altin-kure-adaylari-belli-oldu-1dd5a805/"
-  },
-  {
-   "id": "21de17be",
-   "title": "WhatsApp telefon hafızasını dolduruyorsa işte çözümü",
-   "summary": "WhatsApp otomatik indirme ayarı, sohbetlere gelen fotoğraf ve videoları sessizce telefonunuza kaydediyor. Android ve iPhone'da bu ayarı birkaç adımda kapatabilir, biriken dosyaları da uygulamanın içinden…",
-   "link": "https://shiftdelete.net/whatsapp-telefon-hafizasi-otomatik-indirme-kapatma",
-   "image": "https://ares.shiftdelete.net/2025/10/WhatsApp-1.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T08:39:40+00:00",
-   "url": "/haber/whatsapp-telefon-hafizasini-dolduruyorsa-iste-cozumu-21de17be/"
-  },
-  {
    "id": "b6952782",
    "title": "Yeni Hyundai i20 için kamuflajlı fotoğraflar paylaşıldı",
    "summary": "Türkiye dahil birçok pazarda satılacak yeni Hyundai i20 için Stefan Baldauf tarafından çekilen kamuflajlı fotoğraflar paylaşıldı. Haziran ayında Brezilya’da tanıtılan yeni versiyondan farklı aydınlatma sistemleri ve…",
@@ -957,17 +968,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T08:35:01+00:00",
    "url": "/haber/yeni-hyundai-i20-icin-kamuflajli-fotograflar-paylasildi-b6952782/"
-  },
-  {
-   "id": "018ac073",
-   "title": "iQOO 16 global pazara çıktı, fiyatı belli oldu",
-   "summary": "iQOO 16, Çin'in ardından ilk kez Malezya'da satışa sunuldu. Telefon 6,85 inç 165 Hz ekranı, 8.300 mAh bataryası ve Snapdragon 8 Elite Extreme Gen 6 işlemcisiyle geliyor.",
-   "link": "https://shiftdelete.net/iqoo-16-global-fiyati-malezya",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/iqoo-16-malezya-kapak-0812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T08:29:41+00:00",
-   "url": "/haber/iqoo-16-global-pazara-cikti-fiyati-belli-oldu-018ac073/"
   },
   {
    "id": "faf3de6c",
@@ -990,6 +990,17 @@
    "category": "teknoloji",
    "date": "2026-12-08T08:21:28+00:00",
    "url": "/haber/byd-nin-1-500-kw-lik-sarj-istasyonlari-30-derecede-bile-yuksek-perform-cb66651b/"
+  },
+  {
+   "id": "7ac5ce93",
+   "title": "Ağır yanıklarda insan derisiyle uyumlu yapay deri yaması geliştiriliyor",
+   "summary": "İstanbul'daki iki üniversitede görevli bilim insanları, ağır yanık, travma ve iyileşmeyen kronik yaraların tedavisinde kullanılmak üzere insan derisinin katmanlı yapısını taklit eden yapay deri yaması geliştiriyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/agir-yaniklarda-insan-derisiyle-uyumlu-yapay-deri-yamasi-gelistiriliyor/4151431",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T08:02:29+00:00",
+   "url": "/haber/agir-yaniklarda-insan-derisiyle-uyumlu-yapay-deri-yamasi-gelistiriliyo-7ac5ce93/"
   },
   {
    "id": "5ef75be8",
@@ -1144,17 +1155,6 @@
    "category": "gundem",
    "date": "2026-12-07T20:36:58+00:00",
    "url": "/haber/eisenkot-un-kumari-israil-in-yeni-basbakani-olmasini-saglayabilir-mi-6b05052d/"
-  },
-  {
-   "id": "d19d78b1",
-   "title": "Banksy'nin Michael Caine'e ithaf ettiği yeni eseriyle ilgili neler biliniyor?",
-   "summary": "Eser, İngiliz aktörün portresi gibi görünüyor ve Caine'in gözlerinin yerinde iki güvenlik kamerası var.",
-   "link": "https://www.bbc.com/turkce/articles/cm782llv2lpzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb14/live/b99f1020-f254-11f1-ab47-41c52e61b6df.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-07T17:46:26+00:00",
-   "url": "/haber/banksy-nin-michael-caine-e-ithaf-ettigi-yeni-eseriyle-ilgili-neler-bil-d19d78b1/"
   },
   {
    "id": "78a39e5b",
