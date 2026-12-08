@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-08T22:01:12.934805+00:00",
+ "updated": "2026-12-08T22:19:58.413785+00:00",
  "items": [
+  {
+   "id": "13032618",
+   "title": "Galatasaray AEK deplasmanından beraberlikle döndü: 3-3",
+   "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı hafta maçında Yunan temsilcisi AEK ile deplasmanda oynayacak",
+   "link": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/278c/live/a2a1ba70-f34f-11f1-8968-a1a462b8c8fa.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-08T22:14:51+00:00",
+   "url": "/haber/galatasaray-aek-deplasmanindan-beraberlikle-dondu-3-3-13032618/"
+  },
+  {
+   "id": "f10e3f1b",
+   "title": "Galatasaray, AEK ile berabere kaldı",
+   "summary": "UEFA Şampiyonlar Ligi'nin altıncı haftasında Galatasaray, deplasmanda AEK ile 3-3 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/galatasaray-aek-ile-berabere-kaldi/4152517",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T22:03:40+00:00",
+   "url": "/haber/galatasaray-aek-ile-berabere-kaldi-f10e3f1b/"
+  },
   {
    "id": "543f8dca",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 09 Aralık 2026",
@@ -24,15 +46,15 @@
    "url": "/haber/yapay-zekalar-insanlarin-anlayamadigi-bir-dil-yaratti-neuralese-nedir-52c039a7/"
   },
   {
-   "id": "13032618",
-   "title": "Şampiyonlar Ligi: Galatasaray AEK deplasmanında",
-   "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı hafta maçında Yunan temsilcisi AEK ile deplasmanda oynayacak",
-   "link": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/278c/live/a2a1ba70-f34f-11f1-8968-a1a462b8c8fa.jpg",
-   "source": "BBC Turkish",
+   "id": "0179a1a8",
+   "title": "Gazze Belediyesi: Altyapı onarımı için ulaşan ekipman ihtiyaçlar karşısında denizde bir damla",
+   "summary": "Gazze Belediyesi, Şeyh Rıdvan Göleti'nin onarılması ve kanalizasyon hizmetlerinin iyileştirilmesi amacıyla Gazze'ye ulaştırılan ekipmanın mevcut ihtiyaçları karşılamaktan uzak olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-belediyesi-altyapi-onarimi-icin-ulasan-ekipman-ihtiyaclar-karsisinda-denizde-bir-damla/4152514",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-08T21:57:12+00:00",
-   "url": "/haber/sampiyonlar-ligi-galatasaray-aek-deplasmaninda-13032618/"
+   "date": "2026-12-08T21:56:49+00:00",
+   "url": "/haber/gazze-belediyesi-altyapi-onarimi-icin-ulasan-ekipman-ihtiyaclar-karsis-0179a1a8/"
   },
   {
    "id": "f44d4d79",
@@ -44,6 +66,17 @@
    "category": "teknoloji",
    "date": "2026-12-08T21:40:00+00:00",
    "url": "/haber/cinli-cxmt-hbm3e-belleklerin-seri-uretimine-basladi-ancak-buyuk-bir-so-f44d4d79/"
+  },
+  {
+   "id": "8103d5ad",
+   "title": "Katar, LNG tankerine yönelik saldırı ile ilgili BM’ye mektup gönderdi",
+   "summary": "Katar, İran’ın \"Umm Salal\" adlı sıvılaştırılmış doğal gaz (LNG) tankerine yönelik saldırısı nedeniyle Birleşmiş Milletler (BM) Genel Sekreteri ve BM Güvenlik Konseyi (BMGK) Başkanına iki ayrı mektup iletti.",
+   "link": "https://www.aa.com.tr/tr/dunya/-katar-lng-tankerine-yonelik-saldiri-ile-ilgili-bm-ye-mektup-gonderdi/4152503",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T21:35:12+00:00",
+   "url": "/haber/katar-lng-tankerine-yonelik-saldiri-ile-ilgili-bm-ye-mektup-gonderdi-8103d5ad/"
   },
   {
    "id": "243c33bf",
@@ -66,6 +99,17 @@
    "category": "teknoloji",
    "date": "2026-12-08T21:20:00+00:00",
    "url": "/haber/hdd-kapasitesini-ikiye-katlayacak-yeni-malzeme-kesfedildi-1b994ee0/"
+  },
+  {
+   "id": "a980945a",
+   "title": "İngiliz Bakan Nandy: Sosyal medyada 16 yaş sınırı, çocukları korumak için 'acil durum freni' olacak",
+   "summary": "İngiltere Dijital, Kültür, Medya ve Spor Bakanı Lisa Nandy, 16 yaş altının sosyal medya kullanımına yönelik Mayıs 2027'de yürürlüğe girecek düzenlemenin, çocukların çevrim içi zararlara karşı \"acil durum freni\"…",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiliz-bakan-nandy-sosyal-medyada-16-yas-siniri-cocuklari-korumak-icin-acil-durum-freni-olacak/4152494",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-08T21:19:21+00:00",
+   "url": "/haber/ingiliz-bakan-nandy-sosyal-medyada-16-yas-siniri-cocuklari-korumak-ici-a980945a/"
   },
   {
    "id": "d9c90f79",
@@ -233,15 +277,15 @@
    "url": "/haber/gazze-de-bir-haftada-56-binden-fazla-aile-olumsuz-hava-kosullarindan-e-37bdd1d0/"
   },
   {
-   "id": "23c89510",
-   "title": "Gençlerbirliği, teknik direktör Çağdaş Atan ile anlaştı",
-   "summary": "Trendyol Süper Lig ekiplerinden Gençlerbirliği, teknik direktörlük görevi için Çağdaş Atan ile anlaşmaya vardı.",
-   "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-teknik-direktor-cagdas-atan-ile-anlasti/4152400",
+   "id": "ff7ce528",
+   "title": "Gençlerbirliği, Çağdaş Atan ile 1,5 yıllık anlaşma sağladı",
+   "summary": "Trendyol Süper Lig ekiplerinden Gençlerbirliği, teknik direktörlük görevine Çağdaş Atan'ın getirildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/spor/genclerbirligi-cagdas-atan-ile-1-5-yillik-anlasma-sagladi/4152400",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-08T20:08:37+00:00",
-   "url": "/haber/genclerbirligi-teknik-direktor-cagdas-atan-ile-anlasti-23c89510/"
+   "url": "/haber/genclerbirligi-cagdas-atan-ile-1-5-yillik-anlasma-sagladi-ff7ce528/"
   },
   {
    "id": "642c027c",
@@ -277,28 +321,6 @@
    "url": "/haber/wsj-israil-abd-isbirligine-iliskin-maddelerin-pentagon-butce-taslagind-3654a454/"
   },
   {
-   "id": "ff7b13f8",
-   "title": "Suriye Cumhurbaşkanı Şara'dan Özgürlük Günü'nün 2'nci yılında birlik, adalet ve yeniden inşa mesajı",
-   "summary": "Suriye Cumhurbaşkanı Ahmed Şara, Özgürlük Günü'nün ikinci yıl dönümünde ülkenin geleceğine ilişkin vizyonunu paylaşarak toplumsal birlik, adalet, eşit vatandaşlık ve yeniden inşa vurgusu yaptı.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriye-cumhurbaskani-saradan-ozgurluk-gununun-2nci-yilinda-birlik-adalet-ve-yeniden-insa-mesaji/4152385",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:47:21+00:00",
-   "url": "/haber/suriye-cumhurbaskani-sara-dan-ozgurluk-gunu-nun-2-nci-yilinda-birlik-a-ff7b13f8/"
-  },
-  {
-   "id": "63db109a",
-   "title": "TBMM'nin, Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi",
-   "summary": "TBMM Genel Kurulunda, Meclisin, Enerji ve Tabii Kaynaklar ile Milli Savunma bakanlıklarının 2027 yılı bütçeleri kabul edildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/tbmmnin-enerji-ve-tabii-kaynaklar-ile-milli-savunma-bakanliklarinin-2027-yili-butceleri-kabul-edildi/4152383",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:46:56+00:00",
-   "url": "/haber/tbmm-nin-enerji-ve-tabii-kaynaklar-ile-milli-savunma-bakanliklarinin-2-63db109a/"
-  },
-  {
    "id": "db4bb7fc",
    "title": "Hazreti Mevlana'yı anma törenleri kapsamında Sema Ayin-i Şerifi yapıldı",
    "summary": "Bu yıl \"İnsan Vakti\" temasıyla düzenlenen Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü Uluslararası Anma Törenleri kapsamında Sema Ayin-i Şerifi yapıldı.",
@@ -319,28 +341,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T19:40:00+00:00",
    "url": "/haber/yeni-lens-teknolojisi-telefonlarin-kamera-cikintisini-azaltabilir-dcc9cad1/"
-  },
-  {
-   "id": "1e8cf0c0",
-   "title": "Filistin topraklarını gasbeden İsraillilerden Mescid-i Aksa'ya \"Hanuka\" baskını",
-   "summary": "Filistin topraklarını gasbeden İsrailliler, işgal altındaki Doğu Kudüs'te bulunan Mescid-i Aksa'ya \"Hanuka (Işıklar) Bayramı\" bahanesiyle baskın düzenledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israillilerden-mescid-i-aksaya-hanuka-baskini/4152378",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:34:27+00:00",
-   "url": "/haber/filistin-topraklarini-gasbeden-israillilerden-mescid-i-aksa-ya-hanuka-1e8cf0c0/"
-  },
-  {
-   "id": "10b57bc8",
-   "title": "BM: Somali'de 5 yaşın altında 2 milyon çocuk akut yetersiz beslenmeden muzdarip",
-   "summary": "Birleşmiş Milletler (BM), Somali'de 5 yaşın altında 2 milyon çocuğun akut yetersiz beslenmeden muzdarip olduğunu belirterek, ülke için 2026'da yapılan yardım çağrılarının da sadece yüzde 36'sının finanse edildiği…",
-   "link": "https://www.aa.com.tr/tr/dunya/bm-somalide-5-yasin-altinda-2-milyon-cocuk-akut-yetersiz-beslenmeden-muzdarip/4152374",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T19:29:32+00:00",
-   "url": "/haber/bm-somali-de-5-yasin-altinda-2-milyon-cocuk-akut-yetersiz-beslenmeden-10b57bc8/"
   },
   {
    "id": "d1bb91c7",
