@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:01:08.773539+00:00",
+ "updated": "2026-12-09T01:30:51.512201+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T01:00:00+00:00",
+   "date": "2026-12-09T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
+  },
+  {
+   "id": "d426f52a",
+   "title": "Asgari Ücret Tespit Komisyonu'nun ilk toplantısı bugün",
+   "summary": "2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere Asgari Ücret Tespit Komisyonu ilk toplantısını bugün yapacak. Çalışma ve Sosyal Güvenlik Bakanlığı, işçi kesimini temsilen TÜRK-İŞ'i, işveren kesimini…",
+   "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/464e/live/6a27eb40-f36a-11f1-8d4a-936e9e43a8e9.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-09T01:17:36+00:00",
+   "url": "/haber/asgari-ucret-tespit-komisyonu-nun-ilk-toplantisi-bugun-d426f52a/"
+  },
+  {
+   "id": "773b2d0b",
+   "title": "Anayasa Mahkemesi'nde başkanlık seçimi bugün yapılacak",
+   "summary": "Anayasa Mahkemesi'nde (AYM) Başkan Kadir Özkaya'nın görev süresinin dolacak olması nedeniyle yeni başkanın belirleneceği seçim 9 Aralık Çarşamba günü yapılacak.",
+   "link": "https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ab30/live/08fd1a50-cdf6-11f1-97f7-a7674fb562de.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-09T01:03:49+00:00",
+   "url": "/haber/anayasa-mahkemesi-nde-baskanlik-secimi-bugun-yapilacak-773b2d0b/"
   },
   {
    "id": "21fb76a3",
@@ -22,17 +44,6 @@
    "category": "gundem",
    "date": "2026-12-09T00:52:05+00:00",
    "url": "/haber/fon-krizi-akp-secmeni-tarafindan-nasil-karsilaniyor-21fb76a3/"
-  },
-  {
-   "id": "d426f52a",
-   "title": "Asgari Ücret Tespit Komisyonu ilk toplantısını yapacak",
-   "summary": "2027 yılında geçerli olacak yeni asgari ücreti belirlemek üzere Asgari Ücret Tespit Komisyonu ilk toplantısını bugün yapacak. Çalışma ve Sosyal Güvenlik Bakanlığı, işçi kesimini temsilen TÜRK-İŞ'i, işveren kesimini…",
-   "link": "https://www.bbc.com/turkce/articles/cqlykj3lmlv2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/464e/live/6a27eb40-f36a-11f1-8d4a-936e9e43a8e9.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T00:49:56+00:00",
-   "url": "/haber/asgari-ucret-tespit-komisyonu-ilk-toplantisini-yapacak-d426f52a/"
   },
   {
    "id": "77b47ed3",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-07T10:53:15+00:00",
    "url": "/haber/harry-potter-in-dizi-versiyonu-film-serisinden-nasil-farklilasiyor-8c4aacd0/"
-  },
-  {
-   "id": "773b2d0b",
-   "title": "Anayasa Mahkemesi'nde yeni başkan 9 Aralık'ta belirlenecek",
-   "summary": "Anayasa Mahkemesi'nde (AYM) Başkan Kadir Özkaya'nın görev süresinin dolacak olması nedeniyle yeni başkanın belirleneceği seçim 9 Aralık Çarşamba günü yapılacak.",
-   "link": "https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ab30/live/08fd1a50-cdf6-11f1-97f7-a7674fb562de.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-07T07:53:52+00:00",
-   "url": "/haber/anayasa-mahkemesi-nde-yeni-baskan-9-aralik-ta-belirlenecek-773b2d0b/"
   },
   {
    "id": "187f4bfd",
