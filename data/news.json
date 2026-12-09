@@ -1,6 +1,193 @@
 {
- "updated": "2026-12-09T12:31:07.868049+00:00",
+ "updated": "2026-12-09T13:01:05.980696+00:00",
  "items": [
+  {
+   "id": "4ef9293c",
+   "title": "Spotify, yaklaşık 400 kişiyi işten çıkardı",
+   "summary": "Çevrimiçi müzik pazarının lideri Spotify, bugün toplam iş gücünün yaklaşık yüzde 5’ine karşılık gelen yaklaşık 400 çalışanını işten çıkardığını duyurdu. “Bu, almak zorunda kaldığımız en zor karar türü. Ayrıca 2027…",
+   "link": "https://www.log.com.tr/spotify-yaklasik-400-kisiyi-isten-cikardi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2025/11/spotify-700-milyon-aktif-kullaniciyi-geride-birakti-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:56:03+00:00",
+   "url": "/haber/spotify-yaklasik-400-kisiyi-isten-cikardi-4ef9293c/"
+  },
+  {
+   "id": "6df3b163",
+   "title": "Yemen'deki Husiler: Suudi Arabistan'ın Sana'daki trafo saldırısında 11 kişi öldü, 51 kişi yaralandı",
+   "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın dün başkent Sana'daki bir elektrik trafosu ile çevresindeki evleri hedef aldığı hava saldırısında 11 kişinin hayatını kaybettiğini, 51 kişinin yaralandığını öne sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemendeki-husiler-suudi-arabistanin-sanadaki-trafo-saldirisinda-11-kisi-oldu-51-kisi-yaralandi/4153119",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T12:50:56+00:00",
+   "url": "/haber/yemen-deki-husiler-suudi-arabistan-in-sana-daki-trafo-saldirisinda-11-6df3b163/"
+  },
+  {
+   "id": "f26bbb53",
+   "title": "Anaokulunda 5 yaşındaki çocuğa şiddet iddiası",
+   "summary": "Diyarbakır'da 5 yaşındaki anaokulu öğrencisinin, öğretmeni tarafından dövüldüğü öne sürüldü. Çocuğun ailesi, öğretmen hakkında şikayetçi oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/anaokulunda-5-yasindaki-cocuga-siddet-iddiasi-1754709",
+   "image": "https://images.ntv.com.tr/images/diyarbakıranaokuludayak-753670.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T12:48:13+00:00",
+   "url": "/haber/anaokulunda-5-yasindaki-cocuga-siddet-iddiasi-f26bbb53/"
+  },
+  {
+   "id": "b2caffdf",
+   "title": "Fransa'da ankete göre 2027 seçimlerinde Lisnard, ikinci tura kalırsa Le Pen'i geçebilir",
+   "summary": "Fransa'da iki turlu cumhurbaşkanı seçimleri için yarışın temposu artarken yeni kamuoyu anketi, ikinci tura kalması halinde Cannes Belediye Başkanı David Lisnard'ın sağcı Ulusal Birlik (RN) partisi adayı Marine Le Pen'i…",
+   "link": "https://www.aa.com.tr/tr/dunya/fransada-ankete-gore-2027-secimlerinde-lisnard-ikinci-tura-kalirsa-le-peni-gecebilir/4153114",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T12:47:18+00:00",
+   "url": "/haber/fransa-da-ankete-gore-2027-secimlerinde-lisnard-ikinci-tura-kalirsa-le-b2caffdf/"
+  },
+  {
+   "id": "7b3f6f7b",
+   "title": "Türkiye'de üretilen Dacia Striker'ın Euro NCAP sonuçları açıklandı",
+   "summary": "Kısa süre önce Türkiye'de de satışa çıkan Dacia Striker, Euro NCAP testlerinde beklentilerin altında kaldı. Özellikle güvenli sürüş ve çarpışma önleme kategorilerindeki eksiklikler dikkat çekti.",
+   "link": "https://www.donanimhaber.com/turkiye-de-uretilen-dacia-striker-in-euro-ncap-sonuclari-acikland--213966",
+   "image": "https://www.donanimhaber.com/images/images/haber/213966/1200x675turkiye-de-uretilen-dacia-striker-in-euro-ncap-sonuclari-acikland.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:46:00+00:00",
+   "url": "/haber/turkiye-de-uretilen-dacia-striker-in-euro-ncap-sonuclari-aciklandi-7b3f6f7b/"
+  },
+  {
+   "id": "c8a792d9",
+   "title": "Mahremiyet tartışmalarına yol açan \"akıllı gözlük\" teknolojisi, hükümetleri önlem almaya itiyor",
+   "summary": "Üretimine Meta'nın öncülük ettiği yeni nesil \"akıllı gözlük\"lerin yol açtığı mahremiyet ve güvenlik endişeleri, dünya genelinde yetkilileri okullar başta olmak üzere bu cihazların kullanımını düzenlemeye yönelik adımlar…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/mahremiyet-tartismalarina-yol-acan-akilli-gozluk-teknolojisi-hukumetleri-onlem-almaya-itiyor/4153109",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T12:45:00+00:00",
+   "url": "/haber/mahremiyet-tartismalarina-yol-acan-akilli-gozluk-teknolojisi-hukumetle-c8a792d9/"
+  },
+  {
+   "id": "941ea758",
+   "title": "AB, Amazon ve Microsoft'un bulut hizmetlerini 'eşik bekçisi' ilan etti",
+   "summary": "Avrupa Birliği (AB) Komisyonu, Amazon ve Microsoft'un bulut hizmetlerini eşik bekçisi ilan etti. İki şirketin yeni yükümlülüklerle karşı karşıya kalacağı karar tepkilere yol açtı.",
+   "link": "https://www.donanimhaber.com/amazon-ve-microsoft-un-bulut-hizmetleri-esik-bekcisi-oldu--213947",
+   "image": "https://www.donanimhaber.com/images/images/haber/213947/1200x675amazon-ve-microsoft-un-bulut-hizmetleri-esik-bekcisi-oldu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:44:00+00:00",
+   "url": "/haber/ab-amazon-ve-microsoft-un-bulut-hizmetlerini-esik-bekcisi-ilan-etti-941ea758/"
+  },
+  {
+   "id": "b03763ee",
+   "title": "Cezayir kırmızı bültenle arıyordu, İstanbul'da yakalandı",
+   "summary": "Cezayir tarafından \"uyuşturucu madde ticareti\", \"kara para aklama\" ve \"organize suç örgütü üyeliği\" suçlarından kırmızı bültenle aranan İsmail Harek, İstanbul'da yakalandı.",
+   "link": "https://www.ntv.com.tr/turkiye/cezayir-kirmizi-bultenle-ariyordu-istanbulda-yakalandi-1754710",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-09151732-247197.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T12:43:31+00:00",
+   "url": "/haber/cezayir-kirmizi-bultenle-ariyordu-istanbul-da-yakalandi-b03763ee/"
+  },
+  {
+   "id": "05806706",
+   "title": "Karsan otobüsleri Bus Simulator 27'ye geldi",
+   "summary": "Yerli otobüs üreticisi Karsan, dört elektrikli modeliyle Bus Simulator 27'de yer alıyor. Karsan Bus Pack adlı ek paket PC, PlayStation 5 ve Xbox Series X|S için satışa sunuldu.",
+   "link": "https://shiftdelete.net/bus-simulator-27-karsan-bus-pack-elektrikli-otobusler",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/karsan-bus-pack-elektrikli-otobusler-kapak-0912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:41:33+00:00",
+   "url": "/haber/karsan-otobusleri-bus-simulator-27-ye-geldi-05806706/"
+  },
+  {
+   "id": "c36a738d",
+   "title": "Yeni Parti lideri Özel, İmralı Heyeti'yle bir araya geldi, 'Öcalan'ın çağrısı iletilecek'",
+   "summary": "DEM Parti İmralı Heyeti bugün saat 15.00’de Yeni Parti Genel Başkanı Özgür Özel ile bir araya gelecek. Görüşmede PKK lideri Abdullah Öcalan’ın Yeni Parti’ye yönelik İzleme Komisyonu çağrısının gündeme gelmesi bekleniyor.",
+   "link": "https://www.bbc.com/turkce/articles/cq3dg2z111pzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bd9/live/fb8c5790-f3a8-11f1-a094-5fdc692f3e33.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-09T12:39:56+00:00",
+   "url": "/haber/yeni-parti-lideri-ozel-imrali-heyeti-yle-bir-araya-geldi-ocalan-in-cag-c36a738d/"
+  },
+  {
+   "id": "04da61b4",
+   "title": "İsrail, insansız Black Hawk helikopterleri ve seyir füzeleri için ABD'li şirket Lockheed Martin'le görüşüyor",
+   "summary": "İsrail'in, insansız ve otonom hava araçlarına dönüştürülen Black Hawk helikopterleri (U-HAWK) ile gelişmiş seyir füzeleri satın almak için ABD merkezli savunma şirketi Lockheed Martin ile müzakereler yürüttüğü…",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-insansiz-black-hawk-helikopterleri-ve-seyir-fuzeleri-icin-abdli-sirket-lockheed-martinle-gorusuyor/4153097",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T12:38:27+00:00",
+   "url": "/haber/israil-insansiz-black-hawk-helikopterleri-ve-seyir-fuzeleri-icin-abd-l-04da61b4/"
+  },
+  {
+   "id": "a1f5cc39",
+   "title": "Assetto Corsa EVO’nun serbest gezinti modu sonunda çıktı",
+   "summary": "Yarış simülasyonu Assetto Corsa EVO için uzun süredir beklenen serbest gezinti modu, bugün yayınlanan V0.10 güncellemesiyle sonunda oyuna eklendi. Beklentilerin oldukça yüksek olduğu mod, Nürburgring Nordschleife…",
+   "link": "https://www.log.com.tr/assetto-corsa-evonun-serbest-gezinti-modu-sonunda-cikti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-10-08_16-05-19_55cD9_FHD_FHD-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:37:56+00:00",
+   "url": "/haber/assetto-corsa-evo-nun-serbest-gezinti-modu-sonunda-cikti-a1f5cc39/"
+  },
+  {
+   "id": "ae0a828c",
+   "title": "Rekabet Kurulu, Meta'nın hakkındaki geçici tedbir kararına uyum sağladığına karar verdi",
+   "summary": "Rekabet Kurumundan yapılan açıklamada, \"Geçici tedbir, soruşturma kapsamında nihai karar verilinceye kadar geçerliliğini koruyacak olup soruşturma süreci devam etmektedir.\" denildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rekabet-kurulu-metanin-hakkindaki-gecici-tedbir-kararina-uyum-sagladigina-karar-verdi/4153089",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T12:31:12+00:00",
+   "url": "/haber/rekabet-kurulu-meta-nin-hakkindaki-gecici-tedbir-kararina-uyum-sagladi-ae0a828c/"
+  },
+  {
+   "id": "4bbcd691",
+   "title": "Türkiye'nin takvime döneceği yeni Formula 1 sezonunda değişiklikler",
+   "summary": "Formula 1'de 2026 sezonunun sona ermesinin ardından BBC Spor, sprint yarışlarının sayısının artması ve Portekiz ile İstanbul'un takvime dönmesi dahil, Formula 1'de gelecek yıl neler beklendiğini inceledi.",
+   "link": "https://www.bbc.com/turkce/articles/c3y0x2255000o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-09T12:30:39+00:00",
+   "url": "/haber/turkiye-nin-takvime-donecegi-yeni-formula-1-sezonunda-degisiklikler-4bbcd691/"
+  },
+  {
+   "id": "4f6c4143",
+   "title": "Robotik Kollu Yeni Apple HomeView Geliyor: İşte Çıkış Tarihi ve Özellikleri!",
+   "summary": "Apple, 360 derece dönebilen hareketli robotik kola ve 9 inç ekrana sahip yeni yapay zekâ destekli HomeView modelini 2027 yılında satışa sunmayı planlıyor.",
+   "link": "https://www.webtekno.com/robotik-kollu-yeni-apple-homeview-geliyor-h230320.html",
+   "image": "https://imgrosetta.webtekno.com/file/700709/700709-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:30:35+00:00",
+   "url": "/haber/robotik-kollu-yeni-apple-homeview-geliyor-iste-cikis-tarihi-ve-ozellik-4f6c4143/"
+  },
+  {
+   "id": "c0169b3c",
+   "title": "2028 Hyundai Santa Fe Tanıtıldı: Tartışmalı Tasarım Değişti",
+   "summary": "Hyundai, köşeli çizgileriyle tartışma yaratan Santa Fe'yi kapsamlı biçimde makyajladı. Yenilenen tasarımın yanı sıra kabindeki teknoloji de baştan ele alındı.",
+   "link": "https://www.webtekno.com/2028-hyundai-santa-fe-tanitildi-tartismali-tasarim-degisti-h230285.html",
+   "image": "https://imgrosetta.webtekno.com/file/700718/700718-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:30:00+00:00",
+   "url": "/haber/2028-hyundai-santa-fe-tanitildi-tartismali-tasarim-degisti-c0169b3c/"
+  },
+  {
+   "id": "33031851",
+   "title": "Google 2026 Yılının En Çok Arananlarını Açıkladı: Türkiye’de En Çok Ne Aratılmış?",
+   "summary": "Google'ın her yıl yayımladığı en çok arananlar listesi 2026 için de açıklandı. Türkiye'nin merak haritası bu yıl sahalardaki rekabetten yapay zekaya, dizilerden mutfaktaki yeni tariflere kadar geniş bir alana yayıldı.",
+   "link": "https://www.webtekno.com/google-2026-yilinin-en-cok-arananlari-turkiye-h230317.html",
+   "image": "https://imgrosetta.webtekno.com/file/700816/700816-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-09T12:29:54+00:00",
+   "url": "/haber/google-2026-yilinin-en-cok-arananlarini-acikladi-turkiye-de-en-cok-ne-33031851/"
+  },
   {
    "id": "382bf01c",
    "title": "SteelSeries GG yazılımı Türkçe dil desteğiyle güncellendi",
@@ -13,15 +200,15 @@
    "url": "/haber/steelseries-gg-yazilimi-turkce-dil-destegiyle-guncellendi-382bf01c/"
   },
   {
-   "id": "b03763ee",
-   "title": "Cezayir kırmızı bültenle arıyordu, İstanbul'da yakalandı",
-   "summary": "Cezayir tarafından \"uyuşturucu madde ticareti\", \"kara para aklama\" ve \"organize suç örgütü üyeliği\" suçlarından kırmızı bültenle uluslararası seviyede aranan İsmail Harek İstanbul'da yakalandı.",
-   "link": "https://www.ntv.com.tr/turkiye/cezayir-kirmizi-bultenle-ariyordu-istanbulda-yakalandi-1754710",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-09151732-247197.png",
-   "source": "ntv.com.tr",
+   "id": "bac1c2c5",
+   "title": "Gazze Kış Acil Durum Komitesi: İsrail ablukası altındaki Gazze'de tüm kamplar afet bölgesi haline geldi",
+   "summary": "Gazze Şeridi'ndeki Kış Acil Durum Komitesi, İsrail'in devam eden ablukası ve saldırılarının yarattığı yıkımın gölgesinde, 8 gündür süren olumsuz hava koşulları nedeniyle bölgedeki tüm zorunlu göç kamplarının afet…",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-kis-acil-durum-komitesi-israil-ablukasi-altindaki-gazzede-tum-kamplar-afet-bolgesi-haline-geldi/4153085",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-09T12:25:41+00:00",
-   "url": "/haber/cezayir-kirmizi-bultenle-ariyordu-istanbul-da-yakalandi-b03763ee/"
+   "date": "2026-12-09T12:25:12+00:00",
+   "url": "/haber/gazze-kis-acil-durum-komitesi-israil-ablukasi-altindaki-gazze-de-tum-k-bac1c2c5/"
   },
   {
    "id": "4eef01f8",
@@ -103,7 +290,7 @@
   {
    "id": "863c1984",
    "title": "Kırmızı bültenle uluslararası seviyede aranan şahıs İstanbul'da yakalandı",
-   "summary": "İçişleri Bakanlığı; Cezayir adli makamlarınca \"uyuşturucu madde ticareti, kara para aklama ve organize suç örgütü üyeliği\" suçlarından kırmızı bültenle uluslararası seviyede aranan İsmail Harek isimli şahsın İstanbul’da…",
+   "summary": "İçişleri Bakanlığı; Cezayir adli makamlarınca kırmızı bültenle uluslararası seviyede aranan İsmail Harek isimli şahsın İstanbul’da yakalandığını açıkladı.",
    "link": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-uluslararasi-seviyede-aranan-sahis-istanbulda-yakalandi-965980.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/kirmizi-bulten-yapay-zeka-2434273.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -288,17 +475,6 @@
    "url": "/haber/chp-de-mutlak-butlan-karari-kesinlesti-genel-merkez-ve-muhaliflerin-ku-beceac78/"
   },
   {
-   "id": "361b70c8",
-   "title": "Spotify 400 çalışanını işten çıkaracak",
-   "summary": "Merkezi İsveç'te bulunan, çevrim içi müzik ve podcast hizmeti sunan Spotify, üretken yapay zekanın müzik endüstrisinde oluşturduğu dönüşüm ve organizasyonel sadeleşme kapsamında 400 çalışanını işten çıkaracağını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/spotify-400-calisanini-isten-cikaracak/4153024",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T11:36:04+00:00",
-   "url": "/haber/spotify-400-calisanini-isten-cikaracak-361b70c8/"
-  },
-  {
    "id": "ebf64c78",
    "title": "Google'ın Ana Sayfa Tasarımı Yıllar Sonra Değişti (E Gemini Olmuş Bu?)",
    "summary": "Google, masaüstü ana sayfasındaki klasik arama düğmesini kaldırarak yerine Gemini destekli yapay zekâ kısayolları ve sohbet çubuğu ekledi.",
@@ -332,39 +508,6 @@
    "url": "/haber/canva-cora-tum-projeyi-tek-basina-ustleniyor-180a737c/"
   },
   {
-   "id": "716b3532",
-   "title": "Gaziantep FK'nin \"en uzun\" mağlubiyet serisi",
-   "summary": "Trendyol Süper Lig'de yaklaşık 3 aydır galibiyet sevinci yaşayamayan Gaziantep FK, tarihindeki en uzun mağlubiyet serisini yaşıyor.",
-   "link": "https://www.aa.com.tr/tr/spor/gaziantep-fknin-en-uzun-maglubiyet-serisi/4153017",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T11:30:13+00:00",
-   "url": "/haber/gaziantep-fk-nin-en-uzun-maglubiyet-serisi-716b3532/"
-  },
-  {
-   "id": "e9dafe8d",
-   "title": "Avustralya'nın New South Wales eyaletindeki okullarda akıllı gözlük kullanımı yasaklanacak",
-   "summary": "Avustralya'nın New South Wales eyaletinde, 2027 yılında yeni öğretim döneminin başlamasıyla okullarda akıllı gözlük kullanımının yasaklanacağı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/avustralyanin-new-south-wales-eyaletindeki-okullarda-akilli-gozluk-kullanimi-yasaklanacak/4153007",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T11:27:30+00:00",
-   "url": "/haber/avustralya-nin-new-south-wales-eyaletindeki-okullarda-akilli-gozluk-ku-e9dafe8d/"
-  },
-  {
-   "id": "ea30cf5e",
-   "title": "Yapay zeka teknolojilerinin kendi aralarında iletişim kurmasını sağlayan gizli dil: Neuralese",
-   "summary": "Microsoft Yönetim Kurulu Başkan Yardımcısı Smith'in, yapay zeka teknolojilerinin \"Neuralese\" isimli dilde birbirleriyle iletişim kurduğunu açıklaması, bu teknolojilerin insan denetiminin dışına çıkabileceğine ilişkin…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-teknolojilerinin-kendi-aralarinda-iletisim-kurmasini-saglayan-gizli-dil-neuralese/4153003",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T11:25:41+00:00",
-   "url": "/haber/yapay-zeka-teknolojilerinin-kendi-aralarinda-iletisim-kurmasini-saglay-ea30cf5e/"
-  },
-  {
    "id": "c9d9f6b4",
    "title": "A101'e göre yapay zeka işleri götürmeyecek",
    "summary": "A101'in teknolojiden sorumlu icra kurulu üyesi Bilal Genç, yapay zekanın çalışanlara etkisini ve tekno perakende vizyonunu SDNTV'de anlattı. Uygulamadaki öneri motoru ve elektrikli otomobil satışının dijital süreci de…",
@@ -396,17 +539,6 @@
    "category": "gundem",
    "date": "2026-12-09T11:19:28+00:00",
    "url": "/haber/dursun-ozbek-ten-aek-galatasaray-macindaki-hakem-kararlarina-ve-olayla-7d1b36d1/"
-  },
-  {
-   "id": "c46b9fe4",
-   "title": "AB mahkemesi Meta'nın hedefli reklam yasağına itirazını reddetti",
-   "summary": "Avrupa Birliği (AB) Genel Mahkemesi, ABD'li teknoloji şirketi Meta'nın Facebook ve Instagram kullanıcılarının kişisel verilerini hedefli reklamcılık amacıyla işlemesine yönelik kısıtlamalara karşı açtığı davayı reddetti.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/ab-mahkemesi-metanin-hedefli-reklam-yasagina-itirazini-reddetti/4152992",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T11:13:45+00:00",
-   "url": "/haber/ab-mahkemesi-meta-nin-hedefli-reklam-yasagina-itirazini-reddetti-c46b9fe4/"
   },
   {
    "id": "3b2c403b",
@@ -464,17 +596,6 @@
    "url": "/haber/google-pixel-11-aldilar-bos-kutu-geldi-4fdfe31d/"
   },
   {
-   "id": "d0d69c93",
-   "title": "Yargıtay'dan CHP kurultay davasındaki mutlak butlana ilişkin karar",
-   "summary": "Yargıtay 3. Hukuk Dairesi, CHP kurultay davasında \"mutlak butlan\" nedeniyle \"Özgür Özel ile parti yönetiminin tedbiren görevden uzaklaştırılması ve Kemal Kılıçdaroğlu ile yönetiminin görevi devralması\" kararına ilişkin…",
-   "link": "https://www.aa.com.tr/tr/gundem/yargitaydan-chp-kurultay-davasindaki-mutlak-butlana-iliskin-karar/4152985",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T11:06:24+00:00",
-   "url": "/haber/yargitay-dan-chp-kurultay-davasindaki-mutlak-butlana-iliskin-karar-d0d69c93/"
-  },
-  {
    "id": "a359a6fb",
    "title": "İran'da doğalgaz kıtlığı ve grip salgını nedeniyle kamu kurumları bir gün kapatıldı",
    "summary": "İran'da hükümet, İsrail ve ABD'yle savaş nedeniyle yakıt sıkıntısı ve grip salgını gerekçeleriyle bugün için kamu kurumlarını kapatma kararı aldı. Karar daha önce duyurulmamıştı.",
@@ -495,17 +616,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T10:57:00+00:00",
    "url": "/haber/hyundai-santa-fe-yenilendi-elestirilen-tasarim-degisti-ebaaf56d/"
-  },
-  {
-   "id": "7cac634b",
-   "title": "Gazze Sağlık Bakanlığı: Bir ay içinde 13 kişi soğuktan öldü",
-   "summary": "Gazze'de sert geçen kış ve yerlerinden edilmiş Filistinliler'in olumsuz yaşam koşulları can almaya devam ediyor. Gazze Sağlık Bakanlığı, bölgede son bir ayda 13 kişinin doğrudan ya da dolaylı şekilde şiddetli kış…",
-   "link": "https://www.bbc.com/turkce/articles/cm868v3qpw5yo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/644d/live/651740e0-f3bc-11f1-99b6-a35a62fa4264.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T10:45:57+00:00",
-   "url": "/haber/gazze-saglik-bakanligi-bir-ay-icinde-13-kisi-soguktan-oldu-7cac634b/"
   },
   {
    "id": "a2e9201e",
@@ -739,6 +849,17 @@
    "url": "/haber/frank-miller-hayatini-kaybetti-90a9d0c1/"
   },
   {
+   "id": "2db124c4",
+   "title": "Yağışlar İstanbul'un barajlarına yaradı: Son 10 yılın rekoru",
+   "summary": "Son dönemde yağışların artmasıyla İstanbul'un barajlarındaki su seviyesi yükseldi. İstanbul'a su sağlayan barajlardaki ortalama doluluk oranı yüzde 74,5'e yükselerek, son 10 yılın aynı dönemindeki en yüksek seviyesine…",
+   "link": "https://www.trthaber.com/haber/turkiye/yagislar-istanbulun-barajlarina-yaradi-son-10-yilin-rekoru-965954.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/istanbul-barajaa-2509858.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T09:22:00+00:00",
+   "url": "/haber/yagislar-istanbul-un-barajlarina-yaradi-son-10-yilin-rekoru-2db124c4/"
+  },
+  {
    "id": "dd284f49",
    "title": "Google, Android’deki AirDrop desteğini 70’ten fazla cihaza genişletti",
    "summary": "Geçtiğimiz yılın sonunda sürpriz bir adım atılmış ve Android telefonlar ile iPhone’lar arasında “Quick Share – AirDrop” temelli kablosuz dosya paylaşma dönemi başlamıştı. Süreci ilk olarak kendi geliştirdiği “Pixel 10”…",
@@ -849,17 +970,6 @@
    "url": "/haber/yapay-zeka-sirketi-anthropic-ten-kritik-karar-sifre-kirma-calismalari-2c2e2ca8/"
   },
   {
-   "id": "f2dcb2ee",
-   "title": "20. yıl iPhone tamamen camdan olabilir",
-   "summary": "Apple'ın ABD'de onaylanan yeni patenti, birbirine kaynaştırılmış cam parçalardan oluşan bir telefon gövdesini tanımlıyor. Ekran kenarlara doğru kıvrılıyor, kamera ise arka camın içindeki bir yuvaya yerleşiyor.",
-   "link": "https://shiftdelete.net/apple-cam-govde-patenti-20-yil-iphone",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/iphone-20-pro-kivrimli-ekran-kapak-1411.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-09T08:52:41+00:00",
-   "url": "/haber/20-yil-iphone-tamamen-camdan-olabilir-f2dcb2ee/"
-  },
-  {
    "id": "650165f4",
    "title": "Yargıtay'dan CHP'nin 'mutlak butlan' itirazına ret",
    "summary": "Yargıtay 3. Hukuk Dairesi, CHP kurultay davasında \"mutlak butlan\" nedeniyle \"Özgür Özel ile parti yönetiminin tedbiren görevden uzaklaştırılması ve Kemal Kılıçdaroğlu ile yönetiminin görevi devralması\" kararına ilişkin…",
@@ -891,28 +1001,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T08:36:15+00:00",
    "url": "/haber/karsan-dort-elektrikli-otobusunu-bus-simulator-27-ye-ekledi-f91b81ea/"
-  },
-  {
-   "id": "4fea664d",
-   "title": "Canva, tasarım süreçlerine yardımcı yeni yapay zeka ajanı Cora’yı kullanıma sundu",
-   "summary": "Canva, tasarım sürecinde kullanıcılara yardımcı olan yeni yapay zeka ajanı Cora’yı kullanıma sundu. 2.0 güncellemesiyle gelen asistanın yerini alan Cora, şirketin açıklamasına göre platformdaki yaratıcı araçları…",
-   "link": "https://www.log.com.tr/canva-tasarim-sureclerine-yardimci-yeni-yapay-zeka-ajani-corayi-kullanima-sundu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-24-19_FJKqX-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T08:31:54+00:00",
-   "url": "/haber/canva-tasarim-sureclerine-yardimci-yeni-yapay-zeka-ajani-cora-yi-kulla-4fea664d/"
-  },
-  {
-   "id": "c36a738d",
-   "title": "Yeni Parti lideri Özel, İmralı Heyeti'yle bir araya gelecek",
-   "summary": "DEM Parti İmralı Heyeti bugün saat 15.00’de Yeni Parti Genel Başkanı Özgür Özel ile bir araya gelecek. Görüşmede PKK lideri Abdullah Öcalan’ın Yeni Parti’ye yönelik İzleme Komisyonu çağrısının gündeme gelmesi bekleniyor.",
-   "link": "https://www.bbc.com/turkce/articles/cq3dg2z111pzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bd9/live/fb8c5790-f3a8-11f1-a094-5fdc692f3e33.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T08:30:27+00:00",
-   "url": "/haber/yeni-parti-lideri-ozel-imrali-heyeti-yle-bir-araya-gelecek-c36a738d/"
   },
   {
    "id": "272e5c5d",
@@ -948,39 +1036,6 @@
    "url": "/haber/samsung-tv-sahipleri-artik-konsol-almadan-gta-6-oynayabilecek-peki-nas-5be94cea/"
   },
   {
-   "id": "a289c956",
-   "title": "Testler Başladı: Samsung, Galaxy S28 ile Batarya Konusunda Sınırları Zorlayabilir",
-   "summary": "Yıllardır amiral gemisi telefonlarında 5.000 mAh sınırını aşmamakta direnen Samsung, 2028 yılında tanıtacağı Galaxy S28 serisiyle bu alışkanlığını kökten değiştirmeye hazırlanıyor. Güvenilir kaynaklardan sızan son test…",
-   "link": "https://www.webtekno.com/samsung-galaxy-s28-6000-mah-batarya-kapasitesi-h230260.html",
-   "image": "https://imgrosetta.webtekno.com/file/700651/700651-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-09T08:24:37+00:00",
-   "url": "/haber/testler-basladi-samsung-galaxy-s28-ile-batarya-konusunda-sinirlari-zor-a289c956/"
-  },
-  {
-   "id": "06ee816b",
-   "title": "Sepetli Vinçler 40 Metre Yükseklikte Nasıl Devrilmeden Çalışıyor?",
-   "summary": "Bir kamyon şasisine bağlı bomun ucunda, 40 metre yükseklikte rüzgara karşı sabit duran bir çalışma sepeti, aslında sürekli ölçüm yapan bir sistemin en görünür parçası. Hidrolik silindirler, açı ve yük sensörleri,…",
-   "link": "https://www.webtekno.com/sepetli-vincler-40-metre-yukseklikte-nasil-devrilmeden-calisiyor-h230125.html",
-   "image": "https://imgrosetta.webtekno.com/file/700282/700282-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-09T08:24:21+00:00",
-   "url": "/haber/sepetli-vincler-40-metre-yukseklikte-nasil-devrilmeden-calisiyor-06ee816b/"
-  },
-  {
-   "id": "03eac75d",
-   "title": "Google, 2026 Yılının Arama Trendleri’ni paylaştı",
-   "summary": "Google, bugün 2026 Yılının Arama Trendleri’ni paylaştı. Geride bırakmaya hazırladığımız yılın en çok yükseliş gösteren trend konularını, kişilerini ve sorularını gözler önüne seren şirket, arama trendleri kısmında…",
-   "link": "https://www.log.com.tr/google-2026-yilinin-arama-trendlerini-paylasti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-19-57_Mj5ye-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T08:23:51+00:00",
-   "url": "/haber/google-2026-yilinin-arama-trendleri-ni-paylasti-03eac75d/"
-  },
-  {
    "id": "04a5d0ba",
    "title": "İstanbul'da 112 ekiplerinin hayatlara dokunan mesaisinde her saniye önem taşıyor",
    "summary": "İstanbul'da gece gündüz demeden görev yapan 112 Acil Sağlık ekipleri, kimi zaman kalbi duran bir hastayı hayata döndürmek, kimi zaman trafik kazasında yaralanan bir vatandaşa ilk müdahaleyi yapmak için zamanla yarışıyor.",
@@ -1003,28 +1058,6 @@
    "url": "/haber/39-ilde-feto-operasyonu-60-tutuklama-e0661802/"
   },
   {
-   "id": "a49004df",
-   "title": "Çin'den Starship'e rakip dev roket: 30 motor ve yeniden kullanılabilir tasarım",
-   "summary": "Çin, yeni nesil ağır yük roketi Long March-9B'nin tam ölçekli motor bölümünü ilk kez sergiledi. İlk aşamasında 30 motor bulunacak roketin her iki aşamasının da yeniden kullanılması hedefleniyor.",
-   "link": "https://www.donanimhaber.com/cin-yeniden-kullanilabilir-dev-roketi-long-march-9b-yi-sergiledi--213935",
-   "image": "https://www.donanimhaber.com/images/images/haber/213935/1200x675cin-yeniden-kullanilabilir-dev-roketi-long-march-9b-yi-sergiledi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-09T08:00:00+00:00",
-   "url": "/haber/cin-den-starship-e-rakip-dev-roket-30-motor-ve-yeniden-kullanilabilir-a49004df/"
-  },
-  {
-   "id": "b8e7fced",
-   "title": "Bekir Bozdağ son yolculuğuna uğurlandı",
-   "summary": "Tedavi gördüğü hastanede 61 yaşında hayatını kaybeden eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ son yolculuğuna uğurlandı.",
-   "link": "https://www.trthaber.com/haber/gundem/bekir-bozdag-son-yolculuguna-ugurlandi-965938.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/bekir-bozdag-2509873.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-09T08:00:00+00:00",
-   "url": "/haber/bekir-bozdag-son-yolculuguna-ugurlandi-b8e7fced/"
-  },
-  {
    "id": "7dad17c6",
    "title": "Adana'da sürpriz uçuş felaketle bitmişti, eşi o anları anlattı: \"Aman Allah'ım diye bağırdı\"",
    "summary": "Adana'da doğum günü sürprizi olarak bindiği uçağın pervanesinin çarpması sonucu yaşamını yitiren Ersan Ulu Şan'ın eşi olay anında yaşananları anlattı.",
@@ -1045,17 +1078,6 @@
    "category": "gundem",
    "date": "2026-12-09T07:41:41+00:00",
    "url": "/haber/tilki-ailesi-palandoken-de-kayak-pistinde-gezintiye-cikti-852fcb72/"
-  },
-  {
-   "id": "8819125c",
-   "title": "Çin, otomotiv üretim teknolojisiyle yılda 100 bin kamikaze İHA üretmeyi hedefliyor",
-   "summary": "Çinli AVIC, otomotiv sektörünün seri üretim teknikleriyle geliştirilen CS-200 ve CS-500 adlı iki jet motorlu İHA'yı tanıttı. Şirket, üretim kapasitesini yılda 100 bin adede çıkarmayı hedefliyor.",
-   "link": "https://www.donanimhaber.com/cin-otomotiv-uretim-teknolojisiyle-yilda-100-bin-iha-uretecek--213936",
-   "image": "https://www.donanimhaber.com/images/images/haber/213936/1200x675cin-otomotiv-uretim-teknolojisiyle-yilda-100-bin-iha-uretecek.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-09T07:40:00+00:00",
-   "url": "/haber/cin-otomotiv-uretim-teknolojisiyle-yilda-100-bin-kamikaze-iha-uretmeyi-8819125c/"
   },
   {
    "id": "36040c44",
@@ -1089,28 +1111,6 @@
    "category": "gundem",
    "date": "2026-12-09T07:15:00+00:00",
    "url": "/haber/bakan-bayraktar-nijer-de-bu-hafta-ilk-altin-dokumu-gerceklestirilecek-ce2c19bb/"
-  },
-  {
-   "id": "22c77514",
-   "title": "Google, Yeni Görsel Üretim ve Düzenleme Modeli Nano Banana 3'ü Tanıttı",
-   "summary": "Google'ın tanıttığı yeni görsel modeli Nano Banana 3, nesne izolasyonu, katmanlı düzenleme ve 8K çözünürlük desteğiyle görsel üretimini geliştiriyor.",
-   "link": "https://www.webtekno.com/google-nano-banana-3-tanitti-h230257.html",
-   "image": "https://imgrosetta.webtekno.com/file/700625/700625-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-09T07:07:22+00:00",
-   "url": "/haber/google-yeni-gorsel-uretim-ve-duzenleme-modeli-nano-banana-3-u-tanitti-22c77514/"
-  },
-  {
-   "id": "d2f4035c",
-   "title": "Yarın kandil mi, ne kandili? 10 Aralık Regaip Kandili mi? 2026 dini günler takvimi",
-   "summary": "Üç ayların yarın başlayacak olmasıyla birlikte kandil tarihleri de araştırılmaya başladı. Diyanet İşleri Başkanlığı'nın dini günler takvimine göre Recep ayının birinci günü ve üç ayların ilk manevi gecesi aynı zamanda…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yarin-kandil-mi-ne-kandili-10-aralik-regaip-kandili-mi-2026-dini-gunler-takvimi-1754620",
-   "image": "https://images.ntv.com.tr/images/Adana-276832.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-09T06:08:23+00:00",
-   "url": "/haber/yarin-kandil-mi-ne-kandili-10-aralik-regaip-kandili-mi-2026-dini-gunle-d2f4035c/"
   },
   {
    "id": "fec0df04",
