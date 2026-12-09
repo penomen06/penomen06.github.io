@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:01:05.190094+00:00",
+ "updated": "2026-12-09T02:30:57.832966+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T02:00:00+00:00",
+   "date": "2026-12-09T02:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
+  },
+  {
+   "id": "58e8e471",
+   "title": "Kadıköy’de 14 katlı binada yangın. 23 kişi tahliye edildi",
+   "summary": "Kadıköy’de 14 katlı binanın 8’inci katında yangın çıktı. Yangına müdahale eden itfaiye ekipleri, binada mahsur kalan 23 kişiyi tahliye etti.",
+   "link": "https://www.ntv.com.tr/turkiye/kadikoyde-14-katli-binada-yangin-23-kisi-tahliye-edildi-1754594",
+   "image": "https://images.ntv.com.tr/images/KADIKOY’DE-14-KATLI-BINADA-CIKAN-YANGIN-_1649717_490642-606462.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T02:22:05+00:00",
+   "url": "/haber/kadikoy-de-14-katli-binada-yangin-23-kisi-tahliye-edildi-58e8e471/"
+  },
+  {
+   "id": "6556016e",
+   "title": "Asgari ücret mesaisinde ilk toplantı bugün",
+   "summary": "Yeni asgari ücreti belirleme çalışmalarında ilk toplantı, Çalışma ve Sosyal Güvenlik Bakanlığı ev sahipliğinde bugün yapılacak. Süreç doğrudan 8 milyona yakın çalışanı, dolaylı olarak ise toplumun genelini…",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-mesaisinde-ilk-toplanti-bugun-965890.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/asgari-ucret-kolaj-stok-2508071.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T02:15:00+00:00",
+   "url": "/haber/asgari-ucret-mesaisinde-ilk-toplanti-bugun-6556016e/"
   },
   {
    "id": "9526202e",
@@ -1036,17 +1058,6 @@
    "url": "/haber/ds-aralik-2026-fiyat-listesi-d61c75ae/"
   },
   {
-   "id": "71fb9e73",
-   "title": "\"Türk F-16'ları Somali'de hava saldırısı düzenledi\" iddiasına yalanlama",
-   "summary": "Dezenformasyonla Mücadele Merkezi, Türk F-16'larının Somali'nin Baydhabo şehrine hava saldırısı düzenlediği yönündeki iddiaların gerçeği yansıtmadığını açıkladı.",
-   "link": "https://www.ntv.com.tr/turkiye/turk-f-16lari-somalide-hava-saldirisi-duzenledi-iddiasina-yalanlama-1754545",
-   "image": "https://images.ntv.com.tr/images/2025_Aralik_hcbs6-708381.webp",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-08T12:07:07+00:00",
-   "url": "/haber/turk-f-16-lari-somali-de-hava-saldirisi-duzenledi-iddiasina-yalanlama-71fb9e73/"
-  },
-  {
    "id": "8ed245a1",
    "title": "Türk ve Gürcü emniyet güçlerinden ortak operasyon: 19 şüpheli yakalandı",
    "summary": "İçişleri Bakanı Mustafa Çiftçi, Türk ve Gürcü emniyet güçlerinin Gürcistan'da düzenlediği ortak operasyonda, yeni nesil suç örgütleri kapsamında ve çeşitli suçlardan aranan 8'i kırmızı bültenli toplam 19 şüphelinin…",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-08T05:18:00+00:00",
    "url": "/haber/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-515b451d/"
-  },
-  {
-   "id": "f1d7d5e2",
-   "title": "NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı",
-   "summary": "ABD Ulusal Havacılık ve Uzay Dairesi (NASA) \"geniş görüş alanına sahip\" Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı.",
-   "link": "https://www.trthaber.com/haber/dunya/nasa-nancy-grace-roman-uzay-teleskobunun-elde-ettigi-ilk-goruntuleri-yayinladi-965766.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/carina-nebula-complex-nasa-2509347.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-08T04:15:00+00:00",
-   "url": "/haber/nasa-nancy-grace-roman-uzay-teleskobu-nun-elde-ettigi-ilk-goruntuleri-f1d7d5e2/"
   },
   {
    "id": "5cf83740",
