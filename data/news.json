@@ -1,16 +1,247 @@
 {
- "updated": "2026-12-09T08:30:58.777274+00:00",
+ "updated": "2026-12-09T09:01:04.214598+00:00",
  "items": [
+  {
+   "id": "e940e682",
+   "title": "Google Meet’in faydalı özelliklerine Türkçe dil desteği eklendi",
+   "summary": "Google, Meet’in hem sanal hem de yüz yüze toplantılarda kullanılabilen “benim için not al” özelliğinin yanı sıra toplantı dökümleri ve toplantı kayıtları için otomatik oluşturulan altyazıların dil desteğini 8’den 25’e…",
+   "link": "https://www.log.com.tr/google-meetin-faydali-ozelliklerine-turkce-dil-destegi-eklendi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-46-35_O5iQ0-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:57:58+00:00",
+   "url": "/haber/google-meet-in-faydali-ozelliklerine-turkce-dil-destegi-eklendi-e940e682/"
+  },
+  {
+   "id": "2c2e2ca8",
+   "title": "Yapay zeka şirketi Anthropic’ten kritik karar: Şifre kırma çalışmaları yasaklandı",
+   "summary": "Anthropic, yapay zekanın şifreleme sistemlerini kıracak yöntemler geliştirmesini yasaklıyor. Yeni kısıtlamalar, şirketin güvenlik araştırmaları için onayladığı uzmanları da kapsıyor.",
+   "link": "https://www.donanimhaber.com/anthropic-ten-kritik-karar-sifre-kirma-calismalari-yasaklandi--213946",
+   "image": "https://www.donanimhaber.com/images/images/haber/213946/1200x675anthropic-ten-kritik-karar-sifre-kirma-calismalari-yasaklandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:55:49+00:00",
+   "url": "/haber/yapay-zeka-sirketi-anthropic-ten-kritik-karar-sifre-kirma-calismalari-2c2e2ca8/"
+  },
+  {
+   "id": "e197c913",
+   "title": "Japonya'da havalimanlarında yaşanan sistem arızaları uçuşlarda gecikme ve iptallere yol açtı",
+   "summary": "Japonya genelindeki birçok havalimanında yaşanan sistem arızalarının uçuşlarda gecikmelere ve iptallere neden olduğu bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/japonyada-havalimanlarinda-yasanan-sistem-arizalari-ucuslarda-gecikme-ve-iptallere-yol-acti/4152812",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:53:18+00:00",
+   "url": "/haber/japonya-da-havalimanlarinda-yasanan-sistem-arizalari-ucuslarda-gecikme-e197c913/"
+  },
+  {
+   "id": "f2dcb2ee",
+   "title": "20. yıl iPhone tamamen camdan olabilir",
+   "summary": "Apple'ın ABD'de onaylanan yeni patenti, birbirine kaynaştırılmış cam parçalardan oluşan bir telefon gövdesini tanımlıyor. Ekran kenarlara doğru kıvrılıyor, kamera ise arka camın içindeki bir yuvaya yerleşiyor.",
+   "link": "https://shiftdelete.net/apple-cam-govde-patenti-20-yil-iphone",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/iphone-20-pro-kivrimli-ekran-kapak-1411.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:52:41+00:00",
+   "url": "/haber/20-yil-iphone-tamamen-camdan-olabilir-f2dcb2ee/"
+  },
+  {
+   "id": "99fc5f57",
+   "title": "Milli sporcular, Dünya Okul Sporları Oyunları'nda 21 madalya elde etti",
+   "summary": "Dünya Okul Sporları Oyunları'nda Türkiye'yi temsil eden sporcular 3'ü altın, 21 madalya kazandı.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-sporcular-dunya-okul-sporlari-oyunlarinda-21-madalya-elde-etti/4152807",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:51:04+00:00",
+   "url": "/haber/milli-sporcular-dunya-okul-sporlari-oyunlari-nda-21-madalya-elde-etti-99fc5f57/"
+  },
+  {
+   "id": "85fc4a76",
+   "title": "İstanbul 2025'te kişi başına GSYH'de ilk sırada yer aldı",
+   "summary": "İstanbul, il düzeyinde yapılan hesaplamalara göre 1 milyon 142 bin 649 lirayla 2025'te kişi başına Gayri Safi Yurt İçi Hasıla (GSYH) listesinde ilk sıranın sahibi oldu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/istanbul-2025te-kisi-basina-gsyhde-ilk-sirada-yer-aldi/4152800",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:46:03+00:00",
+   "url": "/haber/istanbul-2025-te-kisi-basina-gsyh-de-ilk-sirada-yer-aldi-85fc4a76/"
+  },
+  {
+   "id": "8928a64c",
+   "title": "OpenAI, Dot’lara özel e-posta adresleri (Dotmail) verdi",
+   "summary": "ChatGPT’yi geliştiren OpenAI tarafından duyurulduğu üzere Dot’lara artık özel e-posta adresleri atanabiliyor. “@dotmail.com” uzantılı bu adresler sayesinde kişisel Dot’lara e-posta gönderilebiliyor, e-postayla yanıt…",
+   "link": "https://www.log.com.tr/openai-dotlara-ozel-e-posta-adresleri-dotmail-verdi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-38-19_4ceKD-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:43:22+00:00",
+   "url": "/haber/openai-dot-lara-ozel-e-posta-adresleri-dotmail-verdi-8928a64c/"
+  },
+  {
+   "id": "ce38d2a9",
+   "title": "ABD Donanması'nın 9 uçak gemisinde bu yıl 14 intihar vakası bildirildi",
+   "summary": "ABD Donanması'nın 9 uçak gemisi mürettebatı arasında bu yıl 14 intihar vakası bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-donanmasinin-9-ucak-gemisinde-bu-yil-14-intihar-vakasi-bildirildi/4152795",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:42:38+00:00",
+   "url": "/haber/abd-donanmasi-nin-9-ucak-gemisinde-bu-yil-14-intihar-vakasi-bildirildi-ce38d2a9/"
+  },
+  {
+   "id": "41a93a44",
+   "title": "ABD'de veri merkezleri tartışması, bu projeleri planlayan şirketlere yönelik soruşturmayla büyüyor",
+   "summary": "ABD'de 2025'ten bu yana sayıları giderek artan yapay zeka veri merkezleriyle ilgili tartışma, Kongrede başlatılan soruşturmayla büyüyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-veri-merkezleri-tartismasi-bu-projeleri-planlayan-sirketlere-yonelik-sorusturmayla-buyuyor/4152791",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:41:02+00:00",
+   "url": "/haber/abd-de-veri-merkezleri-tartismasi-bu-projeleri-planlayan-sirketlere-yo-41a93a44/"
+  },
+  {
+   "id": "1e552e9c",
+   "title": "FETÖ'ye yönelik 39 ildeki operasyonlar kapsamında 60 şüpheli tutuklandı",
+   "summary": "Fetullahçı Terör Örgütü'ne (FETÖ) yönelik 39 ilde düzenlenen operasyonlarda yakalanan 118 şüpheliden 60'ı tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/fetoye-yonelik-39-ildeki-operasyonlar-kapsaminda-60-supheli-tutuklandi/4152788",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:39:25+00:00",
+   "url": "/haber/feto-ye-yonelik-39-ildeki-operasyonlar-kapsaminda-60-supheli-tutukland-1e552e9c/"
+  },
+  {
+   "id": "c0329bbb",
+   "title": "İran'ın Semnan eyaletinde soğuk hava ve enerji tasarrufu nedeniyle eğitim kurumları tatil edildi",
+   "summary": "İran'ın kuzeyindeki Semnan eyaletinde, enerji tüketiminin yönetilmesi ve beklenen soğuk hava dalgasına karşı önlem alınması amacıyla tüm okullar, üniversiteler, yükseköğretim kurumları ve öğrenci yurtları 21 Aralık'a…",
+   "link": "https://www.aa.com.tr/tr/dunya/iranin-semnan-eyaletinde-soguk-hava-ve-enerji-tasarrufu-nedeniyle-egitim-kurumlari-tatil-edildi/4152786",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:37:54+00:00",
+   "url": "/haber/iran-in-semnan-eyaletinde-soguk-hava-ve-enerji-tasarrufu-nedeniyle-egi-c0329bbb/"
+  },
+  {
+   "id": "56ec4d65",
+   "title": "Hukukçulardan bina ve iş yeri önlerine duba koyanlara hapis uyarısı",
+   "summary": "Boş alanların kilitli duba, demir bariyer ve zincirlerle kapatılmasının kamuya açık alanların izinsiz işgali sayıldığı, idari para cezası gerektirdiği, trafik güvenliğini tehlikeye düşürmesi halinde ise adli…",
+   "link": "https://www.aa.com.tr/tr/gundem/hukukculardan-bina-ve-is-yeri-onlerine-duba-koyanlara-hapis-uyarisi/4152782",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:36:32+00:00",
+   "url": "/haber/hukukculardan-bina-ve-is-yeri-onlerine-duba-koyanlara-hapis-uyarisi-56ec4d65/"
+  },
+  {
+   "id": "f91b81ea",
+   "title": "Karsan, dört elektrikli otobüsünü Bus Simulator 27’ye ekledi",
+   "summary": "Karsan bugün e-ATAK, e-ATA 10, e-ATA 12 ve e-ATA 18 modellerinin “Karsan Bus Pack” kapsamında Bus Simulator 27’ye eklendiğini duyurdu. Bu konuda şirketten yapılan açıklamada, “Oyuncuların gerçek hayattaki otobüs…",
+   "link": "https://www.log.com.tr/karsan-dort-elektrikli-otobusunu-bus-simulator-27ye-ekledi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-32-47_jEQPw-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:36:15+00:00",
+   "url": "/haber/karsan-dort-elektrikli-otobusunu-bus-simulator-27-ye-ekledi-f91b81ea/"
+  },
+  {
+   "id": "3b086401",
+   "title": "Şirketlerin AR-GE harcamalarına 188 milyar liralık dolaylı kamu desteği",
+   "summary": "Türkiye'de özel sektöre sağlanan dolaylı AR-GE teşvikleri, 2025'te bir önceki yıla göre yüzde 63 artarak 188 milyar liraya ulaşırken, bu destekler özel sektörün toplam AR-GE harcamalarının yüzde 29,5'ini karşıladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/sirketlerin-ar-ge-harcamalarina-188-milyar-liralik-dolayli-kamu-destegi/4152781",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:35:18+00:00",
+   "url": "/haber/sirketlerin-ar-ge-harcamalarina-188-milyar-liralik-dolayli-kamu-desteg-3b086401/"
+  },
   {
    "id": "afa5e4c5",
    "title": "Yargıtay CHP'nin mutlak butlan davasında kararını verdi",
-   "summary": "Yargıtay 3. Hukuk Dairesi, CHP'nin 38'inci Olağan Kurultayı'na ilişkin verilen mutlak butlan kararına karşı yapılan başvuruyu usulden reddetti. Bu kararla Kemal Kılıçdaroğlu görevine devam edecek.",
+   "summary": "Yargıtay 3. Hukuk Dairesi, CHP'nin 38'inci Olağan Kurultayı'na ilişkin verilen mutlak butlan kararına karşı yapılan başvuruyu usulden reddetti.",
    "link": "https://www.ntv.com.tr/turkiye/yargitay-mutlak-butlan-kararini-verdi-1754667",
-   "image": "https://images.ntv.com.tr/son-dakika-gorselleri/son-kirmizi(6).jpg",
+   "image": "https://images.ntv.com.tr/images/KEMAL-KILIÇDAROĞLU-109467.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T08:30:04+00:00",
+   "date": "2026-12-09T08:34:33+00:00",
    "url": "/haber/yargitay-chp-nin-mutlak-butlan-davasinda-kararini-verdi-afa5e4c5/"
+  },
+  {
+   "id": "7ef0ad4b",
+   "title": "Vevo kapanıyor: 17 yıllık klip devri bitiyor",
+   "summary": "Büyük plak şirketlerinin müzik kliplerini YouTube'a taşıyan Vevo, faaliyetlerini 2027'nin ilk çeyreğinde sona erdiriyor. Sanatçıların kliplerinin akıbeti de netleşti.",
+   "link": "https://shiftdelete.net/vevo-kapaniyor-youtube-muzik-klipleri",
+   "image": "https://shiftdelete.net/static/img/content/26-12/09/vevo.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:32:03+00:00",
+   "url": "/haber/vevo-kapaniyor-17-yillik-klip-devri-bitiyor-7ef0ad4b/"
+  },
+  {
+   "id": "4fea664d",
+   "title": "Canva, tasarım süreçlerine yardımcı yeni yapay zeka ajanı Cora’yı kullanıma sundu",
+   "summary": "Canva, tasarım sürecinde kullanıcılara yardımcı olan yeni yapay zeka ajanı Cora’yı kullanıma sundu. 2.0 güncellemesiyle gelen asistanın yerini alan Cora, şirketin açıklamasına göre platformdaki yaratıcı araçları…",
+   "link": "https://www.log.com.tr/canva-tasarim-sureclerine-yardimci-yeni-yapay-zeka-ajani-corayi-kullanima-sundu/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-24-19_FJKqX-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:31:54+00:00",
+   "url": "/haber/canva-tasarim-sureclerine-yardimci-yeni-yapay-zeka-ajani-cora-yi-kulla-4fea664d/"
+  },
+  {
+   "id": "77b20948",
+   "title": "Google'da 2026'da en çok arananlar belli oldu",
+   "summary": "Google, Türkiye'de ve dünya genelinde yıl boyunca aramalarda en çok yükselen konuların listesini yayımladı. Türkiye listesinde futbolun arasına bir yapay zeka asistanı da girdi.",
+   "link": "https://shiftdelete.net/google-2026da-en-cok-arananlar",
+   "image": "https://ares.shiftdelete.net/2026/10/googlein-gizlilik-politikasi-degisikligi-drive-ve-gmail-verileri-reklamlarda-kullanilabilir.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T08:31:26+00:00",
+   "url": "/haber/google-da-2026-da-en-cok-arananlar-belli-oldu-77b20948/"
+  },
+  {
+   "id": "c1cea2e0",
+   "title": "DOSYA: Akademik ve Kültürel Boykot",
+   "summary": "Gazze'deki saldırıların ardından İsrail'e yönelik akademik ve kültürel boykot çağrıları dünya genelinde karşılık buluyor. Binlerce sanatçı ve akademisyen, İsrail'in ihlallerini örtbas etmesini engellemek için…",
+   "link": "https://www.aa.com.tr/tr/dunya/dosya-akademik-ve-kulturel-boykot/4152770",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:30:45+00:00",
+   "url": "/haber/dosya-akademik-ve-kulturel-boykot-c1cea2e0/"
+  },
+  {
+   "id": "c36a738d",
+   "title": "Yeni Parti lideri Özel, İmralı Heyeti'yle bir araya gelecek",
+   "summary": "DEM Parti İmralı Heyeti bugün saat 15.00’de Yeni Parti Genel Başkanı Özgür Özel ile bir araya gelecek. Görüşmede PKK lideri Abdullah Öcalan’ın Yeni Parti’ye yönelik İzleme Komisyonu çağrısının gündeme gelmesi bekleniyor.",
+   "link": "https://www.bbc.com/turkce/articles/cq3dg2z111pzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3bd9/live/fb8c5790-f3a8-11f1-a094-5fdc692f3e33.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-09T08:30:27+00:00",
+   "url": "/haber/yeni-parti-lideri-ozel-imrali-heyeti-yle-bir-araya-gelecek-c36a738d/"
+  },
+  {
+   "id": "12a98ac8",
+   "title": "Microsoft yöneticisinden yapay zeka güvenliği konusunda sayılı günlerin kaldığı uyarısı",
+   "summary": "Microsoft Yönetim Kurulu Başkan Yardımcısı ve Şirket Başkanı Brad Smith, yapay zeka güvenliği konusunda \"dünyanın zamanının dolmak üzere olduğu\" uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/microsoft-yoneticisinden-yapay-zeka-guvenligi-konusunda-sayili-gunlerin-kaldigi-uyarisi/4152768",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:30:01+00:00",
+   "url": "/haber/microsoft-yoneticisinden-yapay-zeka-guvenligi-konusunda-sayili-gunleri-12a98ac8/"
+  },
+  {
+   "id": "1ff897ad",
+   "title": "IEA Başkanı Birol: Elektrifikasyon enerji güvenliği politikası haline geldi",
+   "summary": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, özellikle Orta Doğu'daki savaşın ardından elektrifikasyonun küresel çapta enerji güvenliği politikası haline geldiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/iea-baskani-birol-elektrifikasyon-enerji-guvenligi-politikasi-haline-geldi/4152764",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:29:31+00:00",
+   "url": "/haber/iea-baskani-birol-elektrifikasyon-enerji-guvenligi-politikasi-haline-g-1ff897ad/"
   },
   {
    "id": "2a27a0e0",
@@ -22,6 +253,17 @@
    "category": "teknoloji",
    "date": "2026-12-09T08:28:16+00:00",
    "url": "/haber/amg-c-53-electric-alti-silindir-sesiyle-geldi-2a27a0e0/"
+  },
+  {
+   "id": "2358b656",
+   "title": "5 soruda Türk yapay zekası \"BİLGE\" ve \"açık model\" sistemi",
+   "summary": "Türk yapay zekası BİLGE'nin cuma günü kullanıma sunulması için geri sayım sürerken ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışacak modellerle kişisel verilerin güçlü şekilde…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/5-soruda-turk-yapay-zekasi-bilge-ve-acik-model-sistemi/4152763",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T08:27:44+00:00",
+   "url": "/haber/5-soruda-turk-yapay-zekasi-bilge-ve-acik-model-sistemi-2358b656/"
   },
   {
    "id": "272e5c5d",
@@ -79,26 +321,15 @@
    "url": "/haber/sepetli-vincler-40-metre-yukseklikte-nasil-devrilmeden-calisiyor-06ee816b/"
   },
   {
-   "id": "1006471a",
-   "title": "Güney Kore: Kuzey Kore, Doğu Denizi'ne doğru füze fırlattı",
-   "summary": "Güney Kore, Kuzey Kore'nin Doğu Denizi'ne doğru türü henüz belirlenemeyen bir füze fırlattığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/guney-kore-kuzey-kore-dogu-denizine-dogru-fuze-firlatti/4152757",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:24:06+00:00",
-   "url": "/haber/guney-kore-kuzey-kore-dogu-denizi-ne-dogru-fuze-firlatti-1006471a/"
-  },
-  {
-   "id": "cd6f2c55",
-   "title": "Google, 2026 Yılının Arama Trendleri’nin paylaştı",
-   "summary": "Google, bugün 2026 Yılının Arama Trendleri’nin paylaştı. Geride bırakmaya hazırladığımız yılın en çok yükselişi gösteren trend konularını, kişilerini ve sorularını gözler önüne seren şirket, arama trendlerinde kısmında…",
-   "link": "https://www.log.com.tr/google-2026-yilinin-arama-trendlerinin-paylasti/",
+   "id": "03eac75d",
+   "title": "Google, 2026 Yılının Arama Trendleri’ni paylaştı",
+   "summary": "Google, bugün 2026 Yılının Arama Trendleri’ni paylaştı. Geride bırakmaya hazırladığımız yılın en çok yükseliş gösteren trend konularını, kişilerini ve sorularını gözler önüne seren şirket, arama trendleri kısmında…",
+   "link": "https://www.log.com.tr/google-2026-yilinin-arama-trendlerini-paylasti/",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_11-19-57_Mj5ye-660x371.jpg",
    "source": "LOG Teknoloji Haberleri",
    "category": "teknoloji",
    "date": "2026-12-09T08:23:51+00:00",
-   "url": "/haber/google-2026-yilinin-arama-trendleri-nin-paylasti-cd6f2c55/"
+   "url": "/haber/google-2026-yilinin-arama-trendleri-ni-paylasti-03eac75d/"
   },
   {
    "id": "b5608f1b",
@@ -112,28 +343,6 @@
    "url": "/haber/bekir-bozdag-icin-tbmm-de-ilk-toren-b5608f1b/"
   },
   {
-   "id": "c4c1d91b",
-   "title": "Trabzonspor, Avrupa kupalarında 162. maçına çıkacak",
-   "summary": "UEFA Konferans Ligi'nde yarın Çekya'nın Jablonec takımıyla sahasında karşılaşacak Trabzonspor, Avrupa kupalarındaki 162. maçına çıkacak.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-avrupa-kupalarinda-162-macina-cikacak/4152755",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:21:14+00:00",
-   "url": "/haber/trabzonspor-avrupa-kupalarinda-162-macina-cikacak-c4c1d91b/"
-  },
-  {
-   "id": "0822d450",
-   "title": "Uzmanlara göre Almanya'nın İsrail'e silah satışını sürdürmesi, soykırımı önleme yükümlülüğüyle çelişiyor",
-   "summary": "Uluslararası hukuk uzmanları, Gazze'ye yönelik saldırıları sürerken İsrail’e yaklaşık bir milyar avro değerinde silah ihracatına onay veren Almanya'nın tutumunun uluslararası insancıl hukuk kurallarıyla çeliştiğini…",
-   "link": "https://www.aa.com.tr/tr/dunya/uzmanlara-gore-almanyanin-israile-silah-satisini-surdurmesi-soykirimi-onleme-yukumluluguyle-celisiyor/4152754",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:21:02+00:00",
-   "url": "/haber/uzmanlara-gore-almanya-nin-israil-e-silah-satisini-surdurmesi-soykirim-0822d450/"
-  },
-  {
    "id": "042433d8",
    "title": "Tarımsal yatırımların organize bölgelere yönlendirilmesi sağlanacak",
    "summary": "Tarım ve Orman Bakanlığı, tarımsal üretim ve tarıma dayalı sanayinin organize tarım bölgelerine (OTB) yönlendirilmesi için harekete geçti.",
@@ -143,28 +352,6 @@
    "category": "gundem",
    "date": "2026-12-09T08:19:41+00:00",
    "url": "/haber/tarimsal-yatirimlarin-organize-bolgelere-yonlendirilmesi-saglanacak-042433d8/"
-  },
-  {
-   "id": "d79d4f2b",
-   "title": "ABD'nin 2027 savunma bütçesi tasarısının son halinde İsrail ile işbirliği maddesi yer almadı",
-   "summary": "ABD Temsilciler Meclisi, 2027 Mali Yılı Ulusal Savunma Yetki Yasası (NDAA) düzenlemesindeki İsrail ile savunma işbirliğini ve istihbarat paylaşımını derinleştirmeye yönelik maddeyi, taslağın son metninden çıkardı.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-2027-savunma-butcesi-tasarisinin-son-halinde-israil-ile-isbirligi-maddesi-yer-almadi/4152752",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:19:18+00:00",
-   "url": "/haber/abd-nin-2027-savunma-butcesi-tasarisinin-son-halinde-israil-ile-isbirl-d79d4f2b/"
-  },
-  {
-   "id": "89aaa074",
-   "title": "İran Dışişleri Bakanı Erakçi: \"Mevcut krizin askeri yöntemlerle veya yaptırımlarla çözümü yok\"",
-   "summary": "İran Dışişleri Bakanı Abbas Erakçi, ABD-İsrail'in İran'a saldırılarıyla başlayan bölgedeki mevcut krizin askeri yöntemlerle veya yaptırımlarla çözülmeyeceğini, Irak'ın ve bölgenin sorunlarına diplomasiden başka çözüm…",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-mevcut-krizin-askeri-yontemlerle-veya-yaptirimlarla-cozumu-yok/4152748",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:17:27+00:00",
-   "url": "/haber/iran-disisleri-bakani-erakci-mevcut-krizin-askeri-yontemlerle-veya-yap-89aaa074/"
   },
   {
    "id": "594b92e5",
@@ -189,28 +376,6 @@
    "url": "/haber/39-ilde-feto-operasyonu-60-tutuklama-e0661802/"
   },
   {
-   "id": "c55c60e4",
-   "title": "Tüketici Hakları Derneğinden araç kiralama yönetmeliğine destek",
-   "summary": "Tüketici Hakları Derneği Genel Başkanı Ergün Kılıç, araç kiralama sektörüne yönelik yeni düzenlemeyi tüketici haklarının korunması açısından önemli bulduklarını ancak etkin kamu denetimi ve caydırıcı yaptırımlar…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tuketici-haklari-derneginden-arac-kiralama-yonetmeligine-destek/4152742",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:15:18+00:00",
-   "url": "/haber/tuketici-haklari-derneginden-arac-kiralama-yonetmeligine-destek-c55c60e4/"
-  },
-  {
-   "id": "2c9bd2cc",
-   "title": "Türkiye bilardoda gelecek yıl dünya ve Avrupa şampiyonalarına ev sahipliği yapacak",
-   "summary": "Türkiye Bilardo Federasyonu Başkanı Ersan Ercan, gelecek yıl dünya ve Avrupa şampiyonalarına ev sahipliği yapacaklarını söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/turkiye-bilardoda-gelecek-yil-dunya-ve-avrupa-sampiyonalarina-ev-sahipligi-yapacak/4152740",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:12:05+00:00",
-   "url": "/haber/turkiye-bilardoda-gelecek-yil-dunya-ve-avrupa-sampiyonalarina-ev-sahip-2c9bd2cc/"
-  },
-  {
    "id": "3a9f6851",
    "title": "Karikatürist ve oyuncu Hasan Kaçan, sanatçının toplum karşısındaki rolünü değerlendirdi",
    "summary": "Karikatürist ve oyuncu Hasan Kaçan, sanatın \"teşhis\" mekanizması olduğunu belirterek, \"Biz yolunda gitmeyen ya da güzel, olumlu, olumsuz bir şeyi sanatçı olarak teşhis edebiliriz. Tedavisi ise o konunun uzmanları…",
@@ -220,17 +385,6 @@
    "category": "gundem",
    "date": "2026-12-09T08:11:57+00:00",
    "url": "/haber/karikaturist-ve-oyuncu-hasan-kacan-sanatcinin-toplum-karsisindaki-rolu-3a9f6851/"
-  },
-  {
-   "id": "a7531ab4",
-   "title": "Belçika'nın İsrail'e yönelik silah ambargosunun delindiği iddiaları mercek altında",
-   "summary": "Belçika'nın İsrail'e yönelik askeri malzeme transit geçişi yasağının yüzlerce sevkiyatta delinmiş olabileceğine ilişkin bulgular, ülkedeki denetim mekanizmalarının yetersizliğini gündeme taşıdı.",
-   "link": "https://www.aa.com.tr/tr/dunya/belcikanin-israile-yonelik-silah-ambargosunun-delindigi-iddialari-mercek-altinda/4152738",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:11:18+00:00",
-   "url": "/haber/belcika-nin-israil-e-yonelik-silah-ambargosunun-delindigi-iddialari-me-a7531ab4/"
   },
   {
    "id": "246caadc",
@@ -244,39 +398,6 @@
    "url": "/haber/anayasa-mahkemesi-nin-yeni-baskani-belli-oldu-246caadc/"
   },
   {
-   "id": "836a984d",
-   "title": "Çekici ihracatında yıl bitmeden 2,2 milyar dolarla rekor geldi",
-   "summary": "Türkiye'nin ocak-kasım döneminde yaptığı çekici ihracatı 2 milyar 209 milyon 914 bin dolarla Cumhuriyet tarihinin en yüksek seviyesine çıktı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/cekici-ihracatinda-yil-bitmeden-2-2-milyar-dolarla-rekor-geldi/4152737",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:10:33+00:00",
-   "url": "/haber/cekici-ihracatinda-yil-bitmeden-2-2-milyar-dolarla-rekor-geldi-836a984d/"
-  },
-  {
-   "id": "072daf70",
-   "title": "Aile Yılı'nda başlayan konut destekleri yeni uygulamalarla genişliyor",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, sosyal konut kampanyalarıyla çok çocuklu ailelerin ev sahibi olmasını kolaylaştırırken kiralık sosyal konutlarda çocuk sahibi olan genç evli çiftlere kira artışı…",
-   "link": "https://www.aa.com.tr/tr/gundem/aile-yilinda-baslayan-konut-destekleri-yeni-uygulamalarla-genisliyor/4152735",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:08:23+00:00",
-   "url": "/haber/aile-yili-nda-baslayan-konut-destekleri-yeni-uygulamalarla-genisliyor-072daf70/"
-  },
-  {
-   "id": "06c69d98",
-   "title": "DSÖ, menenjit vakalarının arttığı Gazze'de acil iyileştirmeler yapılmaması halinde yeni salgınlardan endişeli",
-   "summary": "Dünya Sağlık Örgütü (DSÖ) Sözcüsü Tarik Jasarevic, Gazze'de menenjit vakalarının arttığını ve bu durumdan en fazla bebeklerin etkilendiğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/dso-menenjit-vakalarinin-arttigi-gazzede-acil-iyilestirmeler-yapilmamasi-halinde-yeni-salginlardan-endiseli/4152732",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:07:17+00:00",
-   "url": "/haber/dso-menenjit-vakalarinin-arttigi-gazze-de-acil-iyilestirmeler-yapilmam-06c69d98/"
-  },
-  {
    "id": "f57e40f7",
    "title": "Ferrari Luce için CEO'dan itiraf geldi",
    "summary": "Ferrari CEO'su Benedetto Vigna, Ferrari Luce rengi konusunda lansmanda yanlış seçim yapıldığını kabul etti. Vigna, eleştirilere rağmen ilk elektrikli Ferrari'nin tasarımını savunmayı sürdürüyor.",
@@ -286,28 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T08:04:52+00:00",
    "url": "/haber/ferrari-luce-icin-ceo-dan-itiraf-geldi-f57e40f7/"
-  },
-  {
-   "id": "f4905f05",
-   "title": "Teknoloji dünyasının önde gelen isimleri yapay zekanın kontrolsüz gelişimine karşı uyarıyor",
-   "summary": "Yapay zeka teknolojilerinin kontrolsüz gelişmesinin insanlık için varoluşsal riskler oluşturabileceğine dikkati çeken teknoloji şirketlerinin yöneticileri, kontrol kaybı, siber saldırılar ve toplumsal çalkantılara karşı…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/teknoloji-dunyasinin-onde-gelen-isimleri-yapay-zekanin-kontrolsuz-gelisimine-karsi-uyariyor/4152728",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:04:44+00:00",
-   "url": "/haber/teknoloji-dunyasinin-onde-gelen-isimleri-yapay-zekanin-kontrolsuz-geli-f4905f05/"
-  },
-  {
-   "id": "594a443a",
-   "title": "Basketbol Avrupa Ligi'nde Türk derbisi heyecanı yaşanacak",
-   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Fenerbahçe Tarfin, yarın Anadolu Efes'i konuk edecek.",
-   "link": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-turk-derbisi-heyecani-yasanacak/4152726",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T08:03:23+00:00",
-   "url": "/haber/basketbol-avrupa-ligi-nde-turk-derbisi-heyecani-yasanacak-594a443a/"
   },
   {
    "id": "a49004df",
@@ -321,15 +420,15 @@
    "url": "/haber/cin-den-starship-e-rakip-dev-roket-30-motor-ve-yeniden-kullanilabilir-a49004df/"
   },
   {
-   "id": "1b0e386c",
-   "title": "Bekir Bozdağ son yolculuğuna uğurlanıyor",
-   "summary": "Vefat eden eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ için Meclis'te cenaze töreni düzenleniyor. Törene Cumhurbaşkanı Recep Tayyip Erdoğan da katılıyor.",
-   "link": "https://www.trthaber.com/haber/gundem/bekir-bozdag-son-yolculuguna-ugurlaniyor-965938.html",
+   "id": "5a447016",
+   "title": "Bekir Bozdağ son yolculuğuna uğurlanıyor: İlk tören Meclis'te",
+   "summary": "Vefat eden eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ için Meclis'te cenaze töreni düzenlendi. Törene Cumhurbaşkanı Recep Tayyip Erdoğan da katılıyor.",
+   "link": "https://www.trthaber.com/haber/gundem/bekir-bozdag-son-yolculuguna-ugurlaniyor-ilk-toren-mecliste-965938.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/bekir-bozdag-cenaze-2509771.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-09T08:00:00+00:00",
-   "url": "/haber/bekir-bozdag-son-yolculuguna-ugurlaniyor-1b0e386c/"
+   "url": "/haber/bekir-bozdag-son-yolculuguna-ugurlaniyor-ilk-toren-meclis-te-5a447016/"
   },
   {
    "id": "7dad17c6",
@@ -552,17 +651,6 @@
    "url": "/haber/samsung-telefon-uretimi-2027-de-azaliyor-1fba33de/"
   },
   {
-   "id": "32af4da6",
-   "title": "Yenilenen Hyundai Santa Fe resmi olarak tanıtıldı",
-   "summary": "Bir makyaj operasyonundan geçirilen Hyundai Santa Fe, şirketin güncel tasarım çizgisini takip eden keskin hatları ve iddialı LED aydınlatmalarıyla dikkat çekiyor. Hyundai’nin yeni nesil araçlarında karşımıza çıkan…",
-   "link": "https://www.log.com.tr/yenilenen-hyundai-santa-fe-resmi-olarak-tanitildi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_10-04-28_s4FeL-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T07:08:02+00:00",
-   "url": "/haber/yenilenen-hyundai-santa-fe-resmi-olarak-tanitildi-32af4da6/"
-  },
-  {
    "id": "22c77514",
    "title": "Google, Yeni Görsel Üretim ve Düzenleme Modeli Nano Banana 3'ü Tanıttı",
    "summary": "Google'ın tanıttığı yeni görsel modeli Nano Banana 3, nesne izolasyonu, katmanlı düzenleme ve 8K çözünürlük desteğiyle görsel üretimini geliştiriyor.",
@@ -596,28 +684,6 @@
    "url": "/haber/tesla-dan-yil-sonunda-dev-guncelleme-fsd-v15-grok-ve-dahasi-de2cc03f/"
   },
   {
-   "id": "477c3360",
-   "title": "Tamamen elektrikli “Mercedes-AMG C53 Electric” görücüye çıkarıldı",
-   "summary": "Tamamen elektrikli Mercedes-AMG C53 Electric, iki ayrı elektrik motoru aracılığıyla 671 beygir güç ve 1.080 Nm tork üretiyor. 0’dan 97 km/sa hıza 3,1 saniyede çıkabilen model, AMG Dynamic Plus ile 250 km/sa hıza kadar…",
-   "link": "https://www.log.com.tr/tamamen-elektrikli-mercedes-amg-c53-electric-gorucuye-cikarildi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_09-54-37_1K4uA-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T06:57:06+00:00",
-   "url": "/haber/tamamen-elektrikli-mercedes-amg-c53-electric-gorucuye-cikarildi-477c3360/"
-  },
-  {
-   "id": "13032618",
-   "title": "Galatasaray AEK deplasmanından beraberlikle döndü: 3-3",
-   "summary": "Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı hafta maçında Yunan temsilcisi AEK ile deplasmanda oynayacak",
-   "link": "https://www.bbc.com/turkce/articles/cr62yxwp5jdyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/278c/live/a2a1ba70-f34f-11f1-8968-a1a462b8c8fa.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T06:50:08+00:00",
-   "url": "/haber/galatasaray-aek-deplasmanindan-beraberlikle-dondu-3-3-13032618/"
-  },
-  {
    "id": "f35c7c45",
    "title": "Steam Türkiye'de En Çok Satan Oyunlar Açıklandı [1-8 Aralık 2026]",
    "summary": "Steam, Türkiye'de geçen hafta boyunca en çok satan oyunları açıkladı.",
@@ -638,28 +704,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T06:46:04+00:00",
    "url": "/haber/hafiza-doldu-derdi-bitiyor-whatsapp-a-telefon-hafizasini-rahatlatacak-e56e90c5/"
-  },
-  {
-   "id": "8d4aa175",
-   "title": "Microsoft Başkanı: “Kendi dilini dahi icat eden yapay zeka üzerindeki kontrolü şimdiden kaybettik”",
-   "summary": "Microsoft Başkanı Brad Smith, katıldığı bir etkinlikte yapay zekaya ilişkin endişe verici açıklamalarda bulundu. “İnsanlık olarak kendi yarattığımız yapay zeka üzerindeki kontrolü kaybettik.” diyen Smith, yapay zeka…",
-   "link": "https://www.log.com.tr/microsoft-baskani-kendi-dilini-dahi-icat-eden-yapay-zeka-uzerindeki-kontrolu-simdiden-kaybettik/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_09-42-23_SVC0n-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T06:44:25+00:00",
-   "url": "/haber/microsoft-baskani-kendi-dilini-dahi-icat-eden-yapay-zeka-uzerindeki-ko-8d4aa175/"
-  },
-  {
-   "id": "49fdf98c",
-   "title": "Firefox, dahili VPN’i iPhone uygulamasına da getirdi",
-   "summary": "Firefox’un resmi iPhone uygulaması artık aylık 5 GB’a kadar ücretsiz dahili VPN ile geliyor. Her ülkede kullanılamayan bu güzel özellik, Android sürümüne temmuz ayında getirilmişti. Dahili VPN için hesap girişini…",
-   "link": "https://www.log.com.tr/firefox-dahili-vpni-iphone-uygulamasina-da-getirdi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_09-21-08_rZCVY-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T06:30:02+00:00",
-   "url": "/haber/firefox-dahili-vpn-i-iphone-uygulamasina-da-getirdi-49fdf98c/"
   },
   {
    "id": "d2f4035c",
@@ -948,17 +992,6 @@
    "url": "/haber/gigabyte-dan-uc-farkli-yenileme-hizina-sahip-oyuncu-monitoru-4a83d881/"
   },
   {
-   "id": "4cfaece6",
-   "title": "Elden Ring PC Remaster modu yayınlandı",
-   "summary": "Elden Ring için hazırlanan PC Remaster modu, oyuna ışın izlemeli aydınlatma ve yansımalar ekliyor. Mod, ışın izleme desteği olmayan ekran kartlarında da grafik iyileştirmeleri sunuyor.",
-   "link": "https://shiftdelete.net/elden-ring-pc-remaster-modu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/elden-ring-pc-remaster-mod-kapak-0812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T20:13:14+00:00",
-   "url": "/haber/elden-ring-pc-remaster-modu-yayinlandi-4cfaece6/"
-  },
-  {
    "id": "642c027c",
    "title": "Suriye'de yönetim değişikliğinin ikinci yılı: Türkiye'yle ilişkiler nasıl gelişti?",
    "summary": "Beşar Esad yönetiminin devrilmesinin ardından geçen iki yılda Türkiye ile yeni Suriye yönetimi arasındaki ilişkiler; güvenlik iş birliği, enerji ve yeniden imar adımları ile bölgesel dengeler ekseninde şekillendi. İki…",
@@ -992,17 +1025,6 @@
    "url": "/haber/yeni-lens-teknolojisi-telefonlarin-kamera-cikintisini-azaltabilir-dcc9cad1/"
   },
   {
-   "id": "d1bb91c7",
-   "title": "Epic Games'te iki oyun daha ücretsiz oldu",
-   "summary": "Epic Games Store'da normalde 76'şar TL'ye satılan Zi ve Julai ücretsiz oldu. Bilim kurgu temalı iki nişancı oyununu 14 Aralık 22:00'ye kadar hesabınıza ekleyebilirsiniz.",
-   "link": "https://shiftdelete.net/epic-games-ucretsiz-oyun-zi-julai",
-   "image": "https://ares.shiftdelete.net/2026/07/haftanin-ucretsiz-epic-games-store-oyunlari-erisime-acildi.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T19:29:15+00:00",
-   "url": "/haber/epic-games-te-iki-oyun-daha-ucretsiz-oldu-d1bb91c7/"
-  },
-  {
    "id": "503a0770",
    "title": "Çin, makine ticaretinde tarihinde ilk kez Almanya’yı geçti",
    "summary": "Alman sanayisinin en güçlü olduğu sektörlerden makine üretiminde dengeler değişiyor. Çinli üreticilerin yükselişiyle iki ülke arasındaki ticarette ilk kez Almanya aleyhine bir tablo ortaya çıkabilir.",
@@ -1014,17 +1036,6 @@
    "url": "/haber/cin-makine-ticaretinde-tarihinde-ilk-kez-almanya-yi-gecti-503a0770/"
   },
   {
-   "id": "4d144a0e",
-   "title": "Kasım ayında en çok indirilen PS5 oyunları belli oldu",
-   "summary": "Grand Theft Auto VI, PlayStation Store'un kasım ayı indirme listesinde ABD, Kanada ve Avrupa'da zirveye yerleşti. PS4 listesinin ilk sırasında ise Red Dead Redemption 2 var.",
-   "link": "https://shiftdelete.net/en-cok-indirilen-ps5-oyunlari-kasim-2026",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/playstation-kasim-2026-indirme-kapak-0812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T19:12:39+00:00",
-   "url": "/haber/kasim-ayinda-en-cok-indirilen-ps5-oyunlari-belli-oldu-4d144a0e/"
-  },
-  {
    "id": "f030048c",
    "title": "Yeni Godzilla x Kong filminden beklenen fragman geldi",
    "summary": "Godzilla ve King Kong, yeni bir filmle sinemalara geri dönmeye hazırlanıyor. Önümüzdeki yıl vizyona girecek Godzilla x Kong: Supernova filminden ilk fragman yayınlandı.",
@@ -1034,17 +1045,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T19:00:00+00:00",
    "url": "/haber/yeni-godzilla-x-kong-filminden-beklenen-fragman-geldi-f030048c/"
-  },
-  {
-   "id": "e4c6ce8f",
-   "title": "Google Nano Banana 3 tanıtıldı: Görsellerde hassas düzenleme dönemi başlıyor",
-   "summary": "Nesne bazlı düzenleme, katman desteği, şeffaf arka plan ve 8K çözünürlüğe kadar yükseltme özellikleriyle gelen Google Nano Banana 3, kullanıcılara görseller üzerinde daha fazla kontrol sunuyor.",
-   "link": "https://www.donanimhaber.com/google-nano-banana-3-tanitildi-gorsellerde-hassas-duzenleme--213931",
-   "image": "https://www.donanimhaber.com/images/images/haber/213931/1200x675google-nano-banana-3-tanitildi-gorsellerde-hassas-duzenleme.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-08T18:35:00+00:00",
-   "url": "/haber/google-nano-banana-3-tanitildi-gorsellerde-hassas-duzenleme-donemi-bas-e4c6ce8f/"
   },
   {
    "id": "e63456ec",
