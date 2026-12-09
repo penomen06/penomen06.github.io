@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-09T19:30:56.607167+00:00",
+ "updated": "2026-12-09T20:01:04.981101+00:00",
  "items": [
+  {
+   "id": "e3d0eabe",
+   "title": "Siber Güvenlik Başkanlığı’ndan kritik siber güvenlik uyarısı",
+   "summary": "Türkiye Cumhuriyeti Siber Güvenlik Başkanlığı, bugün Microsoft .NET Framework üzerinde çalışan ASP.NET uygulamalarını etkileyen ve “NemesIIS” olarak adlandırılan, CVE-2026-142748 kodlu kritik seviyede bir uzaktan kod…",
+   "link": "https://www.log.com.tr/siber-guvenlik-baskanligindan-kritik-siber-guvenlik-uyarisi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/10/2026-10-22_08-48-01_8DQiZ-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-09T19:59:28+00:00",
+   "url": "/haber/siber-guvenlik-baskanligi-ndan-kritik-siber-guvenlik-uyarisi-e3d0eabe/"
+  },
+  {
+   "id": "f4b57af4",
+   "title": "FBI Direktörü Patel'in Moskova'yı gizlice ziyaret ettiği belirtildi",
+   "summary": "ABD Federal Soruşturma Bürosu (FBI) Direktörü Kash Patel'in, Rus yetkililerle görüşmek üzere Moskova'ya gizli ziyaret düzenlediği vurgulandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/fbi-direktoru-patelin-moskovayi-gizlice-ziyaret-ettigi-belirtildi/4153661",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T19:55:31+00:00",
+   "url": "/haber/fbi-direktoru-patel-in-moskova-yi-gizlice-ziyaret-ettigi-belirtildi-f4b57af4/"
+  },
+  {
+   "id": "37d1da63",
+   "title": "Teknoloji fuarı GITEX, Türkiye'ye yönelen firma sayısını yüzde 50'nin üzerinde artırmayı planlıyor",
+   "summary": "GITEX, 2026'da İstanbul'da düzenlenen etkinliğin başarısının ardından Türkiye'ye gelmeyi planlayan yerli ve uluslararası şirket sayısını yüzde 50'nin üzerinde artırmayı planlıyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/teknoloji-fuari-gitex-turkiyeye-yonelen-firma-sayisini-yuzde-50nin-uzerinde-artirmayi-planliyor/4153659",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T19:54:07+00:00",
+   "url": "/haber/teknoloji-fuari-gitex-turkiye-ye-yonelen-firma-sayisini-yuzde-50-nin-u-37d1da63/"
+  },
+  {
+   "id": "b26d55a5",
+   "title": "PlayStation Plus PC uygulaması kapanıyor",
+   "summary": "Sony, PlayStation Plus Premium üyelerinin oyunları buluttan bilgisayara aktarmasını sağlayan PC uygulamasının fişini çekiyor. Akışla oynadığınız oyunların kayıtlarını kaybetmemek için birkaç adım atmanız gerekiyor.",
+   "link": "https://shiftdelete.net/playstation-plus-pc-uygulamasi-kapaniyor",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/playstation-portal-cloud-streaming-cover-en-0912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T19:50:08+00:00",
+   "url": "/haber/playstation-plus-pc-uygulamasi-kapaniyor-b26d55a5/"
+  },
+  {
+   "id": "b0705917",
+   "title": "BM'den İsrail'e kış şartları altındaki Gazze'ye yardım girişine acilen izin vermesi çağrısı",
+   "summary": "BM, İsrail'e Gazze'ye daha fazla malzeme girişine acilen izin vermesi çağrısını yineleyerek, bölgenin %65'ini kapsayan ve sel riski düşük yüksek alanları içeren \"Sarı Hat\" ötesindeki erişim kısıtlamalarının…",
+   "link": "https://www.aa.com.tr/tr/dunya/bmden-israile-kis-sartlari-altindaki-gazzeye-yardim-girisine-acilen-izin-vermesi-cagrisi/4153651",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T19:48:00+00:00",
+   "url": "/haber/bm-den-israil-e-kis-sartlari-altindaki-gazze-ye-yardim-girisine-acilen-b0705917/"
+  },
+  {
+   "id": "829ab9ce",
+   "title": "Borsa İstanbul'dan takas süresinin kısaltılmasına dair açıklama",
+   "summary": "Borsa İstanbul Pay Piyasasında takas süresinin bir gün (T+1) olarak uygulanmasına ilişkin geçişin Avrupa Birliği ile uyumlu olacak şekilde ve aynı tarihte gerçekleştirilmesi hedeflendiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-istanbuldan-takas-suresinin-kisaltilmasina-dair-aciklama-/4153649",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T19:46:50+00:00",
+   "url": "/haber/borsa-istanbul-dan-takas-suresinin-kisaltilmasina-dair-aciklama-829ab9ce/"
+  },
+  {
+   "id": "4c311e98",
+   "title": "Bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
+   "summary": "Bitcoin, geçen hafta yaşadığı sert düşüşün ardından toparlanmasını sürdürerek 50 bin doların üzerine çıktı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti/4153644",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T19:43:19+00:00",
+   "url": "/haber/bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti-4c311e98/"
+  },
+  {
+   "id": "d9fae874",
+   "title": "Sonic 4 fragmanı yayınlandı: 2027'de geliyor",
+   "summary": "Önümüzdeki yıl çıkacak Sonic 4 filminin resmi fragmanı yayınlandı. Yeni filmde Jim Carrey'nin yanı sıra Keanu Reeves ve Idris Elba gibi ünlü isimler de Sonic'in macerasına dâhil olacak.",
+   "link": "https://www.donanimhaber.com/sonic-4-fragmani-yayinlandi--213972",
+   "image": "https://www.donanimhaber.com/images/images/haber/213972/1200x675sonic-4-fragmani-yayinlandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-09T19:41:00+00:00",
+   "url": "/haber/sonic-4-fragmani-yayinlandi-2027-de-geliyor-d9fae874/"
+  },
+  {
+   "id": "b22b8ac5",
+   "title": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ülke genelinde tarama başlatıldı",
+   "summary": "Siber Güvenlik Başkanlığı, Microsoft altyapısında çalışan uygulamaları etkileyen kritik bir güvenlik açığı nedeniyle ülke genelinde tarama başlatıldığını duyurdu.",
+   "link": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743",
+   "image": "https://images.ntv.com.tr/images/sibergüvenlik-791822.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T19:34:58+00:00",
+   "url": "/haber/siber-guvenlik-baskanligi-ndan-kritik-uyari-ulke-genelinde-tarama-basl-b22b8ac5/"
+  },
   {
    "id": "41d66670",
    "title": "2026'nın en çok indirilen iPhone uygulamaları",
@@ -46,15 +145,15 @@
    "url": "/haber/cagla-tugaltay-cinayeti-sorusturmasinda-gozaltina-alinan-supheli-sayis-9e01a38f/"
   },
   {
-   "id": "635b3874",
-   "title": "ABD Merkez Bankası, politika faizini beklentiler doğrultusunda yüzde 4-4,25 aralığına yükseltti",
-   "summary": "ABD Merkez Bankası, politika faizini beklentiler doğrultusunda 25 baz puan artırarak yüzde 4-4,25 aralığına yükseltti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abd-merkez-bankasi-politika-faizini-beklentiler-dogrultusunda-yuzde-4-4-25-araligina-yukseltti/4153605",
+   "id": "91280a38",
+   "title": "Fed, faiz oranını 25 baz puan artırdı",
+   "summary": "ABD Merkez Bankası (Fed) bu yılın son para politikası toplantısında politika faizini beklentiler doğrultusunda 25 baz puan artırarak yüzde 4-4,25 aralığına yükseltti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/fed-faiz-oranini-25-baz-puan-artirdi/4153605",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-09T19:05:37+00:00",
-   "url": "/haber/abd-merkez-bankasi-politika-faizini-beklentiler-dogrultusunda-yuzde-4-635b3874/"
+   "url": "/haber/fed-faiz-oranini-25-baz-puan-artirdi-91280a38/"
   },
   {
    "id": "cec54e0a",
@@ -88,17 +187,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T18:57:00+00:00",
    "url": "/haber/iea-elektrifikasyonun-onundeki-en-buyuk-soruna-odaklandi-elektrik-fiya-7eb8a056/"
-  },
-  {
-   "id": "b22b8ac5",
-   "title": "Siber Güvenlik Başkanlığından kritik uyarı: Ülke genelinde tarama başlatıldı",
-   "summary": "Siber Güvenlik Başkanlığı, Microsoft altyapısında çalışan uygulamaları etkileyen kritik bir güvenlik açığı nedeniyle ülke genelinde tarama başlatıldığını duyurdu.",
-   "link": "https://www.ntv.com.tr/turkiye/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-1754743",
-   "image": "https://images.ntv.com.tr/images/sibergüvenlik-791822.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-09T18:54:18+00:00",
-   "url": "/haber/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-basla-b22b8ac5/"
   },
   {
    "id": "54512be2",
@@ -189,17 +277,6 @@
    "url": "/haber/acik-kaynakli-yapay-zeka-kimi-siber-saldirilarda-claude-mythos-5-seviy-f4d36bf4/"
   },
   {
-   "id": "0d94e05d",
-   "title": "ABD Başkanı Trump, Suriye Özgürlük Günü'nün 2. yıl dönümü dolayısıyla Suriye Cumhurbaşkanı Şara'yı tebrik etti",
-   "summary": "ABD Başkanı Donald Trump, 8 Aralık Suriye Özgürlük Günü'nün ikinci yıl dönümü dolayısıyla Suriye Cumhurbaşkanı Ahmed Şara'ya tebrik mesajı gönderdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suriye-ozgurluk-gununun-2-yil-donumu-dolayisiyla-suriye-cumhurbaskani-sarayi-tebrik-etti/4153548",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T18:09:10+00:00",
-   "url": "/haber/abd-baskani-trump-suriye-ozgurluk-gunu-nun-2-yil-donumu-dolayisiyla-su-0d94e05d/"
-  },
-  {
    "id": "27d4ee29",
    "title": "Cumhurbaşkanı Erdoğan, Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu kutladı",
    "summary": "Cumhurbaşkanı Erdoğan, Moldova'ya bağlı Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu tebrik etti.",
@@ -209,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-09T18:06:13+00:00",
    "url": "/haber/cumhurbaskani-erdogan-gagauz-ozerk-yeri-nde-baskanlik-secimini-kazanan-27d4ee29/"
-  },
-  {
-   "id": "021c2786",
-   "title": "31. Basketbol Kadınlar Cumhurbaşkanlığı Kupası'nı Fenerbahçe Tarfin kazandı",
-   "summary": "31. Basketbol Kadınlar Cumhurbaşkanlığı Kupası'nı, Galatasaray Çağdaş Faktoring'i 76-72 yenen Fenerbahçe Tarfin kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/31-basketbol-kadinlar-cumhurbaskanligi-kupasini-fenerbahce-tarfin-kazandi/4153535",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T17:59:22+00:00",
-   "url": "/haber/31-basketbol-kadinlar-cumhurbaskanligi-kupasi-ni-fenerbahce-tarfin-kaz-021c2786/"
   },
   {
    "id": "f29bf434",
@@ -244,17 +310,6 @@
    "url": "/haber/nothing-ear-note-tanitildi-ses-kayitlarini-yapay-zeka-ile-notlara-donu-f9ffb09f/"
   },
   {
-   "id": "e0b34d89",
-   "title": "Prenses Diana'nın ünlü \"intikam elbisesi\" 5,8 milyon dolara satıldı",
-   "summary": "Prenses Diana'nın 1994'te giydiği ve \"intikam elbisesi\" olarak bilinen siyah gece elbisesi, ABD'de düzenlenen müzayedede 5,8 milyon dolara (4,4 milyon sterlin) alıcı buldu.",
-   "link": "https://www.aa.com.tr/tr/kultur/prenses-diananin-unlu-intikam-elbisesi-5-8-milyon-dolara-satildi/4153525",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T17:49:32+00:00",
-   "url": "/haber/prenses-diana-nin-unlu-intikam-elbisesi-5-8-milyon-dolara-satildi-e0b34d89/"
-  },
-  {
    "id": "0c2ace36",
    "title": "Apple Türkiye, 2026'nın en çok indirilen uygulama ve oyunlarını açıkladı",
    "summary": "Apple, yılın en iyi uygulamalarının ardından Türkiye'de 2026'nın en çok indirilen uygulama ve oyunlarını açıkladı. Bu yılın en çok indirilen ücretsiz iPhone uygulaması Google Gemini oldu.",
@@ -264,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T17:42:44+00:00",
    "url": "/haber/apple-turkiye-2026-nin-en-cok-indirilen-uygulama-ve-oyunlarini-aciklad-0c2ace36/"
-  },
-  {
-   "id": "3af66465",
-   "title": "Bekir Bozdağ'ın vefatına ilişkin paylaşım yapan 69 sosyal medya hesabına erişim engeli",
-   "summary": "Bakırköy Cumhuriyet Başsavcılığı, eski Adalet Bakanı ve Şanlıurfa Milletvekili Bekir Bozdağ'ın vefatının ardından sosyal medyada yapılan paylaşımlara ilişkin soruşturma başlatıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/bekir-bozdagin-vefatina-iliskin-paylasim-yapan-69-sosyal-medya-hesabina-erisim-engeli/4153517",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T17:35:11+00:00",
-   "url": "/haber/bekir-bozdag-in-vefatina-iliskin-paylasim-yapan-69-sosyal-medya-hesabi-3af66465/"
   },
   {
    "id": "17ebd70f",
@@ -289,14 +333,14 @@
   },
   {
    "id": "013e147d",
-   "title": "Irak'ta GTA 6 yasaklandı",
+   "title": "GTA 6 yasaklandı",
    "summary": "Irak'ın medya ve iletişim düzenleyicisi, GTA 6'yı zararlı dijital içerik gerekçesiyle ülke genelinde yasakladı. Oyunu satmaya devam edenleri ise ağır para cezası bekliyor.",
    "link": "https://shiftdelete.net/irakta-gta-6-yasaklandi",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/gta-6-jason-lucia-kapak-0912.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-09T17:16:45+00:00",
-   "url": "/haber/irak-ta-gta-6-yasaklandi-013e147d/"
+   "url": "/haber/gta-6-yasaklandi-013e147d/"
   },
   {
    "id": "388f7744",
@@ -332,17 +376,6 @@
    "url": "/haber/asiri-sagci-afd-nin-eyalet-yonetimini-almasindan-sonra-merz-e-sert-ele-348399f9/"
   },
   {
-   "id": "bf289bae",
-   "title": "Anadolu Ajansı foto muhabiri Şebnem Coşkun'a birincilik ödülü",
-   "summary": "Kocaeli'de düzenlenen 6. Ulusal Fotoğraf Yarışması'nda Anadolu Ajansı (AA) foto muhabiri Şebnem Coşkun birincilik ödülüne layık görüldü.",
-   "link": "https://www.aa.com.tr/tr/kultur/anadolu-ajansi-foto-muhabiri-sebnem-coskuna-birincilik-odulu/4153483",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T16:53:31+00:00",
-   "url": "/haber/anadolu-ajansi-foto-muhabiri-sebnem-coskun-a-birincilik-odulu-bf289bae/"
-  },
-  {
    "id": "918ac0f3",
    "title": "HBO'nun Harry Potter dizisinden 2.5 dakikalık uzun fragman geldi",
    "summary": "Harry Potter efsanesi, sinemalardan sonra bu kez de TV ekranlarına geliyor. HBO, bu ay izleyicilerle buluşacak olan Harry Potter dizisinden 2.5 dakikalık uzun bir fragman paylaştı.",
@@ -358,7 +391,7 @@
    "title": "Apple TV için Instagram 7 yeni ülkeye açıldı",
    "summary": "Instagram'ın televizyon uygulaması ABD dışına çıkıyor. Reels videolarını büyük ekrana taşıyan uygulama, Apple TV, Google TV ve Amazon Fire TV cihazlarında yedi yeni ülkede kullanıma açılıyor.",
    "link": "https://shiftdelete.net/apple-tv-instagram-uygulamasi-7-yeni-ulke",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/instagram-tv-uygulamasi-reels-izleme-kapak-0912.jpg",
+   "image": "https://ares.shiftdelete.net/2026/10/instagram-artik-apple-tvde.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-09T16:47:13+00:00",
@@ -484,17 +517,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T15:31:11+00:00",
    "url": "/haber/nvidia-geforce-surucusu-fps-dususu-yasatiyor-74376732/"
-  },
-  {
-   "id": "5387d5fd",
-   "title": "AirDrop özelliği daha fazla Samsung cihaza geldi",
-   "summary": "Google, artık 70'ten fazla Android cihazın Hızlı Paylaşım aracılığıyla AirDrop'u desteklediğini söylüyor. AirDrop desteğini ilk Galaxy S26 serisi almıştı, şimdi çok daha fazla telefona ulaştı.",
-   "link": "https://www.donanimhaber.com/airdrop-ozelligini-destekleyen-samsung-telefonlar--213968",
-   "image": "https://www.donanimhaber.com/images/images/haber/213968/1200x675airdrop-ozelligini-destekleyen-samsung-telefonlar.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-09T15:27:00+00:00",
-   "url": "/haber/airdrop-ozelligi-daha-fazla-samsung-cihaza-geldi-5387d5fd/"
   },
   {
    "id": "acae0a9c",
@@ -674,14 +696,14 @@
   },
   {
    "id": "8bf1a010",
-   "title": "Switch 2'de gizli yapay zeka teknolojisi bulundu",
+   "title": "Nintendo Switch 2'de gizli yapay zeka teknolojisi bulundu",
    "summary": "Nintendo'nun Switch 2 için NDSR adlı kendi yapay zeka ölçekleme teknolojisini geliştirdiği ortaya çıktı. Teknoloji Mario Kart World ve Ocarina of Time dahil birçok oyunda kullanılıyor.",
    "link": "https://shiftdelete.net/switch-2-yapay-zeka-olcekleme-ndsr",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/nintendo-switch-2-dock-tv-modu-kapak-0912.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-09T13:38:21+00:00",
-   "url": "/haber/switch-2-de-gizli-yapay-zeka-teknolojisi-bulundu-8bf1a010/"
+   "url": "/haber/nintendo-switch-2-de-gizli-yapay-zeka-teknolojisi-bulundu-8bf1a010/"
   },
   {
    "id": "7bcf256b",
@@ -828,14 +850,14 @@
   },
   {
    "id": "cbea8f07",
-   "title": "2026'nın en büyük kesintileri sıralandı",
+   "title": "2026'nın en büyük hizmet kesintileri sıralandı",
    "summary": "Downdetector verilerine göre bu yıl üç kesinti tek günde 1 milyonun üzerinde bildirim topladı. Zirvedeki kesinti yaklaşık 20 saat sürdü ve etkisi hastanelere kadar uzandı.",
    "link": "https://shiftdelete.net/2026-en-buyuk-internet-kesintileri-downdetector",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/microsoft-ofis-logo-kesinti-kapak-0912.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-09T13:07:36+00:00",
-   "url": "/haber/2026-nin-en-buyuk-kesintileri-siralandi-cbea8f07/"
+   "url": "/haber/2026-nin-en-buyuk-hizmet-kesintileri-siralandi-cbea8f07/"
   },
   {
    "id": "a1a6e954",
@@ -904,17 +926,6 @@
    "url": "/haber/cezayir-kirmizi-bultenle-ariyordu-istanbul-da-yakalandi-b03763ee/"
   },
   {
-   "id": "05806706",
-   "title": "Karsan otobüsleri Bus Simulator 27'ye geldi",
-   "summary": "Yerli otobüs üreticisi Karsan, dört elektrikli modeliyle Bus Simulator 27'de yer alıyor. Karsan Bus Pack adlı ek paket PC, PlayStation 5 ve Xbox Series X|S için satışa sunuldu.",
-   "link": "https://shiftdelete.net/bus-simulator-27-karsan-bus-pack-elektrikli-otobusler",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/karsan-bus-pack-elektrikli-otobusler-kapak-0912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-09T12:41:33+00:00",
-   "url": "/haber/karsan-otobusleri-bus-simulator-27-ye-geldi-05806706/"
-  },
-  {
    "id": "a1f5cc39",
    "title": "Assetto Corsa EVO’nun serbest gezinti modu sonunda çıktı",
    "summary": "Yarış simülasyonu Assetto Corsa EVO için uzun süredir beklenen serbest gezinti modu, bugün yayınlanan V0.10 güncellemesiyle sonunda oyuna eklendi. Beklentilerin oldukça yüksek olduğu mod, Nürburgring Nordschleife…",
@@ -935,17 +946,6 @@
    "category": "gundem",
    "date": "2026-12-09T12:30:39+00:00",
    "url": "/haber/turkiye-nin-takvime-donecegi-yeni-formula-1-sezonunda-degisiklikler-4bbcd691/"
-  },
-  {
-   "id": "382bf01c",
-   "title": "SteelSeries GG yazılımı Türkçe dil desteğiyle güncellendi",
-   "summary": "SteelSeries, oyuncu topluluğundan gelen yoğun talepler doğrultusunda “GG” yazılımına Türkçe dil desteği eklediğini duyurdu. Bu konuda yaptığı açıklamada, “125.0.0 güncellemesiyle birlikte Türkiye’deki kullanıcılar,…",
-   "link": "https://www.log.com.tr/steelseries-gg-yazilimi-turkce-dil-destegiyle-guncellendi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-09_15-25-35_PnhiF-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-09T12:26:42+00:00",
-   "url": "/haber/steelseries-gg-yazilimi-turkce-dil-destegiyle-guncellendi-382bf01c/"
   },
   {
    "id": "6b6a83bd",
