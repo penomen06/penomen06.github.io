@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-09T18:01:03.749660+00:00",
+ "updated": "2026-12-09T18:30:54.651002+00:00",
  "items": [
+  {
+   "id": "ff2b94ef",
+   "title": "Avustralya'nın en büyük bankalarından birinin çevrim içi hizmetleri siber saldırı nedeniyle kesintiye uğradı",
+   "summary": "Avustralya'nın en büyük bankalarından National Australia Bank'in internet ve mobil bankacılık hizmetlerinin dağıtık hizmet engelleme (DDoS) saldırısı nedeniyle kesintiye uğradığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralyanin-en-buyuk-bankalarindan-birinin-cevrim-ici-hizmetleri-siber-saldiri-nedeniyle-kesintiye-ugradi/4153552",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T18:14:59+00:00",
+   "url": "/haber/avustralya-nin-en-buyuk-bankalarindan-birinin-cevrim-ici-hizmetleri-si-ff2b94ef/"
+  },
+  {
+   "id": "f4d36bf4",
+   "title": "Açık kaynaklı yapay zekâ Kimi, siber saldırılarda Claude Mythos 5 seviyesine ulaştı",
+   "summary": "Birleşik Krallık'tan dikkat çekici bir uyarı geldi: Açık ağırlıklı Kimi K3.1 Pro, Anthropic'in Claude Mythos 5 modeliyle siber güvenlik testlerinde benzer sonuçlar elde ediyor.",
+   "link": "https://www.donanimhaber.com/acik-kaynak-kimi-siber-saldirilarda-claude-seviyesine-ulasti--213963",
+   "image": "https://www.donanimhaber.com/images/images/haber/213963/1200x675acik-kaynak-kimi-siber-saldirilarda-claude-seviyesine-ulasti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-09T18:14:00+00:00",
+   "url": "/haber/acik-kaynakli-yapay-zeka-kimi-siber-saldirilarda-claude-mythos-5-seviy-f4d36bf4/"
+  },
+  {
+   "id": "0d94e05d",
+   "title": "ABD Başkanı Trump, Suriye Özgürlük Günü'nün 2. yıl dönümü dolayısıyla Suriye Cumhurbaşkanı Şara'yı tebrik etti",
+   "summary": "ABD Başkanı Donald Trump, 8 Aralık Suriye Özgürlük Günü'nün ikinci yıl dönümü dolayısıyla Suriye Cumhurbaşkanı Ahmed Şara'ya tebrik mesajı gönderdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-suriye-ozgurluk-gununun-2-yil-donumu-dolayisiyla-suriye-cumhurbaskani-sarayi-tebrik-etti/4153548",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T18:09:10+00:00",
+   "url": "/haber/abd-baskani-trump-suriye-ozgurluk-gunu-nun-2-yil-donumu-dolayisiyla-su-0d94e05d/"
+  },
+  {
+   "id": "27d4ee29",
+   "title": "Cumhurbaşkanı Erdoğan, Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu kutladı",
+   "summary": "Cumhurbaşkanı Erdoğan, Moldova'ya bağlı Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu tebrik etti.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-gagauz-ozerk-yerinde-baskanlik-secimini-kazanan-stoyanogloyu-kutladi-1754736",
+   "image": "https://images.ntv.com.tr/images/erdogan1-872867.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T18:06:13+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-gagauz-ozerk-yeri-nde-baskanlik-secimini-kazanan-27d4ee29/"
+  },
+  {
+   "id": "021c2786",
+   "title": "31. Basketbol Kadınlar Cumhurbaşkanlığı Kupası'nı Fenerbahçe Tarfin kazandı",
+   "summary": "31. Basketbol Kadınlar Cumhurbaşkanlığı Kupası'nı, Galatasaray Çağdaş Faktoring'i 76-72 yenen Fenerbahçe Tarfin kazandı.",
+   "link": "https://www.aa.com.tr/tr/spor/31-basketbol-kadinlar-cumhurbaskanligi-kupasini-fenerbahce-tarfin-kazandi/4153535",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T17:59:22+00:00",
+   "url": "/haber/31-basketbol-kadinlar-cumhurbaskanligi-kupasi-ni-fenerbahce-tarfin-kaz-021c2786/"
+  },
   {
    "id": "f29bf434",
    "title": "Diana'nın ikonik 'intikam elbisesi' 5,8 milyon dolara satıldı",
@@ -22,6 +77,17 @@
    "category": "teknoloji",
    "date": "2026-12-09T17:53:00+00:00",
    "url": "/haber/nothing-ear-note-tanitildi-ses-kayitlarini-yapay-zeka-ile-notlara-donu-f9ffb09f/"
+  },
+  {
+   "id": "e0b34d89",
+   "title": "Prenses Diana'nın ünlü \"intikam elbisesi\" 5,8 milyon dolara satıldı",
+   "summary": "Prenses Diana'nın 1994'te giydiği ve \"intikam elbisesi\" olarak bilinen siyah gece elbisesi, ABD'de düzenlenen müzayedede 5,8 milyon dolara (4,4 milyon sterlin) alıcı buldu.",
+   "link": "https://www.aa.com.tr/tr/kultur/prenses-diananin-unlu-intikam-elbisesi-5-8-milyon-dolara-satildi/4153525",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T17:49:32+00:00",
+   "url": "/haber/prenses-diana-nin-unlu-intikam-elbisesi-5-8-milyon-dolara-satildi-e0b34d89/"
   },
   {
    "id": "0c2ace36",
@@ -244,28 +310,6 @@
    "url": "/haber/almanya-da-yaklasik-28-bin-kisi-sokakta-yasiyor-50ef2012/"
   },
   {
-   "id": "763afb82",
-   "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, hayatını kaybeden Türk sanat müziğinin usta bestekarı Erol Sayan'ın eşi Zeynep Sayan'a başsağlığı diledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu/4153439",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T16:18:09+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dan-erol-sayan-in-ailesine-bassagligi-telefonu-763afb82/"
-  },
-  {
-   "id": "42f1f958",
-   "title": "Cumhurbaşkanı Erdoğan, Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Stoyanoglo'yu kutladı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Moldova Cumhuriyeti'ne bağlı Gagauz Özerk Yeri'nde başkanlık seçimini kazanan Aleksandr Stoyanoglo'yu tebrik etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-gagauz-ozerk-yerinde-baskanlik-secimini-kazanan-stoyanogloyu-kutladi/4153438",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T16:17:51+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-gagauz-ozerk-yeri-nde-baskanlik-secimini-kazanan-42f1f958/"
-  },
-  {
    "id": "635923b8",
    "title": "Dijital avro hesaplarında kişi başı 3 bin avro bakiye sınırı uygulanacak",
    "summary": "ECB Başkanı Lagarde elektronik para biriminin mevduatları kendilerinden uzaklaştırabileceği yönündeki bankaların endişelerini gidermek amacıyla dijital avro hesaplarında kişi başına tutulabilecek miktarın 3 bin avro ile…",
@@ -332,17 +376,6 @@
    "url": "/haber/one-ui-9-5-guncellemesi-almayacak-galaxy-telefonlar-iste-liste-04d6a4a3/"
   },
   {
-   "id": "2245053e",
-   "title": "Çin, CIA'in ABD'li yapay zeka şirketleriyle istihbarat paylaştığı iddiasından kaygılı",
-   "summary": "Çin, ABD Merkezi Haberalma Teşkilatının (CIA), ülkedeki önde gelen yapay zeka şirketleriyle Çinli yapay zeka şirketlerine dair çok gizli istihbarat bilgilerini ve analizlerini paylaştığına dair iddialardan kaygı…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-ciain-abdli-yapay-zeka-sirketleriyle-istihbarat-paylastigi-iddiasindan-kaygili/4153411",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T15:49:31+00:00",
-   "url": "/haber/cin-cia-in-abd-li-yapay-zeka-sirketleriyle-istihbarat-paylastigi-iddia-2245053e/"
-  },
-  {
    "id": "4efc5b70",
    "title": "Rekabet Kurumu müdahale etti, WhatsApp'ta rakip yapay zekalara izin çıktı",
    "summary": "Rekabet Kurumunun müdahalesiyle WhatsApp'ta üçüncü taraf yapay zeka asistanlarının yeniden hizmet sunmasının önü açıldı. Meta'nın geçici tedbir kararına uyduğu doğrulandı.",
@@ -363,17 +396,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T15:47:08+00:00",
    "url": "/haber/dacia-striker-euro-ncap-sonucu-belli-oldu-b8734afa/"
-  },
-  {
-   "id": "d261f89e",
-   "title": "Filistin, su haklarının güvence altına alınması ve Gazze'deki su tesislerinin yeniden inşası çağrısı yaptı",
-   "summary": "Filistin, tesislerinin %88'i yıkılan Gazze'deki su ve kanalizasyon altyapısının acilen onarılmasını; su haklarının ve doğal kaynaklar üzerindeki egemenliğinin güvence altına alınmasını istedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-su-haklarinin-guvence-altina-alinmasi-ve-gazzedeki-su-tesislerinin-yeniden-insasi-cagrisi-yapti/4153390",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T15:35:26+00:00",
-   "url": "/haber/filistin-su-haklarinin-guvence-altina-alinmasi-ve-gazze-deki-su-tesisl-d261f89e/"
   },
   {
    "id": "74376732",
@@ -506,17 +528,6 @@
    "category": "gundem",
    "date": "2026-12-09T14:19:00+00:00",
    "url": "/haber/bayrampasa-da-5-katli-binada-kismi-cokme-84e85906/"
-  },
-  {
-   "id": "bad01c62",
-   "title": "Xiaomi 18 mor rengiyle ilk kez görüntülendi",
-   "summary": "Xiaomi 18'in mor renkli versiyonu, Çin'deki resmî lansman etkinliğinden birkaç gün önce paylaşılan fotoğraflarla ortaya çıktı. Görseller, cihazın ön ve arka tasarımını net bir şekilde gösteriyor.",
-   "link": "https://www.donanimhaber.com/xiaomi-18-mor-rengiyle-canli-goruntulendi--213961",
-   "image": "https://www.donanimhaber.com/images/images/haber/213961/1200x675xiaomi-18-mor-rengiyle-canli-goruntulendi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-09T14:18:00+00:00",
-   "url": "/haber/xiaomi-18-mor-rengiyle-ilk-kez-goruntulendi-bad01c62/"
   },
   {
    "id": "9f5a7012",
@@ -1089,17 +1100,6 @@
    "category": "gundem",
    "date": "2026-12-09T08:16:06+00:00",
    "url": "/haber/39-ilde-feto-operasyonu-60-tutuklama-e0661802/"
-  },
-  {
-   "id": "7dad17c6",
-   "title": "Adana'da sürpriz uçuş felaketle bitmişti, eşi o anları anlattı: \"Aman Allah'ım diye bağırdı\"",
-   "summary": "Adana'da doğum günü sürprizi olarak bindiği uçağın pervanesinin çarpması sonucu yaşamını yitiren Ersan Ulu Şan'ın eşi olay anında yaşananları anlattı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-adanada-surpriz-ucus-felaketle-bitmisti-esi-o-anlari-anlatti-aman-allahim-diye-bagirdi-1754659",
-   "image": "https://images.ntv.com.tr/images/adana-pervane-783119.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-09T07:49:41+00:00",
-   "url": "/haber/adana-da-surpriz-ucus-felaketle-bitmisti-esi-o-anlari-anlatti-aman-all-7dad17c6/"
   },
   {
    "id": "905d9a25",
