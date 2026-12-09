@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:30:55.012152+00:00",
+ "updated": "2026-12-09T22:01:06.402548+00:00",
  "items": [
   {
    "id": "dbd84f3d",
@@ -9,8 +9,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T21:30:00+00:00",
+   "date": "2026-12-09T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-dbd84f3d/"
+  },
+  {
+   "id": "4a7e4dcb",
+   "title": "Fenerbahçe, UEFA Şampiyonlar Ligi'nde LASK'la berabere kaldı",
+   "summary": "Fenerbahçe, UEFA Şampiyonlar Ligi'nde LASK'la 2-2 berabere kaldı.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-uefa-sampiyonlar-liginde-laskla-berabere-kaldi/4153744",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T21:51:18+00:00",
+   "url": "/haber/fenerbahce-uefa-sampiyonlar-ligi-nde-lask-la-berabere-kaldi-4a7e4dcb/"
+  },
+  {
+   "id": "ff3939d8",
+   "title": "CHP'li Silivri Belediye Başkanı Bora Balcıoğlu tahliye edildi",
+   "summary": "CHP'li Silivri Belediyesi'ne düzenlenen operasyon kapsamında tutuklu bulunan Silivri Belediye Başkanı Bora Balcıoğlu tahliye edildi.",
+   "link": "https://www.bbc.com/turkce/articles/c8e2wygpe64o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23e6/live/91bf7140-6932-11f1-988e-7f44237ebb6d.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-09T21:48:16+00:00",
+   "url": "/haber/chp-li-silivri-belediye-baskani-bora-balcioglu-tahliye-edildi-ff3939d8/"
+  },
+  {
+   "id": "9a087929",
+   "title": "Dondurucu soğuklar sürüyor: Hangi il ve ilçelerde okullar tatil?",
+   "summary": "Türkiye genelinde etkili olan kar yağışı ve dondurucu soğuklar nedeniyle birçok il ve ilçede eğitime ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-dondurucu-soguklar-suruyor-hangi-il-ve-ilcelerde-okullar-tatil-1754749",
+   "image": "https://images.ntv.com.tr/images/AA-20261209-43315127-43315124-KASTAMONUDA_KAR_YAGISI_ETKILI_OLUYOR-250728.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T21:35:20+00:00",
+   "url": "/haber/dondurucu-soguklar-suruyor-hangi-il-ve-ilcelerde-okullar-tatil-9a087929/"
+  },
+  {
+   "id": "f56d3274",
+   "title": "Fed Başkanı Warsh, enflasyonun hala \"çok yüksek\" olduğunu söyledi",
+   "summary": "ABD Merkez Bankası (Fed) Başkanı Kevin Warsh, iş gücü piyasasının tam istihdama yakın olduğunu, enflasyonun ise hala \"çok yüksek\" seviyede bulunduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/fed-baskani-warsh-enflasyonun-hala-cok-yuksek-oldugunu-soyledi/4153739",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T21:33:27+00:00",
+   "url": "/haber/fed-baskani-warsh-enflasyonun-hala-cok-yuksek-oldugunu-soyledi-f56d3274/"
+  },
+  {
+   "id": "487609ea",
+   "title": "Katı hal bataryaların en büyük sorunlarından birine çözüm bulundu",
+   "summary": "Güney Koreli araştırmacılar, pil ömrünü arttıran yeni bir katı hal batarya elektroliti geliştirdi. Testlerde hücre, 5.900 şarj-deşarj döngüsünün ardından kapasitesinin yüzde 80'ini korumayı başardı.",
+   "link": "https://www.donanimhaber.com/kati-hal-bataryalarin-en-buyuk-sorunlarindan-birine-cozum-bulundu--213983",
+   "image": "https://www.donanimhaber.com/images/images/haber/213983/1200x675kati-hal-bataryalarin-en-buyuk-sorunlarindan-birine-cozum-bulundu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-09T21:30:00+00:00",
+   "url": "/haber/kati-hal-bataryalarin-en-buyuk-sorunlarindan-birine-cozum-bulundu-487609ea/"
   },
   {
    "id": "8e25c893",
@@ -332,17 +387,6 @@
    "url": "/haber/bm-den-israil-e-kis-sartlari-altindaki-gazze-ye-yardim-girisine-acilen-6dc16165/"
   },
   {
-   "id": "4c311e98",
-   "title": "Bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
-   "summary": "Bitcoin, geçen hafta yaşadığı sert düşüşün ardından toparlanmasını sürdürerek 50 bin doların üzerine çıktı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti/4153644",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T19:43:19+00:00",
-   "url": "/haber/bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti-4c311e98/"
-  },
-  {
    "id": "d9fae874",
    "title": "Sonic 4 fragmanı yayınlandı: 2027'de geliyor",
    "summary": "Önümüzdeki yıl çıkacak Sonic 4 filminin resmi fragmanı yayınlandı. Yeni filmde Jim Carrey'nin yanı sıra Keanu Reeves ve Idris Elba gibi ünlü isimler de Sonic'in macerasına dâhil olacak.",
@@ -385,17 +429,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T19:19:00+00:00",
    "url": "/haber/cinli-eve-energy-36-saniyede-sarj-olabilen-100c-yaris-bataryasini-tani-0589acac/"
-  },
-  {
-   "id": "9de4e468",
-   "title": "Siber Güvenlik Başkanlığından Microsoft yazılımındaki kritik güvenlik açığına ilişkin uyarı",
-   "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, \"Microsoft .NET Framework\" üzerinde çalışan \"ASP.NET\" uygulamalarını etkileyen kritik güvenlik açığına karşı ulusal ölçekte güvenlik taramalarının başlatıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari/4153610",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T19:11:53+00:00",
-   "url": "/haber/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-9de4e468/"
   },
   {
    "id": "7eb8a056",
@@ -517,17 +550,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T17:14:21+00:00",
    "url": "/haber/euro-ncap-ten-bursa-da-uretilen-dacia-striker-3-yildiz-izmit-te-uretil-388f7744/"
-  },
-  {
-   "id": "948da390",
-   "title": "Marvel'ın Nova filmi şekillenmeye başlıyor: Galaktik bir maceraya odaklanacak",
-   "summary": "Aynı Guardians of the Galaxy serisinde olduğu gibi galaktik bir maceraya odaklanacak olan yeni Marvel filmi Nova şekillenmeye başlıyor. Filmi kimin yöneteceği belli oldu.",
-   "link": "https://www.donanimhaber.com/marvel-in-nova-filmi-sekillenmeye-basliyor--213956",
-   "image": "https://www.donanimhaber.com/images/images/haber/213956/1200x675marvel-in-nova-filmi-sekillenmeye-basliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-09T17:11:00+00:00",
-   "url": "/haber/marvel-in-nova-filmi-sekillenmeye-basliyor-galaktik-bir-maceraya-odakl-948da390/"
   },
   {
    "id": "348399f9",
@@ -1113,17 +1135,6 @@
    "url": "/haber/asgari-ucrette-ikinci-toplantinin-tarihi-belli-oldu-d56143b0/"
   },
   {
-   "id": "21d05a61",
-   "title": "BEDAŞ duyurdu, bu gece başlıyor. İstanbul'un 21 ilçesinde elektrik kesintisi yaşanacak",
-   "summary": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 10 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 21 ilçede 8 saatlik elektrik kesintisi yaşanacak. 3 ilçede ise kesinti bu gece…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bedas-duyurdu-bu-gece-basliyor-istanbulun-21-ilcesinde-elektrik-kesintisi-yasanacak-1754683",
-   "image": "https://images.ntv.com.tr/images/iStock-1912614390-222759.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-09T09:36:47+00:00",
-   "url": "/haber/bedas-duyurdu-bu-gece-basliyor-istanbul-un-21-ilcesinde-elektrik-kesin-21d05a61/"
-  },
-  {
    "id": "2db124c4",
    "title": "Yağışlar İstanbul'un barajlarına yaradı: Son 10 yılın rekoru",
    "summary": "Son dönemde yağışların artmasıyla İstanbul'un barajlarındaki su seviyesi yükseldi. İstanbul'a su sağlayan barajlardaki ortalama doluluk oranı yüzde 74,5'e yükselerek, son 10 yılın aynı dönemindeki en yüksek seviyesine…",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-08T05:18:00+00:00",
    "url": "/haber/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-515b451d/"
-  },
-  {
-   "id": "5cf83740",
-   "title": "NASA'nın yeni nesil teleskobundan uzayın ilk görüntüleri",
-   "summary": "NASA'nın süper güçlü Nancy Grace Roman teleskobunun evrenimizden çektiği ilk fotoğraflar.",
-   "link": "https://www.bbc.com/turkce/articles/c3ly7x50yldvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-07T23:23:20+00:00",
-   "url": "/haber/nasa-nin-yeni-nesil-teleskobundan-uzayin-ilk-goruntuleri-5cf83740/"
   }
  ]
 }
