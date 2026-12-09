@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:01:09.409929+00:00",
+ "updated": "2026-12-09T04:30:54.882414+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T04:00:00+00:00",
+   "date": "2026-12-09T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
+  },
+  {
+   "id": "63b77e9e",
+   "title": "Çağla Tuğaltay cinayeti. 26 yıl önce işlenen cinayete ilişkin 5 gözaltı",
+   "summary": "Adalet Bakanı Akın Gürlek, Şişli'de 26 yıl önce öldürülen lise öğrencisi Çağla Tuğaltay'ın cinayetine ilişkin 5 kişinin gözaltına alındığını açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-5-gozalti-1754598",
+   "image": "https://images.ntv.com.tr/images/688e0f451d4fc6b629e45e36-346926_20260909181621-712572-307691.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T04:22:58+00:00",
+   "url": "/haber/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-5-gozalti-63b77e9e/"
+  },
+  {
+   "id": "c0514dbd",
+   "title": "Anthropic, Claude ile şifre kırmayı yasakladı",
+   "summary": "Anthropic, Claude'un yaygın kullanılan şifrelemeyi kırmaya yönelik yeni yöntemler geliştirmek için kullanılmasını yasakladı. Yasak, siber güvenlik araştırmacıları dahil tüm müşterileri kapsıyor.",
+   "link": "https://shiftdelete.net/anthropic-claude-sifre-kirma-yasagi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/claude-kriptanaliz-anahtar-kapak-0912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T04:22:04+00:00",
+   "url": "/haber/anthropic-claude-ile-sifre-kirmayi-yasakladi-c0514dbd/"
   },
   {
    "id": "25e94026",
@@ -871,17 +893,6 @@
    "url": "/haber/300-bin-km-yi-deviren-7-saglam-motor-42c2ea6a/"
   },
   {
-   "id": "2b7fc373",
-   "title": "A101'e elektrikli otomobil geliyor",
-   "summary": "A101'in yeni kataloğunda Volta EV1 Pro elektrikli araç yer alıyor. Lityum bataryalı model, standart EV1'e göre daha güçlü bir motor ve sunroof ile geliyor.",
-   "link": "https://shiftdelete.net/a101-elektrikli-otomobil-volta-ev1-pro",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/volta-ev1-pro-a101-kapak-0812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T14:49:52+00:00",
-   "url": "/haber/a101-e-elektrikli-otomobil-geliyor-2b7fc373/"
-  },
-  {
    "id": "654816c7",
    "title": "The Simpsons 20 Yıl Sonra Beyaz Perdeye Dönüyor: İlk Fragman Marvel'ı Tiye Aldı!",
    "summary": "Televizyon tarihinin en uzun soluklu animasyon dizisi, tam 20 yıl sonra sinema salonlarına dönüyor. Yayınlanan ilk tanıtım videosu filmin resmi adını açıklıyor ve Marvel evrenine de açık bir gönderme yapıyor.",
@@ -935,17 +946,6 @@
    "category": "gundem",
    "date": "2026-12-08T14:08:19+00:00",
    "url": "/haber/bakimevinde-hayatini-kaybetmisti-umut-erol-un-yeni-goruntuleri-ortaya-71eed7e9/"
-  },
-  {
-   "id": "f9728d9a",
-   "title": "AK Parti Sözcüsü Çelik: Bekir Bozdağ 15 Temmuz'da milletin kürsüsünü sahiplendi",
-   "summary": "AK Parti Sözcüsü Ömer Çelik, vefat eden Bekir Bozdağ için \"15 Temmuz gecesi Ömer Halisdemir şehidimiz nasıl silahını kullandıysa Bekir Bozdağ kardeşimiz de milletin kürsüsünü sahiplendi.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/ak-parti-sozcusu-celik-bekir-bozdag-15-temmuzda-milletin-kursusunu-sahiplendi-1754554",
-   "image": "https://images.ntv.com.tr/images/22-107299(7).png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-08T13:49:03+00:00",
-   "url": "/haber/ak-parti-sozcusu-celik-bekir-bozdag-15-temmuz-da-milletin-kursusunu-sa-f9728d9a/"
   },
   {
    "id": "a427cc99",
