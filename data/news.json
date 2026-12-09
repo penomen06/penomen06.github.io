@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:01:15.976314+00:00",
+ "updated": "2026-12-09T05:30:56.209241+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,19 +9,96 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T05:00:00+00:00",
+   "date": "2026-12-09T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
   },
   {
    "id": "63b77e9e",
    "title": "Çağla Tuğaltay cinayeti. 26 yıl önce işlenen cinayete ilişkin 5 gözaltı",
-   "summary": "Adalet Bakanı Akın Gürlek, Şişli'de 26 yıl önce öldürülen lise öğrencisi Çağla Tuğaltay'ın cinayetine ilişkin 5 kişinin gözaltına alındığını açıkladı.",
+   "summary": "İstanbul Şişli'de 26 yıl önce öldürülen lise öğrencisi Çağla Tuğaltay'ın cinayetine ilişkin 5 kişi gözaltına alındı.",
    "link": "https://www.ntv.com.tr/turkiye/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-5-gozalti-1754598",
    "image": "https://images.ntv.com.tr/images/688e0f451d4fc6b629e45e36-346926_20260909181621-712572-307691.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T04:39:00+00:00",
+   "date": "2026-12-09T05:26:36+00:00",
    "url": "/haber/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-5-gozalti-63b77e9e/"
+  },
+  {
+   "id": "6295a90c",
+   "title": "Anayasa Mahkemesi bugün başkanını seçecek",
+   "summary": "Anayasa Mahkemesi'nde (AYM) Kadir Özkaya'nın görev süresinin dolması nedeniyle bugün başkanlık seçimi yapılacak.",
+   "link": "https://www.ntv.com.tr/turkiye/anayasa-mahkemesi-bugun-baskanini-belirleyecek-1754602",
+   "image": "https://images.ntv.com.tr/images/anayasamahkemesi-309801.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T05:19:37+00:00",
+   "url": "/haber/anayasa-mahkemesi-bugun-baskanini-sececek-6295a90c/"
+  },
+  {
+   "id": "469403e0",
+   "title": "Marmara'da lodos fırtınası. Şehir Hatları, İDO ve BUDO’dan sefer iptalleri",
+   "summary": "Marmara Bölgesi'nde etkili olan fırtına nedeniyle Şehir Hatları, Bursa Deniz Otobüsleri (BUDO) ve İstanbul Deniz Otobüsleri'nin (İDO) bazı seferleri iptal edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/marmarada-firtina-uyarisi-budonun-8-seferi-iptal-edildi-1754580",
+   "image": "https://images.ntv.com.tr/images/BUDO1-728942-153627.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T05:18:50+00:00",
+   "url": "/haber/marmara-da-lodos-firtinasi-sehir-hatlari-ido-ve-budo-dan-sefer-iptalle-469403e0/"
+  },
+  {
+   "id": "62f43797",
+   "title": "YouTube'un deepfake tespit aracı herkese açıldı",
+   "summary": "YouTube'un yapay zekayla kopyalanan yüzleri bulan likeness detection aracı artık mobil uygulamada. Özellik, kanalı olmayanlar dahil oturum açmış tüm kullanıcılara açık.",
+   "link": "https://shiftdelete.net/youtube-deepfake-tespit-araci-herkese-acildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/youtube-likeness-detection-yuz-eslesmesi-kapak-0912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T05:18:25+00:00",
+   "url": "/haber/youtube-un-deepfake-tespit-araci-herkese-acildi-62f43797/"
+  },
+  {
+   "id": "9820b668",
+   "title": "Bekir Bozdağ bugün son yolculuğuna uğurlanacak",
+   "summary": "Hayatını kaybeden eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ için bugün TBMM'de cenaze töreni yapılacak.",
+   "link": "https://www.ntv.com.tr/turkiye/bekir-bozdag-bugun-son-yolculuguna-ugurlanacak-1754601",
+   "image": "https://images.ntv.com.tr/images/bekir-bozdağ-334861.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T05:04:04+00:00",
+   "url": "/haber/bekir-bozdag-bugun-son-yolculuguna-ugurlanacak-9820b668/"
+  },
+  {
+   "id": "fec0df04",
+   "title": "ABD Kongresi'nden İsrail'e şok",
+   "summary": "Katil Netanyanu’nun desteklediği ABD-İsrail savunma ortaklığını ilerletme planı ABD 2027 Savunma Bütçe yasa tasarısından çıkarıldı. Trump yönetimi ABD-İsrail savunma endüstrilerini entegre etmeyi ve istihbarat…",
+   "link": "https://www.trthaber.com/haber/dunya/abd-kongresinden-israile-sok-965918.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2028000/ad-kongre-aa-2028535.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T05:01:00+00:00",
+   "url": "/haber/abd-kongresi-nden-israil-e-sok-fec0df04/"
+  },
+  {
+   "id": "eb425b55",
+   "title": "Çağla Tuğaltay cinayeti soruşturması kapsamında 5 şüpheli gözaltına alındı",
+   "summary": "Adalet Bakanı Gürlek, 5 Haziran 2000'de lise öğrencisi Çağla Tuğaltay'ın Şişli'deki evinde boğazı kesilerek öldürülmesine ilişkin yürütülen soruşturmanın çok yönlü olarak devam ettiğini belirterek 5 şüphelinin gözaltına…",
+   "link": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasi-kapsaminda-5-supheli-gozaltina-alindi/4152575",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T04:56:41+00:00",
+   "url": "/haber/cagla-tugaltay-cinayeti-sorusturmasi-kapsaminda-5-supheli-gozaltina-al-eb425b55/"
+  },
+  {
+   "id": "55289ebb",
+   "title": "Otonom Black Hawk kendi başına uçup indi",
+   "summary": "ABD Ordusu'nun otonom Black Hawk helikopteri, pilot kumandalara dokunmadan kalktı, alçaktan uçtu ve hazırlıksız bir araziye indi. Test, mevcut helikopterleri insansız uçuşa uyarlayan programın önemli bir adımı.",
+   "link": "https://shiftdelete.net/otonom-black-hawk-helikopteri-pilotsuz-ucus-ve-inis",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/otonom-black-hawk-ruc-60-kapak-0912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T04:49:50+00:00",
+   "url": "/haber/otonom-black-hawk-kendi-basina-ucup-indi-55289ebb/"
   },
   {
    "id": "cf9d6af3",
@@ -77,17 +154,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T03:27:26+00:00",
    "url": "/haber/windows-11-aralik-guncellemesi-yayinlandi-25c0a430/"
-  },
-  {
-   "id": "469403e0",
-   "title": "Marmara'da fırtına uyarısı: İDO ve BUDO’dan sefer iptalleri",
-   "summary": "Bursa Deniz Otobüslerinin (BUDO) ve İstanbul Deniz Otobüslerinin (İDO) bazı seferleri olumsuz hava koşulları nedeniyle iptal edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/marmarada-firtina-uyarisi-budonun-8-seferi-iptal-edildi-1754580",
-   "image": "https://images.ntv.com.tr/images/BUDO1-728942-153627.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-09T03:21:06+00:00",
-   "url": "/haber/marmara-da-firtina-uyarisi-ido-ve-budo-dan-sefer-iptalleri-469403e0/"
   },
   {
    "id": "58e8e471",
@@ -453,17 +519,6 @@
    "url": "/haber/gigabyte-dan-uc-farkli-yenileme-hizina-sahip-oyuncu-monitoru-4a83d881/"
   },
   {
-   "id": "77a875ba",
-   "title": "BUDO'nun 8 seferi olumsuz hava koşulları nedeniyle yapılamayacak",
-   "summary": "Bursa Deniz Otobüslerinin (BUDO) yarınki 8 seferi olumsuz hava şartları nedeniyle iptal edildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/budonun-8-seferi-olumsuz-hava-kosullari-nedeniyle-yapilamayacak/4152415",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T20:16:33+00:00",
-   "url": "/haber/budo-nun-8-seferi-olumsuz-hava-kosullari-nedeniyle-yapilamayacak-77a875ba/"
-  },
-  {
    "id": "4cfaece6",
    "title": "Elden Ring PC Remaster modu yayınlandı",
    "summary": "Elden Ring için hazırlanan PC Remaster modu, oyuna ışın izlemeli aydınlatma ve yansımalar ekliyor. Mod, ışın izleme desteği olmayan ekran kartlarında da grafik iyileştirmeleri sunuyor.",
@@ -794,28 +849,6 @@
    "url": "/haber/tff-nin-riva-daki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-844ce019/"
   },
   {
-   "id": "ae2f77ab",
-   "title": "TeamViewer güvenlik açığı için acil güncelleme",
-   "summary": "Uzaktan erişim yazılımındaki açık zinciri, saldırganın şifre gerekmeden cihazda kod çalıştırmasına imkan tanıyabiliyor. Düzeltilmiş sürümler masaüstü ve mobil platformların tamamında yayında.",
-   "link": "https://shiftdelete.net/teamviewer-guvenlik-acigi-cve-2026-125690-guncelleme",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/teamviewer-genel-merkez-kapak-0812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T16:13:08+00:00",
-   "url": "/haber/teamviewer-guvenlik-acigi-icin-acil-guncelleme-ae2f77ab/"
-  },
-  {
-   "id": "6c7ff1dd",
-   "title": "Galaxy Z Fold 9 üretim hedefi ortaya çıktı",
-   "summary": "Samsung'un 2027 katlanabilir telefon planında geniş ekranlı Galaxy Z Fold 9 öne çıkıyor. Fold 9 Ultra için belirlenen üretim hedefi ise bunun yarısında kalıyor.",
-   "link": "https://shiftdelete.net/galaxy-z-fold-9-uretim-hedefi-2027",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/08/galaxy-z-fold8-ultra-fold8-flip8-kapak-0812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-08T15:29:12+00:00",
-   "url": "/haber/galaxy-z-fold-9-uretim-hedefi-ortaya-cikti-6c7ff1dd/"
-  },
-  {
    "id": "8767cb64",
    "title": "Cumhurbaşkanı Erdoğan, Şara ile telefonda görüştü",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefonda görüştü.",
@@ -825,17 +858,6 @@
    "category": "gundem",
    "date": "2026-12-08T15:01:17+00:00",
    "url": "/haber/cumhurbaskani-erdogan-sara-ile-telefonda-gorustu-8767cb64/"
-  },
-  {
-   "id": "5c935939",
-   "title": "Cumhurbaşkanı Erdoğan, Şara ile görüştü",
-   "summary": "Cumhurbaşkanı Erdoğan, Suriye Cumhurbaşkanı Şara ile telefonda görüştü. Erdoğan görüşmede, Suriye devriminin ikinci yıl dönümünü tebrik etti.",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-sara-ile-gorustu-965868.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/ahmed-sara-erdogan-aa-2454381.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-08T15:01:00+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-sara-ile-gorustu-5c935939/"
   },
   {
    "id": "445abcfa",
@@ -937,17 +959,6 @@
    "url": "/haber/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-verdi-2ccebbca/"
   },
   {
-   "id": "71eed7e9",
-   "title": "Bakımevinde hayatını kaybetmişti. Umut Erol'un yeni görüntüleri ortaya çıktı",
-   "summary": "Konya'da bir bakımevinde özel gereksinimli Umut Erol'un hayatını kaybetmeden önce annesini son kez gördüğü anların videosu ortaya çıktı.",
-   "link": "https://www.ntv.com.tr/turkiye/bakimevinde-hayatini-kaybetmisti-umut-erolun-yeni-goruntuleri-ortaya-cikti-1754558",
-   "image": "https://images.ntv.com.tr/images/44-572275.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-08T14:08:19+00:00",
-   "url": "/haber/bakimevinde-hayatini-kaybetmisti-umut-erol-un-yeni-goruntuleri-ortaya-71eed7e9/"
-  },
-  {
    "id": "a427cc99",
    "title": "“Apple Pay” ödeme sistemi artık Pakistan’da da kullanılabiliyor",
    "summary": "Apple’ın popüler mobil ödeme sistemi Apple Pay, bugün itibarıyla Pakistan’da da kullanıma sunuldu. Uzun yıllardır beklenmesine rağmen yasal düzenlemeler nedeniyle Türkiye’ye gelemeyen servis, 100’den fazla ülkede hizmet…",
@@ -957,17 +968,6 @@
    "category": "teknoloji",
    "date": "2026-12-08T13:48:50+00:00",
    "url": "/haber/apple-pay-odeme-sistemi-artik-pakistan-da-da-kullanilabiliyor-a427cc99/"
-  },
-  {
-   "id": "7360242b",
-   "title": "Üç aylar başlangıç tarihi 2026. Üç aylar ne zaman başlıyor, Regaip Kandili ne zaman?",
-   "summary": "İslam aleminde rahmet ve bereket kapılarını aralayan Recep, Şaban ve Ramazan aylarının başlangıcı olan üç aylar için geri sayım başladı. Diyanet İşleri Başkanlığı tarafından yayımlanan 2026-2027 dini günler takvimine…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-uc-aylar-baslangic-tarihi-2026-uc-aylar-ne-zaman-basliyor-regaip-kandili-ne-zaman-1754557",
-   "image": "https://images.ntv.com.tr/images/AA-33414506-940988.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-08T13:42:17+00:00",
-   "url": "/haber/uc-aylar-baslangic-tarihi-2026-uc-aylar-ne-zaman-basliyor-regaip-kandi-7360242b/"
   },
   {
    "id": "c07075f2",
