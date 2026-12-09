@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09T07:01:08.335984+00:00",
+ "updated": "2026-12-09T07:05:56.224246+00:00",
  "items": [
+  {
+   "id": "0d10b7f6",
+   "title": "Borsa güne düşüşle başladı",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,32 düşüşle 10.631,18 puandan başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4152645",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T07:01:48+00:00",
+   "url": "/haber/borsa-gune-dususle-basladi-0d10b7f6/"
+  },
   {
    "id": "543f8dca",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 09 Aralık 2026",
@@ -22,6 +33,17 @@
    "category": "teknoloji",
    "date": "2026-12-09T06:58:38+00:00",
    "url": "/haber/tesla-dan-yil-sonunda-dev-guncelleme-fsd-v15-grok-ve-dahasi-de2cc03f/"
+  },
+  {
+   "id": "6fa4ec86",
+   "title": "Türkiye'de yılın 11 ayında 53 ilin ihracatı arttı",
+   "summary": "Ticaret Bakanlığı, ocak-kasım döneminde 32 ilin ihracatının 1 milyar doların üzerine çıktığını, 53 ilde ihracat artışı yaşandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yilin-11-ayinda-53-ilin-ihracati-artti/4152639",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T06:58:23+00:00",
+   "url": "/haber/turkiye-de-yilin-11-ayinda-53-ilin-ihracati-artti-6fa4ec86/"
   },
   {
    "id": "5b3cbd17",
@@ -376,17 +398,6 @@
    "url": "/haber/abd-kongresi-nden-israil-e-sok-fec0df04/"
   },
   {
-   "id": "eb425b55",
-   "title": "Çağla Tuğaltay cinayeti soruşturması kapsamında 5 şüpheli gözaltına alındı",
-   "summary": "Adalet Bakanı Gürlek, 5 Haziran 2000'de lise öğrencisi Çağla Tuğaltay'ın Şişli'deki evinde boğazı kesilerek öldürülmesine ilişkin yürütülen soruşturmanın çok yönlü olarak devam ettiğini belirterek 5 şüphelinin gözaltına…",
-   "link": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasi-kapsaminda-5-supheli-gozaltina-alindi/4152575",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T04:56:41+00:00",
-   "url": "/haber/cagla-tugaltay-cinayeti-sorusturmasi-kapsaminda-5-supheli-gozaltina-al-eb425b55/"
-  },
-  {
    "id": "55289ebb",
    "title": "Otonom Black Hawk kendi başına uçup indi",
    "summary": "ABD Ordusu'nun otonom Black Hawk helikopteri, pilot kumandalara dokunmadan kalktı, alçaktan uçtu ve hazırlıksız bir araziye indi. Test, mevcut helikopterleri insansız uçuşa uyarlayan programın önemli bir adımı.",
@@ -539,17 +550,6 @@
    "category": "gundem",
    "date": "2026-12-08T23:22:00+00:00",
    "url": "/haber/bircok-ilde-egitime-kar-engeli-57fa62ef/"
-  },
-  {
-   "id": "cac69cf5",
-   "title": "Anket: Rubio, 2028 seçimlerinde Cumhuriyetçilerin başkan adaylığı yarışında Vance'in önünde",
-   "summary": "ABD'de yapılan bir ankette, Dışişleri Bakanı Marco Rubio, 2028 başkanlık seçimlerinde Cumhuriyetçi Parti'nin başkan adayını belirlemek üzere yapılacak ön seçimde Başkan Yardımcısı JD Vance'in önünde yer aldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/anket-rubio-2028-secimlerinde-cumhuriyetcilerin-baskan-adayligi-yarisinda-vancein-onunde/4152535",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-08T23:11:04+00:00",
-   "url": "/haber/anket-rubio-2028-secimlerinde-cumhuriyetcilerin-baskan-adayligi-yarisi-cac69cf5/"
   },
   {
    "id": "2340565a",
