@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:01:12.978974+00:00",
+ "updated": "2026-12-09T21:30:55.012152+00:00",
  "items": [
   {
    "id": "dbd84f3d",
@@ -9,8 +9,74 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T21:00:00+00:00",
+   "date": "2026-12-09T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-dbd84f3d/"
+  },
+  {
+   "id": "8e25c893",
+   "title": "Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de",
+   "summary": "Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/anayasa-mahkemesi-baskanligina-muhterem-incenin-secilmesine-iliskin-karar-resmi-gazetede/4153735",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T21:21:30+00:00",
+   "url": "/haber/anayasa-mahkemesi-baskanligina-muhterem-ince-nin-secilmesine-iliskin-k-8e25c893/"
+  },
+  {
+   "id": "458d6f97",
+   "title": "Apple yeni iPhone ve Mac duvar kağıdı yayınladı",
+   "summary": "Apple, Haydarabad'daki ilk mağazası için iPhone, iPad ve Mac'e özel yeni bir duvar kağıdı hazırladı. Duvar kağıdını ücretsiz indirip birkaç adımda ayarlayabilirsiniz.",
+   "link": "https://shiftdelete.net/apple-yeni-iphone-mac-duvar-kagidi-indir",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/apple-kukatpally-mac-duvar-kagidi-kapak-0912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-09T21:20:51+00:00",
+   "url": "/haber/apple-yeni-iphone-ve-mac-duvar-kagidi-yayinladi-458d6f97/"
+  },
+  {
+   "id": "fe7e6655",
+   "title": "Katar’dan çatışmaların çözümünde arabuluculuk ve önleyici diplomasi vurgusu",
+   "summary": "Katar Dışişleri Bakanlığında Devlet Bakanı Muhammed bin Abdulaziz el-Huleyfi, gerilimin azaltılması ve çatışmaların barışçıl yollarla çözülmesinde arabuluculuk ve önleyici diplomasinin önemini vurguladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/katar-dan-catismalarin-cozumunde-arabuluculuk-ve-onleyici-diplomasi-vurgusu-/4153732",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T21:20:35+00:00",
+   "url": "/haber/katar-dan-catismalarin-cozumunde-arabuluculuk-ve-onleyici-diplomasi-vu-fe7e6655/"
+  },
+  {
+   "id": "5be83a36",
+   "title": "Birçok ilde eğitime kar engeli",
+   "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T21:19:00+00:00",
+   "url": "/haber/bircok-ilde-egitime-kar-engeli-5be83a36/"
+  },
+  {
+   "id": "7faa3ff1",
+   "title": "ABD Dışişleri Bakanı'na göre Guterres'in yerine bir adayda uzlaşılmazsa BM geçici yönetime geçecek",
+   "summary": "ABD Dışişleri Bakanı Marco Rubio, Antonio Guterres’in yerine aday 7 isimden biri üzerinde uzlaşılamazsa BM’nin geçici yönetim statüsüne geçeceğini belirterek, ABD desteği olmadan BM Genel Sekreterliği için aday…",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-disisleri-bakanina-gore-guterresin-yerine-bir-adayda-uzlasilmazsa-bm-gecici-yonetime-gececek/4153727",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-09T21:14:10+00:00",
+   "url": "/haber/abd-disisleri-bakani-na-gore-guterres-in-yerine-bir-adayda-uzlasilmazs-7faa3ff1/"
+  },
+  {
+   "id": "77cfc4a1",
+   "title": "Yılın son faiz kararı bugün açıklanacak",
+   "summary": "Yurt içinde gözler Türkiye Cumhuriyet Merkez Bankasının faiz kararına çevrilirken, bugün açıklanacak karar öncesi beklenti anketine katılan ekonomistler, aralık ayında TCMB'nin politika faizini yüzde 36 seviyesinde…",
+   "link": "https://www.trthaber.com/haber/ekonomi/yilin-son-faiz-karari-bugun-aciklanacak-966020.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/tcmb-merkez-bankasi-faiz-2372055.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T21:05:00+00:00",
+   "url": "/haber/yilin-son-faiz-karari-bugun-aciklanacak-77cfc4a1/"
   },
   {
    "id": "b87e6c30",
@@ -255,6 +321,17 @@
    "url": "/haber/borsa-istanbul-dan-takas-suresinin-kisaltilmasina-dair-aciklama-829ab9ce/"
   },
   {
+   "id": "6dc16165",
+   "title": "BM'den İsrail'e kış şartları altındaki Gazze'ye yardım girişine acilen izin vermesi çağrısı",
+   "summary": "Birleşmiş Milletler (BM), katil İsrail'e Gazze'ye daha fazla malzeme girişine acilen izin vermesi çağrısını sürdürürken, İsrail'in ayrıca Gazze'nin yüzde 65'ini kapsayan ve sel riskinin daha düşük olduğu yüksek…",
+   "link": "https://www.trthaber.com/haber/dunya/bmden-israile-kis-sartlari-altindaki-gazzeye-yardim-girisine-acilen-izin-vermesi-cagrisi-966014.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/gazze-cadir-aa-2509135.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T19:46:00+00:00",
+   "url": "/haber/bm-den-israil-e-kis-sartlari-altindaki-gazze-ye-yardim-girisine-acilen-6dc16165/"
+  },
+  {
    "id": "4c311e98",
    "title": "Bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
    "summary": "Bitcoin, geçen hafta yaşadığı sert düşüşün ardından toparlanmasını sürdürerek 50 bin doların üzerine çıktı.",
@@ -319,39 +396,6 @@
    "category": "gundem",
    "date": "2026-12-09T19:11:53+00:00",
    "url": "/haber/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-9de4e468/"
-  },
-  {
-   "id": "9e01a38f",
-   "title": "Çağla Tuğaltay cinayeti soruşturmasında gözaltına alınan şüpheli sayısı 7'ye yükseldi",
-   "summary": "Adalet Bakanı Akın Gürlek, 26 yıl önce lise öğrencisi Çağla Tuğaltay'ın Şişli'deki evinde boğazı kesilerek öldürülmesine ilişkin yürütülen soruşturma kapsamında gözaltına alınan şüpheli sayısının 7'ye yükseldiğini…",
-   "link": "https://www.aa.com.tr/tr/gundem/cagla-tugaltay-cinayeti-sorusturmasinda-gozaltina-alinan-supheli-sayisi-7ye-yukseldi/4153607",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T19:07:44+00:00",
-   "url": "/haber/cagla-tugaltay-cinayeti-sorusturmasinda-gozaltina-alinan-supheli-sayis-9e01a38f/"
-  },
-  {
-   "id": "91280a38",
-   "title": "Fed, faiz oranını 25 baz puan artırdı",
-   "summary": "ABD Merkez Bankası (Fed) bu yılın son para politikası toplantısında politika faizini beklentiler doğrultusunda 25 baz puan artırarak yüzde 4-4,25 aralığına yükseltti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/fed-faiz-oranini-25-baz-puan-artirdi/4153605",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T19:05:37+00:00",
-   "url": "/haber/fed-faiz-oranini-25-baz-puan-artirdi-91280a38/"
-  },
-  {
-   "id": "cec54e0a",
-   "title": "Baltık ülkelerindeki etnik Rus nüfusu 37 yılda yarıdan fazla azaldı",
-   "summary": "Baltık ülkelerindeki etnik Rus nüfusu, Sovyetler Birliği'nin son nüfus sayımının yapıldığı 1989'dan 2026'ya kadar yaklaşık yüzde 51 azalırken, etnik Rusların bölge nüfusu içindeki payı yüzde 21,8'den yaklaşık yüzde 14'e…",
-   "link": "https://www.aa.com.tr/tr/dunya/baltik-ulkelerindeki-etnik-rus-nufusu-37-yilda-yaridan-fazla-azaldi/4153604",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-09T19:05:25+00:00",
-   "url": "/haber/baltik-ulkelerindeki-etnik-rus-nufusu-37-yilda-yaridan-fazla-azaldi-cec54e0a/"
   },
   {
    "id": "7eb8a056",
@@ -693,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-12-09T14:05:23+00:00",
    "url": "/haber/hyundai-ioniq-3-un-euro-ncap-carpisma-testi-sonuclari-aciklandi-6651114b/"
-  },
-  {
-   "id": "ecb0ed6b",
-   "title": "Prime Video'da bu hafta neler var? 9-15 Aralık",
-   "summary": "Prime Video Türkiye'de bu hafta sevilen bir gençlik dizisinin final sezonu başlıyor, yerli bir suç dizisi de ilk bölümüyle geliyor. Türkiye listesinin zirvesindeki yapım ise birçok izleyiciyi şaşırtabilir.",
-   "link": "https://shiftdelete.net/prime-video-bu-hafta-neler-var-9-15-aralik-2026",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/09/maxton-hall-3-sezon-ruby-james-kapak-0912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-09T14:04:30+00:00",
-   "url": "/haber/prime-video-da-bu-hafta-neler-var-9-15-aralik-ecb0ed6b/"
   },
   {
    "id": "6e7df324",
@@ -1190,17 +1223,6 @@
    "url": "/haber/suriye-de-yonetim-degisikliginin-ikinci-yili-turkiye-yle-iliskiler-nas-642c027c/"
   },
   {
-   "id": "e63456ec",
-   "title": "Birçok ilde eğitime kar molası",
-   "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-965880.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/kars-kar-kar-tatili-aa-2161304.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-08T18:11:00+00:00",
-   "url": "/haber/bircok-ilde-egitime-kar-molasi-e63456ec/"
-  },
-  {
    "id": "3e465721",
    "title": "Birleşik Tevrat Yahudiliği: Netanyahu iktidarına son verebilecek Ultra Ortodoks ittifak",
    "summary": "Birleşik Tevrat Yahudiliğinin elinde bulunan yedi sandalye, Eisenkot'un desteğini genişletebilir, ancak bunları güvence altına almak, müttefiklerinin çoğunun karşı çıktığı askerlik hizmeti konusunda tavizler vermeyi…",
@@ -1221,28 +1243,6 @@
    "category": "gundem",
    "date": "2026-12-08T16:21:00+00:00",
    "url": "/haber/tff-nin-riva-daki-tesislerine-zorla-giren-58-kisi-gozaltina-alindi-844ce019/"
-  },
-  {
-   "id": "8ed245a1",
-   "title": "Türk ve Gürcü emniyet güçlerinden ortak operasyon: 19 şüpheli yakalandı",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, Türk ve Gürcü emniyet güçlerinin Gürcistan'da düzenlediği ortak operasyonda, yeni nesil suç örgütleri kapsamında ve çeşitli suçlardan aranan 8'i kırmızı bültenli toplam 19 şüphelinin…",
-   "link": "https://www.trthaber.com/haber/gundem/turk-ve-gurcu-emniyet-guclerinden-ortak-operasyon-19-supheli-yakalandi-965854.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2434000/kirmizi-bulten-yapay-zeka-2434273.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-08T12:05:00+00:00",
-   "url": "/haber/turk-ve-gurcu-emniyet-guclerinden-ortak-operasyon-19-supheli-yakalandi-8ed245a1/"
-  },
-  {
-   "id": "5ef75be8",
-   "title": "Savunma testlerinde tarihi fark: Türkiye Avrupayı katladı",
-   "summary": "Selçuk Bayraktar’ın \"Avrupa’nın bir yılda yaptığı testi biz bir günde yapıyoruz\" açıklaması aslında Türkiye’nin geldiği noktayı göstermesi adına hayli değerli. Savunma sanayiinde Ankara’nın ilerleyişini anlatan…",
-   "link": "https://www.trthaber.com/haber/gundem/savunma-testlerinde-tarihi-fark-turkiye-avrupayi-katladi-965802.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/savunma-sanayii-test-yapay-zeka-2509394.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-08T08:00:00+00:00",
-   "url": "/haber/savunma-testlerinde-tarihi-fark-turkiye-avrupayi-katladi-5ef75be8/"
   },
   {
    "id": "515b451d",
