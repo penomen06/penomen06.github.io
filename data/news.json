@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:30:51.512201+00:00",
+ "updated": "2026-12-09T02:01:05.190094+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T01:30:00+00:00",
+   "date": "2026-12-09T02:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
+  },
+  {
+   "id": "9526202e",
+   "title": "Birçok ilde eğitime kar engeli: Hangi il ve ilçelerde okullar tatil?",
+   "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı, buzlanma ve dondurucu soğuklar nedeniyle eğitime ara verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bircok-ilde-egitime-kar-engeli-hangi-il-ve-ilcelerde-okullar-tatil-1754572",
+   "image": "https://images.ntv.com.tr/images/AA-20261208-43300748-43300745-SAKARYA_VE_CEVRE_ILLERDE_KAR_NEDENIYLE_KAPANAN_216_YERLESIM_YOLU_ACILDI-428396.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-09T01:54:36+00:00",
+   "url": "/haber/bircok-ilde-egitime-kar-engeli-hangi-il-ve-ilcelerde-okullar-tatil-9526202e/"
   },
   {
    "id": "d426f52a",
@@ -143,17 +154,6 @@
    "category": "gundem",
    "date": "2026-12-08T22:29:08+00:00",
    "url": "/haber/microsoft-tan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-i-e57111cf/"
-  },
-  {
-   "id": "9526202e",
-   "title": "Birçok ilde eğitime kar engeli: Hangi il ve ilçelerde okullar tatil?",
-   "summary": "Türkiye'nin birçok bölgesinde etkili olan kar yağışı, buzlanma ve dondurucu soğuklar nedeniyle eğitime ara verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bircok-ilde-egitime-kar-engeli-hangi-il-ve-ilcelerde-okullar-tatil-1754572",
-   "image": "https://images.ntv.com.tr/images/AA-20261208-43300748-43300745-SAKARYA_VE_CEVRE_ILLERDE_KAR_NEDENIYLE_KAPANAN_216_YERLESIM_YOLU_ACILDI-428396.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-08T22:28:30+00:00",
-   "url": "/haber/bircok-ilde-egitime-kar-engeli-hangi-il-ve-ilcelerde-okullar-tatil-9526202e/"
   },
   {
    "id": "13032618",
