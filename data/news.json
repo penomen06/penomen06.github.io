@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:30:54.882414+00:00",
+ "updated": "2026-12-09T05:01:15.976314+00:00",
  "items": [
   {
    "id": "543f8dca",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T04:30:00+00:00",
+   "date": "2026-12-09T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-543f8dca/"
   },
   {
@@ -20,8 +20,19 @@
    "image": "https://images.ntv.com.tr/images/688e0f451d4fc6b629e45e36-346926_20260909181621-712572-307691.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-09T04:22:58+00:00",
+   "date": "2026-12-09T04:39:00+00:00",
    "url": "/haber/cagla-tugaltay-cinayeti-26-yil-once-islenen-cinayete-iliskin-5-gozalti-63b77e9e/"
+  },
+  {
+   "id": "cf9d6af3",
+   "title": "26 yıl önce öldürülen Çağla Tuğaltay cinayetinde 5 gözaltı",
+   "summary": "Adalet Bakanı Akın Gürlek, 14 yaşındayken evinde öldürülen Çağla Tuğaltay cinayetine ilişkin yürütülen soruşturma kapsamında İstanbul, Samsun ve Kocaeli’de düzenlenen eş zamanlı operasyonlarda 5 şüphelinin gözaltına…",
+   "link": "https://www.trthaber.com/haber/turkiye/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-5-gozalti-965911.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/polis-gozalti-stok-2428656.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-09T04:23:00+00:00",
+   "url": "/haber/26-yil-once-oldurulen-cagla-tugaltay-cinayetinde-5-gozalti-cf9d6af3/"
   },
   {
    "id": "c0514dbd",
@@ -176,17 +187,6 @@
    "category": "gundem",
    "date": "2026-12-08T23:22:00+00:00",
    "url": "/haber/bircok-ilde-egitime-kar-engeli-57fa62ef/"
-  },
-  {
-   "id": "31a0f254",
-   "title": "Galatasaray AEK deplasmanında galibiyeti son dakika kaçırdı",
-   "summary": "Temsilcimiz Galatasaray, UEFA Şampiyonlar Ligi'nin altıncı haftasında konuk olduğu Yunanistan temsilcisi AEK ile 3-3 berabere kaldı.",
-   "link": "https://www.trthaber.com/haber/gundem/galatasaray-aek-deplasmaninda-galibiyeti-son-dakika-kacirdi-965888.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/galatasaray-aa-2509709.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-08T23:16:00+00:00",
-   "url": "/haber/galatasaray-aek-deplasmaninda-galibiyeti-son-dakika-kacirdi-31a0f254/"
   },
   {
    "id": "cac69cf5",
