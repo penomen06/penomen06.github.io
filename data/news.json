@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-10T20:01:02.953518+00:00",
+ "updated": "2026-12-10T20:30:57.169636+00:00",
  "items": [
+  {
+   "id": "d1f03f64",
+   "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+   "summary": "İsrail parlamentosu Knesset'te yapılan güven oylamasını basit çoğunlukla geçen Gadi Eisenkot, Binyamin Netanyahu'yu devirerek İsrail'in yeni başbakanı oldu.",
+   "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c67/live/e254a040-f4b9-11f1-a177-cdd300155b36.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-10T20:27:31+00:00",
+   "url": "/haber/gadi-eisenkot-israil-in-yeni-basbakani-oldu-d1f03f64/"
+  },
+  {
+   "id": "bd83d971",
+   "title": "Futbol: UEFA Avrupa Ligi",
+   "summary": "Ligin 6. haftasındaki 9 maç tamamlandı.",
+   "link": "https://www.aa.com.tr/tr/spor/futbol-uefa-avrupa-ligi/4155090",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T20:21:54+00:00",
+   "url": "/haber/futbol-uefa-avrupa-ligi-bd83d971/"
+  },
+  {
+   "id": "66649321",
+   "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
+   "summary": "İsrail'de Eisenkot başkanlığındaki kabinenin güvenoyu almasıyla Netanyahu'nun aşırı sağcı iktidarı sona erdi.",
+   "link": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2502000/eisenkot-aa-2502098.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-10T20:19:00+00:00",
+   "url": "/haber/israil-de-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-66649321/"
+  },
+  {
+   "id": "047b7075",
+   "title": "İsrail'de Eisenkot başkanlığındaki kabine güvenoyu aldı",
+   "summary": "İsrail'de Eisenkot başkanlığındaki kabinenin güvenoyu almasıyla Netanyahu'nun aşırı sağcı iktidarı sona erdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-baskanligindaki-kabine-guvenoyu-aldi/4155082",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T20:18:28+00:00",
+   "url": "/haber/israil-de-eisenkot-baskanligindaki-kabine-guvenoyu-aldi-047b7075/"
+  },
+  {
+   "id": "986b9fd0",
+   "title": "Google Gemini agent tüm işletmelere açılıyor",
+   "summary": "Google Gemini agent web, mobil ve Workspace üzerinden dünya genelindeki işletmelere açılıyor. Yapay zeka ajanı minis adlı uzman ajanlar ve Claude desteğiyle geliyor.",
+   "link": "https://shiftdelete.net/google-gemini-agent-isletmelere-aciliyor",
+   "image": "https://ares.shiftdelete.net/2026/08/Gemini-Spark.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-10T20:14:27+00:00",
+   "url": "/haber/google-gemini-agent-tum-isletmelere-aciliyor-986b9fd0/"
+  },
+  {
+   "id": "b1961c1c",
+   "title": "Meteorolojiden yarın sabah için uyarı: Lapa lapa kar geliyor",
+   "summary": "Başkent kar yağışının etkisi altına girecek. Ankara'da yarın sabah saatlerinden itibaren yoğun kar yağışı etkili olacak. Ege'de ise bu akşam su baskını tehlikesi var.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-yarin-sabah-icin-uyari-lapa-lapa-kar-geliyor-1754883",
+   "image": "https://images.ntv.com.tr/images/ankara-kar-uyarısı-661619.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T20:14:05+00:00",
+   "url": "/haber/meteorolojiden-yarin-sabah-icin-uyari-lapa-lapa-kar-geliyor-b1961c1c/"
+  },
+  {
+   "id": "7d597092",
+   "title": "Lübnan ile İsrail iki aylık aranın ardından ABD arabuluculuğunda yeniden görüşme masasına oturdu",
+   "summary": "Lübnan ile İsrail arasında ABD arabuluculuğunda video konferans yöntemiyle yeni tur askeri görüşmeler yapıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-ile-israil-iki-aylik-aranin-ardindan-abd-arabuluculugunda-yeniden-gorusme-masasina-oturdu/4155076",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T20:13:42+00:00",
+   "url": "/haber/lubnan-ile-israil-iki-aylik-aranin-ardindan-abd-arabuluculugunda-yenid-7d597092/"
+  },
+  {
+   "id": "7c5a6dc5",
+   "title": "Süper Loto çekiliş sonuçları belli oldu: 10 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "summary": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1754910",
+   "image": "https://images.ntv.com.tr/images/super-loto-cekilis-625467.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T20:13:31+00:00",
+   "url": "/haber/super-loto-cekilis-sonuclari-belli-oldu-10-aralik-2026-mpi-super-loto-7c5a6dc5/"
+  },
+  {
+   "id": "9bacc5a2",
+   "title": "Trump: Türkiye'nin ve Erdoğan'ın büyük hayranıyım",
+   "summary": "ABD Başkanı Donald Trump, \"Türkiye'nin ve Erdoğan'ın büyük hayranıyım\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim-1754893",
+   "image": "https://images.ntv.com.tr/images/erdoğantrump-516007.JPG",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T20:12:24+00:00",
+   "url": "/haber/trump-turkiye-nin-ve-erdogan-in-buyuk-hayraniyim-9bacc5a2/"
+  },
+  {
+   "id": "6d7822ec",
+   "title": "HGS'de yeni dönem: Tüm geçişler tek işlemle ödenebilecek",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, HGS'de tüm geçiş ücretlerinin e-Devlet ve mobil uygulama üzerinden tek işlemle ödenebileceğini duyurdu.",
+   "link": "https://www.ntv.com.tr/turkiye/hgsde-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-1754903",
+   "image": "https://images.ntv.com.tr/images/hgs-824648.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T20:12:06+00:00",
+   "url": "/haber/hgs-de-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-6d7822ec/"
+  },
+  {
+   "id": "ab451634",
+   "title": "A Knight of the Seven Kingdoms'ın 2. sezonundan ilk fragman geldi",
+   "summary": "Game of Thrones evreninde geçen A Knight of the Seven Kingdoms, yakında yeni bölümleriyle geri dönecek. Beğeni kazanan ilk sezon sonrası heyecanla beklenen 2. sezondan ilk fragman yayınlandı.",
+   "link": "https://www.donanimhaber.com/a-knight-of-the-seven-kingdoms-2-sezon-fragmani-yayinlandi--214039",
+   "image": "https://www.donanimhaber.com/images/images/haber/214039/1200x675a-knight-of-the-seven-kingdoms-2-sezon-fragmani-yayinlandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T20:09:00+00:00",
+   "url": "/haber/a-knight-of-the-seven-kingdoms-in-2-sezonundan-ilk-fragman-geldi-ab451634/"
+  },
+  {
+   "id": "201a8b40",
+   "title": "Fenerbahçe Tarfin, Anadolu Efes'i 86-79 mağlup etti",
+   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Fenerbahçe Tarfin, sahasında Anadolu Efes'i 86-79 mağlup etti.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-anadolu-efesi-86-79-maglup-etti/4155069",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T20:08:33+00:00",
+   "url": "/haber/fenerbahce-tarfin-anadolu-efes-i-86-79-maglup-etti-201a8b40/"
+  },
+  {
+   "id": "0d037076",
+   "title": "Sağlık Bakanı Memişoğlu \"Sağlıklı Çocuk Sağlıklı Gelecek\" etkinliğine katıldı",
+   "summary": "Sağlık Bakanı Kemal Memişoğlu, Ankara'da \"Sağlıklı Çocuk Sağlıklı Gelecek\" etkinliğine katıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/saglik-bakani-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-katildi/4155063",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T20:03:17+00:00",
+   "url": "/haber/saglik-bakani-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-ka-0d037076/"
+  },
+  {
+   "id": "73559810",
+   "title": "Arap Koalisyonu: Yemen'de Husilere ait eğitim kampı ve operasyon merkezini hedef aldık",
+   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilere ait bir eğitim kampı ile askeri saldırıları yürütmek için kullandıkları operasyon merkezini vurduğunu açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-yemende-husilere-ait-egitim-kampi-ve-operasyon-merkezini-hedef-aldik/4155060",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T19:59:59+00:00",
+   "url": "/haber/arap-koalisyonu-yemen-de-husilere-ait-egitim-kampi-ve-operasyon-merkez-73559810/"
+  },
   {
    "id": "10e53ded",
    "title": "Anthropic, Muse ve Dots’a rakip olarak geliştirdiği Claude Duet’i Türkiye’deki kullanıcılara açtı",
@@ -90,17 +244,6 @@
    "url": "/haber/kodak-dijital-verileri-korumak-icin-100-yillik-mikrofilm-teknolojisini-96fa4765/"
   },
   {
-   "id": "6d7822ec",
-   "title": "HGS'de yeni dönem: Tüm geçişler tek işlemle ödenebilecek",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, HGS'de tüm geçiş ücretlerinin e-Devlet ve mobil uygulama üzerinden tek işlemle ödenebileceğini duyurdu.",
-   "link": "https://www.ntv.com.tr/turkiye/hgsde-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-1754903",
-   "image": "https://images.ntv.com.tr/images/hgs-824648.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T19:24:47+00:00",
-   "url": "/haber/hgs-de-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-6d7822ec/"
-  },
-  {
    "id": "0a5aedcd",
    "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 10 Aralık 2026",
    "summary": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 10 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu…",
@@ -143,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-10T18:59:26+00:00",
    "url": "/haber/rize-de-firari-katil-yakalandi-730395a2/"
-  },
-  {
-   "id": "86597b2e",
-   "title": "İsrail'de parlamento güven oylaması için toplandı, Eisenkot 'yeni bir sayfa açma' çağrısı yaptı",
-   "summary": "İsrail'de Gadi Eisenkot liderliğindeki koalisyon hükümetine güvenoyu için parlamentoda oturum devam ediyor. Eisenkot, parlamentodaki oturumda yaptığı konuşmada, \"yeni bir sayfa açma\" çağrısı yaptı.",
-   "link": "https://www.bbc.com/turkce/articles/cw772mjmmn1ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0499/live/3df18460-f4cc-11f1-a177-cdd300155b36.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-10T18:55:07+00:00",
-   "url": "/haber/israil-de-parlamento-guven-oylamasi-icin-toplandi-eisenkot-yeni-bir-sa-86597b2e/"
   },
   {
    "id": "f006f0d0",
@@ -222,17 +354,6 @@
    "url": "/haber/rivian-otomobiller-artik-sizin-yerinize-kahve-siparisi-verebilecek-dd20f9a8/"
   },
   {
-   "id": "3817cd68",
-   "title": "Turistler bir bölümü donan Çıldır Gölü'nde atlı kızak heyecanı yaşadı",
-   "summary": "Kars ile Ardahan sınırında yer alan ve soğuk havanın etkisiyle bir bölümü donan Çıldır Gölü'nde faaliyetlerine başlayan atlı kızakçılar, turistlere keyifli anlar yaşattı.",
-   "link": "https://www.aa.com.tr/tr/gundem/turistler-bir-bolumu-donan-cildir-golunde-atli-kizak-heyecani-yasadi/4154987",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T18:20:30+00:00",
-   "url": "/haber/turistler-bir-bolumu-donan-cildir-golu-nde-atli-kizak-heyecani-yasadi-3817cd68/"
-  },
-  {
    "id": "773a14c9",
    "title": "Bakan Kacır'dan Meclis'te çip ve cips yanıtı",
    "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Meclis kürsüsünde ODTÜ MEMS'te üretilen çipleri gösterdi. Kacır, füze çiplerinin yanı sıra nörolojik hastalıklar için geliştirilen bir beyin çipinden de söz etti.",
@@ -244,28 +365,6 @@
    "url": "/haber/bakan-kacir-dan-meclis-te-cip-ve-cips-yaniti-773a14c9/"
   },
   {
-   "id": "fc98c567",
-   "title": "Yazar Ali Haydar Haksal için anma ve vefa programı düzenlendi",
-   "summary": "Edebiyat dergisi Yedi İklim'in kurucusu, yazar ve mütefekkir Ali Haydar Haksal, İstanbul'da Bağlarbaşı Kültür Merkezi'nde düzenlenen programla anıldı.",
-   "link": "https://www.aa.com.tr/tr/kultur/yazar-ali-haydar-haksal-icin-anma-ve-vefa-programi-duzenlendi/4154977",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T18:14:34+00:00",
-   "url": "/haber/yazar-ali-haydar-haksal-icin-anma-ve-vefa-programi-duzenlendi-fc98c567/"
-  },
-  {
-   "id": "9125efb9",
-   "title": "Türkiye için hazırlanan \"ICOM Kırmızı Listesi\"nin Fransızca baskısı Paris'te tanıtıldı",
-   "summary": "Uluslararası Müzeler Konseyi (ICOM) Miras Koruma Birimi Sorumlusu Sophie Delepierre, \"Elde edilen iade eser sayısı, Türkiye'nin zengin kültürel mirasını koruma konusundaki seferberliğini gösteriyor.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/kultur/turkiye-icin-hazirlanan-icom-kirmizi-listesinin-fransizca-baskisi-pariste-tanitildi/4154975",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T18:13:20+00:00",
-   "url": "/haber/turkiye-icin-hazirlanan-icom-kirmizi-listesi-nin-fransizca-baskisi-par-9125efb9/"
-  },
-  {
    "id": "da4b822d",
    "title": "Oyun Laptopunda RoHS Testi Hangi Parçaları İnceler?: Casper Excalibur G915",
    "summary": "Casper Excalibur G915'in RoHS raporunda 150 malzeme kaydı tarandı, seçili parçalara kimyasal doğrulama analizi uygulandı. İncelenen numune genel değerlendirmeyi geçti.",
@@ -275,17 +374,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T18:07:59+00:00",
    "url": "/haber/oyun-laptopunda-rohs-testi-hangi-parcalari-inceler-casper-excalibur-g9-da4b822d/"
-  },
-  {
-   "id": "37d87b72",
-   "title": "Cumhurbaşkanı Erdoğan'dan eski Bakan Bekir Bozdağ'ın ailesine taziye ziyareti",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın ailesine taziye ziyaretinde bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-eski-bakan-bekir-bozdagin-ailesine-taziye-ziyareti/4154967",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T18:01:51+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dan-eski-bakan-bekir-bozdag-in-ailesine-taziye-z-37d87b72/"
   },
   {
    "id": "a43bd4a0",
@@ -308,28 +396,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T18:00:00+00:00",
    "url": "/haber/en-cok-satan-ekran-kartlari-aciklandi-amd-yukseliste-91e5afc0/"
-  },
-  {
-   "id": "ed7c9294",
-   "title": "IBM, kuantum bilişimden 10 yıl içinde yıllık 30 milyar dolarlık gelir potansiyeli öngörüyor",
-   "summary": "ABD merkezli teknoloji şirketi IBM, 2030'a kadar yıllık yaklaşık 5 milyar dolarlık iş hacmine ulaşmayı, 10 yıl içinde de kuantum bilişim alanında yıllık 30 milyar dolarlık gelir potansiyeli öngördüğünü duyurdu.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ibm-kuantum-bilisimden-10-yil-icinde-yillik-30-milyar-dolarlik-gelir-potansiyeli-ongoruyor/4154966",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T17:57:44+00:00",
-   "url": "/haber/ibm-kuantum-bilisimden-10-yil-icinde-yillik-30-milyar-dolarlik-gelir-p-ed7c9294/"
-  },
-  {
-   "id": "2b019475",
-   "title": "Filistin: İsrail'in suçları belgelenmeli ve faillerinin cezasız kalması önlenmeli",
-   "summary": "Filistin Başbakanı Muhammed Mustafa, İsrail ordusunun ve Filistin topraklarını gasbeden İsraillilerin işlediği suçların belgelenmesi, faillerinin yargılanması için hukuki dosyalar hazırlanması ve cezasız kalmalarının…",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-israilin-suclari-belgelenmeli-ve-faillerinin-cezasiz-kalmasi-onlenmeli/4154964",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T17:54:44+00:00",
-   "url": "/haber/filistin-israil-in-suclari-belgelenmeli-ve-faillerinin-cezasiz-kalmasi-2b019475/"
   },
   {
    "id": "f3abe8b4",
@@ -508,17 +574,6 @@
    "url": "/haber/oyun-kaydi-duzenlerken-ekranin-renk-kapsami-neden-onemli-casper-excali-df009d9c/"
   },
   {
-   "id": "cab0d6b9",
-   "title": "Apple TV, merak uyandıran yeni dizisi The Wanted Man'in fragmanını paylaştı",
-   "summary": "House dizisinin yıldızı Hugh Laurie, yeni bir diziyle TV ekranlarına geri dönüyor. The Wanted Man adını taşıyan Apple TV dizisi, gerilim dolu bir hikâyeyi ekrana taşıyacak.",
-   "link": "https://www.donanimhaber.com/apple-tv-merak-uyandiran-yeni-dizisi-the-wanted-man-i-tanitti--214026",
-   "image": "https://www.donanimhaber.com/images/images/haber/214026/1200x675apple-tv-merak-uyandiran-yeni-dizisi-the-wanted-man-i-tanitti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T15:53:00+00:00",
-   "url": "/haber/apple-tv-merak-uyandiran-yeni-dizisi-the-wanted-man-in-fragmanini-payl-cab0d6b9/"
-  },
-  {
    "id": "a47d96cd",
    "title": "Apartmanlarda şarj istasyonu kuralı değişti",
    "summary": "Site kapsamında olmayan apartmanların ortak alanlarına artık elektrikli araç şarj istasyonu kurulabilecek. Ancak bu istasyonları yalnızca binada oturanlar kullanabilecek.",
@@ -574,17 +629,6 @@
    "url": "/haber/caviar-en-pahali-telefonunu-tanitti-09b24c87/"
   },
   {
-   "id": "9bacc5a2",
-   "title": "Trump: Türkiye'nin ve Erdoğan'ın büyük hayranıyım",
-   "summary": "ABD Başkanı Donald Trump, \"Türkiye'nin ve Erdoğan'ın büyük hayranıyım\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim-1754893",
-   "image": "https://images.ntv.com.tr/images/erdoğantrump-516007.JPG",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T15:16:34+00:00",
-   "url": "/haber/trump-turkiye-nin-ve-erdogan-in-buyuk-hayraniyim-9bacc5a2/"
-  },
-  {
    "id": "74173c86",
    "title": "Çin'deki Huawei mağazasını gezdik",
    "summary": "Hakkı Alkan, Çin'deki bir Huawei mağazasında telefonlardan otomobillere kadar tüm ürünleri tek tek gösterdi. Üçe katlanan Mate XT2, Pura X Max ve HarmonyOS'lu otomobiller videoda.",
@@ -596,15 +640,15 @@
    "url": "/haber/cin-deki-huawei-magazasini-gezdik-74173c86/"
   },
   {
-   "id": "cd562c26",
-   "title": "5 ilde eğitime kar tatili",
-   "summary": "Ankara, Eskişehir, Sinop, Kastamonu ve Kütahya'da beklenen yoğun kar yağışı ve buzlanma nedeniyle eğitim öğretime yarın ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/5-ilde-egitime-kar-tatili-966135.html",
+   "id": "c1fa9a8b",
+   "title": "Birçok ilde eğitime kar tatili",
+   "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-tatili-966135.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-10T15:08:00+00:00",
-   "url": "/haber/5-ilde-egitime-kar-tatili-cd562c26/"
+   "url": "/haber/bircok-ilde-egitime-kar-tatili-c1fa9a8b/"
   },
   {
    "id": "69a75f1c",
@@ -616,17 +660,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T15:07:07+00:00",
    "url": "/haber/gta-6-oynamak-icin-ps5-ve-xbox-series-x-s-e-ihtiyac-kalmadi-69a75f1c/"
-  },
-  {
-   "id": "a73090d0",
-   "title": "Steam'de Call of Juarez Gunslinger ücretsiz oldu",
-   "summary": "Techland'in Vahşi Batı temalı aksiyon oyunu Call of Juarez: Gunslinger, Steam'de kısa süreliğine ücretsiz. Süre bitmeden kütüphanenize eklediğiniz oyun kalıcı olarak sizde kalıyor.",
-   "link": "https://shiftdelete.net/call-of-juarez-gunslinger-steam-ucretsiz",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/call-of-juarez-gunslinger-steam-ucretsiz-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T14:52:54+00:00",
-   "url": "/haber/steam-de-call-of-juarez-gunslinger-ucretsiz-oldu-a73090d0/"
   },
   {
    "id": "6e0b1848",
@@ -814,17 +847,6 @@
    "category": "gundem",
    "date": "2026-12-10T13:29:22+00:00",
    "url": "/haber/2-5-milyon-lira-dolandirilmaktan-son-anda-kurtardi-a7be36d8/"
-  },
-  {
-   "id": "b1961c1c",
-   "title": "Meteorolojiden yarın sabah için uyarı: Lapa lapa kar geliyor",
-   "summary": "Başkent kar yağışının etkisi altına girecek. Ankara'da yarın sabah saatlerinden itibaren yoğun kar yağışı etkili olacak. Ege'de ise bu akşam su baskını tehlikesi var.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-yarin-sabah-icin-uyari-lapa-lapa-kar-geliyor-1754883",
-   "image": "https://images.ntv.com.tr/images/ankara-kar-uyarısı-661619.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T13:25:18+00:00",
-   "url": "/haber/meteorolojiden-yarin-sabah-icin-uyari-lapa-lapa-kar-geliyor-b1961c1c/"
   },
   {
    "id": "aa2bf393",
@@ -1058,17 +1080,6 @@
    "url": "/haber/4-turk-fizikci-dunya-listesinde-ilk-100-e-girdi-777d3ef6/"
   },
   {
-   "id": "b7f5dc6e",
-   "title": "Hafriyat kamyonunun kör noktasında kalan otomobil metrelerce sürüklendi",
-   "summary": "Başakşehir'de hafriyat kamyonu, yola bağlandığı sırada kör noktasında kalan otomobile çarparak önüne alıp sürükledi. Şans eseri yaralananın olmadığı kazada otomobilde ağır hasar meydana geldi",
-   "link": "https://www.ntv.com.tr/turkiye/video-hafriyat-kamyonunun-kor-noktasinda-kalan-otomobil-metrelerce-suruklendi-1754868",
-   "image": "https://images.ntv.com.tr/images/AW851307_01-173599.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T10:11:10+00:00",
-   "url": "/haber/hafriyat-kamyonunun-kor-noktasinda-kalan-otomobil-metrelerce-suruklend-b7f5dc6e/"
-  },
-  {
    "id": "3a2e2105",
    "title": "ABD'de Fed faiz artırdı, 2027'de yeni artışların sinyalini verdi",
    "summary": "ABD Merkez Bankası (Fed), faiz oranlarını artırdı. Fed, ABD Başkanı Donald Trump'ın faizlerin düşürülmesi yönündeki baskısına rağmen yeni artışların da muhtemel olduğuna işaret etti.",
@@ -1199,17 +1210,6 @@
    "category": "gundem",
    "date": "2026-12-10T02:15:00+00:00",
    "url": "/haber/mukaddes-uc-aylar-basladi-regaip-kandili-bugun-idrak-edilecek-4eae8430/"
-  },
-  {
-   "id": "5be83a36",
-   "title": "Birçok ilde eğitime kar engeli",
-   "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-engeli-966021.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1798000/okul-kar-tatil-ardahan-aa-1799401.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-09T21:19:00+00:00",
-   "url": "/haber/bircok-ilde-egitime-kar-engeli-5be83a36/"
   },
   {
    "id": "f29bf434",
