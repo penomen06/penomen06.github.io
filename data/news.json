@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:30:55.981748+00:00",
+ "updated": "2026-12-10T22:01:05.468553+00:00",
  "items": [
   {
    "id": "e7e58a44",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-10T21:30:00+00:00",
+   "date": "2026-12-10T22:00:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e7e58a44/"
+  },
+  {
+   "id": "6dd2cd77",
+   "title": "İran ordusu: Hürmüz Boğazı’nın doğusunda mayına çarpan petrol tankeri alev aldı",
+   "summary": "İran ordusu, Hürmüz Boğazı’nın doğusunda mayına çarpan petrol tankerinin alev aldığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi/4155180",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T21:57:18+00:00",
+   "url": "/haber/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-petrol-tankeri-a-6dd2cd77/"
+  },
+  {
+   "id": "a774f634",
+   "title": "İsrail'in yeni hükümetinde kimler yer alıyor?",
+   "summary": "İsrail'in yeni başbakanı olan Eisenkot, uzun yıllardır ülke siyasetinin en etkili isimlerinden biri olan Binyamin Netanyahu'yu görevden uzaklaştırma hedefi etrafında birleşen, soldan sağa uzanan geniş bir koalisyona…",
+   "link": "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4a4/live/d7145950-f4e1-11f1-a177-cdd300155b36.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-10T21:54:44+00:00",
+   "url": "/haber/israil-in-yeni-hukumetinde-kimler-yer-aliyor-a774f634/"
+  },
+  {
+   "id": "9fcd26ef",
+   "title": "Claude Duet Türkiye'ye geldi",
+   "summary": "Anthropic'in proaktif yapay zeka ajanı Claude Duet, bekleme listesi olmadan Türkiye dahil 153 ülkede açıldı. Uygulama Pro, Max, Ultra ve Team planlarına ek ücretsiz dahil.",
+   "link": "https://shiftdelete.net/claude-duet-turkiye-kullanima-acildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/11/claude-duet-turkiye-kapak-1112-1796939660.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-10T21:52:14+00:00",
+   "url": "/haber/claude-duet-turkiye-ye-geldi-9fcd26ef/"
+  },
+  {
+   "id": "5c5d0bee",
+   "title": "Kalemli uygun fiyatlı tablet modelleri",
+   "summary": "Uygun fiyatlı kalemli tablet önerileri arayanlar buraya! İster ders çalışmak, ister not tutmak, isterseniz de çizim yapmak için piyasadaki en iyi kalemli tablet modelleri bu listede.",
+   "link": "https://www.donanimhaber.com/uygun-fiyatli-kalemli-tablet-onerileri--213933",
+   "image": "https://www.donanimhaber.com/images/images/haber/213933/1200x675uygun-fiyatli-kalemli-tablet-onerileri.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T21:36:43+00:00",
+   "url": "/haber/kalemli-uygun-fiyatli-tablet-modelleri-5c5d0bee/"
   },
   {
    "id": "f6bbf142",
@@ -20,7 +64,7 @@
    "image": "https://images.ntv.com.tr/images/resmigazete'debugün-214086.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-10T21:29:52+00:00",
+   "date": "2026-12-10T21:30:09+00:00",
    "url": "/haber/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atand-f6bbf142/"
   },
   {
@@ -50,7 +94,7 @@
    "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
    "summary": "İsrail parlamentosu Knesset'te kurduğu koalisyon için güvenoyu alan Gadi Eisenkot, Binyamin Netanyahu'nun yerine geçerek ülkenin yeni başbakanı oldu.",
    "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c67/live/e254a040-f4b9-11f1-a177-cdd300155b36.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfdf/live/3e7bb670-f4e1-11f1-a177-cdd300155b36.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-10T21:14:12+00:00",
@@ -286,17 +330,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T19:44:03+00:00",
    "url": "/haber/epic-games-te-bu-haftanin-gizemli-oyunu-erisime-acildi-1-149-tl-degeri-298df671/"
-  },
-  {
-   "id": "ffeb0e3f",
-   "title": "Trabzonspor, UEFA Konferans Ligi'nde ilk 8 yolunda",
-   "summary": "Trabzonspor, UEFA Konferans Ligi'nin beşinci haftasında Çekya'nın Jablonec takımını 2-0 yenerek ilk 8 yolunda büyük avantaj elde etti.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-uefa-konferans-liginde-ilk-8-yolunda/4155047",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T19:40:32+00:00",
-   "url": "/haber/trabzonspor-uefa-konferans-ligi-nde-ilk-8-yolunda-ffeb0e3f/"
   },
   {
    "id": "96fa4765",
@@ -585,17 +618,6 @@
    "url": "/haber/meta-2027-pazarlama-trendlerini-paylasti-e3bd100c/"
   },
   {
-   "id": "a8889bf7",
-   "title": "Huawei'nin yeni ürünlerini İstanbul'da tanıttı: WATCH Air, WiFi Mesh X2 Pro ve Pura X Max",
-   "summary": "Huawei, İstanbul'daki küresel lansmanında 8 yeni ürününü tanıttı. WATCH Air, FreeClip 2, MatePad Air Z ve Pura X Max'in öne çıktığı lansmanda Türkiye fiyatları da açıklandı.",
-   "link": "https://www.donanimhaber.com/huawei-nin-yeni-urunlerini-istanbul-da-tanitti-2026--214041",
-   "image": "https://www.donanimhaber.com/images/images/haber/214041/1200x675huawei-nin-yeni-urunlerini-istanbul-da-tanitti-2026.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T15:55:25+00:00",
-   "url": "/haber/huawei-nin-yeni-urunlerini-istanbul-da-tanitti-watch-air-wifi-mesh-x2-a8889bf7/"
-  },
-  {
    "id": "df009d9c",
    "title": "Oyun Kaydı Düzenlerken Ekranın Renk Kapsamı Neden Önemli?: Casper Excalibur G915",
    "summary": "KOSTÜ, Casper Excalibur G915'in test edilen ekranında sRGB kapsamını yüzde 98, AdobeRGB kapsamını yüzde 76 olarak ölçtü. Oyun kaydı düzenleyenler için iki oran farklı hedeflere karşılık geliyor.",
@@ -682,17 +704,6 @@
    "category": "gundem",
    "date": "2026-12-10T15:08:00+00:00",
    "url": "/haber/bircok-ilde-egitime-kar-tatili-c1fa9a8b/"
-  },
-  {
-   "id": "69a75f1c",
-   "title": "GTA 6 oynamak için PS5 ve Xbox Series X/S'e ihtiyaç kalmadı",
-   "summary": "GTA 6, Xbox Cloud Gaming sayesinde desteklenen Samsung akıllı TV'lerde konsol ve indirme olmadan oynanabiliyor. Ancak oyunu satın almanız, uyumlu bir kontrolcü ve hızlı internet bağlantısı gerekiyor.",
-   "link": "https://shiftdelete.net/gta-6-oynamak-icin-konsol-gerekmiyor-samsung-tv",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/gta-6-samsung-tv-xbox-cloud-gaming-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T15:07:07+00:00",
-   "url": "/haber/gta-6-oynamak-icin-ps5-ve-xbox-series-x-s-e-ihtiyac-kalmadi-69a75f1c/"
   },
   {
    "id": "6e0b1848",
@@ -1089,17 +1100,6 @@
    "category": "gundem",
    "date": "2026-12-10T10:47:00+00:00",
    "url": "/haber/4-turk-fizikci-dunya-listesinde-ilk-100-e-girdi-777d3ef6/"
-  },
-  {
-   "id": "3a2e2105",
-   "title": "ABD'de Fed faiz artırdı, 2027'de yeni artışların sinyalini verdi",
-   "summary": "ABD Merkez Bankası (Fed), faiz oranlarını artırdı. Fed, ABD Başkanı Donald Trump'ın faizlerin düşürülmesi yönündeki baskısına rağmen yeni artışların da muhtemel olduğuna işaret etti.",
-   "link": "https://www.bbc.com/turkce/articles/c9n705vze45lo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/92e2/live/803ea890-f47f-11f1-8108-0b67f345a19a.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-10T09:57:29+00:00",
-   "url": "/haber/abd-de-fed-faiz-artirdi-2027-de-yeni-artislarin-sinyalini-verdi-3a2e2105/"
   },
   {
    "id": "ed42d85d",
