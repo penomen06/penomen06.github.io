@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-10T18:31:08.485578+00:00",
+ "updated": "2026-12-10T19:01:04.499513+00:00",
  "items": [
+  {
+   "id": "730395a2",
+   "title": "Rize'de firari katil yakalandı",
+   "summary": "Rize'nin Güneysu ilçesinde belediye çalışanı Onur Hızır'ı öldürdükten sonra aracını gasbederek kaçan cinayet zanlısı Ali Apar, ekiplerin düzenlediği operasyonla yakalandı.",
+   "link": "https://www.ntv.com.tr/turkiye/rizede-firari-katil-yakalandi-1754901",
+   "image": "https://images.ntv.com.tr/images/RIZEDE-CINAYET-SUPHELISI-ARANIYOR-3-BI_1650776_490966-847803.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T18:59:26+00:00",
+   "url": "/haber/rize-de-firari-katil-yakalandi-730395a2/"
+  },
   {
    "id": "86597b2e",
    "title": "İsrail'de parlamento güven oylaması için toplandı, Eisenkot 'yeni bir sayfa açma' çağrısı yaptı",
@@ -9,8 +20,63 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4e6/live/5f4a28b0-f42c-11f1-8d97-8fe82335aacd.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2026-12-10T18:26:16+00:00",
+   "date": "2026-12-10T18:55:07+00:00",
    "url": "/haber/israil-de-parlamento-guven-oylamasi-icin-toplandi-eisenkot-yeni-bir-sa-86597b2e/"
+  },
+  {
+   "id": "f006f0d0",
+   "title": "Türkiye ile AB arasında tarım ve gıda alanında işbirliği Brüksel'de ele alındı",
+   "summary": "Türkiye'nin AB nezdindeki Daimi Temsilcisi Büyükelçi Yaprak Balkan, rekabetçi, sürdürülebilir ve dayanıklı tarımsal değer zincirleri oluşturmanın Türkiye ile AB'nin ortak çıkarına olduğunu belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-ab-arasinda-tarim-ve-gida-alaninda-isbirligi-brukselde-ele-alindi/4155011",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T18:53:58+00:00",
+   "url": "/haber/turkiye-ile-ab-arasinda-tarim-ve-gida-alaninda-isbirligi-bruksel-de-el-f006f0d0/"
+  },
+  {
+   "id": "e904059f",
+   "title": "Filistin: BM Güvenlik Konseyi kararlarına uyan her İsrail hükümetiyle çalışmaya hazırız",
+   "summary": "Filistin Devlet Başkanı Mahmud Abbas, Birleşmiş Milletler Güvenlik Konseyi kararlarına uyan, yerleşim faaliyetlerini, ilhakı ve Filistin topraklarını gasbeden İsraillilerin terörünü durduran her İsrail hükümetiyle…",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-bm-guvenlik-konseyi-kararlarina-uyan-her-israil-hukumetiyle-calismaya-haziriz/4155005",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T18:49:21+00:00",
+   "url": "/haber/filistin-bm-guvenlik-konseyi-kararlarina-uyan-her-israil-hukumetiyle-c-e904059f/"
+  },
+  {
+   "id": "199731ce",
+   "title": "Nvidia, GeForce RTX 3070 Ti üretimine tekrar başlıyor",
+   "summary": "Nvidia'nın RTX 50 serisindeki tedarik sorunları nedeniyle GeForce RTX 3070 Ti üretimini yeniden başlatacağı ortaya çıktı. İlk sevkiyatların Aralık sonu veya Ocak başında başlaması bekleniyor.",
+   "link": "https://www.donanimhaber.com/nvidia-geforce-rtx-3070-ti-uretimine-tekrar-basliyor--214024",
+   "image": "https://www.donanimhaber.com/images/images/haber/214024/1200x675nvidia-geforce-rtx-3070-ti-uretimine-tekrar-basliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T18:42:00+00:00",
+   "url": "/haber/nvidia-geforce-rtx-3070-ti-uretimine-tekrar-basliyor-199731ce/"
+  },
+  {
+   "id": "47da107f",
+   "title": "Hazine ve Maliye Bakanı Şimşek: 2027'de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz",
+   "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, \"2027'de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz, reel sektöre destek vereceğiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakani-simsek-2027de-cok-daha-guclu-bir-sekilde-reel-sektoru-onceliklendirecegiz/4155001",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T18:38:24+00:00",
+   "url": "/haber/hazine-ve-maliye-bakani-simsek-2027-de-cok-daha-guclu-bir-sekilde-reel-47da107f/"
+  },
+  {
+   "id": "43e552b9",
+   "title": "İzzet Keribar, \"Müşterek\" sergisi kapsamında 75 yıllık fotoğraf serüvenini anlattı",
+   "summary": "90 yaşındaki usta fotoğrafçı İzzet Keribar, KÜME Vakfı ve Anadolu Ajansı (AA) işbirliğiyle Karaköy Palas'ta açılan \"Müşterek\" sergisi kapsamında düzenlenen söyleşiye konuk oldu.",
+   "link": "https://www.aa.com.tr/tr/kultur/izzet-keribar-musterek-sergisi-kapsaminda-75-yillik-fotograf-seruvenini-anlatti/4154995",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T18:30:16+00:00",
+   "url": "/haber/izzet-keribar-musterek-sergisi-kapsaminda-75-yillik-fotograf-seruvenin-43e552b9/"
   },
   {
    "id": "dd20f9a8",
@@ -156,17 +222,6 @@
    "url": "/haber/oppo-yeni-kamerasi-1-inc-sensorle-gelecek-c165d730/"
   },
   {
-   "id": "730395a2",
-   "title": "Rize'de firari katil yakalandı",
-   "summary": "Rize'nin Güneysu ilçesinde belediye çalışanı Onur Hızır'ı öldürdükten sonra aracını gasbederek kaçan cinayet zanlısı Ali Apar, ekiplerin düzenlediği operasyonla yakalandı.",
-   "link": "https://www.ntv.com.tr/turkiye/rizede-firari-katil-yakalandi-1754901",
-   "image": "https://images.ntv.com.tr/images/RIZEDE-CINAYET-SUPHELISI-ARANIYOR-3-BI_1650776_490966-847803.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T17:39:57+00:00",
-   "url": "/haber/rize-de-firari-katil-yakalandi-730395a2/"
-  },
-  {
    "id": "aae72f03",
    "title": "2023’ten beri ilk: Çin, stratejik bir metali ABD'ye göndermeye başladı",
    "summary": "Çin, 2023'te uygulamaya koyduğu ihracat kısıtlamalarının ardından ABD'ye ilk galyum sevkiyatına onay verdi. Ancak gönderilmesine izin verilen miktar 1 tonun altında kaldı.",
@@ -275,50 +330,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T16:58:00+00:00",
    "url": "/haber/cinli-otomobillerin-abd-ye-girisi-2042-ye-kadar-yasaklaniyor-e8a6f930/"
-  },
-  {
-   "id": "7d5f5bd8",
-   "title": "Selimiye ile Cihannüma Kasrı 150 yıl sonra aynı kadrajda",
-   "summary": "Milli Saraylar Başkanlığı, Edirne Sarayı'nda ihyası tamamlanan Cihannüma Kasrı ile Selimiye Camisi'nin gece ışıkları altında görüntülendiği fotoğrafı, “150 yıl sonra aynı kadrajda iki görkemli miras” notuyla paylaştı.",
-   "link": "https://www.aa.com.tr/tr/kultur/selimiye-ile-cihannuma-kasri-150-yil-sonra-ayni-kadrajda/4154928",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T16:51:19+00:00",
-   "url": "/haber/selimiye-ile-cihannuma-kasri-150-yil-sonra-ayni-kadrajda-7d5f5bd8/"
-  },
-  {
-   "id": "3eb8f848",
-   "title": "UCM'ye taraf devletler, ABD yaptırımlarını müzakere için Temas Grubu kurdu",
-   "summary": "Uluslararası Ceza Mahkemesi (UCM) Taraf Devletler Meclisi, ABD başta olmak üzere Mahkemeye taraf olmayan devletlerle diyaloğu güçlendirmek için Temas Grubu kurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/ucmye-taraf-devletler-abd-yaptirimlarini-muzakere-icin-temas-grubu-kurdu-/4154927",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T16:50:54+00:00",
-   "url": "/haber/ucm-ye-taraf-devletler-abd-yaptirimlarini-muzakere-icin-temas-grubu-ku-3eb8f848/"
-  },
-  {
-   "id": "4d404c60",
-   "title": "İsrail Meclisi'nde Eisenkot hükümeti için yapılan güvenoyu oturumu gergin başladı",
-   "summary": "İsrail Meclisi'nde Yashar Partisi Başkanı Gadi Eisenkot liderliğindeki koalisyon hükümeti için yapılan güven oylaması oturumu gergin başladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-meclisinde-eisenkot-hukumeti-icin-yapilan-guvenoyu-oturumu-gergin-basladi/4154926",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T16:50:46+00:00",
-   "url": "/haber/israil-meclisi-nde-eisenkot-hukumeti-icin-yapilan-guvenoyu-oturumu-ger-4d404c60/"
-  },
-  {
-   "id": "448613e5",
-   "title": "BM: Afganistan'da 19 milyondan fazla kişi ciddi gıda güvensizliğiyle karşı karşıya kalabilir",
-   "summary": "BM Acil Yardım Koordinatörü Tom Fletcher, Afganistan'da bu kış 5 milyonu acil durum seviyesinde olmak üzere 19 milyondan fazla kişinin ciddi gıda güvensizliğiyle karşı karşıya kalmasının beklendiğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/bm-afganistanda-19-milyondan-fazla-kisi-ciddi-gida-guvensizligiyle-karsi-karsiya-kalabilir/4154921",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T16:44:17+00:00",
-   "url": "/haber/bm-afganistan-da-19-milyondan-fazla-kisi-ciddi-gida-guvensizligiyle-ka-448613e5/"
   },
   {
    "id": "6987e88a",
@@ -530,15 +541,15 @@
    "url": "/haber/cin-deki-huawei-magazasini-gezdik-74173c86/"
   },
   {
-   "id": "dae2dd8a",
-   "title": "3 ilde eğitime kar tatili",
-   "summary": "Ankara, Eskişehir ve Kütahya'da beklenen yoğun kar yağışı ve buzlanma nedeniyle eğitim öğretime yarın ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/3-ilde-egitime-kar-tatili-966135.html",
+   "id": "3aba90cd",
+   "title": "4 ilde eğitime kar tatili",
+   "summary": "Ankara, Eskişehir, Sinop ve Kütahya'da beklenen yoğun kar yağışı ve buzlanma nedeniyle eğitim öğretime yarın ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-tatili-966135.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-10T15:08:00+00:00",
-   "url": "/haber/3-ilde-egitime-kar-tatili-dae2dd8a/"
+   "url": "/haber/4-ilde-egitime-kar-tatili-3aba90cd/"
   },
   {
    "id": "69a75f1c",
@@ -627,17 +638,6 @@
    "category": "gundem",
    "date": "2026-12-10T14:46:00+00:00",
    "url": "/haber/trump-erdogan-in-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorus-6a23ee49/"
-  },
-  {
-   "id": "7b05618b",
-   "title": "Ford Otosan CEO'sundan AB'ye uyarı: Misilleme gündeme gelebilir",
-   "summary": "Ford Otosan CEO'su Güven Özyurt, AB'nin Türkiye'yi Made in Europe kapsamı dışında bırakması halinde Avrupa'dan ithalata yönelik karşılıklı önlemlerin gündeme gelebileceğini söyledi.",
-   "link": "https://www.donanimhaber.com/ford-otosan-ceo-sundan-ab-ye-uyari-misilleme-gundeme-gelebilir--214027",
-   "image": "https://www.donanimhaber.com/images/images/haber/214027/1200x675ford-otosan-ceo-sundan-ab-ye-uyari-misilleme-gundeme-gelebilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T14:45:00+00:00",
-   "url": "/haber/ford-otosan-ceo-sundan-ab-ye-uyari-misilleme-gundeme-gelebilir-7b05618b/"
   },
   {
    "id": "9eaa2571",
