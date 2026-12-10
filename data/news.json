@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:01:06.908461+00:00",
+ "updated": "2026-12-10T21:30:55.981748+00:00",
  "items": [
   {
    "id": "e7e58a44",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-10T21:00:00+00:00",
+   "date": "2026-12-10T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e7e58a44/"
+  },
+  {
+   "id": "f6bbf142",
+   "title": "Cumhurbaşkanlığı Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse atandı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan atama kararıyla Cumhurbaşkanlığı Genel Sekreterliği Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse getirildi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atandi-1754919",
+   "image": "https://images.ntv.com.tr/images/resmigazete'debugün-214086.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T21:29:52+00:00",
+   "url": "/haber/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atand-f6bbf142/"
+  },
+  {
+   "id": "9a1d784e",
+   "title": "Atama ve görevden alma kararları Resmi Gazete'de",
+   "summary": "Atama ve görevden alma kararları, Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede/4155161",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T21:17:15+00:00",
+   "url": "/haber/atama-ve-gorevden-alma-kararlari-resmi-gazete-de-9a1d784e/"
+  },
+  {
+   "id": "ebb5ad1f",
+   "title": "Fitch, küresel ekonomik büyüme tahminini yükseltti",
+   "summary": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, dünya ekonomisine ilişkin büyüme tahminlerini 2026 ve 2027 yılları için 0,2'şer puan artırarak sırasıyla yüzde 2,8 ve yüzde 2,7'ye yükseltti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/fitch-kuresel-ekonomik-buyume-tahminini-yukseltti/4155159",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T21:16:41+00:00",
+   "url": "/haber/fitch-kuresel-ekonomik-buyume-tahminini-yukseltti-ebb5ad1f/"
+  },
+  {
+   "id": "d1f03f64",
+   "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+   "summary": "İsrail parlamentosu Knesset'te kurduğu koalisyon için güvenoyu alan Gadi Eisenkot, Binyamin Netanyahu'nun yerine geçerek ülkenin yeni başbakanı oldu.",
+   "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c67/live/e254a040-f4b9-11f1-a177-cdd300155b36.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-10T21:14:12+00:00",
+   "url": "/haber/gadi-eisenkot-israil-in-yeni-basbakani-oldu-d1f03f64/"
   },
   {
    "id": "c39e213c",
@@ -55,17 +99,6 @@
    "category": "gundem",
    "date": "2026-12-10T20:31:43+00:00",
    "url": "/haber/bm-gazze-de-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor-bbce8b1d/"
-  },
-  {
-   "id": "d1f03f64",
-   "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
-   "summary": "İsrail parlamentosu Knesset'te kurduğu koalisyon için güvenoyu alan Gadi Eisenkot, Binyamin Netanyahu'nun yerine geçerek ülkenin yeni başbakanı oldu.",
-   "link": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1c67/live/e254a040-f4b9-11f1-a177-cdd300155b36.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-10T20:31:41+00:00",
-   "url": "/haber/gadi-eisenkot-israil-in-yeni-basbakani-oldu-d1f03f64/"
   },
   {
    "id": "77d5152e",
@@ -264,28 +297,6 @@
    "category": "gundem",
    "date": "2026-12-10T19:40:32+00:00",
    "url": "/haber/trabzonspor-uefa-konferans-ligi-nde-ilk-8-yolunda-ffeb0e3f/"
-  },
-  {
-   "id": "588eec2c",
-   "title": "Rize'de aranan cinayet zanlısı Ali Apar yaralı olarak yakalandı",
-   "summary": "Rize'nin Güneysu ilçesinde 4 Aralık'ta işlenen cinayetin şüphelisi Ali Apar, yaralı olarak yakalandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T19:34:26+00:00",
-   "url": "/haber/rize-de-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi-588eec2c/"
-  },
-  {
-   "id": "c22e18ec",
-   "title": "ABD'de FDIC, GENIUS Yasası kapsamındaki sabitcoin düzenlemesini onayladı",
-   "summary": "ABD Federal Mevduat Sigorta Kurumu (FDIC) Yönetim Kurulu, \"GENIUS\" olarak adlandırılan, ABD Sabitcoinleri İçin Ulusal İnovasyonun Yönlendirilmesi ve Kurulması Yasası kapsamındaki gereklilikleri hayata geçiren nihai…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onayladi/4155037",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T19:31:26+00:00",
-   "url": "/haber/abd-de-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onaylad-c22e18ec/"
   },
   {
    "id": "96fa4765",
@@ -1034,17 +1045,6 @@
    "category": "gundem",
    "date": "2026-12-10T11:27:00+00:00",
    "url": "/haber/regaip-kandili-yurt-genelindeki-camilerde-idrak-edilecek-2a37ea38/"
-  },
-  {
-   "id": "da955944",
-   "title": "Ömer Çelik'ten İnsan Hakları Günü mesajı \"Gazze’de kış şartlarıyla daha da ağırlaşan insani dram\"",
-   "summary": "AK Parti Sözcüsü Ömer Çelik, 10 Aralık İnsan Hakları Günü dolayısıyla yayımladığı mesajda, uluslararası topluma Gazze'de kalıcı barışın sağlanması için somut adım atma çağrısı yaptı.",
-   "link": "https://www.ntv.com.tr/turkiye/omer-celikten-insan-haklari-gunu-mesaji-gazzede-kis-sartlariyla-daha-da-agirlasan-insani-dram-1754878",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_fc1da8da8b34ba1712711e3fec55fdf7-978615.webp",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T11:26:39+00:00",
-   "url": "/haber/omer-celik-ten-insan-haklari-gunu-mesaji-gazze-de-kis-sartlariyla-daha-da955944/"
   },
   {
    "id": "7d48910e",
