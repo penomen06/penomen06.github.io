@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-10T19:30:56.861990+00:00",
+ "updated": "2026-12-10T20:01:02.953518+00:00",
  "items": [
+  {
+   "id": "10e53ded",
+   "title": "Anthropic, Muse ve Dots’a rakip olarak geliştirdiği Claude Duet’i Türkiye’deki kullanıcılara açtı",
+   "summary": "Anthropic, Meta’nın “Muse”, OpenAI’ın ise “Dots” adını verdiği kişisel yapay zeka ajanlarına rakip olarak geliştirdiği Claude Duet’i bugün aralarında Türkiye’nin de olduğu 150’den fazla ülkeye açtığını duyurdu. Herhangi…",
+   "link": "https://www.log.com.tr/anthropic-muse-ve-dotsa-rakip-olarak-gelistirdigi-claude-dueti-turkiyedeki-kullanicilara-acti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/10/2026-10-22_09-11-49_62iOF-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-10T19:53:56+00:00",
+   "url": "/haber/anthropic-muse-ve-dots-a-rakip-olarak-gelistirdigi-claude-duet-i-turki-10e53ded/"
+  },
+  {
+   "id": "9870cc63",
+   "title": "Microsoft, Windows 11'in oyun performansını artırmaya odaklandı",
+   "summary": "Microsoft, Windows 11'in oyun performansını artırmak için sürücü optimizasyonları ve Xbox modu üzerinde çalışıyor. Şirket, 2027'deki 27H2 güncellemesiyle daha kapsamlı iyileştirmeler sunacak.",
+   "link": "https://www.donanimhaber.com/microsoft-windows-11-in-oyun-performansini-artirmaya-odaklandi--214040",
+   "image": "https://www.donanimhaber.com/images/images/haber/214040/1200x675microsoft-windows-11-in-oyun-performansini-artirmaya-odaklandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T19:47:00+00:00",
+   "url": "/haber/microsoft-windows-11-in-oyun-performansini-artirmaya-odaklandi-9870cc63/"
+  },
+  {
+   "id": "3febec70",
+   "title": "Trump, borsadaki düşüşten Fed'in faiz politikasını sorumlu tuttu",
+   "summary": "ABD Başkanı Donald Trump, ABD Merkez Bankasının (Fed) borsanın değerini 2,3 trilyon dolar aşağı çektiğini öne sürerek, Fed'in faiz politikasını \"tam bir delilik\" olarak nitelendirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-borsadaki-dususten-fedin-faiz-politikasini-sorumlu-tuttu/4155050",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T19:45:52+00:00",
+   "url": "/haber/trump-borsadaki-dususten-fed-in-faiz-politikasini-sorumlu-tuttu-3febec70/"
+  },
+  {
+   "id": "298df671",
+   "title": "Epic Games'te bu haftanın gizemli oyunu erişime açıldı: 1.149 TL değerinde",
+   "summary": "Epic Games Store, bu hafta yeni bir oyun daha hediye ediyor. Bu haftanın ücretsiz oyunları 10 Aralık'tan 17 Aralık'a kadar ücretsiz olacak. İşte Epic Games'in ücretsiz oyunu....",
+   "link": "https://www.donanimhaber.com/epic-games-1-149-tl-degerinde-oyun-hediye-ediyor--214042",
+   "image": "https://www.donanimhaber.com/images/images/haber/214042/1200x675epic-games-1-149-tl-degerinde-oyun-hediye-ediyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T19:44:03+00:00",
+   "url": "/haber/epic-games-te-bu-haftanin-gizemli-oyunu-erisime-acildi-1-149-tl-degeri-298df671/"
+  },
+  {
+   "id": "ab430e99",
+   "title": "Trabzonspor, Jablonec'i mağlup etti",
+   "summary": "Trabzonspor, UEFA Konferans Ligi'nde Jablonec'i 2-0 yendi.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-jabloneci-maglup-etti/4155047",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T19:40:32+00:00",
+   "url": "/haber/trabzonspor-jablonec-i-maglup-etti-ab430e99/"
+  },
+  {
+   "id": "588eec2c",
+   "title": "Rize'de aranan cinayet zanlısı Ali Apar yaralı olarak yakalandı",
+   "summary": "Rize'nin Güneysu ilçesinde 4 Aralık'ta işlenen cinayetin şüphelisi Ali Apar, yaralı olarak yakalandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T19:34:26+00:00",
+   "url": "/haber/rize-de-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi-588eec2c/"
+  },
+  {
+   "id": "c22e18ec",
+   "title": "ABD'de FDIC, GENIUS Yasası kapsamındaki sabitcoin düzenlemesini onayladı",
+   "summary": "ABD Federal Mevduat Sigorta Kurumu (FDIC) Yönetim Kurulu, \"GENIUS\" olarak adlandırılan, ABD Sabitcoinleri İçin Ulusal İnovasyonun Yönlendirilmesi ve Kurulması Yasası kapsamındaki gereklilikleri hayata geçiren nihai…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onayladi/4155037",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T19:31:26+00:00",
+   "url": "/haber/abd-de-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onaylad-c22e18ec/"
+  },
   {
    "id": "96fa4765",
    "title": "Kodak, dijital verileri korumak için 100 yıllık mikrofilm teknolojisini geri getiriyor",
@@ -299,28 +376,6 @@
    "url": "/haber/fast-ips-monitor-nedir-normal-ips-ten-farki-ne-en-iyi-fast-ips-monitor-0b360bc3/"
   },
   {
-   "id": "2f7dd75a",
-   "title": "İran Devrim Muhafızları: ABD'ye ait üçüncü insansız denizaltı ele geçirildi",
-   "summary": "İran Devrim Muhafızları Ordusu, ABD ordusuna ait üçüncü insansız denizaltının sağlam şekilde ele geçirildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi/4154950",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T17:31:04+00:00",
-   "url": "/haber/iran-devrim-muhafizlari-abd-ye-ait-ucuncu-insansiz-denizalti-ele-gecir-2f7dd75a/"
-  },
-  {
-   "id": "fe80aaad",
-   "title": "Kanada Başbakanı Carney, bir dış istihbarat servisi kurulacağını açıkladı",
-   "summary": "Kanada Başbakanı Mark Carney, Kanada'nın dış istihbarat servisi olmayan tek G7 ülkesi olduğunu belirterek, bir istihbarat servisi kurulacağını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/kanada-basbakani-carney-bir-dis-istihbarat-servisi-kurulacagini-acikladi/4154945",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T17:19:14+00:00",
-   "url": "/haber/kanada-basbakani-carney-bir-dis-istihbarat-servisi-kurulacagini-acikla-fe80aaad/"
-  },
-  {
    "id": "90b5d023",
    "title": "Amazon'un Criminal dizisinden yeni fragman geldi: Oyuncu kadrosu dikkat çekiyor",
    "summary": "Gerek konusu, gerekse kadrosuyla dikkat çeken Amazon dizisi Criminal'dan yeni fragman yayınlandı. Aynı adlı çizgi-roman serisinden uyarlanan dizi, önümüzdeki yılın başında izleyici ile buluşacak.",
@@ -330,17 +385,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T17:18:00+00:00",
    "url": "/haber/amazon-un-criminal-dizisinden-yeni-fragman-geldi-oyuncu-kadrosu-dikkat-90b5d023/"
-  },
-  {
-   "id": "6f289794",
-   "title": "Beyrut'ta Hizbullah destekçilerinin gösterileri nedeniyle Bakanlar Kurulu toplantısı ertelendi",
-   "summary": "Lübnan'da Hizbullah destekçilerinin başkent Beyrut'taki Hükümet Sarayı çevresinde düzenlediği gösteriler nedeniyle Bakanlar Kurulu toplantısı haftaya ertelendi.",
-   "link": "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcilerinin-gosterileri-nedeniyle-bakanlar-kurulu-toplantisi-ertelendi/4154944",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T17:15:11+00:00",
-   "url": "/haber/beyrut-ta-hizbullah-destekcilerinin-gosterileri-nedeniyle-bakanlar-kur-6f289794/"
   },
   {
    "id": "ee6311c3",
@@ -497,17 +541,6 @@
    "url": "/haber/putin-dogu-ukrayna-nin-fethi-kacinilmaz-b1ebe36f/"
   },
   {
-   "id": "4f9902ea",
-   "title": "TIME dergisi 2026 yılının kişisini seçti: Dario Amodei",
-   "summary": "TIME dergisi, yapay zeka alanındaki öncü çalışmaları ve teknolojinin potansiyel tehlikelerine dikkat çekmesi nedeniyle Anthropic CEO'su Dario Amodei'yi 2026 yılının kişisi ilan etti.",
-   "link": "https://www.donanimhaber.com/time-dergisi-2026-yilinin-kisisini-secti-dario-amodei--214036",
-   "image": "https://www.donanimhaber.com/images/images/haber/214036/1200x675time-dergisi-2026-yilinin-kisisini-secti-dario-amodei.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T15:32:00+00:00",
-   "url": "/haber/time-dergisi-2026-yilinin-kisisini-secti-dario-amodei-4f9902ea/"
-  },
-  {
    "id": "7b5bafa4",
    "title": "Umut-Sen Örgütlenme Koordinatörü Başaran Aksu tutuklandı",
    "summary": "Umut-Sen Örgütlenme Koordinatörü Başaran Aksu, katıldığı bir programda kullandığı ifadeler nedeniyle hakkında başlatılan \"suç işlemeye alenen tahrik\" soruşturması kapsamında tutuklandı.",
@@ -550,28 +583,6 @@
    "category": "gundem",
    "date": "2026-12-10T15:16:34+00:00",
    "url": "/haber/trump-turkiye-nin-ve-erdogan-in-buyuk-hayraniyim-9bacc5a2/"
-  },
-  {
-   "id": "36d58db0",
-   "title": "Almanya Başbakanı Merz'in AfD'li Eyalet Başbakanı Siegmund'u kabul etmesi protesto edildi",
-   "summary": "Almanya'nın başkenti Berlin'de Başbakan Friedrich Merz'in, Saksonya-Anhalt Eyaleti Başbakanı Ulrich Siegmund'u Başbakanlıkta kabul etmesi protesto edildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merzin-afdli-eyalet-basbakani-siegmundu-kabul-etmesi-protesto-edildi/4154778",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T15:14:39+00:00",
-   "url": "/haber/almanya-basbakani-merz-in-afd-li-eyalet-basbakani-siegmund-u-kabul-etm-36d58db0/"
-  },
-  {
-   "id": "52c5001b",
-   "title": "2027 için korkutan uyarı: Kayıtlara geçen en sıcak yıl olabilir",
-   "summary": "El Niño'nun etkisiyle küresel sıcaklıkların daha da yükselmesi bekleniyor. Met Office, 2027'nin kayıtlardaki en sıcak yıl olacağını ve 2024'teki rekorun aşılacağını öngörüyor.",
-   "link": "https://www.donanimhaber.com/2027-kayitlara-gecen-en-sicak-yil-olabilir--214031",
-   "image": "https://www.donanimhaber.com/images/images/haber/214031/1200x6752027-kayitlara-gecen-en-sicak-yil-olabilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T15:10:00+00:00",
-   "url": "/haber/2027-icin-korkutan-uyari-kayitlara-gecen-en-sicak-yil-olabilir-52c5001b/"
   },
   {
    "id": "74173c86",
@@ -946,17 +957,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T12:22:40+00:00",
    "url": "/haber/tofas-turkiye-de-uretilecek-iki-yeni-suv-modeli-hakkinda-yeni-aciklama-edf74b06/"
-  },
-  {
-   "id": "c7baae48",
-   "title": "Rekabet Kurumu, Electrolux’e bir soruşturma daha açtı",
-   "summary": "Rekabet Kurumu, Electrolux’e bir soruşturma daha açtı. Kısa süre içerisinde açılan ikinci soruşturma için şunlar aktarıldı: “Kurum, şirketin ürün sağladığı mağazaların satış fiyatlarına müdahale ettiği iddiasını…",
-   "link": "https://www.log.com.tr/rekabet-kurumu-electroluxe-bir-sorusturma-daha-acti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2023/04/rekabet-kurumu-yayinladi-cevrim-ici-reklamcilik-sektor-incelemesi-on-raporu-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-10T12:17:56+00:00",
-   "url": "/haber/rekabet-kurumu-electrolux-e-bir-sorusturma-daha-acti-c7baae48/"
   },
   {
    "id": "2a08d5fe",
