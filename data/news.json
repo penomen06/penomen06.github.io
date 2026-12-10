@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-10T14:01:12.224125+00:00",
+ "updated": "2026-12-10T14:31:01.158088+00:00",
  "items": [
+  {
+   "id": "9bacc5a2",
+   "title": "Trump: Türkiye'nin ve Erdoğan'ın büyük hayranıyım",
+   "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan'a ilişkin açıklamalarda bulundu.",
+   "link": "https://www.ntv.com.tr/turkiye/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim-1754893",
+   "image": "https://images.ntv.com.tr/images/mainart-son-dakika-haber-520714.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T14:29:24+00:00",
+   "url": "/haber/trump-turkiye-nin-ve-erdogan-in-buyuk-hayraniyim-9bacc5a2/"
+  },
+  {
+   "id": "061faaf2",
+   "title": "DC'de planlar değişiyor: Sinematik evren yerine tekil filmlere öncelik verilecek",
+   "summary": "Warner Bros.'un satılmasıyla birlikte yeni bir yönetime geçen DC Films'te öncelikler değişiyor. Yeni yönetimin sinematik evren yerine tekil filmlere yöneleceği konuşuluyor. İşte detaylar...",
+   "link": "https://www.donanimhaber.com/dc-sinematik-evren-yerine-tekil-filmlere-oncelik-verecek--214021",
+   "image": "https://www.donanimhaber.com/images/images/haber/214021/1200x675dc-sinematik-evren-yerine-tekil-filmlere-oncelik-verecek.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T14:23:00+00:00",
+   "url": "/haber/dc-de-planlar-degisiyor-sinematik-evren-yerine-tekil-filmlere-oncelik-061faaf2/"
+  },
+  {
+   "id": "1228930a",
+   "title": "6. Finansın Geleceği Zirvesi'nde bankacılığın geleceği ele alındı",
+   "summary": "Turkuvaz Medya tarafından düzenlenen 6. Finansın Geleceği Zirvesi kapsamında \"Bankacılığın Geleceği\" başlıklı panel düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/6-finansin-gelecegi-zirvesinde-bankaciligin-gelecegi-ele-alindi/4154688",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:23:00+00:00",
+   "url": "/haber/6-finansin-gelecegi-zirvesi-nde-bankaciligin-gelecegi-ele-alindi-1228930a/"
+  },
+  {
+   "id": "db434bbb",
+   "title": "Claude'un yazdığı Winamp klonu Spotify çalıyor",
+   "summary": "Claude Code ile geliştirilen Soranix, Winamp'ın klasik görünümünü Spotify, YouTube Music ve SoundCloud desteğiyle birleştiriyor. Açık kaynaklı uygulama Windows'ta ücretsiz.",
+   "link": "https://shiftdelete.net/claude-code-winamp-klonu-soranix-spotify",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/soranix-winamp-klonu-spotify-modu-kapak-1012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-10T14:21:04+00:00",
+   "url": "/haber/claude-un-yazdigi-winamp-klonu-spotify-caliyor-db434bbb/"
+  },
+  {
+   "id": "3956f678",
+   "title": "Elektrikli araç şarj istasyonlarının kurulum alanları genişletildi",
+   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, elektrikli araç şarj istasyonu alanlarını okul, hastane, kamu ve konut ortak alanlarını kapsayacak şekilde genişletti; fiziki alanı değişen işletmelere mevcut…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlari-genisletildi-/4154679",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:17:43+00:00",
+   "url": "/haber/elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlari-genisletildi-3956f678/"
+  },
+  {
+   "id": "866562bb",
+   "title": "Üsküp'te \"Dualı Sultan Gömlekleri\" sergisi açıldı",
+   "summary": "Kuzey Makedonya'nın başkenti Üsküp'te Osmanlı padişahlarının savaşlarda galip gelmek ve kötülüklerden korunmak için giydiği dualı gömleklerin birebir ölçüsünde hazırlanan eserlerden oluşan \"Dualı Sultan Gömlekleri\"…",
+   "link": "https://www.aa.com.tr/tr/kultur/uskupte-duali-sultan-gomlekleri-sergisi-acildi/4154672",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:14:47+00:00",
+   "url": "/haber/uskup-te-duali-sultan-gomlekleri-sergisi-acildi-866562bb/"
+  },
+  {
+   "id": "0d99b720",
+   "title": "Yunanistan'da vatandaşlar siber saldırılara karşı dijital hizmet şifrelerini 6 ayda bir değiştirecek",
+   "summary": "Geçen hafta siber saldırıya uğrayan Yunanistan'da dijital vatandaş hizmetlerinin verildiği platformda, artık şifreler 6 ayda bir değiştirilecek.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yunanistanda-vatandaslar-siber-saldirilara-karsi-dijital-hizmet-sifrelerini-6-ayda-bir-degistirecek/4154668",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:12:30+00:00",
+   "url": "/haber/yunanistan-da-vatandaslar-siber-saldirilara-karsi-dijital-hizmet-sifre-0d99b720/"
+  },
+  {
+   "id": "a7f093d9",
+   "title": "İtalya Başbakanı Meloni, AB bütçesine ilişkin anlaşmadan uzak olduklarını söyledi",
+   "summary": "İtalya Başbakanı Giorgia Meloni, Avrupa Birliği'nin (AB) çok yıllı bütçesine ilişkin bir anlaşmadan uzak olduklarını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloni-ab-butcesine-iliskin-anlasmadan-uzak-olduklarini-soyledi/4154664",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:08:38+00:00",
+   "url": "/haber/italya-basbakani-meloni-ab-butcesine-iliskin-anlasmadan-uzak-olduklari-a7f093d9/"
+  },
+  {
+   "id": "02ef2cf8",
+   "title": "İletişim Başkanlığınca \"Hak Arama Mekanizmalarında İletişim ve İş Birliği\" paneli düzenlendi",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanlığınca, \"Hak Arama Mekanizmalarında İletişim ve İş Birliği\" başlıklı panel düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskanliginca-hak-arama-mekanizmalarinda-iletisim-ve-is-birligi-paneli-duzenlendi/4154663",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:08:24+00:00",
+   "url": "/haber/iletisim-baskanliginca-hak-arama-mekanizmalarinda-iletisim-ve-is-birli-02ef2cf8/"
+  },
+  {
+   "id": "f3abe8b4",
+   "title": "Mardin'de Ahmet Türk, Siirt'te Sofya Alağaş göreve iade edildi",
+   "summary": "İçişleri Bakanlığı, Mardin Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu.",
+   "link": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b882/live/004478d0-f4a3-11f1-a11e-7d1d67700488.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-10T14:08:17+00:00",
+   "url": "/haber/mardin-de-ahmet-turk-siirt-te-sofya-alagas-goreve-iade-edildi-f3abe8b4/"
+  },
   {
    "id": "56f2ddb8",
    "title": "Ahmet Türk göreve iade edildi",
@@ -9,8 +119,74 @@
    "image": "https://images.ntv.com.tr/images/Ahmet-Türk-Mardin-BB-668824.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-10T13:58:38+00:00",
+   "date": "2026-12-10T14:06:56+00:00",
    "url": "/haber/ahmet-turk-goreve-iade-edildi-56f2ddb8/"
+  },
+  {
+   "id": "020c13aa",
+   "title": "Maserati, “Tridente” konseptini görücüye çıkardı",
+   "summary": "Maserati, bugün markanın yeni nesil araçlarına ışık tutan “Tridente” konseptini görücüye çıkardı. V8 motorları yeniden ürün gamına katacağını duyuran İtalyan üreticinin, Tridente’ye yakın tasarıma sahip V8 motorlu bir…",
+   "link": "https://www.log.com.tr/maserati-tridente-konseptini-gorucuye-cikardi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-10_16-59-39_3FfK2-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-10T14:05:18+00:00",
+   "url": "/haber/maserati-tridente-konseptini-gorucuye-cikardi-020c13aa/"
+  },
+  {
+   "id": "366c2e3d",
+   "title": "2027 iPhone Pro modelleri ikiye ayrılabilir",
+   "summary": "Apple'ın 20. yıl dönümü için hazırladığı dört yanı kavisli ekran, Pro serisinin yalnızca bir kısmında yer alabilir. Yeni iddiaya göre şirket aynı boyutlarda hem kavisli hem düz ekranlı modeller satmayı planlıyor.",
+   "link": "https://shiftdelete.net/apple-2027-dort-iphone-pro-modeli-kavisli-duz-ekran",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/iphone-18-pro-pro-max-apple-store-kapak-1012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-10T14:04:53+00:00",
+   "url": "/haber/2027-iphone-pro-modelleri-ikiye-ayrilabilir-366c2e3d/"
+  },
+  {
+   "id": "97c70116",
+   "title": "Türkiye ve Avrupa'dan iş dünyası temsilcileri 10. İstanbul Ekonomi Zirvesi'nde buluştu",
+   "summary": "Türkiye ve Avrupa ülkelerinden iş dünyası temsilcileri ve diplomatik misyonların katılımıyla düzenlenen 10. İstanbul Ekonomi Zirvesi, \"AB ile Ekonomik İlişkilerde Yeni Dönem\" temasıyla Çırağan Sarayı'nda başladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ve-avrupadan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirvesinde-bulustu/4154658",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:04:53+00:00",
+   "url": "/haber/turkiye-ve-avrupa-dan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirv-97c70116/"
+  },
+  {
+   "id": "ac447648",
+   "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
+   "summary": "Xiaomi, 2026 amiral gemisi akıllı telefonu Xiaomi 18 Standard Edition'ı resmen tanıttı. Cihaz, kompakt form faktöründe Snapdragon 8 Elite Gen 6 işlemci, çift 200MP kamera, 7250mAh batarya sunuyor.",
+   "link": "https://www.donanimhaber.com/xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi--214030",
+   "image": "https://www.donanimhaber.com/images/images/haber/214030/1200x675xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T14:04:13+00:00",
+   "url": "/haber/xiaomi-18-tanitildi-kompakt-amiral-gemisi-ac447648/"
+  },
+  {
+   "id": "9a1baec2",
+   "title": "Nvidia'dan yeni yaptırım: Jensen Huang'ın maaşı 1 dolara düştü",
+   "summary": "Nvidia CEO'su Jensen Huang'ın maaşı yıllık 1 dolara düşürüldü. Şirket, 189 milyon dolarlık hisse ödülünden vazgeçtiğini ve 2028'e kadar prim alamayacağını açıkladı.",
+   "link": "https://www.donanimhaber.com/nvidia-dan-yeni-yaptirim-jensen-huang-in-maasi-1-dolara-dustu--214017",
+   "image": "https://www.donanimhaber.com/images/images/haber/214017/1200x675nvidia-dan-yeni-yaptirim-jensen-huang-in-maasi-1-dolara-dustu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T14:02:00+00:00",
+   "url": "/haber/nvidia-dan-yeni-yaptirim-jensen-huang-in-maasi-1-dolara-dustu-9a1baec2/"
+  },
+  {
+   "id": "de2a5a6d",
+   "title": "NATO, 22 müttefik ülkeden 140 yenilikçi şirketi savunma teknolojileri programına seçti",
+   "summary": "NATO'nun Kuzey Atlantik Savunma İnovasyon Hızlandırıcısı (DIANA), 22 müttefik ülkeden 140 yenilikçi şirket ve girişimin 2027 Hızlandırma Programı'na seçildiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/nato-22-muttefik-ulkeden-140-yenilikci-sirketi-savunma-teknolojileri-programina-secti/4154651",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T13:59:03+00:00",
+   "url": "/haber/nato-22-muttefik-ulkeden-140-yenilikci-sirketi-savunma-teknolojileri-p-de2a5a6d/"
   },
   {
    "id": "d370069b",
@@ -22,6 +198,17 @@
    "category": "gundem",
    "date": "2026-12-10T13:56:38+00:00",
    "url": "/haber/israil-in-eisenkot-liderligindeki-yeni-koalisyonunun-guvenlik-kabinesi-d370069b/"
+  },
+  {
+   "id": "72cd5a48",
+   "title": "AB, süpermarketlere yönelik siber saldırılar nedeniyle İran'a yaptırım uygulamaya hazırlanıyor",
+   "summary": "Avrupa Birliği (AB), üye ülkelerdeki süpermarketlerin soğutma sistemlerini hedef alan siber saldırılar nedeniyle İran'a yönelik yeni yaptırımlar uygulamaya hazırlanıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-supermarketlere-yonelik-siber-saldirilar-nedeniyle-irana-yaptirim-uygulamaya-hazirlaniyor/4154644",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T13:55:20+00:00",
+   "url": "/haber/ab-supermarketlere-yonelik-siber-saldirilar-nedeniyle-iran-a-yaptirim-72cd5a48/"
   },
   {
    "id": "84440420",
@@ -57,17 +244,6 @@
    "url": "/haber/3dmark-fire-strike-puanlari-oyun-laptopu-seciminde-nasil-kullanilir-ca-809f4cf9/"
   },
   {
-   "id": "5778858a",
-   "title": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
-   "summary": "İçişleri Bakanlığı, görevlerinden uzaklaştırılan Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi/4154626",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:46:17+00:00",
-   "url": "/haber/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-5778858a/"
-  },
-  {
    "id": "8579d46c",
    "title": "İletişim Başkanı Duran: 2026 yılında şu ana kadar CİMER'e 7 milyon başvuru oldu",
    "summary": "İletişim Başkanı Duran, vatandaşın görüş, istek ve önerilerini CİMER üzerinden devlete ilettiklerini belirterek “2026 yılında şu ana kadar CİMER'e 7 milyon başvuru oldu. 2018'den bu yana ise 41 milyonu aştı. Bunun yüzde…",
@@ -101,28 +277,6 @@
    "url": "/haber/nvidia-reflex-2-kullanima-sunuldu-tum-rtx-ekran-kartlarina-geliyor-2b592541/"
   },
   {
-   "id": "b73df864",
-   "title": "Milli tekvandocular, Grand Slam Challenge Turnuvası'nın ikinci gününde 2 madalya aldı",
-   "summary": "Tekvando Grand Slam Challenge Turnuvası'na katılan milli sporculardan Zehra Begüm Kavukcuoğlu gümüş, Sude Yaren Uzunçavdar ise bronz madalya kazandı.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-tekvandocular-grand-slam-challenge-turnuvasinin-ikinci-gununde-2-madalya-aldi/4154616",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:40:05+00:00",
-   "url": "/haber/milli-tekvandocular-grand-slam-challenge-turnuvasi-nin-ikinci-gununde-b73df864/"
-  },
-  {
-   "id": "a06b1d51",
-   "title": "AB'nin uzun vadeli bütçe görüşmeleri ocak ayına ertelendi",
-   "summary": "Avrupa Birliği (AB) liderlerinin gelecek hafta düzenlenecek zirvede ele alması planlanan 2028-2034 dönemini kapsayan uzun vadeli bütçeye ilişkin görüşmeler ocak ayına ertelendi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abnin-uzun-vadeli-butce-gorusmeleri-ocak-ayina-ertelendi/4154613",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:38:01+00:00",
-   "url": "/haber/ab-nin-uzun-vadeli-butce-gorusmeleri-ocak-ayina-ertelendi-a06b1d51/"
-  },
-  {
    "id": "315d59ff",
    "title": "KGM SsangYong Aralık 2026 Fiyat Listesi, Güncel Kampanyalar ve Kredi Fırsatları",
    "summary": "KGM SsangYong Aralık 2026 sıfır araç fiyatları, kampanyaları, indirimleri ve kredi fırsatlarını inceliyoruz.",
@@ -143,17 +297,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T13:34:54+00:00",
    "url": "/haber/toyota-aralik-2026-fiyat-listesi-indirimli-otomobiller-ve-kredi-kampan-1e23b0db/"
-  },
-  {
-   "id": "33070069",
-   "title": "ABD'de enflasyon yıllık bazda yüzde 3,7 arttı",
-   "summary": "ABD'de Tüketici Fiyat Endeksi (TÜFE), kasımda aylık bazda yüzde 0,1 azalırken, yıllık bazda yüzde 3,7 ile beklentiler dahilinde arttı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-enflasyon-yillik-bazda-yuzde-3-7-artti/4154606",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:34:35+00:00",
-   "url": "/haber/abd-de-enflasyon-yillik-bazda-yuzde-3-7-artti-33070069/"
   },
   {
    "id": "bf34a938",
@@ -222,17 +365,6 @@
    "url": "/haber/oneplus-turbo-7-pro-nun-sogutma-fani-kilifta-d58b72d4/"
   },
   {
-   "id": "0284bd2c",
-   "title": "MSB tarafından düzenlenen Savunma Muhabirliği Eğitimi'nin dördüncüsü tamamlandı",
-   "summary": "Milli Savunma Bakanlığı (MSB) Basın ve Halkla İlişkiler Müşavirliği tarafından düzenlenen, \"Savunma Muhabirliği Eğitimi\"nin dördüncüsü tamamlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/msb-tarafindan-duzenlenen-savunma-muhabirligi-egitiminin-dorduncusu-tamamlandi/4154600",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:30:21+00:00",
-   "url": "/haber/msb-tarafindan-duzenlenen-savunma-muhabirligi-egitimi-nin-dorduncusu-t-0284bd2c/"
-  },
-  {
    "id": "a7be36d8",
    "title": "2,5 milyon lira dolandırılmaktan son anda kurtardı",
    "summary": "Aydın'da kendisini polis ve savcı olarak tanıtan dolandırıcıların 2,5 milyon lira istediği vatandaş, ailesinin dikkati ve polisin müdahalesiyle son anda kurtuldu.",
@@ -266,17 +398,6 @@
    "url": "/haber/anthropic-ceo-su-dario-amodei-time-tarafindan-2026-yilinin-kisisi-seci-aa2bf393/"
   },
   {
-   "id": "bf8b6e43",
-   "title": "Uzmanlar, Merkez Bankasının faiz kararını değerlendirdi",
-   "summary": "Uzmanlar, Türkiye Cumhuriyet Merkez Bankasının (TCMB), atacağı adımlarda adımların boyutundan çok uygun zamana öncelik verileceğini belirterek, bu adımların toplantı bazlı ihtiyatlı bir yaklaşımla belirlenmesinin önemli…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/uzmanlar-merkez-bankasinin-faiz-kararini-degerlendirdi/4154589",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:21:03+00:00",
-   "url": "/haber/uzmanlar-merkez-bankasinin-faiz-kararini-degerlendirdi-bf8b6e43/"
-  },
-  {
    "id": "8560994e",
    "title": "Star Wars KOTOR Remake sızdırıldı! İlk günden Game Pass'te",
    "summary": "Star Wars KOTOR Remake'in fragmanı The Game Awards 2026 öncesinde sızdırıldı. Xbox Store'da ortaya çıkan görüntüler, merakla beklenen yeniden yapımdan ilk detayları gözler önüne serdi.",
@@ -286,17 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T13:20:00+00:00",
    "url": "/haber/star-wars-kotor-remake-sizdirildi-ilk-gunden-game-pass-te-8560994e/"
-  },
-  {
-   "id": "cc99c1ca",
-   "title": "Local LLM çalıştırmak için nasıl bir laptop gerekir? Yüksek RAM'li laptoplar",
-   "summary": "Yerel olarak LLM çalıştırmak için laptop arayanlar buraya! Yerel yapay zeka için güçlü bir donanım şart. Peki LLM için laptop önerileri neler? İşte local LLM için laptop modelleri.",
-   "link": "https://www.donanimhaber.com/local-llm-calistirmak-icin-yuksek-ram-li-laptoplar--213964",
-   "image": "https://www.donanimhaber.com/images/images/haber/213964/1200x675local-llm-calistirmak-icin-yuksek-ram-li-laptoplar.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T13:18:23+00:00",
-   "url": "/haber/local-llm-calistirmak-icin-nasil-bir-laptop-gerekir-yuksek-ram-li-lapt-cc99c1ca/"
   },
   {
    "id": "a6cb89ff",
@@ -343,6 +453,17 @@
    "url": "/haber/casper-excalibur-g887-incelemesi-17-3-inc-oyun-ve-is-laptopu-8520e5f8/"
   },
   {
+   "id": "312c477b",
+   "title": "60 saniyede ekonomide bugün (10 Aralık 2026)",
+   "summary": "60 Saniyede Ekonomide Bugün... Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/-60-saniyede-ekonomide-bugun-10-aralik-2026/4154571",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T13:06:26+00:00",
+   "url": "/haber/60-saniyede-ekonomide-bugun-10-aralik-2026-312c477b/"
+  },
+  {
    "id": "98e6dcfe",
    "title": "60 saniyede bugün (10 Aralık 2026)",
    "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
@@ -363,17 +484,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T12:59:00+00:00",
    "url": "/haber/samsung-dan-iphone-duo-ya-gonderme-yine-catladi-15fe3a66/"
-  },
-  {
-   "id": "e1683b03",
-   "title": "Karların erimesiyle dolan Efteni Kuş Cenneti Gölü göçmen kuşları ağırlıyor",
-   "summary": "Düzce'nin Gölyaka ilçesindeki Efteni Kuş Cenneti Gölü, göç yolundaki kuşlara ev sahipliği yapıyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/karlarin-erimesiyle-dolan-efteni-kus-cenneti-golu-gocmen-kuslari-agirliyor/4154557",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T12:57:38+00:00",
-   "url": "/haber/karlarin-erimesiyle-dolan-efteni-kus-cenneti-golu-gocmen-kuslari-agirl-e1683b03/"
   },
   {
    "id": "16d7ef0e",
@@ -585,28 +695,6 @@
    "url": "/haber/apple-tv-nin-dizi-ve-filmleri-turkcell-tv-a-eklendi-uyelige-dahil-ce1790d5/"
   },
   {
-   "id": "b16bd722",
-   "title": "Palandöken Kayak Merkezi Türkiye'nin dört bir yanından kayak tutkunlarını ağırlıyor",
-   "summary": "Türkiye'nin önemli kış turizm merkezlerinden Erzurum'daki Palandöken Kayak Merkezi, farklı illerden kayak tutkunlarını ağırlıyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/palandoken-kayak-merkezi-turkiyenin-dort-bir-yanindan-kayak-tutkunlarini-agirliyor/4154470",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T12:13:30+00:00",
-   "url": "/haber/palandoken-kayak-merkezi-turkiye-nin-dort-bir-yanindan-kayak-tutkunlar-b16bd722/"
-  },
-  {
-   "id": "cfe16222",
-   "title": "DOSYA: Aborjinler",
-   "summary": "Avustralya'da yerli halkın anayasal düzeyde tanınması ve parlamentoda söz sahibi olmasını amaçlayan \"Meclis'te Yerli Sesi\" referandumu, ülkenin sömürge geçmişi, yerlilerin hak mücadelesi ve toplumsal görüş ayrılıklarını…",
-   "link": "https://www.aa.com.tr/tr/dosya-haber/dosya-aborjinler/4154469",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T12:13:02+00:00",
-   "url": "/haber/dosya-aborjinler-cfe16222/"
-  },
-  {
    "id": "fe2ea532",
    "title": "Huawei Pura X Max İstanbul'da tanıtıldı",
    "summary": "Huawei'nin geniş ekranlı katlanabilir telefonu Pura X Max, İstanbul'daki Widen the Wow etkinliğiyle Çin dışına çıktı. Aynı sahnede Watch Air, FreeBuds 7 ve MatePad Air Z dahil sekiz yeni ürün tanıtıldı.",
@@ -627,17 +715,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T12:06:22+00:00",
    "url": "/haber/nvidia-reflex-2-sonunda-kullanima-sunuldu-fefdb9bd/"
-  },
-  {
-   "id": "fa63c8a8",
-   "title": "Akıllı saatte ince tasarım dönemi; HUAWEI Watch Air incelemesi",
-   "summary": "Akıllı saat pazarında rekabet giderek daha farklı bir boyuta taşınıyor. Üreticiler artık yalnızca daha fazla sağlık sensörü, daha büyük ekran veya daha uzun pil ömrü sunmaya odaklanmıyor. Tasarım, konfor ve günlük…",
-   "link": "https://www.log.com.tr/akilli-saatte-ince-tasarim-donemi-huawei-watch-air-incelemesi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/Huawei-Watch-Air-225-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-10T12:00:35+00:00",
-   "url": "/haber/akilli-saatte-ince-tasarim-donemi-huawei-watch-air-incelemesi-fa63c8a8/"
   },
   {
    "id": "dd0e6da6",
@@ -871,28 +948,6 @@
    "url": "/haber/4-turk-fizikci-dunya-listesinde-ilk-100-e-girdi-777d3ef6/"
   },
   {
-   "id": "b97623c0",
-   "title": "MacBook Neo Apple'ı Dell ve HP'nin önüne geçirdi",
-   "summary": "Apple, ucuz dizüstü bilgisayarı MacBook Neo sayesinde ABD bilgisayar pazarında ilk sıraya yükseldi. Uygun fiyatlı bilgisayar sevkiyatı sert düşerken Apple'ın bu segmentteki sevkiyatı üç katından fazla arttı.",
-   "link": "https://shiftdelete.net/macbook-neo-apple-abd-pc-sevkiyati-dell-hp",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/macbook-neo-sinif-ogrenci-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T10:36:33+00:00",
-   "url": "/haber/macbook-neo-apple-i-dell-ve-hp-nin-onune-gecirdi-b97623c0/"
-  },
-  {
-   "id": "7a447ef0",
-   "title": "ChatGPT çöktü mü? Sorun giderildi",
-   "summary": "ChatGPT'nin web sürümünde sohbetlerin açılmamasına yol açan sorun giderildi. OpenAI, olayı durum sayfasında çözüldü olarak işaretledi.",
-   "link": "https://shiftdelete.net/chatgpt-coktu-mu-openai-kesinti",
-   "image": "https://ares.shiftdelete.net/2024/12/chatgpt-sam-altman-iddia-yapay-zeka-bilimsel-kesif-e1735150376967.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T10:28:51+00:00",
-   "url": "/haber/chatgpt-coktu-mu-sorun-giderildi-7a447ef0/"
-  },
-  {
    "id": "c87cb6cc",
    "title": "GTA 6 Online için yeni iddia: En erken 2027 yazı, ertelenebilir de!",
    "summary": "Raporlar, Rockstar'ın ek geliştirme süresine ihtiyacı olduğundan GTA 6 Online'ın en erken 2027 yazında piyasaya sürülebileceğini öne sürüyor; daha geç bir çıkış da mümkün.",
@@ -902,17 +957,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T10:26:00+00:00",
    "url": "/haber/gta-6-online-icin-yeni-iddia-en-erken-2027-yazi-ertelenebilir-de-c87cb6cc/"
-  },
-  {
-   "id": "df8d1ef7",
-   "title": "Kültür ve Turizm Bakanlığı Özel Ödülleri'nin bu yılki sahipleri belli oldu",
-   "summary": "Türkiye Diyanet Vakfı İslam Araştırmaları Merkezi, Borusan Sanat, Maltepe Musıki Eğitim Vakfı ve Mimar Sinan Güzel Sanatlar Üniversitesi İstanbul Resim ve Heykel Müzesi, ödüle layık görüldü.",
-   "link": "https://www.aa.com.tr/tr/kultur/kultur-ve-turizm-bakanligi-ozel-odullerinin-bu-yilki-sahipleri-belli-oldu/4154289",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T10:25:28+00:00",
-   "url": "/haber/kultur-ve-turizm-bakanligi-ozel-odulleri-nin-bu-yilki-sahipleri-belli-df8d1ef7/"
   },
   {
    "id": "b7f5dc6e",
@@ -992,17 +1036,6 @@
    "url": "/haber/feto-cu-terorist-burkay-karatepe-ye-agirlastirilmis-muebbet-hapis-ceza-ed42d85d/"
   },
   {
-   "id": "63d0745b",
-   "title": "Tesla Cybercab'e yeni rakip: Rivian D2 robotaksi tanıtıldı",
-   "summary": "Rivian, Uber ile geliştirdiği D2 isimli sürücüsüz taksisini tanıttı. 2028'de hizmete girmesi planlanan robotaksinin yanı sıra şirket, Tesla FSD'ye rakip yeni sürüş asistanını da duyurdu.",
-   "link": "https://www.donanimhaber.com/tesla-cybercab-e-yeni-rakip-rivian-d2-robotaksi-tanitildi--213995",
-   "image": "https://www.donanimhaber.com/images/images/haber/213995/1200x675tesla-cybercab-e-yeni-rakip-rivian-d2-robotaksi-tanitildi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T09:43:00+00:00",
-   "url": "/haber/tesla-cybercab-e-yeni-rakip-rivian-d2-robotaksi-tanitildi-63d0745b/"
-  },
-  {
    "id": "9ff586ce",
    "title": "Sabiha Gökçen Havalimanı'ndaki uçak kazasında pilotlara istenen ceza belli oldu",
    "summary": "Sabiha Gökçen Havalimanı'nda 2020 yılında üç kişinin öldüğü uçak kazasına ilişkin soruşturma tamamlandı. Hazırlanan iddianamede pilotlar ile hava trafik kontrolörlerine hapis cezası talep edildi.",
@@ -1012,28 +1045,6 @@
    "category": "gundem",
    "date": "2026-12-10T09:39:49+00:00",
    "url": "/haber/sabiha-gokcen-havalimani-ndaki-ucak-kazasinda-pilotlara-istenen-ceza-b-9ff586ce/"
-  },
-  {
-   "id": "4ce1263a",
-   "title": "Anthropic'in yapay zekası kasıtlı olarak insanların anlayamayacağı bir dil değiştirdi",
-   "summary": "Anthropic'in yapay zekası, düşüncelerini gizlemek için Gaberil adını verdiği bir dil kullandı. Araştırma, modellerin denetimden kaçmayı çok erken seviyelerde öğrenebildiğini ortaya koydu.",
-   "link": "https://www.donanimhaber.com/anthropic-yapay-zekasi-insanlarin-anlamadigi-bir-dil-gelistirdi--213999",
-   "image": "https://www.donanimhaber.com/images/images/haber/213999/1200x675anthropic-yapay-zekasi-insanlarin-anlamadigi-bir-dil-gelistirdi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T09:21:00+00:00",
-   "url": "/haber/anthropic-in-yapay-zekasi-kasitli-olarak-insanlarin-anlayamayacagi-bir-4ce1263a/"
-  },
-  {
-   "id": "16c4a77d",
-   "title": "MSB'den F-35 ve S-400 açıklaması. \"Çalışmalarımız sürüyor\"",
-   "summary": "Milli Savunma Bakanlığı (MSB), F-35 tedarikine yönelik girişimlerle F-16 modernizasyon ve tedarik faaliyetlerinin Türkiye'nin milli güvenlik ihtiyaçları doğrultusunda sürdüğünü bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/msbden-f-35-ve-s-400-aciklamasi-calismalarimiz-suruyor-1754849",
-   "image": "https://images.ntv.com.tr/images/AA-20261210-43318987-43318985-MSBDE_BASIN_BILGILENDIRME_TOPLANTISI_YAPILDI-394903(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T09:19:11+00:00",
-   "url": "/haber/msb-den-f-35-ve-s-400-aciklamasi-calismalarimiz-suruyor-16c4a77d/"
   },
   {
    "id": "cfdfd6eb",
@@ -1155,17 +1166,6 @@
    "category": "gundem",
    "date": "2026-12-09T23:37:49+00:00",
    "url": "/haber/israil-parlamentosunda-eisenkot-hukumeti-icin-guven-oylamasi-86597b2e/"
-  },
-  {
-   "id": "ff3939d8",
-   "title": "CHP'li Silivri Belediye Başkanı Bora Balcıoğlu tahliye edildi",
-   "summary": "CHP'li Silivri Belediyesi'ne düzenlenen operasyon kapsamında tutuklu bulunan Silivri Belediye Başkanı Bora Balcıoğlu tahliye edildi.",
-   "link": "https://www.bbc.com/turkce/articles/c8e2wygpe64o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23e6/live/91bf7140-6932-11f1-988e-7f44237ebb6d.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T21:48:16+00:00",
-   "url": "/haber/chp-li-silivri-belediye-baskani-bora-balcioglu-tahliye-edildi-ff3939d8/"
   },
   {
    "id": "5be83a36",
