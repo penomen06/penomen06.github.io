@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:01:11.473355+00:00",
+ "updated": "2026-12-10T23:31:01.326789+00:00",
  "items": [
   {
    "id": "e7e58a44",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-10T23:00:00+00:00",
+   "date": "2026-12-10T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e7e58a44/"
+  },
+  {
+   "id": "f6bbf142",
+   "title": "Cumhurbaşkanlığı Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse atandı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan atama kararıyla Cumhurbaşkanlığı Genel Sekreterliği Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse getirildi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atandi-1754919",
+   "image": "https://images.ntv.com.tr/images/AA-20261202-43240248-43240244-AK_PARTI_TBMM_GRUP_TOPLANTISI-761440.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T23:22:17+00:00",
+   "url": "/haber/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atand-f6bbf142/"
+  },
+  {
+   "id": "ffec51a4",
+   "title": "Hanuka Bayramı dolayısıyla 1962 İsrailli Mescid-i Aksa'ya baskın düzenledi",
+   "summary": "Filistin yönetimine bağlı Kudüs Valiliği, Yahudilerin Işık Bayramı olarak da bilinen Hanuka kutlamaları sırasında, Filistin topraklarını gasbeden 1962 İsraillinin Mescid-i Aksa’ya baskın düzenlediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/hanuka-bayrami-dolayisiyla-1962-israilli-mescid-i-aksaya-baskin-duzenledi/4155225",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T23:08:05+00:00",
+   "url": "/haber/hanuka-bayrami-dolayisiyla-1962-israilli-mescid-i-aksa-ya-baskin-duzen-ffec51a4/"
   },
   {
    "id": "730395a2",
@@ -99,17 +121,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T21:36:43+00:00",
    "url": "/haber/kalemli-uygun-fiyatli-tablet-modelleri-5c5d0bee/"
-  },
-  {
-   "id": "f6bbf142",
-   "title": "Cumhurbaşkanlığı Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse atandı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla yayımlanan atama kararıyla Cumhurbaşkanlığı Genel Sekreterliği Koruma Hizmetleri Genel Müdürlüğüne Muhsin Köse getirildi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atandi-1754919",
-   "image": "https://images.ntv.com.tr/images/resmigazete'debugün-214086.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T21:30:09+00:00",
-   "url": "/haber/cumhurbaskanligi-koruma-hizmetleri-genel-mudurlugune-muhsin-kose-atand-f6bbf142/"
   },
   {
    "id": "9a1d784e",
@@ -297,17 +308,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T20:09:00+00:00",
    "url": "/haber/a-knight-of-the-seven-kingdoms-in-2-sezonundan-ilk-fragman-geldi-ab451634/"
-  },
-  {
-   "id": "201a8b40",
-   "title": "Fenerbahçe Tarfin, Anadolu Efes'i 86-79 mağlup etti",
-   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Fenerbahçe Tarfin, sahasında Anadolu Efes'i 86-79 mağlup etti.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-anadolu-efesi-86-79-maglup-etti/4155069",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T20:08:33+00:00",
-   "url": "/haber/fenerbahce-tarfin-anadolu-efes-i-86-79-maglup-etti-201a8b40/"
   },
   {
    "id": "10e53ded",
