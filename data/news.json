@@ -1,16 +1,71 @@
 {
- "updated": "2026-12-10T15:01:09.676051+00:00",
+ "updated": "2026-12-10T15:31:13.441383+00:00",
  "items": [
   {
-   "id": "9bbb1393",
-   "title": "Mobil Oyunculukta Zirve RTX 5090 | Casper Excalibur G920 İnceleme",
-   "summary": "Casper Excalibur G920 dizüstü bilgisayar üst segment oyun ve içerik üretimi odaklı geliştirilen bir model olmasıyla öne çıkıyor.",
-   "link": "https://www.donanimhaber.com/casper-excalibur-g920-inceleme--214033",
-   "image": "https://www.donanimhaber.com/images/images/haber/214033/1200x675casper-excalibur-g920-inceleme.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "id": "f1c7beb7",
+   "title": "Borsa günü yükselişle tamamladı",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,25 değer kazanarak 10.839,46 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T15:29:36+00:00",
+   "url": "/haber/borsa-gunu-yukselisle-tamamladi-f1c7beb7/"
+  },
+  {
+   "id": "dc3b3bfa",
+   "title": "Beylikdüzü'nde kar topu nedeniyle çocuğu darbeden zanlı yeniden gözaltına alınarak tutuklandı",
+   "summary": "Beylikdüzü'nde çocukların attığı kar topunun dairenin camına isabet etmesi üzerine çıkan tartışmada bir çocuğu darbettiği gerekçesiyle hakkında daha önce adli kontrol tedbiri uygulanan şüpheli, itiraz üzerine yeniden…",
+   "link": "https://www.aa.com.tr/tr/gundem/beylikduzunde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozaltina-alinarak-tutuklandi/4154801",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T15:26:59+00:00",
+   "url": "/haber/beylikduzu-nde-kar-topu-nedeniyle-cocugu-darbeden-zanli-yeniden-gozalt-dc3b3bfa/"
+  },
+  {
+   "id": "4ae27453",
+   "title": "Cumhurbaşkanı Erdoğan'dan Dünya İnsan Hakları Günü mesajı",
+   "summary": "Cumhurbaşkanı Erdoğan, 10 Aralık Dünya İnsan Hakları Günü mesajında, başta Filistinliler olmak üzere temel hakları ihlal edilen tüm insanlar için yeni bir dönemin başlaması temennisinde bulundu.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-dunya-insan-haklari-gunu-mesaji-1754897",
+   "image": "https://images.ntv.com.tr/images/erdogan1-464540.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T15:24:06+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-dan-dunya-insan-haklari-gunu-mesaji-4ae27453/"
+  },
+  {
+   "id": "09b24c87",
+   "title": "Caviar en pahalı telefonunu tanıttı",
+   "summary": "Lüks telefon üreticisi Caviar, bugüne kadar ürettiği en pahalı iki Samsung telefonu tanıttı. Modellerden biri, arka paneli tamamen 18 ayar altından dökülen tek parça bir tasarım.",
+   "link": "https://shiftdelete.net/caviar-en-pahali-telefon-altin-galaxy-s26-ultra",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/caviar-altin-galaxy-s26-ultra-kapak-1012.jpg",
+   "source": "ShiftDelete.Net",
    "category": "teknoloji",
-   "date": "2026-12-10T15:00:13+00:00",
-   "url": "/haber/mobil-oyunculukta-zirve-rtx-5090-casper-excalibur-g920-inceleme-9bbb1393/"
+   "date": "2026-12-10T15:22:27+00:00",
+   "url": "/haber/caviar-en-pahali-telefonunu-tanitti-09b24c87/"
+  },
+  {
+   "id": "be13c1dd",
+   "title": "Trump, İsrail'in yeni başbakanı olmaya hazırlanan Gadi Eisenkot'a güvenini dile getirdi",
+   "summary": "ABD Başkanı Donald Trump, İsrail'de başbakanlık görevini üstlenmeye hazırlanan Gadi Eisenkot için \"Onun harika bir iş çıkaracağını düşünüyorum, onun mükemmel olacağına inanıyorum.\" değerlendirmesini yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-israilin-yeni-basbakani-olmaya-hazirlanan-gadi-eisenkota-guvenini-dile-getirdi/4154788",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T15:21:31+00:00",
+   "url": "/haber/trump-israil-in-yeni-basbakani-olmaya-hazirlanan-gadi-eisenkot-a-guven-be13c1dd/"
+  },
+  {
+   "id": "9bacc5a2",
+   "title": "Trump: Türkiye'nin ve Erdoğan'ın büyük hayranıyım",
+   "summary": "ABD Başkanı Donald Trump, \"Türkiye'nin ve Erdoğan'ın büyük hayranıyım\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim-1754893",
+   "image": "https://images.ntv.com.tr/images/erdoğantrump-516007.JPG",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-10T15:16:34+00:00",
+   "url": "/haber/trump-turkiye-nin-ve-erdogan-in-buyuk-hayraniyim-9bacc5a2/"
   },
   {
    "id": "f3abe8b4",
@@ -20,8 +75,96 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b882/live/004478d0-f4a3-11f1-a11e-7d1d67700488.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2026-12-10T14:58:52+00:00",
+   "date": "2026-12-10T15:12:43+00:00",
    "url": "/haber/mardin-de-ahmet-turk-siirt-te-sofya-alagas-goreve-iade-edildi-f3abe8b4/"
+  },
+  {
+   "id": "3c32daac",
+   "title": "Avro Grubu Başkanı Pierrakakis, dijital avroyu \"hayati\" görüyor",
+   "summary": "Avro Grubu Başkanı Pierrakakis, \"Para birimlerinin ve ödemelerin dijitalleştiği bir dönemde kendi para birimimize sahip olmamız ve onu kontrol etmemiz gerekiyor.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-grubu-baskani-pierrakakis-dijital-avroyu-hayati-goruyor/4154775",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T15:12:38+00:00",
+   "url": "/haber/avro-grubu-baskani-pierrakakis-dijital-avroyu-hayati-goruyor-3c32daac/"
+  },
+  {
+   "id": "52c5001b",
+   "title": "2027 için korkutan uyarı: Kayıtlara geçen en sıcak yıl olabilir",
+   "summary": "El Niño'nun etkisiyle küresel sıcaklıkların daha da yükselmesi bekleniyor. Met Office, 2027'nin kayıtlardaki en sıcak yıl olacağını ve 2024'teki rekorun aşılacağını öngörüyor.",
+   "link": "https://www.donanimhaber.com/2027-kayitlara-gecen-en-sicak-yil-olabilir--214031",
+   "image": "https://www.donanimhaber.com/images/images/haber/214031/1200x6752027-kayitlara-gecen-en-sicak-yil-olabilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T15:10:00+00:00",
+   "url": "/haber/2027-icin-korkutan-uyari-kayitlara-gecen-en-sicak-yil-olabilir-52c5001b/"
+  },
+  {
+   "id": "74173c86",
+   "title": "Çin'deki Huawei mağazasını gezdik",
+   "summary": "Hakkı Alkan, Çin'deki bir Huawei mağazasında telefonlardan otomobillere kadar tüm ürünleri tek tek gösterdi. Üçe katlanan Mate XT2, Pura X Max ve HarmonyOS'lu otomobiller videoda.",
+   "link": "https://shiftdelete.net/cindeki-huawei-magazasini-gezdik",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/huawei-cin-magazasi-sdntv-kapak-1012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-10T15:08:50+00:00",
+   "url": "/haber/cin-deki-huawei-magazasini-gezdik-74173c86/"
+  },
+  {
+   "id": "d7eb92fe",
+   "title": "İngiltere, geri gönderdiği vatandaşlarını kabul etmeyen Eritre'nin tamamına vize yasağı uygulayacak",
+   "summary": "İngiltere, kendi topraklarında suç işlemiş ya da sığınma talebi reddedilmiş vatandaşlarını geri kabul etmeyi reddeden Eritre'nin tamamına vize yasağı uygulayacağını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-geri-gonderdigi-vatandaslarini-kabul-etmeyen-eritrenin-tamamina-vize-yasagi-uygulayacak/4154764",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T15:07:59+00:00",
+   "url": "/haber/ingiltere-geri-gonderdigi-vatandaslarini-kabul-etmeyen-eritre-nin-tama-d7eb92fe/"
+  },
+  {
+   "id": "69a75f1c",
+   "title": "GTA 6 oynamak için PS5 ve Xbox Series X/S'e ihtiyaç kalmadı",
+   "summary": "GTA 6, Xbox Cloud Gaming sayesinde desteklenen Samsung akıllı TV'lerde konsol ve indirme olmadan oynanabiliyor. Ancak oyunu satın almanız, uyumlu bir kontrolcü ve hızlı internet bağlantısı gerekiyor.",
+   "link": "https://shiftdelete.net/gta-6-oynamak-icin-konsol-gerekmiyor-samsung-tv",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/gta-6-samsung-tv-xbox-cloud-gaming-kapak-1012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-10T15:07:07+00:00",
+   "url": "/haber/gta-6-oynamak-icin-ps5-ve-xbox-series-x-s-e-ihtiyac-kalmadi-69a75f1c/"
+  },
+  {
+   "id": "9bbb1393",
+   "title": "Mobil Oyunculukta Zirve RTX 5090 | Casper Excalibur G920 İnceleme",
+   "summary": "Casper Excalibur G920 dizüstü bilgisayar üst segment oyun ve içerik üretimi odaklı geliştirilen bir model olmasıyla öne çıkıyor.",
+   "link": "https://www.donanimhaber.com/casper-excalibur-g920-inceleme--214033",
+   "image": "https://www.donanimhaber.com/images/images/haber/214033/1200x675casper-excalibur-g920-inceleme.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-10T15:05:10+00:00",
+   "url": "/haber/mobil-oyunculukta-zirve-rtx-5090-casper-excalibur-g920-inceleme-9bbb1393/"
+  },
+  {
+   "id": "ef28d109",
+   "title": "FIBA Genel Sekreteri Zagklis, NBA Avrupa Ligi'nin 2027-2028 sezonunda başlayacağını yineledi",
+   "summary": "Uluslararası Basketbol Federasyonu (FIBA) Genel Sekreteri Andreas Zagklis, Amerikan Basketbol Ligi (NBA) ile FIBA'nın kuracağı NBA Avrupa Ligi'nin planlandığı gibi 2027-2028 sezonunda başlayacağını söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunyadan-spor/fiba-genel-sekreteri-zagklis-nba-avrupa-liginin-2027-2028-sezonunda-baslayacagini-yineledi/4154754",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T15:01:39+00:00",
+   "url": "/haber/fiba-genel-sekreteri-zagklis-nba-avrupa-ligi-nin-2027-2028-sezonunda-b-ef28d109/"
+  },
+  {
+   "id": "929f27cf",
+   "title": "Meteorolojiden 22 il için sarı kodlu uyarı",
+   "summary": "Meteoroloji Genel Müdürlüğü (MGM), Ankara'nın da aralarında bulunduğu 22 il için sarı kodlu meteorolojik uyarıda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/meteorolojiden-22-il-icin-sari-kodlu-uyari/4154746",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-10T14:56:39+00:00",
+   "url": "/haber/meteorolojiden-22-il-icin-sari-kodlu-uyari-929f27cf/"
   },
   {
    "id": "a73090d0",
@@ -57,17 +200,6 @@
    "url": "/haber/renault-boreal-vs-dacia-striker-hangisi-alinir-6e0b1848/"
   },
   {
-   "id": "9bacc5a2",
-   "title": "Trump: Türkiye'nin ve Erdoğan'ın büyük hayranıyım",
-   "summary": "ABD Başkanı Donald Trump, \"Türkiye'nin ve Erdoğan'ın büyük hayranıyım\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/trump-turkiyenin-ve-erdoganin-buyuk-hayraniyim-1754893",
-   "image": "https://images.ntv.com.tr/images/erdoğantrump-516007.JPG",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T14:48:26+00:00",
-   "url": "/haber/trump-turkiye-nin-ve-erdogan-in-buyuk-hayraniyim-9bacc5a2/"
-  },
-  {
    "id": "3907ed85",
    "title": "Samsung’tan Apple’a Bir Gönderme Daha: iPhone Duo’nun Ekran Sorunlarıyla Dalga Geçti",
    "summary": "Samsung, iPhone Duo'yu yine rahat bırakmadı. Şirket, yeni Galaxy Z Fold 8 reklamlarında Apple'ın ilk katlanabilir modelinin tartışma yaratan ekran çatlaması sorununu bir kez daha hedef aldı.",
@@ -90,15 +222,26 @@
    "url": "/haber/time-dergisi-yilin-kisisini-secti-b659bcc2/"
   },
   {
-   "id": "06f85e6f",
-   "title": "ABD Başkanı Trump: Cumhurbaşkanı Erdoğan pazartesi günü burada olacak, Miami'ye geliyor",
-   "summary": "",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cumhurbaskani-erdogan-pazartesi-gunu-burada-olacak-miamiye-geliyor/4154724",
+   "id": "7f720903",
+   "title": "ABD Başkanı Trump, Cumhurbaşkanı Erdoğan ile Miami'de görüşeceğini belirtti",
+   "summary": "ABD Başkanı Donald Trump, \"Cumhurbaşkanı (Recep Tayyip) Erdoğan pazartesi günü burada olacak, Miami'ye geliyor. Kendisiyle görüşeceğim. Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cumhurbaskani-erdogan-ile-miamide-gorusecegini-belirtti/4154724",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-10T14:46:09+00:00",
-   "url": "/haber/abd-baskani-trump-cumhurbaskani-erdogan-pazartesi-gunu-burada-olacak-m-06f85e6f/"
+   "url": "/haber/abd-baskani-trump-cumhurbaskani-erdogan-ile-miami-de-gorusecegini-beli-7f720903/"
+  },
+  {
+   "id": "6a23ee49",
+   "title": "Trump: Erdoğan'ın büyük hayranıyım, pazartesi burada olacak onunla görüşeceğim",
+   "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan'ın pazartesi günü Miami'ye geleceğini ve kendisiyle görüşeceğini açıkladı. Trump, \"Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım\" ifadelerini…",
+   "link": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2490000/erdogan-trump-aa-2490402.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-10T14:46:00+00:00",
+   "url": "/haber/trump-erdogan-in-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorus-6a23ee49/"
   },
   {
    "id": "7b05618b",
@@ -211,28 +354,6 @@
    "url": "/haber/uskup-te-duali-sultan-gomlekleri-sergisi-acildi-866562bb/"
   },
   {
-   "id": "0d99b720",
-   "title": "Yunanistan'da vatandaşlar siber saldırılara karşı dijital hizmet şifrelerini 6 ayda bir değiştirecek",
-   "summary": "Geçen hafta siber saldırıya uğrayan Yunanistan'da dijital vatandaş hizmetlerinin verildiği platformda, artık şifreler 6 ayda bir değiştirilecek.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yunanistanda-vatandaslar-siber-saldirilara-karsi-dijital-hizmet-sifrelerini-6-ayda-bir-degistirecek/4154668",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T14:12:30+00:00",
-   "url": "/haber/yunanistan-da-vatandaslar-siber-saldirilara-karsi-dijital-hizmet-sifre-0d99b720/"
-  },
-  {
-   "id": "a7f093d9",
-   "title": "İtalya Başbakanı Meloni, AB bütçesine ilişkin anlaşmadan uzak olduklarını söyledi",
-   "summary": "İtalya Başbakanı Giorgia Meloni, Avrupa Birliği'nin (AB) çok yıllı bütçesine ilişkin bir anlaşmadan uzak olduklarını söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloni-ab-butcesine-iliskin-anlasmadan-uzak-olduklarini-soyledi/4154664",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T14:08:38+00:00",
-   "url": "/haber/italya-basbakani-meloni-ab-butcesine-iliskin-anlasmadan-uzak-olduklari-a7f093d9/"
-  },
-  {
    "id": "02ef2cf8",
    "title": "İletişim Başkanlığınca \"Hak Arama Mekanizmalarında İletişim ve İş Birliği\" paneli düzenlendi",
    "summary": "Cumhurbaşkanlığı İletişim Başkanlığınca, \"Hak Arama Mekanizmalarında İletişim ve İş Birliği\" başlıklı panel düzenlendi.",
@@ -277,17 +398,6 @@
    "url": "/haber/2027-iphone-pro-modelleri-ikiye-ayrilabilir-366c2e3d/"
   },
   {
-   "id": "97c70116",
-   "title": "Türkiye ve Avrupa'dan iş dünyası temsilcileri 10. İstanbul Ekonomi Zirvesi'nde buluştu",
-   "summary": "Türkiye ve Avrupa ülkelerinden iş dünyası temsilcileri ve diplomatik misyonların katılımıyla düzenlenen 10. İstanbul Ekonomi Zirvesi, \"AB ile Ekonomik İlişkilerde Yeni Dönem\" temasıyla Çırağan Sarayı'nda başladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ve-avrupadan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirvesinde-bulustu/4154658",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T14:04:53+00:00",
-   "url": "/haber/turkiye-ve-avrupa-dan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirv-97c70116/"
-  },
-  {
    "id": "ac447648",
    "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
    "summary": "Xiaomi, 2026 amiral gemisi akıllı telefonu Xiaomi 18 Standard Edition'ı resmen tanıttı. Cihaz, kompakt form faktöründe Snapdragon 8 Elite Gen 6 işlemci, çift 200MP kamera, 7250mAh batarya sunuyor.",
@@ -308,28 +418,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T14:02:00+00:00",
    "url": "/haber/nvidia-dan-yeni-yaptirim-jensen-huang-in-maasi-1-dolara-dustu-9a1baec2/"
-  },
-  {
-   "id": "de2a5a6d",
-   "title": "NATO, 22 müttefik ülkeden 140 yenilikçi şirketi savunma teknolojileri programına seçti",
-   "summary": "NATO'nun Kuzey Atlantik Savunma İnovasyon Hızlandırıcısı (DIANA), 22 müttefik ülkeden 140 yenilikçi şirket ve girişimin 2027 Hızlandırma Programı'na seçildiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/nato-22-muttefik-ulkeden-140-yenilikci-sirketi-savunma-teknolojileri-programina-secti/4154651",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:59:03+00:00",
-   "url": "/haber/nato-22-muttefik-ulkeden-140-yenilikci-sirketi-savunma-teknolojileri-p-de2a5a6d/"
-  },
-  {
-   "id": "72cd5a48",
-   "title": "AB, süpermarketlere yönelik siber saldırılar nedeniyle İran'a yaptırım uygulamaya hazırlanıyor",
-   "summary": "Avrupa Birliği (AB), üye ülkelerdeki süpermarketlerin soğutma sistemlerini hedef alan siber saldırılar nedeniyle İran'a yönelik yeni yaptırımlar uygulamaya hazırlanıyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/ab-supermarketlere-yonelik-siber-saldirilar-nedeniyle-irana-yaptirim-uygulamaya-hazirlaniyor/4154644",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:55:20+00:00",
-   "url": "/haber/ab-supermarketlere-yonelik-siber-saldirilar-nedeniyle-iran-a-yaptirim-72cd5a48/"
   },
   {
    "id": "84440420",
@@ -552,28 +640,6 @@
    "url": "/haber/casper-excalibur-g887-incelemesi-17-3-inc-oyun-ve-is-laptopu-8520e5f8/"
   },
   {
-   "id": "312c477b",
-   "title": "60 saniyede ekonomide bugün (10 Aralık 2026)",
-   "summary": "60 Saniyede Ekonomide Bugün... Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/-60-saniyede-ekonomide-bugun-10-aralik-2026/4154571",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:06:26+00:00",
-   "url": "/haber/60-saniyede-ekonomide-bugun-10-aralik-2026-312c477b/"
-  },
-  {
-   "id": "98e6dcfe",
-   "title": "60 saniyede bugün (10 Aralık 2026)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-10-aralik-2026/4154567",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-10T13:04:46+00:00",
-   "url": "/haber/60-saniyede-bugun-10-aralik-2026-98e6dcfe/"
-  },
-  {
    "id": "15fe3a66",
    "title": "Samsung'dan iPhone Duo'ya gönderme: \"Yine Çatladı\"",
    "summary": "Samsung, yeni reklamlarında iPhone Duo'nun sorunlarını hedef almaya devam ediyor. Galaxy Z Fold 8'in dayanıklılığını öne çıkaran iki yeni video yayınlandı. İşte detaylar...",
@@ -684,17 +750,6 @@
    "url": "/haber/bu-gece-game-awards-2026-da-tanitilmasi-beklenen-10-oyun-10177002/"
   },
   {
-   "id": "2eaf2472",
-   "title": "Putin: Erdoğan'ın Akkuyu için koyduğu hedefler yerine getirilmekte",
-   "summary": "Rusya Devlet Başkanı Vladimir Putin, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Akkuyu Nükleer Güç Santrali'nin (NGS) inşası için koyduğu hedeflerin yerine getirilmekte olduğunu söyledi.",
-   "link": "https://www.trthaber.com/haber/dunya/putin-erdoganin-akkuyu-icin-koydugu-hedefler-yerine-getirilmekte-966117.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2424000/erdogan-putin-aa-2424176.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-10T12:35:00+00:00",
-   "url": "/haber/putin-erdogan-in-akkuyu-icin-koydugu-hedefler-yerine-getirilmekte-2eaf2472/"
-  },
-  {
    "id": "c0f8b84a",
    "title": "Net-X yapay zekâ desteğiyle ERP, muhasebe ve üretim verilerine daha kolay erişin",
    "summary": "Netadam’ın Net-X Yapay Zekâ Modülü, işletmelerin ERP , muhasebe ve üretim verilerine doğal dilde sorular yöneltmesine yardımcı oluyor. Net-X ERP, Net-X Muhasebe ve Net-X Üretim çözümleri; operasyon, finans ve üretim…",
@@ -741,7 +796,7 @@
   {
    "id": "ea595db4",
    "title": "İnce gövdeli akıllı saat Huawei Watch Air için resmi Türkiye fiyatları açıklandı",
-   "summary": "Kısa süre önce Çin’de tanıtılan ince gövdeli akıllı saat modeli Huawei Watch Air, Türkiye’de EasyCross Kauçuk Kayışlı versiyonuyla 22.999 TL’den satılacak. Satışına 19 Aralık’ta başlanacak ürünün Milano Kayışlı…",
+   "summary": "Kısa süre önce Çin’de tanıtılan ince gövdeli akıllı saat modeli Huawei Watch Air, Türkiye’de EasyCross Kauçuk Kayışlı versiyonuyla 22.999 TL’den satılacak. Satışına 16 Aralık’ta başlanacak ürünün Milano Kayışlı…",
    "link": "https://www.log.com.tr/ince-govdeli-akilli-saat-huawei-watch-air-icin-resmi-turkiye-fiyatlari-aciklandi/",
    "image": "https://www.log.com.tr/wp-content/uploads/2026/11/261124-GadgetMatch-HUAWEI-WATCH-Air-Featured-1_FHD-660x371.jpg",
    "source": "LOG Teknoloji Haberleri",
@@ -805,17 +860,6 @@
    "url": "/haber/huawei-pura-x-max-istanbul-da-tanitildi-fe2ea532/"
   },
   {
-   "id": "fefdb9bd",
-   "title": "Nvidia Reflex 2 sonunda kullanıma sunuldu",
-   "summary": "Nvidia'nın gecikme azaltma teknolojisi Reflex 2, Frame Warp özelliğiyle birlikte ilk oyununa kavuştu. Üstelik destek yalnızca yeni nesil ekran kartlarıyla sınırlı değil.",
-   "link": "https://shiftdelete.net/nvidia-reflex-2-frame-warp-kullanima-sunuldu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/nvidia-reflex-2-frame-warp-geforce-rtx-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T12:06:22+00:00",
-   "url": "/haber/nvidia-reflex-2-sonunda-kullanima-sunuldu-fefdb9bd/"
-  },
-  {
    "id": "dd0e6da6",
    "title": "Ay'da yeni altına hücum dönemi başlıyor: 300 milyar dolarlık fırsat",
    "summary": "Ay'daki değerli kaynaklar ve uzay taşımacılığı, yeni bir ekonomik yarışın kapısını aralıyor. ABD, 2050 yılına kadar yüz milyarlarca dolarlık bir pazar bekliyor.",
@@ -827,17 +871,6 @@
    "url": "/haber/ay-da-yeni-altina-hucum-donemi-basliyor-300-milyar-dolarlik-firsat-dd0e6da6/"
   },
   {
-   "id": "c4a569cb",
-   "title": "İBB'ye kripto para soruşturmasında iki yeni gelişme",
-   "summary": "İBB'ye yönelik kripto para soruşturmasında İBB Genel Sekreteri Volkan Demir adli kontrolle serbest bırakıldı. Aynı soruşturmada Murat Gülibrahimoğlu için kırmızı bülten talep edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/ibbye-kripto-para-sorusturmasinda-iki-yeni-gelisme-1754855",
-   "image": "https://images.ntv.com.tr/images/istanbuladliyesi-938429.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T11:46:58+00:00",
-   "url": "/haber/ibb-ye-kripto-para-sorusturmasinda-iki-yeni-gelisme-c4a569cb/"
-  },
-  {
    "id": "2a08d5fe",
    "title": "Telefon Kiralama mı Taksitli Satın Alma mı? Hasar, Muafiyet ve Ek Ücretleri de Hesaba Katın",
    "summary": "Telefon kiralamak cihaz güvencesini de içeren düzenli ödeme planından yararlanmak istediğinizde taksitli satın almaya göre avantaj sağlayabilir. Garanti BBVA aracılığıyla sunulan iPhone kiralama modelini…",
@@ -847,17 +880,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T11:41:56+00:00",
    "url": "/haber/telefon-kiralama-mi-taksitli-satin-alma-mi-hasar-muafiyet-ve-ek-ucretl-2a08d5fe/"
-  },
-  {
-   "id": "08fdc033",
-   "title": "Windows 11 oyun performansı 2027'de artırılacak",
-   "summary": "Microsoft, 2027'de oyuncuların zaten sahip olduğu bilgisayarlardan daha fazla performans almayı hedefliyor. Oyunların ilk açılışını hızlandıran teknoloji de yakında Steam'e geliyor.",
-   "link": "https://shiftdelete.net/windows-11-oyun-performansi-2027-microsoft",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/windows-11-xbox-modu-oyun-cihazlari-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T11:41:25+00:00",
-   "url": "/haber/windows-11-oyun-performansi-2027-de-artirilacak-08fdc033/"
   },
   {
    "id": "c36a738d",
@@ -935,28 +957,6 @@
    "category": "gundem",
    "date": "2026-12-10T11:17:53+00:00",
    "url": "/haber/feto-nun-suikast-timindeki-burkay-karatepe-nin-cezasi-belli-oldu-d4c18397/"
-  },
-  {
-   "id": "d3ac43cf",
-   "title": "1080p’den 2K’ya Geçince Oyun FPS’i Ne Kadar Değişir?: Casper Excalibur G915",
-   "summary": "Casper Excalibur G915, KOSTÜ testinde Cyberpunk 2077'nin Ultra ayarında 1080p'de 97 FPS, 2K'da 78 FPS verdi. Forza Horizon 6'da ise kare hızı 93 FPS'ten 58 FPS'e indi.",
-   "link": "https://shiftdelete.net/1080pden-2kya-gecince-oyun-fpsi-ne-kadar-degisir-casper-excalibur-g915",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/casper-excalibur-g915-oyun-kapak-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T11:12:18+00:00",
-   "url": "/haber/1080p-den-2k-ya-gecince-oyun-fps-i-ne-kadar-degisir-casper-excalibur-g-d3ac43cf/"
-  },
-  {
-   "id": "62f84266",
-   "title": "ABD, 2027’de uzay silahını test edeceğini duyurdu",
-   "summary": "Çin’in testinin ardından ABD de Altın Kubbe füze savunma programı kapsamında uzay tabanlı füze önleyici sistemini 2027 yılında yörüngede test etmeye hazırlanıyor.",
-   "link": "https://www.donanimhaber.com/abd-2027-de-uzay-silahini-test-edecegini-duyurdu--214002",
-   "image": "https://www.donanimhaber.com/images/images/haber/214002/1200x675abd-2027-de-uzay-silahini-test-edecegini-duyurdu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-10T11:10:00+00:00",
-   "url": "/haber/abd-2027-de-uzay-silahini-test-edecegini-duyurdu-62f84266/"
   },
   {
    "id": "849ee79c",
