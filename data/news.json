@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:31:08.330904+00:00",
+ "updated": "2026-12-11T23:01:19.881052+00:00",
  "items": [
   {
    "id": "bcef75a1",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T22:30:00+00:00",
+   "date": "2026-12-11T23:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-bcef75a1/"
+  },
+  {
+   "id": "01c2e4c0",
+   "title": "Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu tutuklandı",
+   "summary": "İmamoğlu İnşaat'a yönelik yürütülen soruşturma kapsamında gözaltına alınan Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu tutuklandı.",
+   "link": "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a96/live/d8df2b80-f463-11f1-8195-9b194497d3ab.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-11T22:54:39+00:00",
+   "url": "/haber/ekrem-imamoglu-nun-kuzeni-mevlut-imamoglu-tutuklandi-01c2e4c0/"
+  },
+  {
+   "id": "e3a039ca",
+   "title": "ABD'de bir camiye düzenlenen silahlı saldırıda bir kişi hayatını kaybetti",
+   "summary": "Ülkenin kuzeydoğusundaki Wisconsin eyaletindeki İslami Dava Merkezi'nde meydana gelen silahlı saldırıda bir kişi öldü, bir kişi de yaralandı.",
+   "link": "https://www.bbc.com/turkce/articles/c3pw49r7n5q0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eda7/live/ab22ca40-f5ac-11f1-8195-9b194497d3ab.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-11T22:42:52+00:00",
+   "url": "/haber/abd-de-bir-camiye-duzenlenen-silahli-saldirida-bir-kisi-hayatini-kaybe-e3a039ca/"
+  },
+  {
+   "id": "e44bb357",
+   "title": "ABD Başkanı Trump'ın, 2027 öncesi Küba'ya askeri müdahalede bulunabileceği iddiası",
+   "summary": "ABD basınında, Başkan Donald Trump'ın \"Venezuela örneğini temel alarak\" 2027 yılı öncesinde Küba'ya askeri müdahalede bulunabileceği iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trumpin-2027-oncesi-kubaya-askeri-mudahalede-bulunabilecegi-iddiasi/4156411",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T22:28:19+00:00",
+   "url": "/haber/abd-baskani-trump-in-2027-oncesi-kuba-ya-askeri-mudahalede-bulunabilec-e44bb357/"
   },
   {
    "id": "c185feda",
@@ -66,17 +99,6 @@
    "category": "teknoloji",
    "date": "2026-12-11T21:42:38+00:00",
    "url": "/haber/openai-gpt-6-3-astra-modelini-tanitti-524865af/"
-  },
-  {
-   "id": "e3a039ca",
-   "title": "ABD'nin Milwaukee kentindeki bir camiye silahlı saldırı",
-   "summary": "ABD'nin Milwaukee kentindeki bir camide cuma namazı öncesinde silahlı saldırı meydana geldi. Saldırıda hayatını kaybeden ya da yaralananlar olabileceği bildiriliyor.",
-   "link": "https://www.bbc.com/turkce/articles/c3pw49r7n5q0o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eda7/live/ab22ca40-f5ac-11f1-8195-9b194497d3ab.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-11T21:34:35+00:00",
-   "url": "/haber/abd-nin-milwaukee-kentindeki-bir-camiye-silahli-saldiri-e3a039ca/"
   },
   {
    "id": "5d4661b9",
@@ -385,17 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-11T18:46:27+00:00",
    "url": "/haber/katlanabilir-galaxy-ler-motorlu-mentese-alabilir-8764e99b/"
-  },
-  {
-   "id": "3f5a2ad6",
-   "title": "İngiltere, Falkland petrol gerilimi nedeniyle Arjantin'e karşı misilleme planı hazırlıyor",
-   "summary": "İngiltere, Falkland (Malvinas) Adaları açıklarında petrol arama faaliyetlerine katılacak şirketlere yönelik ceza tehdidinde bulunan Arjantin'e karşı misilleme planları hazırlıyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-falkland-petrol-gerilimi-nedeniyle-arjantine-karsi-misilleme-plani-hazirliyor/4156219",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T18:40:22+00:00",
-   "url": "/haber/ingiltere-falkland-petrol-gerilimi-nedeniyle-arjantin-e-karsi-misillem-3f5a2ad6/"
   },
   {
    "id": "3f16b14d",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-10T08:55:01+00:00",
    "url": "/haber/fazla-mi-yikaniyorsunuz-dusla-ilgili-yanlis-inanislar-33d24dde/"
-  },
-  {
-   "id": "beceac78",
-   "title": "CHP'de mutlak butlan kararı kesinleşti: Genel merkez ve muhaliflerin kurultay hesapları ne?",
-   "summary": "Yargıtay'ın, CHP'nin 38. Olağan Kurultayı'na ilişkin mutlak butlan kararına yönelik temyiz başvurusunu usulden reddetmesiyle, istinaf mahkemesinin kararı kesinleşti. Kararın ardından CHP'de gözler yeniden kurultay…",
-   "link": "https://www.bbc.com/turkce/articles/cq62peed3x7ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d23f/live/d6017cb0-f3c3-11f1-a177-cdd300155b36.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T13:30:04+00:00",
-   "url": "/haber/chp-de-mutlak-butlan-karari-kesinlesti-genel-merkez-ve-muhaliflerin-ku-beceac78/"
   }
  ]
 }
