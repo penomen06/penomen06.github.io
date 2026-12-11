@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:01:08.662124+00:00",
+ "updated": "2026-12-11T03:30:57.129960+00:00",
  "items": [
   {
    "id": "e7e58a44",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T03:00:00+00:00",
+   "date": "2026-12-11T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e7e58a44/"
+  },
+  {
+   "id": "9d74d44d",
+   "title": "Windows için acil IIS güncellemesi yayınlandı",
+   "summary": "Microsoft, saldırılarda aktif olarak kullanılan kritik IIS açığı için Windows 11 ve Windows Server'a acil güncelleme yayımladı. Açık, NemesIIS yamasıyla kapanmıyor.",
+   "link": "https://shiftdelete.net/windows-acil-iis-guncellemesi-cve-2026-105519",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/11/microsoft-iis-acil-guncelleme-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-11T03:07:04+00:00",
+   "url": "/haber/windows-icin-acil-iis-guncellemesi-yayinlandi-9d74d44d/"
   },
   {
    "id": "2e10cd16",
@@ -726,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T15:22:27+00:00",
    "url": "/haber/caviar-en-pahali-telefonunu-tanitti-09b24c87/"
-  },
-  {
-   "id": "74173c86",
-   "title": "Çin'deki Huawei mağazasını gezdik",
-   "summary": "Hakkı Alkan, Çin'deki bir Huawei mağazasında telefonlardan otomobillere kadar tüm ürünleri tek tek gösterdi. Üçe katlanan Mate XT2, Pura X Max ve HarmonyOS'lu otomobiller videoda.",
-   "link": "https://shiftdelete.net/cindeki-huawei-magazasini-gezdik",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/huawei-cin-magazasi-sdntv-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-10T15:08:50+00:00",
-   "url": "/haber/cin-deki-huawei-magazasini-gezdik-74173c86/"
   },
   {
    "id": "c1fa9a8b",
