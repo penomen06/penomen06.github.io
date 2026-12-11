@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:01:19.881052+00:00",
+ "updated": "2026-12-11T23:30:55.827428+00:00",
  "items": [
   {
    "id": "bcef75a1",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T23:00:00+00:00",
+   "date": "2026-12-11T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-bcef75a1/"
+  },
+  {
+   "id": "9c089468",
+   "title": "\"Eğitim Süreçlerinin Güvenliği\" konulu genelge Resmi Gazete'de",
+   "summary": "Eğitim Süreçlerinin Güvenliği ile ilgili Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede/4156423",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T23:11:11+00:00",
+   "url": "/haber/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de-9c089468/"
   },
   {
    "id": "01c2e4c0",
@@ -55,6 +66,28 @@
    "category": "gundem",
    "date": "2026-12-11T22:23:28+00:00",
    "url": "/haber/cezayir-cumhurbaskani-fransa-cezayir-deki-somurgecilik-doneminde-soyki-c185feda/"
+  },
+  {
+   "id": "736a04cc",
+   "title": "WSJ: Riyad, İsrail ile ilişki kurmazsa ABD ile sivil nükleer teknoloji anlaşması askıya alınacak",
+   "summary": "ABD'nin, Riyad-Washington arasında imzalanan sivil nükleer teknoloji anlaşmasını, Suudi Arabistan'ın İsrail ile diplomatik ilişki kurmaması halinde, nihai hale getirmeyeceği iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/wsj-riyad-israil-ile-iliski-kurmazsa-abd-ile-sivil-nukleer-teknoloji-anlasmasi-askiya-alinacak/4156406",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T22:12:20+00:00",
+   "url": "/haber/wsj-riyad-israil-ile-iliski-kurmazsa-abd-ile-sivil-nukleer-teknoloji-a-736a04cc/"
+  },
+  {
+   "id": "b3050de3",
+   "title": "New York Fed, rezerv yönetimi alımlarına yeniden başlayacak",
+   "summary": "ABD Merkez Bankasının (Fed) New York Şubesi, 14 Aralık-14 Ocak 2027 döneminde yaklaşık 10 milyar dolarlık rezerv yönetimi alımı gerçekleştirmeyi planladığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/new-york-fed-rezerv-yonetimi-alimlarina-yeniden-baslayacak/4156405",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T22:12:10+00:00",
+   "url": "/haber/new-york-fed-rezerv-yonetimi-alimlarina-yeniden-baslayacak-b3050de3/"
   },
   {
    "id": "94638356",
@@ -110,6 +143,17 @@
    "category": "teknoloji",
    "date": "2026-12-11T21:30:00+00:00",
    "url": "/haber/nvidia-artik-ai-ciplerinin-kullanimini-uctan-uca-takip-edecek-5d4661b9/"
+  },
+  {
+   "id": "6be4a174",
+   "title": "İngiltere'den Eurofighter'lara yaklaşık 4 milyar sterlinlik yapay zeka, lazer ve 3 boyutlu yazıcı yatırımı",
+   "summary": "İngiltere, Eurofighter Typhoon savaş uçaklarının geliştirilmesi, dayanıklılığının artırılması ve bakımı amacıyla yapay zeka, lazer ve 3 boyutlu yazıcı teknolojilerinin kullanımı için 3,85 milyar sterlinlik (yaklaşık 255…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ingiltereden-eurofighterlara-yaklasik-4-milyar-sterlinlik-yapay-zeka-lazer-ve-3-boyutlu-yazici-yatirimi/4156368",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T21:12:33+00:00",
+   "url": "/haber/ingiltere-den-eurofighter-lara-yaklasik-4-milyar-sterlinlik-yapay-zeka-6be4a174/"
   },
   {
    "id": "873ae3a9",
@@ -277,17 +321,6 @@
    "url": "/haber/kucukcekmece-de-482-kilogram-uyusturucu-ele-gecirildi-2-supheli-tutukl-35d6c813/"
   },
   {
-   "id": "6bc4589f",
-   "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara tarafından kabul edildi",
-   "summary": "Türkiye Büyük Millet Meclisi (TBMM) Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şam’da, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-tarafindan-kabul-edildi/4156246",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T19:30:12+00:00",
-   "url": "/haber/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-tarafindan-kabul-edil-6bc4589f/"
-  },
-  {
    "id": "387781ec",
    "title": "Rekabet Kurumu, müzik devleri Universal, Sony ve Warner hakkında soruşturma başlattı",
    "summary": "Rekabet Kurumu, dünyanın en büyük üç müzik yapımcısı Universal, Sony ve Warner hakkında soruşturma başlattı. İnceleme, müzik platformlarında rekabetin artmasının önünü açabilir.",
@@ -330,17 +363,6 @@
    "category": "gundem",
    "date": "2026-12-11T19:18:33+00:00",
    "url": "/haber/ukrayna-da-ust-duzey-askeri-yetkililere-saldiri-ulusal-kahraman-hayati-f7166719/"
-  },
-  {
-   "id": "a4f89290",
-   "title": "İsrail'in Gazze'ye saldırılarında Ekim 2023'ten bu yana 1023 sporcu hayatını kaybetti",
-   "summary": "İsrail'in Gazze Şeridi'ne düzenlediği saldırıda Filistin Basketbol Milli Takımının eski oyuncusu Musa Halid Musa'nın hayatını kaybetmesiyle Ekim 2023'ten bu yana öldürülen Filistinli sporcuların sayısının 1023'e…",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-ekim-2023ten-bu-yana-1023-sporcu-hayatini-kaybetti/4156239",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T19:18:16+00:00",
-   "url": "/haber/israil-in-gazze-ye-saldirilarinda-ekim-2023-ten-bu-yana-1023-sporcu-ha-a4f89290/"
   },
   {
    "id": "9bd164ad",
@@ -409,17 +431,6 @@
    "url": "/haber/katlanabilir-galaxy-ler-motorlu-mentese-alabilir-8764e99b/"
   },
   {
-   "id": "3f16b14d",
-   "title": "Filistin asıllı milletvekili Tıybi, Netanyahu'yu İsrail vatandaşı Filistinlilerin devirdiğini vurguladı",
-   "summary": "İsrail vatandaşı Filistinlileri temsil eden Ortak Liste Milletvekili Ahmed Tıybi, dört yıllık aşırı sağcı Binyamin Netanyahu hükümetinin, İsrail vatandaşı Filistinlilerin oyları sayesinde sona erdiğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-asilli-milletvekili-tiybi-netanyahuyu-israil-vatandasi-filistinlilerin-devirdigini-vurguladi/4156205",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T18:30:48+00:00",
-   "url": "/haber/filistin-asilli-milletvekili-tiybi-netanyahu-yu-israil-vatandasi-filis-3f16b14d/"
-  },
-  {
    "id": "593c9362",
    "title": "Harley-Davidson’ın elektrikli motosiklet markası LiveWire iflas etti",
    "summary": "Harley-Davidson'ın elektrikli motosiklet markası LiveWire, yıllardır süren zararların ardından iflas başvurusunda bulundu. Harley-Davidson ise şirketin bazı varlıklarını satın almak istiyor.",
@@ -451,17 +462,6 @@
    "category": "teknoloji",
    "date": "2026-12-11T18:10:00+00:00",
    "url": "/haber/biyometrik-veri-toplamanin-karanlik-yuzu-115-milyon-yuz-tanima-kaydi-i-b67be52e/"
-  },
-  {
-   "id": "f163e73a",
-   "title": "Amed Sportif Faaliyetler, Arca Çorum FK'yi 4-0 yendi",
-   "summary": "Trendyol Süper Lig'de 15. haftanın açılış maçında Amed Sportif Faaliyetler, deplasmanda Arca Çorum FK'yi 4-0 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-arca-corum-fkyi-4-0-yendi/4156191",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T18:07:45+00:00",
-   "url": "/haber/amed-sportif-faaliyetler-arca-corum-fk-yi-4-0-yendi-f163e73a/"
   },
   {
    "id": "925c3993",
