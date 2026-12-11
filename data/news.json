@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:01:08.122778+00:00",
+ "updated": "2026-12-11T22:31:08.330904+00:00",
  "items": [
   {
    "id": "bcef75a1",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T22:00:00+00:00",
+   "date": "2026-12-11T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-bcef75a1/"
+  },
+  {
+   "id": "c185feda",
+   "title": "Cezayir Cumhurbaşkanı: Fransa, Cezayir’deki sömürgecilik döneminde soykırım boyutunda suçlar işledi",
+   "summary": "Cezayir Cumhurbaşkanı Abdülmecid Tebbun, Fransa'nın ülkesindeki sömürge yönetimi sırasında işlediği suçların soykırım boyutuna ulaştığını belirterek, Fransız sömürgeciliğini \"tarihe utanç veren kanlı bir sömürgecilik\"…",
+   "link": "https://www.aa.com.tr/tr/dunya/cezayir-cumhurbaskani-fransa-cezayir-deki-somurgecilik-doneminde-soykirim-boyutunda-suclar-isledi/4156408",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T22:23:28+00:00",
+   "url": "/haber/cezayir-cumhurbaskani-fransa-cezayir-deki-somurgecilik-doneminde-soyki-c185feda/"
+  },
+  {
+   "id": "94638356",
+   "title": "ABD'de Maryland Valiliği, siber saldırılara karşı işsizlik sigortası internet sitesini geçici olarak kapattı",
+   "summary": "ABD'de Maryland Eyalet Valiliğinin, son dönemde ülke genelindeki eyaletlere yönelik siber saldırılar sonrası işsizlik sigortası internet sitesini geçici olarak kapattığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-maryland-valiligi-siber-saldirilara-karsi-issizlik-sigortasi-internet-sitesini-gecici-olarak-kapatti/4156404",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T22:05:38+00:00",
+   "url": "/haber/abd-de-maryland-valiligi-siber-saldirilara-karsi-issizlik-sigortasi-in-94638356/"
   },
   {
    "id": "bbe8bc46",
@@ -136,7 +158,7 @@
   {
    "id": "7566fe0c",
    "title": "ABD'de İslami merkeze silahlı saldırı",
-   "summary": "ABD'nin Wisconsin eyaletine bağlı Milwaukee kentindeki Islamic Dawa Center'a silahlı saldırı düzenlendiği ve saldırıda \"çok sayıda kişinin vurulduğu\" bildirildi.",
+   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırgan…",
    "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -420,17 +442,6 @@
    "url": "/haber/biyometrik-veri-toplamanin-karanlik-yuzu-115-milyon-yuz-tanima-kaydi-i-b67be52e/"
   },
   {
-   "id": "d057c2d0",
-   "title": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri 11. gününde de sürdü",
-   "summary": "Lübnan'da hükümetin, Dahr el-Baydar bölgesinde ele geçirilen Hizbullah'a ait patlayıcılara ilişkin dosyanın Adalet Konseyine sevk edilmesi kararını protesto eden Hizbullah destekçileri, gösterilerini 11. gününde de…",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-11-gununde-de-surdu/4156192",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T18:08:14+00:00",
-   "url": "/haber/lubnan-da-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-11-gun-d057c2d0/"
-  },
-  {
    "id": "f163e73a",
    "title": "Amed Sportif Faaliyetler, Arca Çorum FK'yi 4-0 yendi",
    "summary": "Trendyol Süper Lig'de 15. haftanın açılış maçında Amed Sportif Faaliyetler, deplasmanda Arca Çorum FK'yi 4-0 yendi.",
@@ -440,17 +451,6 @@
    "category": "gundem",
    "date": "2026-12-11T18:07:45+00:00",
    "url": "/haber/amed-sportif-faaliyetler-arca-corum-fk-yi-4-0-yendi-f163e73a/"
-  },
-  {
-   "id": "c77c8308",
-   "title": "Katar, 2027'de 19,7 milyar riyal (yaklaşık 6 milyar dolar) bütçe açığı öngörüyor",
-   "summary": "Katar'ın petrol ve doğal gaz gelirlerinin 2027'de bir önceki yılın bütçe tahminine göre yüzde 7,1 azalarak 144 milyar riyale (yaklaşık 39 milyar dolar) gerilemesi bekleniyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/katar-2027de-19-7-milyar-riyal-yaklasik-6-milyar-dolar-butce-acigi-ongoruyor/4156186",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T17:59:55+00:00",
-   "url": "/haber/katar-2027-de-19-7-milyar-riyal-yaklasik-6-milyar-dolar-butce-acigi-on-c77c8308/"
   },
   {
    "id": "925c3993",
