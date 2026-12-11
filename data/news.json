@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:01:08.761667+00:00",
+ "updated": "2026-12-11T00:31:01.436466+00:00",
  "items": [
   {
    "id": "e7e58a44",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T00:00:00+00:00",
+   "date": "2026-12-11T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e7e58a44/"
+  },
+  {
+   "id": "13b0ebcd",
+   "title": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
+   "summary": "ABD Başkanı Donald Trump 10 Aralık Perşembe günü, Irak'ın Türkiye'nin Rus yapımı S-400 hava savunma sistemlerini satın almayı değerlendirdiğini belirterek, konuyu gelecek hafta Cumhurbaşkanı Recep Tayyip Erdoğan ile…",
+   "link": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bda4/live/cac89070-f4f6-11f1-8195-9b194497d3ab.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-11T00:15:50+00:00",
+   "url": "/haber/trump-irak-turkiye-nin-s-400-hava-savunma-sistemini-satin-almayi-deger-13b0ebcd/"
   },
   {
    "id": "573b5ba9",
@@ -1023,17 +1034,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T11:41:56+00:00",
    "url": "/haber/telefon-kiralama-mi-taksitli-satin-alma-mi-hasar-muafiyet-ve-ek-ucretl-2a08d5fe/"
-  },
-  {
-   "id": "c36a738d",
-   "title": "Özgür Özel, İzleme Komisyonu'na üye verme şartını açıkladı",
-   "summary": "Yeni Parti Genel Başkanı Özgür Özel, DEM Parti İmralı Heyeti ile Yeni Parti Genel Merkezi'nde bir araya geldi. DEM Parti, toplantıda Yeni Parti ve Özgür Özel'e PKK lideri Öcalan'ın değerlendirmelerini \"sözlü olarak…",
-   "link": "https://www.bbc.com/turkce/articles/cq3dg2z111pzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/40fe/live/34480360-f3de-11f1-b3ea-7d6e4c523b25.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-10T11:35:30+00:00",
-   "url": "/haber/ozgur-ozel-izleme-komisyonu-na-uye-verme-sartini-acikladi-c36a738d/"
   },
   {
    "id": "f4092b58",
