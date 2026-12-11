@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-11T21:01:01.843677+00:00",
+ "updated": "2026-12-11T21:22:15.127571+00:00",
  "items": [
+  {
+   "id": "e3a039ca",
+   "title": "ABD'nin Milwaukee kentindeki bir camiye silahlı saldırı",
+   "summary": "ABD'nin Milwaukee kentindeki bir camide cuma namazı öncesinde silahlı saldırı meydana geldi. Saldırıda hayatını kaybeden ya da yaralananlar olabileceği bildiriliyor.",
+   "link": "https://www.bbc.com/turkce/articles/c3pw49r7n5q0o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4618/live/b90f9090-f5a5-11f1-a11e-7d1d67700488.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-11T21:17:06+00:00",
+   "url": "/haber/abd-nin-milwaukee-kentindeki-bir-camiye-silahli-saldiri-e3a039ca/"
+  },
+  {
+   "id": "873ae3a9",
+   "title": "Çin, çiplerde tersine mühendisliğin önünü açabilecek teknoloji geliştirdi",
+   "summary": "Çinli bilim insanları, çiplerin içindeki gizli yapıları kesmeden inceleyebilen 0,1 nm hassasiyetli X-ray sistemi geliştirdi. Teknoloji, gelişmiş çip üretiminde hata tespitini de kolaylaştırabilir.",
+   "link": "https://www.donanimhaber.com/cin-den-cip-uretiminde-ve-tersine-muhendislikte-yeni-adim--214087",
+   "image": "https://www.donanimhaber.com/images/images/haber/214087/1200x675cin-den-cip-uretiminde-ve-tersine-muhendislikte-yeni-adim.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-11T21:10:00+00:00",
+   "url": "/haber/cin-ciplerde-tersine-muhendisligin-onunu-acabilecek-teknoloji-gelistir-873ae3a9/"
+  },
+  {
+   "id": "9782a7c3",
+   "title": "Suudi Arabistan'ın başkenti Riyad'da erken uyarı sistemi devreye girdi",
+   "summary": "Yemen'deki İran destekli Husilerin daha önce de hedef aldığı Suudi Arabistan'ın başkenti Riyad'da, saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-girdi/4156364",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T21:09:44+00:00",
+   "url": "/haber/suudi-arabistan-in-baskenti-riyad-da-erken-uyari-sistemi-devreye-girdi-9782a7c3/"
+  },
   {
    "id": "bcef75a1",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 12 Aralık 2026",
@@ -46,15 +79,26 @@
    "url": "/haber/apple-2027-de-dort-farkli-iphone-pro-modeli-tanitabilir-f2d20b62/"
   },
   {
-   "id": "ad5668d8",
-   "title": "ABD'nin Milwaukee kentindeki camiye düzenlenen silahlı saldırıda çok sayıda kişi vuruldu",
-   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye silahlı saldırı düzenlendiği ve saldırıda \"çok sayıda kişinin vurulduğu\" bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-milwaukee-kentindeki-camiye-duzenlenen-silahli-saldirida-cok-sayida-kisi-vuruldu/4156290",
+   "id": "7566fe0c",
+   "title": "ABD'de İslami merkeze silahlı saldırı",
+   "summary": "ABD'nin Wisconsin eyaletine bağlı Milwaukee kentindeki Islamic Dawa Center'a silahlı saldırı düzenlendiği ve saldırıda \"çok sayıda kişinin vurulduğu\" bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-11T20:17:00+00:00",
+   "url": "/haber/abd-de-islami-merkeze-silahli-saldiri-7566fe0c/"
+  },
+  {
+   "id": "9738f98c",
+   "title": "ABD medyası: Milwaukee'deki camiye düzenlenen silahlı saldırıda 1 kişi hayatını kaybetti, 1 kişi de yaralandı",
+   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye silahlı saldırı düzenlendiği ve saldırıda 1 kişinin hayatını kaybettiği, 1 kişinin de yaralandığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-medyasi-milwaukeedeki-camiye-duzenlenen-silahli-saldirida-1-kisi-hayatini-kaybetti-1-kisi-de-yaralandi/4156290",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-11T20:16:57+00:00",
-   "url": "/haber/abd-nin-milwaukee-kentindeki-camiye-duzenlenen-silahli-saldirida-cok-s-ad5668d8/"
+   "url": "/haber/abd-medyasi-milwaukee-deki-camiye-duzenlenen-silahli-saldirida-1-kisi-9738f98c/"
   },
   {
    "id": "839d0573",
@@ -365,17 +409,6 @@
    "url": "/haber/amed-sportif-faaliyetler-arca-corum-fk-yi-4-0-yendi-f163e73a/"
   },
   {
-   "id": "0bd82957",
-   "title": "\"Türkiye'de Yılın Otomobili\" yarışması 2027'de yeni formatıyla düzenlenecek",
-   "summary": "Otomotiv Gazetecileri Derneği (OGD) tarafından düzenlenen \"Türkiye'de Yılın Otomobili\" yarışması gelecek yıl nisan ayında yeni formatı ve takvimiyle yapılacak.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yilin-otomobili-yarismasi-2027de-yeni-formatiyla-duzenlenecek/4156190",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T18:06:39+00:00",
-   "url": "/haber/turkiye-de-yilin-otomobili-yarismasi-2027-de-yeni-formatiyla-duzenlene-0bd82957/"
-  },
-  {
    "id": "c77c8308",
    "title": "Katar, 2027'de 19,7 milyar riyal (yaklaşık 6 milyar dolar) bütçe açığı öngörüyor",
    "summary": "Katar'ın petrol ve doğal gaz gelirlerinin 2027'de bir önceki yılın bütçe tahminine göre yüzde 7,1 azalarak 144 milyar riyale (yaklaşık 39 milyar dolar) gerilemesi bekleniyor.",
@@ -572,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-12-11T16:09:00+00:00",
    "url": "/haber/korsan-yayin-engeli-bu-kez-dns-hizmetlerini-vurdu-cloudflare-belcika-d-bebd68de/"
-  },
-  {
-   "id": "4d780dbe",
-   "title": "Togg’un bu yıl kâra geçeceği açıklandı: 2027 üretim hedefi belli oldu",
-   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TBMM’de yaptığı açıklamada Togg'un 2026'da kâra geçeceğini söyledi. Bakan Kacır ayrıca 2027 üretim hedefini açıkladı.",
-   "link": "https://www.donanimhaber.com/togg-un-bu-yil-kara-gececegi-aciklandi--214072",
-   "image": "https://www.donanimhaber.com/images/images/haber/214072/1200x675togg-un-bu-yil-kara-gececegi-aciklandi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-11T15:48:00+00:00",
-   "url": "/haber/togg-un-bu-yil-kara-gececegi-aciklandi-2027-uretim-hedefi-belli-oldu-4d780dbe/"
   },
   {
    "id": "687d055e",
@@ -1223,17 +1245,6 @@
    "url": "/haber/yilin-son-faiz-karari-aciklandi-849ee79c/"
   },
   {
-   "id": "903a3e58",
-   "title": "Türkiye, yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdi",
-   "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin yurt dışında kamu eliyle ilk altın üretimini Nijer'de gerçekleştirdiğini belirterek, \"Nijer'de attığımız bu tarihi adımın önümüzdeki dönemde başka…",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiye-yurt-disinda-kamu-eliyle-ilk-altin-uretimini-nijerde-gerceklestirdi-966101.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/alparslan-bayraktar-nijer-2510286.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-10T10:58:00+00:00",
-   "url": "/haber/turkiye-yurt-disinda-kamu-eliyle-ilk-altin-uretimini-nijer-de-gercekle-903a3e58/"
-  },
-  {
    "id": "33d24dde",
    "title": "Fazla mı yıkanıyorsunuz? Duşla ilgili yanlış inanışlar",
    "summary": "TikTok'ta milyarlarca görüntüleme toplayan #ShowerTok etiketi altında, influencer'lar mütevazı duşu ayrıntılı bir güzellik ritüeline dönüştürüyor. Peki tüm bu ekstra adımlar ve ürünler cildimize gerçekten fayda sağlıyor…",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-09T13:30:04+00:00",
    "url": "/haber/chp-de-mutlak-butlan-karari-kesinlesti-genel-merkez-ve-muhaliflerin-ku-beceac78/"
-  },
-  {
-   "id": "21fb76a3",
-   "title": "Fon krizi AKP seçmeni tarafından nasıl karşılanıyor?",
-   "summary": "BBC News Türkçe'den Aynur Tekin, AKP tabanının yaşananlara nasıl baktığını anlamak için İstanbul'da muhafazakâr seçmenin yoğun olarak yaşadığı ilçelerden Fatih'te seçmenlerle konuştu. AKP tabanını yakından tanıyan…",
-   "link": "https://www.bbc.com/turkce/articles/cm1j62w15eddo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1024/live/710d0180-f35a-11f1-87c6-37b8b8efec97.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-09T00:52:05+00:00",
-   "url": "/haber/fon-krizi-akp-secmeni-tarafindan-nasil-karsilaniyor-21fb76a3/"
   }
  ]
 }
