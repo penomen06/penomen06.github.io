@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:01:11.108203+00:00",
+ "updated": "2026-12-11T01:30:59.119094+00:00",
  "items": [
   {
    "id": "e7e58a44",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T01:00:00+00:00",
+   "date": "2026-12-11T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e7e58a44/"
+  },
+  {
+   "id": "2e10cd16",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 11 Aralık 2026",
+   "summary": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 11 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-11-aralik-2026-1754925",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-11T01:20:00+00:00",
+   "url": "/haber/son-dakika-van-da-deprem-mi-oldu-az-once-deprem-van-da-nerede-oldu-van-2e10cd16/"
   },
   {
    "id": "f29bf434",
@@ -297,17 +308,6 @@
    "category": "teknoloji",
    "date": "2026-12-10T20:14:27+00:00",
    "url": "/haber/google-gemini-agent-tum-isletmelere-aciliyor-986b9fd0/"
-  },
-  {
-   "id": "b1961c1c",
-   "title": "Meteorolojiden yarın sabah için uyarı: Lapa lapa kar geliyor",
-   "summary": "Başkent kar yağışının etkisi altına girecek. Ankara'da yarın sabah saatlerinden itibaren yoğun kar yağışı etkili olacak. Ege'de ise bu akşam su baskını tehlikesi var.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-yarin-sabah-icin-uyari-lapa-lapa-kar-geliyor-1754883",
-   "image": "https://images.ntv.com.tr/images/ankara-kar-uyarısı-661619.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-10T20:14:05+00:00",
-   "url": "/haber/meteorolojiden-yarin-sabah-icin-uyari-lapa-lapa-kar-geliyor-b1961c1c/"
   },
   {
    "id": "7c5a6dc5",
