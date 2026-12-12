@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-12T15:30:54.586053+00:00",
+ "updated": "2026-12-12T16:01:06.411300+00:00",
  "items": [
+  {
+   "id": "69c1e06b",
+   "title": "Beyaz Saray: Trump-Erdoğan görüşmesi Pazartesi günü",
+   "summary": "Beyaz Saray, ABD Başkanı Donald Trump ile Cumhurbaşkanı Recep Tayyip Erdoğan'ın Pazartesi günü görüşeceğini açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216",
+   "image": "https://images.ntv.com.tr/images/2025_2F09_2Ferd25-1-478869.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-12T15:54:48+00:00",
+   "url": "/haber/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-69c1e06b/"
+  },
+  {
+   "id": "3d84e197",
+   "title": "Yeni Snapdragon dizüstü çipi gibi tasarlanabilir",
+   "summary": "Qualcomm'un SM8A75 kod adlı yeni amiral gemisi çipinde RAM'in işlemcinin üstünden ana karta taşınacağı ortaya çıktı. Bu değişiklik telefonlarda batarya ve soğutma alanını daraltabilir.",
+   "link": "https://shiftdelete.net/yeni-snapdragon-8-elite-extreme-gen-7-ram-ana-kart",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/12/snapdragon-8-elite-extreme-gen-7-kapak-1212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-12T15:53:48+00:00",
+   "url": "/haber/yeni-snapdragon-dizustu-cipi-gibi-tasarlanabilir-3d84e197/"
+  },
+  {
+   "id": "75880e25",
+   "title": "KRAFTON, PUBG’nin 9 Yıllık Başarısını PUBG UNITED 2026 ile İstanbul’a Taşıyor",
+   "summary": "2017'de PC'de başlayan PUBG yolculuğu, bugün milyonlarca oyuncuyu ve espor takipçisini buluşturuyor. KRAFTON şimdi de PUBG UNITED 2026 ile PC ve mobil dünya finallerini İstanbul'a taşıyor.",
+   "link": "https://www.donanimhaber.com/krafton-pubg-nin-9-yillik-basarisini-istanbul-a-tasiyor--214045",
+   "image": "https://www.donanimhaber.com/images/images/haber/214045/1200x675krafton-pubg-nin-9-yillik-basarisini-istanbul-a-tasiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-12T15:43:55+00:00",
+   "url": "/haber/krafton-pubg-nin-9-yillik-basarisini-pubg-united-2026-ile-istanbul-a-t-75880e25/"
+  },
+  {
+   "id": "676a9fb6",
+   "title": "Belçika'da hükümet bütçe anlaşmazlığı nedeniyle düştü",
+   "summary": "Belçika Kralı Philippe, koalisyon ortaklarının bütçe konusunda uzlaşamaması üzerine Başbakan Bart De Wever'in ikinci kez sunduğu hükümetin istifasını kabul etti.",
+   "link": "https://www.ntv.com.tr/turkiye/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-1755215",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-12182831-870482(2).png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-12T15:37:11+00:00",
+   "url": "/haber/belcika-da-hukumet-butce-anlasmazligi-nedeniyle-dustu-676a9fb6/"
+  },
+  {
+   "id": "7e47a37f",
+   "title": "GTA 6 tarzı harita Android Auto'ya geldi",
+   "summary": "ViceMaps, GTA 6'nın neon renkli mini haritasını andıran temasıyla araç ekranında yol tarifi veriyor. Uygulamada Red Dead Redemption ve Minecraft temaları da var.",
+   "link": "https://shiftdelete.net/gta-6-haritasi-android-auto-vicemaps",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/12/gta-6-vice-city-kapak-1212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-12T15:32:59+00:00",
+   "url": "/haber/gta-6-tarzi-harita-android-auto-ya-geldi-7e47a37f/"
+  },
+  {
+   "id": "eb073b42",
+   "title": "Hamas: Eisenkot hükümeti de seleflerinin saldırgan politikalarını sürdürüyor",
+   "summary": "Hamas, İsrail'in abluka altındaki Gazze Şeridi ile işgal altındaki Batı Şeria'da devam ettirdiği saldırıların, Gadi Eisenkot liderliğindeki yeni hükümetin önceki hükümetlerin saldırgan politikalarını sürdürdüğünü…",
+   "link": "https://www.aa.com.tr/tr/dunya/hamas-eisenkot-hukumeti-de-seleflerinin-saldirgan-politikalarini-surduruyor/4156926",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-12T15:31:05+00:00",
+   "url": "/haber/hamas-eisenkot-hukumeti-de-seleflerinin-saldirgan-politikalarini-surdu-eb073b42/"
+  },
   {
    "id": "f89432a2",
    "title": "Lojistik devi DHL hacklendi: İki şirket hesabı ele geçirildi",
@@ -321,17 +387,6 @@
    "url": "/haber/fury-vs-joshua-bir-donemin-sonu-geldi-ama-istenen-veda-degildi-546ac36e/"
   },
   {
-   "id": "7bbe2006",
-   "title": "Çekya'da siber saldırı nedeniyle kamu hizmetlerine getirilen erişim kısıtlamaları sürüyor",
-   "summary": "Çekya'da İçişleri Bakanlığına yönelik siber saldırı nedeniyle Vatandaş Portalı başta olmak üzere bazı kamu hizmetlerine erişim kısıtlamaları devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/cekyada-siber-saldiri-nedeniyle-kamu-hizmetlerine-getirilen-erisim-kisitlamalari-suruyor/4156813",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-12T13:22:02+00:00",
-   "url": "/haber/cekya-da-siber-saldiri-nedeniyle-kamu-hizmetlerine-getirilen-erisim-ki-7bbe2006/"
-  },
-  {
    "id": "f3a3156b",
    "title": "Bahçeli: Bir partinin genel başkanının dokunulmazlığının kaldırılmasını doğru bulmam",
    "summary": "MHP Genel Başkanı Devlet Bahçeli, Yeni Parti Genel Başkanı Özgür Özel hakkında hazırlanan dokunulmazlık fezlekesine ilişkin \"Siyasi açıdan doğru bulmam.\" dedi.",
@@ -352,17 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-12T13:03:13+00:00",
    "url": "/haber/huawei-nin-ascend-cip-sevkiyati-1-milyonu-asti-f61dc452/"
-  },
-  {
-   "id": "653ffcd4",
-   "title": "Meclis Başkanı Numan Kurtulmuş'tan Yeni Parti'ye çağrı",
-   "summary": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş, Meclis'teki İzleme Komisyonu'na üye vermeyen partiler için teklifin ikinci toplantıya kadar geçerli olduğunu söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/meclis-baskani-numan-kurtulmustan-yeni-partiye-cagri-1755160",
-   "image": "https://images.ntv.com.tr/images/AA-20261210-43321649-43321646-TURKISH_AND_SOMALI_PARLIAMENTARY_SPEAKERS_HOLD_JOINT_PRESS_CONFERENCE_IN_ANKARA-681324(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-12T13:01:44+00:00",
-   "url": "/haber/meclis-baskani-numan-kurtulmus-tan-yeni-parti-ye-cagri-653ffcd4/"
   },
   {
    "id": "1a2c3271",
@@ -475,17 +519,6 @@
    "url": "/haber/universal-sony-ve-warner-a-sorusturma-acildi-5a91c828/"
   },
   {
-   "id": "75880e25",
-   "title": "KRAFTON, PUBG'nin 9 yıllık başarısını İstanbul'a taşıyor: İki dünya finali İstanbul’da!",
-   "summary": "2017'de PC'de başlayan PUBG yolculuğu, bugün milyonlarca oyuncuyu ve espor takipçisini buluşturuyor. KRAFTON şimdi de PUBG UNITED 2026 ile PC ve mobil dünya finallerini İstanbul'a taşıyor.",
-   "link": "https://www.donanimhaber.com/krafton-pubg-nin-9-yillik-basarisini-istanbul-a-tasiyor--214045",
-   "image": "https://www.donanimhaber.com/images/images/haber/214045/1200x675krafton-pubg-nin-9-yillik-basarisini-istanbul-a-tasiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-12T11:43:13+00:00",
-   "url": "/haber/krafton-pubg-nin-9-yillik-basarisini-istanbul-a-tasiyor-iki-dunya-fina-75880e25/"
-  },
-  {
    "id": "98437cf3",
    "title": "HP sınıfının en ince Windows tabletini sunar",
    "summary": "HP ElitePad G2i tablet modelinde 13 inçlik OLED ekran, sınıfının en iyi Intel Core Ultra işlemcileri, 64GB’a kadar RAM, 1TB’a kadar depolama gibi özellikler yer alıyor.",
@@ -585,28 +618,6 @@
    "url": "/haber/indirimli-elektrik-tarifesinde-yeni-sartlar-neler-kimler-yararlanabile-84a0a91a/"
   },
   {
-   "id": "c0e8d73a",
-   "title": "Huawei Nova 17 View geniş ekranla gelebilir",
-   "summary": "Huawei'nin Nova 17 serisinde Air, standart ve View olmak üzere üç model yer alabilir. Nova 17 View, Pura X View'daki geniş ekranı orta segmente taşıyacak.",
-   "link": "https://shiftdelete.net/huawei-nova-17-view-genis-ekran-nova-17-air",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/12/huawei-pura-x-view-genis-ekran-kapak-1212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-12T10:47:30+00:00",
-   "url": "/haber/huawei-nova-17-view-genis-ekranla-gelebilir-c0e8d73a/"
-  },
-  {
-   "id": "27f2b25d",
-   "title": "Fatih Terim'in patentini aldığı sözler: Sadece \"What can I do sometimes\" değilmiş",
-   "summary": "Fatih Terim'in \"What can I do sometimes?\" ifadesini 2023 yılında patentini alarak tescillediği ortaya çıktı. Terim'in başvuruları ise bununla sınırlı değil, işte patentini aldığı diğer sözler...",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-fatih-terimin-patentini-aldigi-sozler-sadece-what-can-i-do-sometimes-degilmis-1755157",
-   "image": "https://images.ntv.com.tr/images/fatih-terim-patenr-595604.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-12T10:33:19+00:00",
-   "url": "/haber/fatih-terim-in-patentini-aldigi-sozler-sadece-what-can-i-do-sometimes-27f2b25d/"
-  },
-  {
    "id": "00d00263",
    "title": "Recep İvedik 8 | Bölüm 1: Veresiye yayınlandı, ikinci bölümün ismi belli oldu",
    "summary": "Sekizinci kez izleyici karşısına çıkacak olan Recep İvedik karakteri bu kez iki bölüm halinde yayınlanacak. İlk bölüm bu hafta Disney Plus platformunda erişime açıldı.",
@@ -649,17 +660,6 @@
    "category": "gundem",
    "date": "2026-12-12T10:25:28+00:00",
    "url": "/haber/balik-tutmaya-cikmisti-uc-gundur-haber-alinamiyor-dca1927a/"
-  },
-  {
-   "id": "f664be4b",
-   "title": "KVKK: Yapay zeka veri yükümlülüğünü kaldırmaz",
-   "summary": "KVKK Başkanı Prof. Dr. Faruk Bilir, yapay zeka sistemlerinin de 6698 sayılı Kanun'daki temel ilkelere uyması gerektiğini söyledi. Bilir, algoritmik kararlarda şeffaflık ve siber saldırılara karşı tedbir çağrısı yaptı.",
-   "link": "https://shiftdelete.net/kvkk-yapay-zeka-veri-koruma-yukumlulugu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/12/kvkk-baskani-faruk-bilir-yapay-zeka-kapak-1212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-12T10:18:31+00:00",
-   "url": "/haber/kvkk-yapay-zeka-veri-yukumlulugunu-kaldirmaz-f664be4b/"
   },
   {
    "id": "13ae141c",
