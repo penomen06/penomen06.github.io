@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:30:55.827428+00:00",
+ "updated": "2026-12-12T00:01:03.329523+00:00",
  "items": [
   {
    "id": "bcef75a1",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-11T23:30:00+00:00",
+   "date": "2026-12-12T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-bcef75a1/"
+  },
+  {
+   "id": "df548fd8",
+   "title": "Netanyahu'dan İsrail'de hükümetin yakında düşeceği, kendisinin yeniden iktidara geleceği iddiası",
+   "summary": "İsrail'de eski başbakan Binyamin Netanyahu, Gadi Eisenkot liderliğindeki yeni koalisyon hükümetinin yakında düşeceğini ve kendisinin yeniden iktidara geleceğini öne sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-israilde-hukumetin-yakinda-dusecegi-kendisinin-yeniden-iktidara-gelecegi-iddiasi/4156427",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T23:37:32+00:00",
+   "url": "/haber/netanyahu-dan-israil-de-hukumetin-yakinda-dusecegi-kendisinin-yeniden-df548fd8/"
+  },
+  {
+   "id": "e32a5f64",
+   "title": "Trump, \"süper zeka\" çağına yönelik siber güvenlik memorandumunu imzaladı",
+   "summary": "ABD Başkanı Donald Trump, federal kurumların ve kritik altyapının \"süper zeka\" (yapay zeka) teknolojilerinin imkanlarından yararlanılarak siber tehditlere karşı korunmasını öngören ulusal güvenlik memorandumunu imzaladı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/trump-super-zeka-cagina-yonelik-siber-guvenlik-memorandumunu-imzaladi/4156426",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T23:37:30+00:00",
+   "url": "/haber/trump-super-zeka-cagina-yonelik-siber-guvenlik-memorandumunu-imzaladi-e32a5f64/"
   },
   {
    "id": "9c089468",
@@ -123,6 +145,17 @@
    "url": "/haber/kuresel-kablosuz-kulaklik-satislari-geriledi-iste-en-cok-satan-markala-f7c57208/"
   },
   {
+   "id": "44987e35",
+   "title": "İskilip Kaymakamlığından 5,5 büyüklüğündeki depremle ilgili hasar tespit çalışmalarına ilişkin açıklama",
+   "summary": "Çorum'un İskilip ilçesinde meydana gelen 5,5 büyüklüğündeki depremin ardından yürütülen çalışmalar kapsamında 115 az hasarlı bina ile 3 ağır hasarlı yapının tespit edildiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/iskilip-kaymakamligindan-5-5-buyuklugundeki-depremle-ilgili-hasar-tespit-calismalarina-iliskin-aciklama/4156395",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T21:49:49+00:00",
+   "url": "/haber/iskilip-kaymakamligindan-5-5-buyuklugundeki-depremle-ilgili-hasar-tesp-44987e35/"
+  },
+  {
    "id": "524865af",
    "title": "OpenAI, GPT-6.3 Astra modelini tanıttı",
    "summary": "OpenAI'ın yeni amiral gemisi GPT-6.3 Astra, ChatGPT, Codex ve API'de kullanıma açılıyor. Model sesi ve videoyu doğrudan anlıyor, saatlerce çalışabilen persistent mode ile geliyor.",
@@ -145,6 +178,28 @@
    "url": "/haber/nvidia-artik-ai-ciplerinin-kullanimini-uctan-uca-takip-edecek-5d4661b9/"
   },
   {
+   "id": "5a880ac0",
+   "title": "Judo Milli Takımlar Teknik Direktörü Mesut Kapan: Büyükler Avrupa Takımlar Şampiyonası'nda ekibimiz üçüncü oldu",
+   "summary": "Judo Milli Takımlar Teknik Direktörü Mesut Kapan, 2026 yılının judo açısından oldukça iyi geçtiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/spor/judo-milli-takimlar-teknik-direktoru-mesut-kapan-buyukler-avrupa-takimlar-sampiyonasinda-ekibimiz-ucuncu-oldu/4156371",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T21:18:17+00:00",
+   "url": "/haber/judo-milli-takimlar-teknik-direktoru-mesut-kapan-buyukler-avrupa-takim-5a880ac0/"
+  },
+  {
+   "id": "59151f87",
+   "title": "Kış aylarında yatak odası sıcaklığı uyku kalitesini etkiliyor",
+   "summary": "Kış aylarında soğuk havanın etkisiyle evlerin fazla ısıtılması uyku kalitesini olumsuz etkileyebilirken, uzmanlar yatak odası sıcaklığının 19-20 derece civarında tutulmasını ve uyku öncesinde ortam ışığının…",
+   "link": "https://www.aa.com.tr/tr/gundem/kis-aylarinda-yatak-odasi-sicakligi-uyku-kalitesini-etkiliyor/4156370",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T21:17:46+00:00",
+   "url": "/haber/kis-aylarinda-yatak-odasi-sicakligi-uyku-kalitesini-etkiliyor-59151f87/"
+  },
+  {
    "id": "6be4a174",
    "title": "İngiltere'den Eurofighter'lara yaklaşık 4 milyar sterlinlik yapay zeka, lazer ve 3 boyutlu yazıcı yatırımı",
    "summary": "İngiltere, Eurofighter Typhoon savaş uçaklarının geliştirilmesi, dayanıklılığının artırılması ve bakımı amacıyla yapay zeka, lazer ve 3 boyutlu yazıcı teknolojilerinin kullanımı için 3,85 milyar sterlinlik (yaklaşık 255…",
@@ -154,6 +209,17 @@
    "category": "gundem",
    "date": "2026-12-11T21:12:33+00:00",
    "url": "/haber/ingiltere-den-eurofighter-lara-yaklasik-4-milyar-sterlinlik-yapay-zeka-6be4a174/"
+  },
+  {
+   "id": "783b4981",
+   "title": "ABD, bazı kritik kuantum ve yarı iletken teknolojilerine ihracat lisansı zorunluluğu getirecek",
+   "summary": "ABD yönetimi, ulusal güvenlik açısından kritik öneme sahip belirli kuantum ve yarı iletken malzeme, yazılım ve teknolojilerin ihracatına dünya genelinde lisans zorunluluğu getirmeye hazırlanıyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisansi-zorunlulugu-getirecek/4156367",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-11T21:10:54+00:00",
+   "url": "/haber/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisans-783b4981/"
   },
   {
    "id": "873ae3a9",
@@ -176,28 +242,6 @@
    "category": "gundem",
    "date": "2026-12-11T21:09:49+00:00",
    "url": "/haber/turkiye-den-somali-de-meydana-gelen-helikopter-kazasinda-hayatini-kayb-178a2a9a/"
-  },
-  {
-   "id": "9782a7c3",
-   "title": "Suudi Arabistan'ın başkenti Riyad'da erken uyarı sistemi devreye girdi",
-   "summary": "Yemen'deki İran destekli Husilerin daha önce de hedef aldığı Suudi Arabistan'ın başkenti Riyad'da, saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-girdi/4156364",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T21:09:44+00:00",
-   "url": "/haber/suudi-arabistan-in-baskenti-riyad-da-erken-uyari-sistemi-devreye-girdi-9782a7c3/"
-  },
-  {
-   "id": "62706869",
-   "title": "İsrail ordusu ateşkese rağmen Lübnan'ın güneyine hava ve topçu saldırıları düzenledi",
-   "summary": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki beldelere hava ve topçu saldırıları gerçekleştirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-hava-ve-topcu-saldirilari-duzenledi/4156345",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T20:58:28+00:00",
-   "url": "/haber/israil-ordusu-ateskese-ragmen-lubnan-in-guneyine-hava-ve-topcu-saldiri-62706869/"
   },
   {
    "id": "d5dfe4a9",
@@ -224,24 +268,13 @@
   {
    "id": "7566fe0c",
    "title": "ABD'de İslami merkeze silahlı saldırı",
-   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırgan…",
+   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırganın…",
    "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-11T20:17:00+00:00",
    "url": "/haber/abd-de-islami-merkeze-silahli-saldiri-7566fe0c/"
-  },
-  {
-   "id": "45a0b929",
-   "title": "ABD'nin Milwaukee kentinde camiye düzenlenen silahlı saldırıda 1 kişi öldü, 1 kişi yaralandı",
-   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-milwaukee-kentinde-camiye-duzenlenen-silahli-saldirida-1-kisi-oldu-1-kisi-yaralandi/4156290",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T20:16:57+00:00",
-   "url": "/haber/abd-nin-milwaukee-kentinde-camiye-duzenlenen-silahli-saldirida-1-kisi-45a0b929/"
   },
   {
    "id": "839d0573",
@@ -255,17 +288,6 @@
    "url": "/haber/anthropic-ten-yapay-zeka-alarmi-felaket-riski-artik-belirsiz-839d0573/"
   },
   {
-   "id": "b8703b77",
-   "title": "Beşiktaş'tan Trossard ve Ndidi'nin sağlık durumuna ilişkin açıklama",
-   "summary": "Beşiktaş Kulübü, Leandro Trossard'ın sol uyluk arka adalesinde, Wilfred Ndidi'nin ise sağ uyluk arka adalesinde gerilme ve ödem saptandığını açıkladı.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktastan-trossard-ve-ndidinin-saglik-durumuna-iliskin-aciklama/4156277",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T20:05:22+00:00",
-   "url": "/haber/besiktas-tan-trossard-ve-ndidi-nin-saglik-durumuna-iliskin-aciklama-b8703b77/"
-  },
-  {
    "id": "3cc15435",
    "title": "OpenAI, oldukça iddialı GPT-6.3 Astra modelini kullanıma sundu",
    "summary": "ChatGPT’yi geliştiren OpenAI, bu akşam bir süredir gündemde olan yeni üst seviye yapay zeka modeli GPT-6.3 Astra’yı kullanıma sundu. Video üretme konusunda inanılmaz iyi olduğu aktarılan ve etkileyici örneklerle…",
@@ -275,28 +297,6 @@
    "category": "teknoloji",
    "date": "2026-12-11T20:02:05+00:00",
    "url": "/haber/openai-oldukca-iddiali-gpt-6-3-astra-modelini-kullanima-sundu-3cc15435/"
-  },
-  {
-   "id": "453ffe90",
-   "title": "Anthropic CEO'su Amodei'ye göre yapay zekanın tehditlerine dair endişeler gerçeğe dönüşüyor",
-   "summary": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yaklaşık 10 yıl önce yapay zeka teknolojisine dair duyduğu endişelerin artık somutlaşmaya başladığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiye-gore-yapay-zekanin-tehditlerine-dair-endiseler-gercege-donusuyor/4156260",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T19:45:13+00:00",
-   "url": "/haber/anthropic-ceo-su-amodei-ye-gore-yapay-zekanin-tehditlerine-dair-endise-453ffe90/"
-  },
-  {
-   "id": "00c17809",
-   "title": "Ticaret Bakanı Bolat: Bu yıl 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır",
-   "summary": "Ticaret Bakanı Ömer Bolat, \"Bu yılın ilk 11 ayı itibarıyla 53 ilimizin ihracatı artmıştır. 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır. 25 ilimizde de çift haneli ihracat artış rakamları elde edilmiştir.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapmistir/4156259",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T19:44:47+00:00",
-   "url": "/haber/ticaret-bakani-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihraca-00c17809/"
   },
   {
    "id": "260937b1",
