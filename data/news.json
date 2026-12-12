@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:01:09.389602+00:00",
+ "updated": "2026-12-12T22:31:07.655664+00:00",
  "items": [
   {
    "id": "b28a2853",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-12T22:00:00+00:00",
+   "date": "2026-12-12T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b28a2853/"
+  },
+  {
+   "id": "69c1e06b",
+   "title": "Cumhurbaşkanı Erdoğan ABD'ye gidiyor. Erdoğan-Trump görüşmesi Pazartesi günü",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G-20 Liderler Zirvesi'ne katılmak için ABD'ye gidecek. Beyaz Saray, ABD Başkanı Donald Trump ile Cumhurbaşkanı Erdoğan'ın Pazartesi görüşeceğini açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216",
+   "image": "https://images.ntv.com.tr/images/2025_2F09_2Ferd25-1-478869.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-12T22:13:45+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-abd-ye-gidiyor-erdogan-trump-gorusmesi-pazartesi-69c1e06b/"
   },
   {
    "id": "e54a234b",
@@ -255,17 +266,6 @@
    "url": "/haber/film-negatifleri-telefonla-nasil-taranir-2ff6e078/"
   },
   {
-   "id": "69c1e06b",
-   "title": "Cumhurbaşkanı Erdoğan ABD'ye gidiyor. Erdoğan-Trump görüşmesi Pazartesi günü",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G-20 Liderler Zirvesi'ne katılmak için yarın ABD'ye gidecek. Beyaz Saray, ABD Başkanı Donald Trump ile Cumhurbaşkanı Erdoğan'ın Pazartesi görüşeceğini açıkladı.",
-   "link": "https://www.ntv.com.tr/turkiye/beyaz-saray-trump-erdogan-gorusmesi-pazartesi-gunu-1755216",
-   "image": "https://images.ntv.com.tr/images/2025_2F09_2Ferd25-1-478869.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-12T18:08:21+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-abd-ye-gidiyor-erdogan-trump-gorusmesi-pazartesi-69c1e06b/"
-  },
-  {
    "id": "67d53596",
    "title": "Qualcomm'un yeni amiral gemisi işlemcisi telefonların pil kapasitesini düşürebilir",
    "summary": "Qualcomm'un Snapdragon 8 Elite Extreme Gen 7 işlemcisinde RAM'i yonganın üzerine yerleştirmek yerine anakartta ayrı bir bileşen olarak kullanacağı iddia ediliyor.",
@@ -311,14 +311,14 @@
   },
   {
    "id": "b0d0d7a5",
-   "title": "Belgrad'da patlayıcı fabrikasındaki infilaklardan sonra üç günlük yas",
-   "summary": "Sırbistan'ın başkenti Belgrad'ın dış mahallelerinden birindeki patlayıcı madde fabrikasında meydana gelen bir dizi patlamada 11 kişi öldü, yaklaşık 1800 kişi yaralandı. Patlamaların nedeni henüz belirlenemezken, ülkede…",
+   "title": "Belgrad'da mühimmat fabrikasındaki patlamalardan sonra üç günlük yas",
+   "summary": "Sırbistan'ın başkenti Belgrad'ın dış mahallelerinden birindeki mühimmat fabrikasında meydana gelen bir dizi patlamada 11 kişi öldü, yaklaşık 1800 kişi yaralandı. Patlamaların nedeni henüz belirlenemezken, ülkede üç…",
    "link": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9b91/live/6e610800-f652-11f1-9ab6-f7189ec9eaff.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-12T17:35:39+00:00",
-   "url": "/haber/belgrad-da-patlayici-fabrikasindaki-infilaklardan-sonra-uc-gunluk-yas-b0d0d7a5/"
+   "url": "/haber/belgrad-da-muhimmat-fabrikasindaki-patlamalardan-sonra-uc-gunluk-yas-b0d0d7a5/"
   },
   {
    "id": "19018129",
