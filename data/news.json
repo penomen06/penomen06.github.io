@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:01:09.359798+00:00",
+ "updated": "2026-12-12T03:31:02.047387+00:00",
  "items": [
   {
    "id": "bcef75a1",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-12T03:00:00+00:00",
+   "date": "2026-12-12T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-bcef75a1/"
+  },
+  {
+   "id": "7455e3ba",
+   "title": "ABD Senatosu, hükümetin kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı",
+   "summary": "ABD Senatosu, federal hükümetin finansman yetersizliği nedeniyle kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasarisini-onayladi/4156440",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-12T03:23:37+00:00",
+   "url": "/haber/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasar-7455e3ba/"
   },
   {
    "id": "690524e8",
@@ -154,17 +165,6 @@
    "category": "gundem",
    "date": "2026-12-11T22:05:38+00:00",
    "url": "/haber/abd-de-maryland-valiligi-siber-saldirilara-karsi-issizlik-sigortasi-in-94638356/"
-  },
-  {
-   "id": "bbe8bc46",
-   "title": "Ukrayna Devlet Başkanı Zelenskiy, ABD Başkanı Trump'ı ülkesine davet ettiğini belirtti",
-   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD Başkanı Donald Trump'ı ülkesine davet ettiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-abd-baskani-trumpi-ulkesine-davet-ettigini-belirtti/4156399",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-11T21:54:34+00:00",
-   "url": "/haber/ukrayna-devlet-baskani-zelenskiy-abd-baskani-trump-i-ulkesine-davet-et-bbe8bc46/"
   },
   {
    "id": "f7c57208",
