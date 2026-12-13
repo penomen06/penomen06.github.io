@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:01:07.873505+00:00",
+ "updated": "2026-12-13T23:30:55.008086+00:00",
  "items": [
   {
    "id": "1c91def3",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-13T23:00:00+00:00",
+   "date": "2026-12-13T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1c91def3/"
+  },
+  {
+   "id": "9c3f01cf",
+   "title": "Mona Lisa tablosuna şöhretini kazandıran tarihi soygunun hikayesi",
+   "summary": "Ağustos 1911'de Paris'teki Louvre Müzesi'nden çalınan Mona Lisa, iki yıl boyunca bulunamadı. Hırsızlığın arkasında ise kendini bir \"vatansever\" olarak tanımlayan İtalyan dekoratör Vincenzo Peruggia vardı. Mona Lisa…",
+   "link": "https://www.bbc.com/turkce/articles/c64gn99g9ypqo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/39ed/live/bcc96b60-f3d0-11f1-8195-9b194497d3ab.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-13T23:27:18+00:00",
+   "url": "/haber/mona-lisa-tablosuna-sohretini-kazandiran-tarihi-soygunun-hikayesi-9c3f01cf/"
+  },
+  {
+   "id": "b0d0d7a5",
+   "title": "Sırbistan'da mühimmat fabrikasındaki patlamalar hakkında neler biliniyor?",
+   "summary": "Sırbistan'ın başkenti Belgrad'ın dış mahallelerinden birindeki mühimmat fabrikasında meydana gelen bir dizi patlamada 14 kişi öldü, yaklaşık 1700 kişi yaralandı. Patlamaların nedeni henüz belirlenemezken, ülkede üç…",
+   "link": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0170/live/2b31e670-f6da-11f1-aa8d-818fa8018629.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-13T23:13:33+00:00",
+   "url": "/haber/sirbistan-da-muhimmat-fabrikasindaki-patlamalar-hakkinda-neler-biliniy-b0d0d7a5/"
+  },
+  {
+   "id": "f6a02dc8",
+   "title": "İsrail, Doğu Kudüs'te 122 birimlik yasa dışı yerleşim planını ilerletiyor",
+   "summary": "İsrail'de Binyamin Netanyahu hükümetinin değişmesine rağmen Gadi Eisenkot hükümetinin işgal altındaki Doğu Kudüs'ün Şeyh Cerrah Mahallesi'nde 122 birimlik yasa dışı yerleşim planını ilerlettiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-dogu-kuduste-122-birimlik-yasa-disi-yerlesim-planini-ilerletiyor/4157726",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T23:10:48+00:00",
+   "url": "/haber/israil-dogu-kudus-te-122-birimlik-yasa-disi-yerlesim-planini-ilerletiy-f6a02dc8/"
   },
   {
    "id": "d85020ce",
@@ -277,17 +310,6 @@
    "url": "/haber/super-loto-cekilis-sonuclari-belli-oldu-25-agustos-2026-mpi-super-loto-ffe27ab1/"
   },
   {
-   "id": "47f8700c",
-   "title": "Sigara bırakma polikliniklerinde yılın 11 ayında 423 bin 92 muayene yapıldı",
-   "summary": "Sağlık Bakanı Kemal Memişoğlu, 2026'nın 11 ayında sigara bırakma polikliniklerinde 423 bin 92 muayene gerçekleştirerek tüm zamanların rekoruna ulaştıklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/sigara-birakma-polikliniklerinde-yilin-11-ayinda-423-bin-92-muayene-yapildi/4157644",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T18:43:14+00:00",
-   "url": "/haber/sigara-birakma-polikliniklerinde-yilin-11-ayinda-423-bin-92-muayene-ya-47f8700c/"
-  },
-  {
    "id": "472895bb",
    "title": "Google DeepMind'ın yeni yapay zekâsı, hücrelerin gizli kalmış iletişim ağlarını çözüyor",
    "summary": "Google DeepMind'ın AlphaFold Kinome adını verdiği yeni yapay zekâ modeli, hücrelerin büyüme, bölünme ve DNA onarımı gibi süreçleri nasıl kontrol ettiğini anlamaya yardımcı olacak.",
@@ -396,17 +418,6 @@
    "category": "teknoloji",
    "date": "2026-12-13T17:23:01+00:00",
    "url": "/haber/yapay-zeka-ajani-12-yillik-htc-one-m8-i-kurtardi-be4c57c4/"
-  },
-  {
-   "id": "b0d0d7a5",
-   "title": "Sırbistan'da mühimmat fabrikasındaki patlamalar hakkında neler biliniyor?",
-   "summary": "Sırbistan'ın başkenti Belgrad'ın dış mahallelerinden birindeki mühimmat fabrikasında meydana gelen bir dizi patlamada 13 kişi öldü, yaklaşık 1700 kişi yaralandı. Patlamaların nedeni henüz belirlenemezken, ülkede üç…",
-   "link": "https://www.bbc.com/turkce/articles/c8dx17ldd279o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0170/live/2b31e670-f6da-11f1-aa8d-818fa8018629.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-13T17:08:59+00:00",
-   "url": "/haber/sirbistan-da-muhimmat-fabrikasindaki-patlamalar-hakkinda-neler-biliniy-b0d0d7a5/"
   },
   {
    "id": "10a23aca",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-11T09:22:00+00:00",
    "url": "/haber/turkiye-nin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-e447b417/"
-  },
-  {
-   "id": "efeb595d",
-   "title": "İsrail'de hükümeti kuran Gadi Eisenkot kimdir?",
-   "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot'un beş partili koalisyon hükümeti İsrail Parlamentosu Knesset'te güvenoyu aldı.",
-   "link": "https://www.bbc.com/turkce/articles/cq3987zm19lgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9574/live/a0336070-d14b-11f1-9eb5-811878e0f07d.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-10T20:33:23+00:00",
-   "url": "/haber/israil-de-hukumeti-kuran-gadi-eisenkot-kimdir-efeb595d/"
   },
   {
    "id": "c12ce274",
