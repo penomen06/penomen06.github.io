@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:01:12.273548+00:00",
+ "updated": "2026-12-13T01:30:58.014308+00:00",
  "items": [
   {
    "id": "b28a2853",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-13T01:00:00+00:00",
+   "date": "2026-12-13T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b28a2853/"
   },
   {
@@ -33,6 +33,17 @@
    "category": "gundem",
    "date": "2026-12-13T00:40:00+00:00",
    "url": "/haber/son-dakika-sivas-ta-deprem-mi-oldu-az-once-deprem-sivas-ta-nerede-oldu-d6887f0d/"
+  },
+  {
+   "id": "90d56160",
+   "title": "FenerbahçeTrabzonspor rekabetinde 140. randevu",
+   "summary": "Fenerbahçe, Trendyol Süper Lig'in 15. haftasında bugün Trabzonspor'u konuk edecek. İki ekip, 19.00'da başlayacak müsabakayla toplamda 140. kez karşı karşıya gelecek.",
+   "link": "https://www.trthaber.com/haber/gundem/fenerbahce-trabzonspor-rekabetinde-140-randevu-966383.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/fenerbahce-trabzonspor-aa-2510574.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-13T00:40:00+00:00",
+   "url": "/haber/fenerbahcetrabzonspor-rekabetinde-140-randevu-90d56160/"
   },
   {
    "id": "6e351a5e",
@@ -1144,17 +1155,6 @@
    "category": "teknoloji",
    "date": "2026-12-11T11:57:59+00:00",
    "url": "/haber/ucak-bileti-alirken-yapilan-7-hata-34d9f853/"
-  },
-  {
-   "id": "99aa8522",
-   "title": "Cumhurbaşkanı Erdoğan: Ortak bir gelecek inşa ediyoruz",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türk devletleri teşkilatlarıyla iş birliğimizi daha kurumsal bir zemine oturttuk. Eğitimden kültüre, altyapıdan lojistiğe, savunmadan ticarete kadar pek çok alanda ilişkilerimizde…",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-ortak-bir-gelecek-insa-ediyoruz-966254.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-2510489.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-11T11:44:00+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-ortak-bir-gelecek-insa-ediyoruz-99aa8522/"
   },
   {
    "id": "07bef643",
