@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T14:01:08.076488+00:00",
+ "updated": "2026-12-13T14:30:53.922304+00:00",
  "items": [
+  {
+   "id": "4dae89ae",
+   "title": "Windows'un ikonik oyunu yıllar sonra ücretli oldu",
+   "summary": "Microsoft'un Windows işletim sistemiyle sunduğu hazır oyunlardan Solitaire, yıllar sonra reklamlı hâle geldi. Dünyanın en popüler oyunu artık ücretli.",
+   "link": "https://www.donanimhaber.com/windows-un-ikonik-oyunu-yillar-sonra-ucretli-oldu--214145",
+   "image": "https://www.donanimhaber.com/images/images/haber/214145/1200x675windows-un-ikonik-oyunu-yillar-sonra-ucretli-oldu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-13T14:30:00+00:00",
+   "url": "/haber/windows-un-ikonik-oyunu-yillar-sonra-ucretli-oldu-4dae89ae/"
+  },
+  {
+   "id": "787cddc7",
+   "title": "PlayStation yapay zekayla maliyeti düşürecek",
+   "summary": "PlayStation Studios CTO'su Luis Villegas, 200 milyon doları aşan oyun bütçelerinin sektör için tehlikeli olduğunu söyledi. Villegas, çözümü yapay zekayla gelen verimlilikte ve daha küçük oyunlarda görüyor.",
+   "link": "https://shiftdelete.net/playstation-yapay-zeka-oyun-gelistirme-maliyeti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/13/playstation-yapay-zeka-oyun-maliyeti-kapak-1312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-13T14:24:21+00:00",
+   "url": "/haber/playstation-yapay-zekayla-maliyeti-dusurecek-787cddc7/"
+  },
+  {
+   "id": "fb6e8e48",
+   "title": "Antalya'da dereye düşen iki kardeş için arama çalışması başlatıldı",
+   "summary": "Antalya'nın Serik ilçesindeki Tekke Deresi'ne düşen iki kardeş için arama çalışması başlatıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/antalyada-dereye-dusen-iki-kardes-icin-arama-calismasi-baslatildi-/4157479",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T14:21:19+00:00",
+   "url": "/haber/antalya-da-dereye-dusen-iki-kardes-icin-arama-calismasi-baslatildi-fb6e8e48/"
+  },
+  {
+   "id": "afda0adb",
+   "title": "Filistin Esirler Heyeti: İsrail uyuz hastalığına yakalanan esiri tedaviden mahrum ederek ölüme terk etti",
+   "summary": "Filistin Esirler ve Serbest Bırakılanlar Heyeti, İsrail'in Negev Hapishanesi yönetimini, uyuz hastalığı nedeniyle hayatını kaybeden Filistinli esir Basil Amir'i tedaviden mahrum bırakarak ölüme terk etmekle suçladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-esirler-heyeti-israil-uyuz-hastaligina-yakalanan-esiri-tedaviden-mahrum-ederek-olume-terk-etti/4157475",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T14:04:52+00:00",
+   "url": "/haber/filistin-esirler-heyeti-israil-uyuz-hastaligina-yakalanan-esiri-tedavi-afda0adb/"
+  },
   {
    "id": "6f92b4c0",
    "title": "Meta, beyin taramalarından video ve ses oluşturabilen yapay zeka geliştirdi",
@@ -90,6 +134,17 @@
    "url": "/haber/huawei-watch-d3-tansiyonu-gercekten-olcuyor-cf6c7936/"
   },
   {
+   "id": "0d5b3362",
+   "title": "Uluslararası öğrencilerin ikamet izni uzatma işlemleri GöçBil'den yapılabilecek",
+   "summary": "İçişleri Bakanı Mustafa Çiftçi, uluslararası öğrencilerin ikamet izni uzatma başvurularını Göç İdaresi Başkanlığının mobil uygulaması GöçBil üzerinden yapabileceklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/uluslararasi-ogrencilerin-ikamet-izni-uzatma-islemleri-gocbilden-yapilabilecek/4157443",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T13:10:17+00:00",
+   "url": "/haber/uluslararasi-ogrencilerin-ikamet-izni-uzatma-islemleri-gocbil-den-yapi-0d5b3362/"
+  },
+  {
    "id": "0c0d2fb3",
    "title": "İran Dışişleri Bakanı Erakçi: ABD ve İsrail'in başarısızlığı sorunların askeri çözümü olmadığını kanıtladı",
    "summary": "İran Dışişleri Bakanı Abbas Erakçi, sorunların yalnızca diyalogla çözülebileceğini vurgulayarak, \"ABD ve siyonist rejimin İran'a karşı başlattığı son iki savaşın başarısızlığı, sorunların askeri çözümü olmadığını…",
@@ -121,6 +176,17 @@
    "category": "teknoloji",
    "date": "2026-12-13T13:00:00+00:00",
    "url": "/haber/ulefone-dan-lazer-metreli-ve-800-lumen-fenerli-akilli-telefon-da87909a/"
+  },
+  {
+   "id": "3ca70697",
+   "title": "60 saniyede bugün (13 Aralık 2026)",
+   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-13-aralik-2026/4157435",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T12:58:08+00:00",
+   "url": "/haber/60-saniyede-bugun-13-aralik-2026-3ca70697/"
   },
   {
    "id": "e3e8533a",
@@ -211,17 +277,6 @@
    "url": "/haber/gazze-de-yagmur-sularinin-tahliyesi-icin-uluslararasi-toplumdan-80-mob-7f27d475/"
   },
   {
-   "id": "5b685332",
-   "title": "MSB'den Romanya hava sahasındaki NATO görev uçuşuna ilişkin paylaşım",
-   "summary": "Milli Savunma Bakanlığı, Hava Kuvvetleri Komutanlığına bağlı 3'üncü Ana Jet Üs Komutanlığından havalanan Havadan İhbar Kontrol uçağının, 10 Aralık'ta NATO Güvence Tedbirleri kapsamında Romanya hava sahasında planlı…",
-   "link": "https://www.aa.com.tr/tr/gundem/msbden-romanya-hava-sahasindaki-nato-gorev-ucusuna-iliskin-paylasim/4157406",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T12:13:09+00:00",
-   "url": "/haber/msb-den-romanya-hava-sahasindaki-nato-gorev-ucusuna-iliskin-paylasim-5b685332/"
-  },
-  {
    "id": "b50c506f",
    "title": "Spider-Man 5, 2029'da vizyona girebilir",
    "summary": "Destin Daniel Cretton'ın Naruto filminin çekimleri 2027 ilkbaharında başlayacak. Takvim, Tom Holland'lı Spider-Man 5'in 2028'de çekilip 2029'da vizyona girebileceğine işaret ediyor.",
@@ -264,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-13T12:00:00+00:00",
    "url": "/haber/openai-gpt-6-3-astra-yi-duyurdu-saatlerce-bagimsiz-calisabiliyor-2e523a99/"
-  },
-  {
-   "id": "7dc0ffd9",
-   "title": "Soğuk ve yağışlı hava yeni haftada da etkisini sürdürecek",
-   "summary": "Türkiye genelinde yeni haftada da soğuk ve yağışlı hava etkisini sürdürecek, hava sıcaklıkları mevsim normallerinin altında seyredecek.",
-   "link": "https://www.aa.com.tr/tr/gundem/soguk-ve-yagisli-hava-yeni-haftada-da-etkisini-surdurecek/4157400",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T11:52:27+00:00",
-   "url": "/haber/soguk-ve-yagisli-hava-yeni-haftada-da-etkisini-surdurecek-7dc0ffd9/"
   },
   {
    "id": "62109ef9",
@@ -330,28 +374,6 @@
    "category": "teknoloji",
    "date": "2026-12-13T11:19:39+00:00",
    "url": "/haber/oyun-laptopu-servise-adresten-nasil-gonderilir-30583ef5/"
-  },
-  {
-   "id": "898e9247",
-   "title": "Eisenkot, \"7 Ekim devlet soruşturma komisyonunun\" yarın kabinede onaylanacağını açıkladı",
-   "summary": "İsrail Başbakanı Gadi Eisenkot, \"7 Ekim devlet soruşturma komisyonunun\" yarın yapılacak kabine toplantısında onaylanacağını Yüksek Mahkeme Başkanı Yitzhak Amit'e bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-7-ekim-devlet-sorusturma-komisyonunun-yarin-kabinede-onaylanacagini-acikladi/4157371",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T11:09:01+00:00",
-   "url": "/haber/eisenkot-7-ekim-devlet-sorusturma-komisyonunun-yarin-kabinede-onaylana-898e9247/"
-  },
-  {
-   "id": "04d0bd18",
-   "title": "İsrail ordusu, işgal altındaki Batı Şeria'da 1'i çocuk, 1'i gazeteci 54 Filistinliyi gözaltına aldı",
-   "summary": "İsrail ordusu, işgal altındaki Batı Şeria'nın farklı bölgelerine düzenlediği baskınlarda bir çocuk ve bir gazetecinin de bulunduğu 54 Filistinliyi gözaltına aldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-1i-cocuk-1i-gazeteci-54-filistinliyi-gozaltina-aldi/4157370",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T11:05:19+00:00",
-   "url": "/haber/israil-ordusu-isgal-altindaki-bati-seria-da-1-i-cocuk-1-i-gazeteci-54-04d0bd18/"
   },
   {
    "id": "8dc327d4",
@@ -429,17 +451,6 @@
    "category": "gundem",
    "date": "2026-12-13T10:14:31+00:00",
    "url": "/haber/hindistan-da-bir-haftadir-aranan-kaplan-sag-olarak-yakalandi-3227944c/"
-  },
-  {
-   "id": "098d7a6b",
-   "title": "Ortak Liste lideri Cebbarin: Netanyahu hükümetini düşürdük, yeni hükümete dışarıdan destekle \"güvenlik ağı\" oluşturduk",
-   "summary": "Ortak Liste lideri Yusuf Cebbarin, seçimlere yüksek katılımla başlayan süreci Mecliste Netanyahu hükümetini düşürerek tamamladıklarını, yeni hükümete koalisyon ortağı olmadan dışarıdan destek vererek bir tür \"güvenlik…",
-   "link": "https://www.aa.com.tr/tr/dunya/ortak-liste-lideri-cebbarin-netanyahu-hukumetini-dusurduk-yeni-hukumete-disaridan-destekle-guvenlik-agi-olusturduk/4157339",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T10:09:21+00:00",
-   "url": "/haber/ortak-liste-lideri-cebbarin-netanyahu-hukumetini-dusurduk-yeni-hukumet-098d7a6b/"
   },
   {
    "id": "a9a6c27d",
@@ -563,6 +574,17 @@
    "url": "/haber/nvidia-vera-rubin-sunucularini-kiraya-verecek-c114f007/"
   },
   {
+   "id": "9c663842",
+   "title": "COP31, Antalya'nın organizasyon kapasitesini dünya vitrinine taşıdı",
+   "summary": "Akdeniz Turistik Otelciler ve İşletmeciler Birliği Başkanı Kaan Kaşif Kavaloğlu, Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi'nin 31. Taraflar Konferansı'nın Antalya'nın uluslararası tanıtımına katkı…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/cop31-antalyanin-organizasyon-kapasitesini-dunya-vitrinine-tasidi/4157304",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T09:18:02+00:00",
+   "url": "/haber/cop31-antalya-nin-organizasyon-kapasitesini-dunya-vitrinine-tasidi-9c663842/"
+  },
+  {
    "id": "43242823",
    "title": "Samsung Galaxy S27 Ultra’nın ekranı, gizlilik modu açıkken yüzde 40 daha parlak olabilir",
    "summary": "2027’nin başında tanıtılması beklenen Samsung Galaxy S27 Ultra, Ice Universe’in iddiasına göre Privacy Display 2.0 ile gelecek. Yeni altyapının gizlilik modu açıkken Galaxy S26 Ultra’ya kıyasla yüzde 40 daha yüksek…",
@@ -616,17 +638,6 @@
    "category": "gundem",
    "date": "2026-12-13T08:44:00+00:00",
    "url": "/haber/turistik-dogu-ekspresi-nin-70-seferlik-yeni-donem-takvimi-netlesti-876b12d5/"
-  },
-  {
-   "id": "14dc32d2",
-   "title": "Oyun Laptopu Arızası Hızlı Serviste Nasıl Çözülür?",
-   "summary": "Casper 1 Saatte Servis noktalarında uygun işlemler için cihazın bir saat içinde teslimi hedefleniyor. Haziran 2025–Haziran 2026 döneminde 7.983 cihaz bir saatin altında teslim edildi.",
-   "link": "https://shiftdelete.net/oyun-laptopu-arizasi-hizli-serviste-nasil-cozulur",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/10/casper-excalibur-laptop-servis-kapak-1012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-13T08:37:28+00:00",
-   "url": "/haber/oyun-laptopu-arizasi-hizli-serviste-nasil-cozulur-14dc32d2/"
   },
   {
    "id": "f8fc4ce8",
@@ -792,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-13T06:30:02+00:00",
    "url": "/haber/nissan-qashqai-aile-icin-iyi-mi-bagaj-koltuk-guvenlik-uzun-yol-1dea8c95/"
-  },
-  {
-   "id": "7da9a9b5",
-   "title": "Samsung Exynos 2700 iddialı geliyor: 3 kata kadar daha verimli",
-   "summary": "Samsung, ikinci nesil 2 nm üretim teknolojisi SF2P'nin ayrıntılarını paylaştı. Şirket, yeni sürecin eski 4 nm teknolojisine kıyasla 2,6 kat daha verimli olduğunu belirtiyor.",
-   "link": "https://www.donanimhaber.com/samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli--214131",
-   "image": "https://www.donanimhaber.com/images/images/haber/214131/1200x675samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-13T06:30:00+00:00",
-   "url": "/haber/samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli-7da9a9b5/"
   },
   {
    "id": "a3e5d689",
