@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-13T21:01:01.554337+00:00",
+ "updated": "2026-12-13T21:30:55.315267+00:00",
  "items": [
+  {
+   "id": "5c846f3b",
+   "title": "Üç ilde eğitime kar engeli",
+   "summary": "Beklenen yoğun kar yağışı ile buzlanma nedeniyle üç ilde eğitime ara verildiği açıklandı.",
+   "link": "https://www.ntv.com.tr/turkiye/uc-ilde-egitime-kar-engeli-1755376",
+   "image": "https://images.ntv.com.tr/images/kartatiliAA-625244.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-13T21:30:03+00:00",
+   "url": "/haber/uc-ilde-egitime-kar-engeli-5c846f3b/"
+  },
   {
    "id": "1c91def3",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 14 Aralık 2026",
@@ -9,8 +20,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-13T21:00:00+00:00",
+   "date": "2026-12-13T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1c91def3/"
+  },
+  {
+   "id": "82dc9064",
+   "title": "Rusya'nın Voronej kentinde İHA saldırısı sırasında sanayi tesisinde yangın çıktı",
+   "summary": "Rusya'nın Voronej Bölge Valisi Aleksandr Gusev, insansız hava araçlarıyla (İHA) düzenlenen saldırı sırasında bir sanayi tesisinde yangın çıktığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusyanin-voronej-kentinde-iha-saldirisi-sirasinda-sanayi-tesisinde-yangin-cikti/4157709",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-13T21:07:21+00:00",
+   "url": "/haber/rusya-nin-voronej-kentinde-iha-saldirisi-sirasinda-sanayi-tesisinde-ya-82dc9064/"
+  },
+  {
+   "id": "d8dbcc52",
+   "title": "Cumhurbaşkanı Erdoğan ABD'ye gitti. Gözler Trump görüşmesinde",
+   "summary": "Cumhurbaşkanı Erdoğan Miami'de düzenlenecek 21. G20 Liderler Zirvesi'ne katılmak üzere ABD'ye gitti. Erdoğan'ın bugün ABD Başkanı Donald Trump ile bir görüşme gerçekleşmesi bekleniyor.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdye-gitti-gozler-trump-gorusmesinde-1755298",
+   "image": "https://images.ntv.com.tr/images/AA-20261213-43348103-43348102-CUMHURBASKANI_ERDOGAN_G20_LIDERLER_ZIRVESINE_KATILMAK_UZERE_ABDYE_GITTI-721480.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-13T21:03:57+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-abd-ye-gitti-gozler-trump-gorusmesinde-d8dbcc52/"
   },
   {
    "id": "7a8812c5",
@@ -33,17 +66,6 @@
    "category": "gundem",
    "date": "2026-12-13T19:53:22+00:00",
    "url": "/haber/sosyal-medyadaki-goruntulere-sorusturma-4-lise-ogrencisi-yakalandi-fd81eaf1/"
-  },
-  {
-   "id": "4d1d871f",
-   "title": "İki ilde eğitime kar engeli",
-   "summary": "Beklenen yoğun kar yağışı ile buzlanma nedeniyle iki ilde eğitime ara verildiği açıklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/iki-ilde-egitime-kar-engeli-1755376",
-   "image": "https://images.ntv.com.tr/images/kartatiliAA-625244.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-13T19:52:15+00:00",
-   "url": "/haber/iki-ilde-egitime-kar-engeli-4d1d871f/"
   },
   {
    "id": "a1824f68",
@@ -264,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-13T18:20:38+00:00",
    "url": "/haber/motosikletlinin-olumune-sebep-olmustu-rus-diplomatin-yargilama-sureci-0fa39bad/"
-  },
-  {
-   "id": "b72c3adb",
-   "title": "Trabzonspor, Thomas Reis yönetiminde Süper Lig'de ilk yenilgisini aldı",
-   "summary": "Teknik direktör Reis'in görevde bulunduğu dönemde ligde 9 maçını da kazanan bordo-mavililer, Fenerbahçe'ye 3-1 yenilerek Alman teknik adam yönetiminde ilk kez mağlubiyet yaşadı.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-thomas-reis-yonetiminde-super-ligde-ilk-yenilgisini-aldi/4157634",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-13T18:16:41+00:00",
-   "url": "/haber/trabzonspor-thomas-reis-yonetiminde-super-lig-de-ilk-yenilgisini-aldi-b72c3adb/"
   },
   {
    "id": "fee4fdf4",
@@ -781,17 +792,6 @@
    "category": "teknoloji",
    "date": "2026-12-13T09:17:57+00:00",
    "url": "/haber/samsung-galaxy-s27-ultra-nin-ekrani-gizlilik-modu-acikken-yuzde-40-dah-43242823/"
-  },
-  {
-   "id": "ca3876c1",
-   "title": "Cumhurbaşkanı Erdoğan ABD'ye gitti. Gözler yarınki Trump görüşmesinde",
-   "summary": "Cumhurbaşkanı Erdoğan Miami'de düzenlenecek 21. G20 Liderler Zirvesi'ne katılmak üzere ABD'ye hareket etti. Erdoğan'ın yarın ABD Başkanı Donald Trump ile bir görüşme gerçekleşmesi bekleniyor.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdye-hareket-etti-gozler-yarinki-trump-gorusmesinde-1755298",
-   "image": "https://images.ntv.com.tr/images/AA-20261213-43348103-43348102-CUMHURBASKANI_ERDOGAN_G20_LIDERLER_ZIRVESINE_KATILMAK_UZERE_ABDYE_GITTI-721480.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-13T09:00:23+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-abd-ye-gitti-gozler-yarinki-trump-gorusmesinde-ca3876c1/"
   },
   {
    "id": "876b12d5",
