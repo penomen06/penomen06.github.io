@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:01:08.554275+00:00",
+ "updated": "2026-12-13T00:30:58.100739+00:00",
  "items": [
   {
    "id": "b28a2853",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-13T00:00:00+00:00",
+   "date": "2026-12-13T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b28a2853/"
+  },
+  {
+   "id": "6e351a5e",
+   "title": "Araştırma: Gazze'deki gazetecilerin yüzde 89'u İsrail soykırımında arşivlerini veya ekipmanlarını kaybetti",
+   "summary": "İsrail'in Gazze'deki soykırımının medya sektöründe yol açtığı zarar ve kayıplara ilişkin yapılan araştırma, bölgedeki gazetecilerin yüzde 89'unun arşivlerini veya ekipmanlarını kaybettiğini ortaya koydu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arastirma-gazzedeki-gazetecilerin-yuzde-89u-israil-soykiriminda-arsivlerini-veya-ekipmanlarini-kaybetti/4157146",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-12T23:08:29+00:00",
+   "url": "/haber/arastirma-gazze-deki-gazetecilerin-yuzde-89-u-israil-soykiriminda-arsi-6e351a5e/"
   },
   {
    "id": "60250561",
@@ -176,17 +187,6 @@
    "category": "gundem",
    "date": "2026-12-12T19:22:02+00:00",
    "url": "/haber/abd-senatosu-hukumetin-kapanmasini-onleyecek-gecici-butceyi-onayladi-646233c2/"
-  },
-  {
-   "id": "daecdef1",
-   "title": "2026 Türkiye Motosiklet Federasyonu Şampiyonlar Ödül Töreni, İstanbul'da düzenlendi",
-   "summary": "2026 Türkiye Motosiklet Federasyonu (TMF) Şampiyonlar Ödül Töreni, İstanbul'da gerçekleştirildi.",
-   "link": "https://www.aa.com.tr/tr/spor/2026-turkiye-motosiklet-federasyonu-sampiyonlar-odul-toreni-istanbulda-duzenlendi/4157069",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-12T19:19:23+00:00",
-   "url": "/haber/2026-turkiye-motosiklet-federasyonu-sampiyonlar-odul-toreni-istanbul-d-daecdef1/"
   },
   {
    "id": "559cfb73",
