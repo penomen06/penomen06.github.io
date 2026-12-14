@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-14T20:01:06.099132+00:00",
+ "updated": "2026-12-14T20:30:54.677305+00:00",
  "items": [
+  {
+   "id": "04ed14df",
+   "title": "DLSS 5 destekleyen laptop modelleri ve seçim rehberi",
+   "summary": "DLSS 5 destekleyen laptop arayanlar buraya! Nvidia’nın yeni teknolojisi RTX 50 serisi ekran kartlarıyla kullanılabiliyor. Peki DLSS 5 laptop önerileri neler? İşte DLSS 5 laptop modelleri.",
+   "link": "https://www.donanimhaber.com/dlss-5-destekleyen-laptop-modelleri-ve-secim-rehberi--214037",
+   "image": "https://www.donanimhaber.com/images/images/haber/214037/1200x675dlss-5-destekleyen-laptop-modelleri-ve-secim-rehberi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T20:30:00+00:00",
+   "url": "/haber/dlss-5-destekleyen-laptop-modelleri-ve-secim-rehberi-04ed14df/"
+  },
+  {
+   "id": "729c97c5",
+   "title": "Erdoğan: Türkiyesiz Avrupa, kıtanın rekabet gücünü azaltır",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde yaptığı konuşmada \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını\" söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04da/live/935f3be0-f7fb-11f1-a177-cdd300155b36.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-14T20:27:22+00:00",
+   "url": "/haber/erdogan-turkiyesiz-avrupa-kitanin-rekabet-gucunu-azaltir-729c97c5/"
+  },
+  {
+   "id": "ce1289fc",
+   "title": "Claude ile ana ekran widget'ı yapabilirsiniz",
+   "summary": "Claude, anlattığınız widget'ı kodlayıp iPhone, iPad ve Android ana ekranına eklemenizi sağlıyor. Beta özellik yalnızca Pro, Max ve Ultra aboneliklerinde açık; widget'lar bağladığınız bir uygulamadan veri çekebiliyor.",
+   "link": "https://shiftdelete.net/claude-ana-ekran-widget-olusturma",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/claude-ana-ekran-widget-kapak-1412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-14T20:21:28+00:00",
+   "url": "/haber/claude-ile-ana-ekran-widget-i-yapabilirsiniz-ce1289fc/"
+  },
+  {
+   "id": "a9aeb860",
+   "title": "Boeing, Washington eyaletinde 835 kişiyi işten çıkaracak",
+   "summary": "ABD'li uçak üreticisi Boeing, gelecek yıl ülkenin Washington eyaletindeki iş gücünü 835 kişi azaltma kararı aldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/boeing-washington-eyaletinde-835-kisiyi-isten-cikaracak/4159017",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T20:21:01+00:00",
+   "url": "/haber/boeing-washington-eyaletinde-835-kisiyi-isten-cikaracak-a9aeb860/"
+  },
+  {
+   "id": "bb264539",
+   "title": "Rusya, 18 bin kilometre menzilli dev Sarmat füzesini hizmete aldı",
+   "summary": "Vladimir Putin, yıllardır teknik sorunlar ve başarısız testlerle gündeme gelen RS-28 Sarmat kıtalararası balistik füzesinin birkaç ay önce muharebe görevine alındığını açıkladı.",
+   "link": "https://www.donanimhaber.com/rusya-18-bin-kilometre-menzilli-sarmat-fuzesini-hizmete-aldi--214192",
+   "image": "https://www.donanimhaber.com/images/images/haber/214192/1200x675rusya-18-bin-kilometre-menzilli-sarmat-fuzesini-hizmete-aldi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T20:20:00+00:00",
+   "url": "/haber/rusya-18-bin-kilometre-menzilli-dev-sarmat-fuzesini-hizmete-aldi-bb264539/"
+  },
+  {
+   "id": "242d7c5d",
+   "title": "Macron, yapay zeka modellerinde güvenlik ve denetimin önemli olduğunu belirtti",
+   "summary": "Fransa Cumhurbaşkanı Emmanuel Macron, \"Yapay zeka modellerine güvenemediğimiz ve insanlarımız ya da ekonomilerimiz üzerinde olumsuz etkiler yaratmayacağından emin olamadığımız sürece yapay zekayı benimseyemeyiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/macron-yapay-zeka-modellerinde-guvenlik-ve-denetimin-onemli-oldugunu-belirtti/4159008",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T20:12:03+00:00",
+   "url": "/haber/macron-yapay-zeka-modellerinde-guvenlik-ve-denetimin-onemli-oldugunu-b-242d7c5d/"
+  },
   {
    "id": "07a18079",
    "title": "Türkiye, otomotivde “Made in EU” düzenlemesinin dışında kalacak gibi görünüyor",
@@ -253,28 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T19:15:24+00:00",
    "url": "/haber/claude-android-ve-ios-ta-widget-ozelligiyle-guncellendi-878c0111/"
-  },
-  {
-   "id": "af958e30",
-   "title": "Almanya Başbakanı Merz, Putin’in savaşı sürdürmek için sürekli yeni bahaneler bulduğunu savundu",
-   "summary": "Almanya Başbakanı Friedrich Merz, Rusya Devlet Başkanı Vladimir Putin’in savaşı sürdürmek için yeni bahaneler bulduğunu ileri sürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merz-putin-in-savasi-surdurmek-icin-surekli-yeni-bahaneler-buldugunu-savundu/4158854",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:14:24+00:00",
-   "url": "/haber/almanya-basbakani-merz-putin-in-savasi-surdurmek-icin-surekli-yeni-bah-af958e30/"
-  },
-  {
-   "id": "3fa9f8f1",
-   "title": "AP komiteleri, \"Made in EU\" düzenlemesini oyladı",
-   "summary": "Avrupa sanayisinin desteklenmesini amaçlayan düzenlemeye ilişkin müzakere tutumu, komitelerde 54'e karşı 106 oyla kabul edildi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ap-komiteleri-made-in-eu-duzenlemesini-oyladi/4158843",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:11:08+00:00",
-   "url": "/haber/ap-komiteleri-made-in-eu-duzenlemesini-oyladi-3fa9f8f1/"
   },
   {
    "id": "fb61e090",
@@ -530,17 +574,6 @@
    "url": "/haber/cin-otomatik-hedef-alan-yapay-zekali-akilli-tufegini-tanitti-bf3084c0/"
   },
   {
-   "id": "37a05cff",
-   "title": "HappyWan (Wan 4.0), AI ile video üretiminde çıtayı yükseltti: Tek seferde 45 saniye",
-   "summary": "Alibaba'nın yeni modeli HappyWan, yapay zekâ ile video üretiminde çıtayı yükseltti. Model, 45 saniyelik videoları tek seferde oluşturabiliyor ve 70 farklı referansı aynı videoda kullanabiliyor.",
-   "link": "https://www.donanimhaber.com/happywan-wan-4-0-ai-ile-video-uretiminde-citayi-yukseltti--214180",
-   "image": "https://www.donanimhaber.com/images/images/haber/214180/1200x675happywan-wan-4-0-ai-ile-video-uretiminde-citayi-yukseltti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-14T17:05:00+00:00",
-   "url": "/haber/happywan-wan-4-0-ai-ile-video-uretiminde-citayi-yukseltti-tek-seferde-37a05cff/"
-  },
-  {
    "id": "10e795f6",
    "title": "OpenAI yapay zeka cihazının özellikleri sızdı",
    "summary": "Sızan listeye göre OpenAI'ın ilk cihazı kameralı, ekransız ve halka biçimli bir akıllı hoparlör. Şirket ise cihazın ilk tanıtımını 2027'ye bıraktı.",
@@ -572,17 +605,6 @@
    "category": "gundem",
    "date": "2026-12-14T16:55:00+00:00",
    "url": "/haber/bakan-kurum-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor-f45e9ee1/"
-  },
-  {
-   "id": "c93cd30a",
-   "title": "Microsoft açığı yapay zekaya davetiye çıkardı: ABD’nin hassas kurumlarına sızıldı",
-   "summary": "NASA, ABD Enerji Bakanlığı ve Patent Ofisi dahil yaklaşık 80 kamu kurumu, Microsoft IIS yazılımındaki güvenlik açığından yararlanan yapay zeka destekli siber saldırıların hedefi oldu.",
-   "link": "https://www.donanimhaber.com/microsoft-taki-acik-abd-nin-hassas-kurumlarini-vurdu--214181",
-   "image": "https://www.donanimhaber.com/images/images/haber/214181/1200x675microsoft-taki-acik-abd-nin-hassas-kurumlarini-vurdu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-14T16:44:00+00:00",
-   "url": "/haber/microsoft-acigi-yapay-zekaya-davetiye-cikardi-abd-nin-hassas-kurumlari-c93cd30a/"
   },
   {
    "id": "3fbf03f3",
@@ -726,17 +748,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T14:08:57+00:00",
    "url": "/haber/microsoft-solitaire-premium-a-zam-geldi-c66d0163/"
-  },
-  {
-   "id": "f2e3ebb3",
-   "title": "ShiftDelete.Net’in ekran yüzü olmak ister misin? Yeni çalışma arkadaşları arıyoruz",
-   "summary": "ShiftDelete.Net olarak WEB tarafında ayda 5 milyonu aşan tekil ziyaretçisi, yaklaşık 2.3 milyon YouTube abonesi ve ayda 20 milyonlara varan izlenme rakamları ile Türkiye’nin en büyük teknoloji yayını. ShiftDelete.Net…",
-   "link": "https://shiftdelete.net/shiftdelete-netin-ekran-yuzu-olmak-ister-misin-yeni-calisma-arkadaslari-ariyoruz",
-   "image": "https://ares.shiftdelete.net/2026/06/video-yuzu-shiftdelete.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T14:07:00+00:00",
-   "url": "/haber/shiftdelete-net-in-ekran-yuzu-olmak-ister-misin-yeni-calisma-arkadasla-f2e3ebb3/"
   },
   {
    "id": "6c6deb69",
@@ -1023,17 +1034,6 @@
    "category": "gundem",
    "date": "2026-12-14T09:09:54+00:00",
    "url": "/haber/trafikte-akilalmaz-hareket-hem-araci-surdu-hem-fircayla-cam-sildi-af7a7851/"
-  },
-  {
-   "id": "02d5af7a",
-   "title": "İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti",
-   "summary": "Türkiye'nin köklü erkek giyim markalarından Kiğılı, Yönetim Kurulu Başkanı Abdullah Kiğılı'nın 83 yaşında hayatını kaybettiğini duyurdu.",
-   "link": "https://www.bbc.com/turkce/articles/ckp804zl813lo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6fee/live/db81fef0-f79a-11f1-b408-ad166cb0a6eb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-14T08:55:03+00:00",
-   "url": "/haber/is-insani-abdullah-kigili-83-yasinda-hayatini-kaybetti-02d5af7a/"
   },
   {
    "id": "c0a42442",
