@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-14T10:01:03.892402+00:00",
+ "updated": "2026-12-14T10:31:01.806056+00:00",
  "items": [
+  {
+   "id": "c6a54b1f",
+   "title": "MiniMax'in SSD teknolojisi, yapay zekâ bellek maliyetlerini yüzde 99 düşürebilir",
+   "summary": "Çinli yapay zeka şirketi MiniMax, KV cache verilerini SSD'lerde saklayan teknolojisini açık kaynak yaptı. MFlashKV, gigabayt başına bellek maliyetini yüzde 99,4 azaltabiliyor.",
+   "link": "https://www.donanimhaber.com/yapay-zekada-ssd-devrimi-maliyetler-yuzde-99-4-dusebilir--214165",
+   "image": "https://www.donanimhaber.com/images/images/haber/214165/1200x675yapay-zekada-ssd-devrimi-maliyetler-yuzde-99-4-dusebilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T10:30:00+00:00",
+   "url": "/haber/minimax-in-ssd-teknolojisi-yapay-zeka-bellek-maliyetlerini-yuzde-99-du-c6a54b1f/"
+  },
+  {
+   "id": "105b44f1",
+   "title": "Eisenkot hükümeti, \"7 Ekim devlet soruşturma komisyonu\" kurulmasını onayladı",
+   "summary": "İsrail'de Başbakan Gadi Eisenkot liderliğindeki yeni hükümet, \"7 Ekim devlet soruşturma komisyonu\" kurulmasını oybirliğiyle onayladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumeti-7-ekim-devlet-sorusturma-komisyonu-kurulmasini-onayladi/4158192",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T10:21:18+00:00",
+   "url": "/haber/eisenkot-hukumeti-7-ekim-devlet-sorusturma-komisyonu-kurulmasini-onayl-105b44f1/"
+  },
+  {
+   "id": "c0fca005",
+   "title": "WhatsApp'a çağrı filtreleme özelliği geliyor",
+   "summary": "Bilinmeyen numaradan gelen aramada WhatsApp önce arayana neden aradığını soracak, cevabın yazılı dökümünü size gösterecek. Döküm telefonun içinde hazırlanıyor.",
+   "link": "https://shiftdelete.net/whatsapp-cagri-filtreleme-ozelligi-android-beta",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-rehber/2026/11/whatsapp-zap-kapak-1411.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-14T10:12:00+00:00",
+   "url": "/haber/whatsapp-a-cagri-filtreleme-ozelligi-geliyor-c0fca005/"
+  },
+  {
+   "id": "aff07fc7",
+   "title": "İsrail'de ankete katılanların yarısından fazlası Eisenkot hükümetinin görev süresi dolmadan düşeceğine inanıyor",
+   "summary": "İsrail'de yapılan bir ankete göre, katılımcıların yalnızca yüzde 19'u Başbakan Eisenkot liderliğindeki yeni hükümetin 4 yıllık görev süresini tamamlayacağını öngörürken yüzde 57'si ise ise hükümetin bu süreyi…",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-ankete-katilanlarin-yarisindan-fazlasi-eisenkot-hukumetinin-gorev-suresi-dolmadan-dusecegine-inaniyor/4158173",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T10:10:49+00:00",
+   "url": "/haber/israil-de-ankete-katilanlarin-yarisindan-fazlasi-eisenkot-hukumetinin-aff07fc7/"
+  },
+  {
+   "id": "1a912090",
+   "title": "Seagate duyurdu: 2027 için HDD üretimi şimdiden tükendi",
+   "summary": "Seagate, 2027 yılına ait HDD üretim kapasitesinin tamamını şimdiden sattığını açıkladı. Şirket, güçlü talep nedeniyle sabit disk fiyatlarını artırmak için alan görüyor.",
+   "link": "https://www.donanimhaber.com/seagate-in-2027-hdd-uretimi-simdiden-tukendi-fiyatlar-artabilir--214167",
+   "image": "https://www.donanimhaber.com/images/images/haber/214167/1200x675seagate-in-2027-hdd-uretimi-simdiden-tukendi-fiyatlar-artabilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T10:10:00+00:00",
+   "url": "/haber/seagate-duyurdu-2027-icin-hdd-uretimi-simdiden-tukendi-1a912090/"
+  },
+  {
+   "id": "4d79d1ef",
+   "title": "Küresel Sumud Filosu'ndaki Hollandalılar, İsrail askerleri hakkında suç duyurusunda bulundu",
+   "summary": "Küresel Sumud Filosu'ndaki 7 Hollandalı aktivist, İsrail güçlerinin müdahalesi sırasında işkenceye, kötü muameleye ve cinsel saldırıya maruz kaldıklarını belirterek, İsrail askerleri ve yetkilileri hakkında suç…",
+   "link": "https://www.aa.com.tr/tr/dunya/kuresel-sumud-filosundaki-hollandalilar-israil-askerleri-hakkinda-suc-duyurusunda-bulundu/4158167",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T10:07:26+00:00",
+   "url": "/haber/kuresel-sumud-filosu-ndaki-hollandalilar-israil-askerleri-hakkinda-suc-4d79d1ef/"
+  },
+  {
+   "id": "3b237f29",
+   "title": "Akademisyenler basınç altında şekil değiştirebilen yüksek dayanımlı alaşım geliştirdi",
+   "summary": "Sivas Bilim ve Teknoloji Üniversitesi (SBTÜ) Makine Mühendisliği Bölüm Başkanı Doç. Dr. Nazım Babacan ile AMASMA ekibi, basınç altında şekil değiştirebilen yüksek dayanımlı alaşım geliştirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/akademisyenler-basinc-altinda-sekil-degistirebilen-yuksek-dayanimli-alasim-gelistirdi/4158162",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T10:05:20+00:00",
+   "url": "/haber/akademisyenler-basinc-altinda-sekil-degistirebilen-yuksek-dayanimli-al-3b237f29/"
+  },
+  {
+   "id": "696e907c",
+   "title": "Yeni Nissan Skyline manuel vites ile tanıtıldı",
+   "summary": "Yeni Skyline, çift turbo V6 motor ve arkadan itişle geliyor. Nissan aracın tüm ayrıntılarını 2027 ilkbaharında açıklayacak.",
+   "link": "https://shiftdelete.net/yeni-nissan-skyline-tanitildi-v6-manuel-vites",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/yeni-nissan-skyline-yolda-kapak-1412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-14T10:04:07+00:00",
+   "url": "/haber/yeni-nissan-skyline-manuel-vites-ile-tanitildi-696e907c/"
+  },
+  {
+   "id": "dd18619a",
+   "title": "İstanbul'da 16 katlı binada yangın. Can pazarı yaşandı",
+   "summary": "İstanbul Küçükçekmece'de, bir sitedeki 16 katlı binada çıkan yangında can pazarı yaşandı. Üst katlarda mahsur kalan 32 kişi kurtarıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/istanbulda-16-katli-binada-yangin-can-pazari-yasandi-1755402",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-14083238-862022.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-14T10:01:40+00:00",
+   "url": "/haber/istanbul-da-16-katli-binada-yangin-can-pazari-yasandi-dd18619a/"
+  },
   {
    "id": "a08bf25e",
    "title": "Samsung Galaxy Z Flex kayan ekranla gelebilir",
@@ -88,6 +187,17 @@
    "category": "teknoloji",
    "date": "2026-12-14T09:36:55+00:00",
    "url": "/haber/apple-2027-de-yeni-urunleri-ile-sov-yapacak-1115edd4/"
+  },
+  {
+   "id": "bb6b3968",
+   "title": "2026'nın en iyi haber videosunu sen seç",
+   "summary": "",
+   "link": "https://www.trthaber.com/haber/interaktif/2026nin-en-iyi-haber-videosunu-sen-sec-966498.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sen-sec-2510761.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-14T09:29:00+00:00",
+   "url": "/haber/2026-nin-en-iyi-haber-videosunu-sen-sec-bb6b3968/"
   },
   {
    "id": "3120cbbf",
@@ -277,17 +387,6 @@
    "url": "/haber/sony-kameralarda-kritik-acik-sahte-fotograflar-gercek-gibi-gorunebilir-7403c413/"
   },
   {
-   "id": "5472c12e",
-   "title": "Öğrencilere ulaşım desteğinin üst sınırı 2027'de tek yön için 3 bin liraya yükseliyor",
-   "summary": "Bakan Göktaş, sosyal yardım alan hanelerde yaşayan ve ailesinin ikamet ettiği ilden farklı bir ilde eğitim gören öğrencilere sağlanan şehirler arası ulaşım desteğinin üst sınırının 2027'de tek yön için 3 bin liraya…",
-   "link": "https://www.aa.com.tr/tr/gundem/ogrencilere-ulasim-desteginin-ust-siniri-2027de-tek-yon-icin-3-bin-liraya-yukseliyor/4158027",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T08:48:18+00:00",
-   "url": "/haber/ogrencilere-ulasim-desteginin-ust-siniri-2027-de-tek-yon-icin-3-bin-li-5472c12e/"
-  },
-  {
    "id": "3337c4e8",
    "title": "OpenAI’ın ilk donanım ürünü için Çin’den yeni iddialar geldi",
    "summary": "Sızıntılara göre ChatGPT’nin geliştiricisi OpenAI ilk yapay zeka odaklı donanım ürününü 2027’de tanıtacak ve ortaya atılan son iddialar ürünün halka şeklinde metal bir gövde üzerine kurulacağına işaret ediyor. Ekranı…",
@@ -308,17 +407,6 @@
    "category": "gundem",
    "date": "2026-12-14T08:40:04+00:00",
    "url": "/haber/trafikte-tartistigi-aracin-kapisina-boyle-yapisti-cezasi-180-bin-tl-ol-c0a42442/"
-  },
-  {
-   "id": "f320ba3f",
-   "title": "Halfeti'de kadınlar mermerleri sabırla işleyerek sanatla buluşturuyor",
-   "summary": "Şanlıurfa'nın Halfeti ilçesinde mozaik kursunda eğitim alan kadınlar, kerpetenle tek tek kırdıkları binlerce mermer parçasını sabırla bir araya getirerek sanat eserlerine dönüştürüyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/halfetide-kadinlar-mermerleri-sabirla-isleyerek-sanatla-bulusturuyor/4158019",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T08:36:52+00:00",
-   "url": "/haber/halfeti-de-kadinlar-mermerleri-sabirla-isleyerek-sanatla-bulusturuyor-f320ba3f/"
   },
   {
    "id": "4f1236dc",
@@ -352,6 +440,17 @@
    "category": "gundem",
    "date": "2026-12-14T08:35:14+00:00",
    "url": "/haber/meta-instagram-facebook-ve-whatsapp-a-erisimde-sorunlar-yasaniyor-1b11aed6/"
+  },
+  {
+   "id": "4ff2e6ba",
+   "title": "Gözler bu akşamki Cumhurbaşkanı ErdoğanABD Başkanı Trump görüşmesinde",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'ne katılmak için ABD'ye gitti. Gözler bu akşam gerçekleşecek Erdoğan-Trump zirvesinde olacak.",
+   "link": "https://www.trthaber.com/haber/gundem/gozler-bu-aksamki-cumhurbaskani-erdogan-abd-baskani-trump-gorusmesinde-966489.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/cumhurbaskani-erdogan-trump-aa-2510695.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-14T08:33:00+00:00",
+   "url": "/haber/gozler-bu-aksamki-cumhurbaskani-erdoganabd-baskani-trump-gorusmesinde-4ff2e6ba/"
   },
   {
    "id": "eb07024a",
@@ -420,6 +519,17 @@
    "url": "/haber/istanbul-da-kisa-mola-sicaklik-6-derece-artacak-yalanci-bahar-geliyor-c4add2dd/"
   },
   {
+   "id": "3eb574ba",
+   "title": "İstanbulun iklim karakteri mi değişiyor?",
+   "summary": "Ani sağanaklar, kuvvetli rüzgarlar, sert soğuklar ve sıcak hava dalgaları… İstanbul’da alışılmış hava düzeni yerini giderek daha farklı koşullara bırakıyor. İklim değişikliği bir yana, şehir ısı adaları megakentin iklim…",
+   "link": "https://www.trthaber.com/haber/cevre/istanbulun-iklim-karakteri-mi-degisiyor-966485.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/yagmur-istanbul-2510678.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-14T08:13:00+00:00",
+   "url": "/haber/istanbulun-iklim-karakteri-mi-degisiyor-3eb574ba/"
+  },
+  {
    "id": "1de28986",
    "title": "Skoda Aralık 2026 Güncel Kampanyalar ve Kredi Fırsatları",
    "summary": "Skoda Aralık 2026 sıfır araç fiyatları ve kampanyaları! Güncel Skoda fiyat listesini, indirimleri ve avantajlı kredi fırsatlarını inceleyin.",
@@ -442,17 +552,6 @@
    "url": "/haber/android-18-spam-aramalari-engelleyecek-c2caf914/"
   },
   {
-   "id": "5c876c01",
-   "title": "Elektronik haberleşmenin temeli deniz altı kablolarında Türkiye'nin stratejik önemi artıyor",
-   "summary": "Türkiye, elektronik haberleşmenin temel unsurlarından deniz altı kablo ağı konusunda daha kısa ve düşük gecikmeli rota imkanı sunarak bu alanda da stratejik rol oynuyor.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/elektronik-haberlesmenin-temeli-deniz-alti-kablolarinda-turkiyenin-stratejik-onemi-artiyor/4157959",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T08:07:08+00:00",
-   "url": "/haber/elektronik-haberlesmenin-temeli-deniz-alti-kablolarinda-turkiye-nin-st-5c876c01/"
-  },
-  {
    "id": "2e13701e",
    "title": "Elektrik ve elektronik sektörü gelecek yıl 21 milyar dolarlık ihracat öngörüyor",
    "summary": "Elektrik ve Elektronik İhracatçıları Birliği (TET) Başkanı Mehmet Kavaklıoğlu, bu yılın 11 ayında sektörde tüm zamanların en yüksek ocak-kasım dönemi ihracatına ulaştıklarını, bu yılı 20 milyar dolar seviyesinde…",
@@ -473,17 +572,6 @@
    "category": "gundem",
    "date": "2026-12-14T08:04:58+00:00",
    "url": "/haber/serbest-bolgelerden-11-ayda-12-milyar-dolari-asan-rekor-ihracat-d4638d69/"
-  },
-  {
-   "id": "422b434f",
-   "title": "Sema meydanında 53 yıl görev yapan postnişin bu yıl törenleri tribünden izliyor",
-   "summary": "Konya Türk Tasavvuf Müziği Topluluğu'nda yıllarca postnişinlik yapan Fahri Özçakıl, yarım asrı aşan sema yolculuğunun ardından bu yıl Mevlana'nın 753. Vuslat Yıl Dönümü törenlerini tribünden izliyor.",
-   "link": "https://www.aa.com.tr/tr/kultur/sema-meydaninda-53-yil-gorev-yapan-postnisin-bu-yil-torenleri-tribunden-izliyor/4157947",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T08:02:16+00:00",
-   "url": "/haber/sema-meydaninda-53-yil-gorev-yapan-postnisin-bu-yil-torenleri-tribunde-422b434f/"
   },
   {
    "id": "de4d42b7",
@@ -640,6 +728,17 @@
    "url": "/haber/adalet-bakanligi-harita-bilgi-bankasi-ni-kullanima-sundu-0932bcb3/"
   },
   {
+   "id": "468a1e0f",
+   "title": "Asgari ücrette ikinci toplantı yarın",
+   "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını yarın Çalışma ve Sosyal Güvenlik Bakanlığında yapacak.",
+   "link": "https://www.trthaber.com/haber/gundem/asgari-ucrette-ikinci-toplanti-yarin-966479.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/asgari-ucret-kolaj-stok-2508071.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-14T07:11:00+00:00",
+   "url": "/haber/asgari-ucrette-ikinci-toplanti-yarin-468a1e0f/"
+  },
+  {
    "id": "06067eac",
    "title": "Abdullah Kiğılı yaşamını yitirdi",
    "summary": "İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti. Kiğılı'nın cenazesinin bugün ikindi namazını müteakip Çilehane Camisi'nde kaldırılacağı ve Aşiyan Mezarlığı'na defnedileceği öğrenildi.",
@@ -715,17 +814,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T06:38:52+00:00",
    "url": "/haber/peugeot-aralik-2026-guncel-kampanyalar-indirimler-ve-kredi-firsatlari-d2524002/"
-  },
-  {
-   "id": "c27c5069",
-   "title": "İstanbul'da 12 katlı binada yangın. Can pazarı yaşandı",
-   "summary": "İstanbul Küçükçekmece'de, bir sitedeki 12 katlı binada çıkan yangında can pazarı yaşandı. Üst katlarda mahsur kalan 30 kişi kurtarıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/istanbulda-12-katli-binada-yangin-can-pazari-yasandi-1755402",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-14083238-862022.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-14T06:36:26+00:00",
-   "url": "/haber/istanbul-da-12-katli-binada-yangin-can-pazari-yasandi-c27c5069/"
   },
   {
    "id": "81ea52ec",
@@ -838,17 +926,6 @@
    "url": "/haber/otomotiv-sanayii-dernegi-11-aylik-doneme-iliskin-verileri-paylasti-oto-ed5251ce/"
   },
   {
-   "id": "c136bc9f",
-   "title": "EVE Online veri ihlali doğrulandı",
-   "summary": "Sızan bilgiler bazı hesaplarda karakterleri gerçek kişilere bağlıyor. Şifreler ve ödeme bilgileri güvende.",
-   "link": "https://shiftdelete.net/eve-online-veri-ihlali-fenris-creations-hesap-verileri",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/eve-online-veri-ihlali-kapak-1412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T05:37:52+00:00",
-   "url": "/haber/eve-online-veri-ihlali-dogrulandi-c136bc9f/"
-  },
-  {
    "id": "b3b0bcfb",
    "title": "Türkiye Hayat Emeklilik’ten BES’te yıl sonuna özel devlet katkısı fırsatı",
    "summary": "Türkiye Hayat Emeklilik, BES katılımcılarının 2026 yılı için 79 bin 272 TL’lik maksimum devlet katkısından yararlanması amacıyla yıl sonu kampanyasını başlattı. (İlandır)",
@@ -858,17 +935,6 @@
    "category": "gundem",
    "date": "2026-12-14T05:36:23+00:00",
    "url": "/haber/turkiye-hayat-emeklilik-ten-bes-te-yil-sonuna-ozel-devlet-katkisi-firs-b3b0bcfb/"
-  },
-  {
-   "id": "d541dc0b",
-   "title": "Apple yeni ürünlerini tanıtmaya hazırlanıyor",
-   "summary": "Mark Gurman'a göre Apple, iPhone 18e, iPhone 18, yeni iPad, MacBook Neo ve MacBook Air'i mart ayına kadar tanıtmayı planlıyor. Ancak bu cihazların hiçbirinde büyük bir yükseltme beklenmiyor.",
-   "link": "https://shiftdelete.net/apple-yeni-urunler-mart-2027-iphone-18e-macbook-neo-ipad",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/07/apple-yapay-zeka-ajan-app-store-kapak-0712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T05:21:33+00:00",
-   "url": "/haber/apple-yeni-urunlerini-tanitmaya-hazirlaniyor-d541dc0b/"
   },
   {
    "id": "2a063aba",
@@ -1014,28 +1080,6 @@
    "url": "/haber/google-deepmind-in-yeni-yapay-zekasi-hucrelerin-gizli-kalmis-iletisim-472895bb/"
   },
   {
-   "id": "5f4e5fdf",
-   "title": "ABD yapay zekada Çin ile aradaki farkı açıyor: Çinli modeller ilk 10'a giremedi",
-   "summary": "Bir dönem düşük maliyetli ve açık kaynaklı modelleriyle ABD'li rakiplerini zorlayan Çinli şirketler, yapay zeka yarışında ivme kaybediyor. Küresel sıralamada Çinli AI modelleri ilk 10'a giremedi.",
-   "link": "https://www.donanimhaber.com/abd-yapay-zekada-cin-ile-arasindaki-farki-aciyor--214128",
-   "image": "https://www.donanimhaber.com/images/images/haber/214128/1200x675abd-yapay-zekada-cin-ile-arasindaki-farki-aciyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-13T18:00:00+00:00",
-   "url": "/haber/abd-yapay-zekada-cin-ile-aradaki-farki-aciyor-cinli-modeller-ilk-10-a-5f4e5fdf/"
-  },
-  {
-   "id": "0d6c5a49",
-   "title": "Ampul yakan füzyon şirketi, Güneş’in sıcaklığını geçmeyi başardı",
-   "summary": "Realta Fusion, deneysel füzyon makinesinde 23 milyon santigrat derecenin üzerinde plazma sıcaklığına ulaşarak manyetik ayna teknolojisinde önemli bir eşiği aştı.",
-   "link": "https://www.donanimhaber.com/ampul-yakan-fuzyon-sirketi-gunes-in-sicakligini-gecmeyi-basardi--214136",
-   "image": "https://www.donanimhaber.com/images/images/haber/214136/1200x675ampul-yakan-fuzyon-sirketi-gunes-in-sicakligini-gecmeyi-basardi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-13T17:30:00+00:00",
-   "url": "/haber/ampul-yakan-fuzyon-sirketi-gunes-in-sicakligini-gecmeyi-basardi-0d6c5a49/"
-  },
-  {
    "id": "37cd9d01",
    "title": "Türkiye dahil 8 ülkeden katil İsrail'e tepki",
    "summary": "Türkiye ve 7 ülke, katil İsrail'in Gazze'de sivillerin hayatını kaybetmesine ve yaralanmasına neden olan son hava saldırısını en güçlü şekilde kınadı.",
@@ -1157,28 +1201,6 @@
    "url": "/haber/12-taksitle-alinabilen-yerli-telefon-zeed-z-pro-max-5g-inceleme-6cdf2517/"
   },
   {
-   "id": "6d79e4ea",
-   "title": "Numan Kurtulmuş: Terörsüz Türkiye sadece bir slogan değil",
-   "summary": "TBMM Başkanı Numan Kurtulmuş, \"Bizim Terörsüz Türkiye, terörsüz bölge dediğimiz sadece bir slogan değil, fiilen sahada da sonuçlarını alacağımız bir hedef\" dedi.",
-   "link": "https://www.trthaber.com/haber/gundem/numan-kurtulmus-terorsuz-turkiye-sadece-bir-slogan-degil-966328.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2486000/numan-kurtulmus-aa-2487472.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-12T09:02:00+00:00",
-   "url": "/haber/numan-kurtulmus-terorsuz-turkiye-sadece-bir-slogan-degil-6d79e4ea/"
-  },
-  {
-   "id": "80b39cac",
-   "title": "20 yıl hapis cezası bulunan firari, estetik operasyon yaptırırken yakalandı",
-   "summary": "Şanlıurfa'da, hakkında 20 yıl 1 ay 15 gün kesinleşmiş hapis cezası bulunan firari hükümlü, kardeşinin kimlik bilgisiyle burun estetiği yaptırdığı esnada yakalandı.",
-   "link": "https://www.trthaber.com/haber/turkiye/20-yil-hapis-cezasi-bulunan-firari-estetik-operasyon-yaptirirken-yakalandi-966316.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/sanliurfa-operasyon-2510523.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-12T07:34:00+00:00",
-   "url": "/haber/20-yil-hapis-cezasi-bulunan-firari-estetik-operasyon-yaptirirken-yakal-80b39cac/"
-  },
-  {
    "id": "46bb217c",
    "title": "Sırbistan'da savunma sanayi tesisinde şiddetli patlama: 11 ölü, 1642 yaralı",
    "summary": "Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen patlamada hayatını kaybedenlerin sayısının 11'e, yaralı sayısının 1642'ye yükseldiği bildirildi.",
@@ -1201,17 +1223,6 @@
    "url": "/haber/curved-monitor-mu-duz-monitor-mu-kavisli-ve-duz-monitor-farki-453d9cb6/"
   },
   {
-   "id": "83423468",
-   "title": "18 il için sarı uyarı: Sağanak ve kar yağışına dikkat",
-   "summary": "Marmara, Batı Akdeniz ile Kıyı Ege'de beklenen sağanak ve kuvvetli kar yağışı nedeniyle 18 il için \"sarı\" kodlu uyarıda bulunuldu.",
-   "link": "https://www.trthaber.com/haber/turkiye/18-il-icin-sari-uyari-saganak-ve-kar-yagisina-dikkat-966304.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2194000/kar-yagisi-karla-karisik-yagmur-2195518.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-12T05:50:00+00:00",
-   "url": "/haber/18-il-icin-sari-uyari-saganak-ve-kar-yagisina-dikkat-83423468/"
-  },
-  {
    "id": "a57a95f7",
    "title": "Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK taraftar grubu",
    "summary": "Galatasaray'ın deplasmanda AEK ile oynadığı Şampiyonlar Ligi maçı, futboldan çok karşılaşma sonundaki kavgalarla tarihe geçti. Maçta bir dikkat çeken olay ise dağıtılan Yunanistan bayraklarını kaldırmayı reddededen AEK…",
@@ -1221,17 +1232,6 @@
    "category": "gundem",
    "date": "2026-12-12T00:15:39+00:00",
    "url": "/haber/original-21-yunanistan-bayragi-kaldirmayi-reddeden-aek-taraftar-grubu-a57a95f7/"
-  },
-  {
-   "id": "7566fe0c",
-   "title": "ABD'de İslami merkeze silahlı saldırı",
-   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırganın…",
-   "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/milwaukee-2510505.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-11T20:17:00+00:00",
-   "url": "/haber/abd-de-islami-merkeze-silahli-saldiri-7566fe0c/"
   },
   {
    "id": "c6e581e9",
