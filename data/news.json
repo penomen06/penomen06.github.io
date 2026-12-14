@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-14T16:31:00.033123+00:00",
+ "updated": "2026-12-14T17:01:04.524444+00:00",
  "items": [
+  {
+   "id": "178166ee",
+   "title": "Meteorolojiden denizlerde fırtına uyarısı",
+   "summary": "Meteoroloji Genel Müdürlüğü, Ege ve Doğu Akdeniz için fırtına uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/meteorolojiden-denizlerde-firtina-uyarisi/4158660",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T16:52:47+00:00",
+   "url": "/haber/meteorolojiden-denizlerde-firtina-uyarisi-178166ee/"
+  },
+  {
+   "id": "8c390da6",
+   "title": "Hindistan'ın doğusundaki kömür madeninde meydana gelen patlamada 2 kişi öldü",
+   "summary": "Madende mahsur kalan 53 işçi için arama kurtarma çalışmaları sürüyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madeninde-meydana-gelen-patlamada-2-kisi-oldu/4158653",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T16:48:07+00:00",
+   "url": "/haber/hindistan-in-dogusundaki-komur-madeninde-meydana-gelen-patlamada-2-kis-8c390da6/"
+  },
+  {
+   "id": "c93cd30a",
+   "title": "Microsoft açığı yapay zekaya davetiye çıkardı: ABD’nin hassas kurumlarına sızıldı",
+   "summary": "NASA, ABD Enerji Bakanlığı ve Patent Ofisi dahil yaklaşık 80 kamu kurumu, Microsoft IIS yazılımındaki güvenlik açığından yararlanan yapay zeka destekli siber saldırıların hedefi oldu.",
+   "link": "https://www.donanimhaber.com/microsoft-taki-acik-abd-nin-hassas-kurumlarini-vurdu--214181",
+   "image": "https://www.donanimhaber.com/images/images/haber/214181/1200x675microsoft-taki-acik-abd-nin-hassas-kurumlarini-vurdu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T16:44:00+00:00",
+   "url": "/haber/microsoft-acigi-yapay-zekaya-davetiye-cikardi-abd-nin-hassas-kurumlari-c93cd30a/"
+  },
+  {
+   "id": "477f226b",
+   "title": "Apple Watch'larda tasarım değişiyor: Büyük watchOS güncellemesi de yolda",
+   "summary": "Apple'ın 2027'de akıllı saat serisini tamamen yenileyeceği, watchOS 28'in de büyük değişiklikler getireceği söyleniyor. Gurman'a göre tasarım değişikliği Apple Watch Ultra 5 ile sınırlı olmayacak.",
+   "link": "https://www.donanimhaber.com/2027-apple-watch-serisi-ve-watchos-28-iddiali-geliyor--214193",
+   "image": "https://www.donanimhaber.com/images/images/haber/214193/1200x6752027-apple-watch-serisi-ve-watchos-28-iddiali-geliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T16:34:41+00:00",
+   "url": "/haber/apple-watch-larda-tasarim-degisiyor-buyuk-watchos-guncellemesi-de-yold-477f226b/"
+  },
+  {
+   "id": "3f49219f",
+   "title": "Anadolu'nun kadim mutfak kültürü kapsamlı bir çalışmayla ele alındı",
+   "summary": "Anadolu'nun binlerce yıllık sofra kültürü, gastronomi mirası ve farklı medeniyetlerin mutfak geleneğine bıraktığı izler, tarihsel bir perspektifle kayıt altına alındı.",
+   "link": "https://www.aa.com.tr/tr/kultur/anadolunun-kadim-mutfak-kulturu-kapsamli-bir-calismayla-ele-alindi/4158630",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T16:31:24+00:00",
+   "url": "/haber/anadolu-nun-kadim-mutfak-kulturu-kapsamli-bir-calismayla-ele-alindi-3f49219f/"
+  },
   {
    "id": "2f19c20f",
    "title": "Türkiye'den çıkan üç yapay zekâ filmi HBO Max'te yayınlanacak",
@@ -105,7 +160,7 @@
    "title": "Miami'deki G20 Liderler Zirvesi başladı",
    "summary": "Amerika Birleşik Devletleri'nin (ABD) ev sahipliğinde bu yıl 21'incisi düzenlenen G20 Liderler Zirvesi, liderlerin karşılanmasıyla başladı.",
    "link": "https://www.trthaber.com/haber/gundem/miamideki-g20-liderler-zirvesi-basladi-966525.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-g20-aa-2510864.jpg",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-g20-reuters-2510868.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-14T15:44:00+00:00",
@@ -277,17 +332,6 @@
    "url": "/haber/ingiltere-rusya-nin-avrupa-ya-yonelik-hibrit-saldirilarini-artirmasi-k-1ea16f83/"
   },
   {
-   "id": "b6e0bb6b",
-   "title": "İran’da son üç haftada grip salgını nedeniyle 80 kişi hayatını kaybetti",
-   "summary": "İran Sağlık Bakanlığı, ülkede 22 Kasım'dan bu yana grip salgını nedeniyle 80 kişinin hayatını kaybettiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-da-son-uc-haftada-grip-salgini-nedeniyle-80-kisi-hayatini-kaybetti/4158531",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T14:51:20+00:00",
-   "url": "/haber/iran-da-son-uc-haftada-grip-salgini-nedeniyle-80-kisi-hayatini-kaybett-b6e0bb6b/"
-  },
-  {
    "id": "09f65324",
    "title": "Tek Şarjla Yüksek Menzil Sunan Elektrikli Otomobiller",
    "summary": "Tek şarjla yüksek menzil değerlerini gören elektrikli otomobilleri inceliyoruz.",
@@ -363,28 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T14:38:00+00:00",
    "url": "/haber/gameanything-adli-yapay-zeka-istediginiz-her-konuda-oyun-uretebiliyor-9e1a1f5f/"
-  },
-  {
-   "id": "af823940",
-   "title": "Meta, yaşanan kesintinin siber saldırı kaynaklı olmadığını bildirdi",
-   "summary": "Meta'nın iletişimden sorumlu başkan yardımcısı Andy Stone, bazı hizmetlerinde kesintiye yol açan teknik sorunun çözüldüğünü, bunun bir siber saldırı olmadığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/meta-yasanan-kesintinin-siber-saldiri-kaynakli-olmadigini-bildirdi/4158508",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T14:30:23+00:00",
-   "url": "/haber/meta-yasanan-kesintinin-siber-saldiri-kaynakli-olmadigini-bildirdi-af823940/"
-  },
-  {
-   "id": "cb3d8386",
-   "title": "Zelenskiy, güvenlik garantileri için ABD ile çalışmaya devam ettiklerini söyledi",
-   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, savaştan sonra ülkesine sağlanmasını istedikleri güvenlik garantileri konusunda ABD tarafıyla çalışmaları sürdürdüklerini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/zelenskiy-guvenlik-garantileri-icin-abd-ile-calismaya-devam-ettiklerini-soyledi/4158505",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T14:27:11+00:00",
-   "url": "/haber/zelenskiy-guvenlik-garantileri-icin-abd-ile-calismaya-devam-ettiklerin-cb3d8386/"
   },
   {
    "id": "ec54cc02",
@@ -750,17 +772,6 @@
    "url": "/haber/somestr-yariyil-tatili-takvimi-2026-2027-bu-yil-15-tatil-ne-zaman-basl-7ce4daf0/"
   },
   {
-   "id": "1dfb5eff",
-   "title": "Windows 11 güncellemesi sonrası oluşan Windows.old klasörü nasıl silinir?",
-   "summary": "Windows 11 güncellemelerinden sonra oluşan Windows.old klasörü, diskte gigabaytlarca yer kaplayabiliyor. Eski Windows sürümüne dönmeyecekseniz bu klasörü güvenle silebilirsiniz.",
-   "link": "https://www.donanimhaber.com/windows-11-de-yer-acin-windows-old-klasoru-nasil-silinir--214164",
-   "image": "https://www.donanimhaber.com/images/images/haber/214164/1200x675windows-11-de-yer-acin-windows-old-klasoru-nasil-silinir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-14T11:54:00+00:00",
-   "url": "/haber/windows-11-guncellemesi-sonrasi-olusan-windows-old-klasoru-nasil-silin-1dfb5eff/"
-  },
-  {
    "id": "29f3363f",
    "title": "Netflix'te bu hafta neler var? 14-20 Aralık",
    "summary": "Netflix'te bu hafta yerli dizi Sonra Gözler Görür, Brad Bird'ün animasyon filmi Ray Gunn ve Ada ve Maestro'nun yeni sezonu geliyor. Taraji P. Henson'lı film ve iki gerçek hikaye belgeseli de listede.",
@@ -781,17 +792,6 @@
    "category": "gundem",
    "date": "2026-12-14T11:46:00+00:00",
    "url": "/haber/kuyumcunun-uzerine-benzin-dokup-soymaya-calisti-esnaf-kovaladi-sivil-p-81f9e09b/"
-  },
-  {
-   "id": "a9969797",
-   "title": "Laptoplarda SSD kapasitesi ne kadar olmalı? Yüksek SSD'li laptoplar",
-   "summary": "1 TB SSD laptop önerileri ve fiyatlarını bir araya getirdik. Oyun, iş ve profesyonel kullanım için yüksek depolama alanına sahip 9 laptop modelini inceliyoruz.",
-   "link": "https://www.donanimhaber.com/laptoplarda-ssd-kapasitesi-ne-kadar-olmali-1-tb-ssd-laptoplar--214089",
-   "image": "https://www.donanimhaber.com/images/images/haber/214089/1200x675laptoplarda-ssd-kapasitesi-ne-kadar-olmali-1-tb-ssd-laptoplar.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-14T11:44:00+00:00",
-   "url": "/haber/laptoplarda-ssd-kapasitesi-ne-kadar-olmali-yuksek-ssd-li-laptoplar-a9969797/"
   },
   {
    "id": "f22f7c4e",
