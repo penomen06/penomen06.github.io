@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-14T18:01:03.482722+00:00",
+ "updated": "2026-12-14T18:31:02.866031+00:00",
  "items": [
+  {
+   "id": "1c971f84",
+   "title": "IBM, kuantumdan 10 yılda 30 milyar dolar gelir bekliyor",
+   "summary": "IBM, kuantum bilişimi yeni büyük gelir kaynaklarından biri haline getirmeyi hedefliyor. Şirket, önümüzdeki 10 yılda bu alandan yıllık 30 milyar dolar gelir bekliyor.",
+   "link": "https://www.donanimhaber.com/ibm-kuantumdan-10-yilda-30-milyar-dolar-gelir-bekliyor--214186",
+   "image": "https://www.donanimhaber.com/images/images/haber/214186/1200x675ibm-kuantumdan-10-yilda-30-milyar-dolar-gelir-bekliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T18:29:00+00:00",
+   "url": "/haber/ibm-kuantumdan-10-yilda-30-milyar-dolar-gelir-bekliyor-1c971f84/"
+  },
+  {
+   "id": "cd678bd1",
+   "title": "Anthropic'in CEO'su: Yapay zeka modellerinin nasıl çalıştıklarını bilmiyoruz",
+   "summary": "Yapay zeka şirketi Anthropic'in CEO'su Dario Amodei, hem kendi şirketinin hem de diğer teknoloji şirketlerinin yapay zeka modellerinin içinde neler olup bittiğini bilmediğini söyledi.",
+   "link": "https://www.bbc.com/turkce/articles/ckwy9z0r489yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b79/live/fbd42550-f7e2-11f1-8f49-fb98da549395.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-14T18:26:38+00:00",
+   "url": "/haber/anthropic-in-ceo-su-yapay-zeka-modellerinin-nasil-calistiklarini-bilmi-cd678bd1/"
+  },
+  {
+   "id": "1b0b69d7",
+   "title": "iOS 27.3 güncellemesi yayınlandı: Yenilikler",
+   "summary": "Apple'ın yeni güncellemesi Siri AI'a Türkçe desteği, yenilenen Sağlık uygulamasını, Safari'ye dikey sekmeleri ve iPhone Duo'ya ön kamerayla kilit açmayı getiriyor.",
+   "link": "https://shiftdelete.net/ios-27-3-guncellemesi-yayinlandi-yenilikler",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/ios-27-3-yayinlandi-kapak-1412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-14T18:26:26+00:00",
+   "url": "/haber/ios-27-3-guncellemesi-yayinlandi-yenilikler-1b0b69d7/"
+  },
+  {
+   "id": "45b50f42",
+   "title": "İngiltere'deki 5 Müslüman kuruluşa, spreyle İslamofobik yazılar yazan Ukraynalıya 16 ay hapis cezası",
+   "summary": "İngiltere'deki Müslümanlara ait 5 kuruma, sprey boyayla ırkçı ve Müslüman karşıtı (İslamofobi) ifadeler yazdığı gerekçesiyle yargılanan Ukraynalı Illia Bilyk, 16 ay hapis cezasına çarptırıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilteredeki-5-musluman-kurulusa-spreyle-islamofobik-yazilar-yazan-ukraynaliya-16-ay-hapis-cezasi/4158754",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T18:09:02+00:00",
+   "url": "/haber/ingiltere-deki-5-musluman-kurulusa-spreyle-islamofobik-yazilar-yazan-u-45b50f42/"
+  },
+  {
+   "id": "8fef4c88",
+   "title": "Anker'in yeni uyku kulaklığı horlama seslerini engelleyebiliyor",
+   "summary": "Anker'in yeni uyku kulaklığı Sleep Earbuds 4, partnerin horlama seslerini algılayarak otomatik ses maskeleme yapabiliyor. Kulaklık, 14,5 saate kadar pil ömrü ve kablosuz şarj desteğiyle geliyor.",
+   "link": "https://www.donanimhaber.com/anker-in-yeni-uyku-kulakligi-horlama-seslerini-engelleyebiliyor--214189",
+   "image": "https://www.donanimhaber.com/images/images/haber/214189/1200x675anker-in-yeni-uyku-kulakligi-horlama-seslerini-engelleyebiliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-14T18:08:00+00:00",
+   "url": "/haber/anker-in-yeni-uyku-kulakligi-horlama-seslerini-engelleyebiliyor-8fef4c88/"
+  },
+  {
+   "id": "042264df",
+   "title": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Kurum: İzmir Körfezi'nde dip çamuru temizliğini başlatıyoruz",
+   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, \"İzmir Büyükşehir Belediyemizle birlikte, İzmir Körfezi'nde dip çamuru temizliğini başlatıyoruz. Kirliliği kaynağında çözmek için de gereken neyse yapıyoruz.\"…",
+   "link": "https://www.aa.com.tr/tr/gundem/cevre-sehircilik-ve-iklim-degisikligi-bakani-kurum-izmir-korfezinde-dip-camuru-temizligini-baslatiyoruz/4158753",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T18:07:15+00:00",
+   "url": "/haber/cevre-sehircilik-ve-iklim-degisikligi-bakani-kurum-izmir-korfezi-nde-d-042264df/"
+  },
+  {
+   "id": "c59c9261",
+   "title": "FC 27 Yılın Takımı Adayları Açıklandı: 3 Türk Futbolcu Var",
+   "summary": "FC 27 Yılın Takımı adayları açıklandı. 3 Türk futbolcu ve Süper Lig'den 4 oyuncunun yer aldığı oylama başladı.",
+   "link": "https://www.webtekno.com/fc-27-yilin-takimi-oylamasi-3-turk-4-super-lig-aday-h230602.html",
+   "image": "https://imgrosetta.webtekno.com/file/702916/702916-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-14T18:01:26+00:00",
+   "url": "/haber/fc-27-yilin-takimi-adaylari-aciklandi-3-turk-futbolcu-var-c59c9261/"
+  },
   {
    "id": "9df341c1",
    "title": "HBO Max yapay zeka filmlerinin haklarını aldı",
@@ -33,6 +110,17 @@
    "category": "gundem",
    "date": "2026-12-14T17:57:55+00:00",
    "url": "/haber/israil-in-yeni-savunma-bakani-liberman-trump-in-ozel-temsilcisi-witkof-03e3ef6c/"
+  },
+  {
+   "id": "428cca22",
+   "title": "Japonya ve Güney Kore, G20'de küresel ekonomik büyüme ve ekonomik güvenliğe odaklandı",
+   "summary": "Japonya Başbakanı Sanae, küresel ekonomik büyüme için G20'nin kurallara dayalı, serbest ve adil ekonomik düzene öncülük etmesi gerektiğini belirterek kritik mineral tedarik zincirlerinin çeşitlendirilmesi ve…",
+   "link": "https://www.aa.com.tr/tr/dunya/japonya-ve-guney-kore-g20de-kuresel-ekonomik-buyume-ve-ekonomik-guvenlige-odaklandi/4158742",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T17:57:13+00:00",
+   "url": "/haber/japonya-ve-guney-kore-g20-de-kuresel-ekonomik-buyume-ve-ekonomik-guven-428cca22/"
   },
   {
    "id": "f253d51c",
@@ -156,6 +244,17 @@
    "url": "/haber/cin-otomatik-hedef-alan-yapay-zekali-akilli-tufegini-tanitti-bf3084c0/"
   },
   {
+   "id": "6ea06b6b",
+   "title": "Çevre, Şehircilik ve İklim Değişikliği ile Tarım ve Orman bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulu'nda",
+   "summary": "TBMM Genel Kurulu'nda, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Tarım ve Orman Bakanlığının 2027 yılı bütçeleri üzerinde AK Parti milletvekilleri söz aldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cevre-sehircilik-ve-iklim-degisikligi-ile-tarim-ve-orman-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda/4158690",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T17:18:43+00:00",
+   "url": "/haber/cevre-sehircilik-ve-iklim-degisikligi-ile-tarim-ve-orman-bakanliklarin-6ea06b6b/"
+  },
+  {
    "id": "1478ac20",
    "title": "ABD Başkanı Trump: Çin ile rafineriler konusunda çalışmayı dört gözle bekliyoruz",
    "summary": "ABD Başkanı Donald Trump, Çin ile petrol rafinerileri konusunda işbirliği yapmayı hedeflediklerini ve ABD petrolünün Çin’e gönderilerek burada rafine edilmesine yönelik bir anlaşma üzerinde çalıştıklarını açıkladı.",
@@ -244,17 +343,6 @@
    "url": "/haber/meteorolojiden-denizlerde-firtina-uyarisi-178166ee/"
   },
   {
-   "id": "8c390da6",
-   "title": "Hindistan'ın doğusundaki kömür madeninde meydana gelen patlamada 2 kişi öldü",
-   "summary": "Madende mahsur kalan 53 işçi için arama kurtarma çalışmaları sürüyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/hindistanin-dogusundaki-komur-madeninde-meydana-gelen-patlamada-2-kisi-oldu/4158653",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T16:48:07+00:00",
-   "url": "/haber/hindistan-in-dogusundaki-komur-madeninde-meydana-gelen-patlamada-2-kis-8c390da6/"
-  },
-  {
    "id": "c93cd30a",
    "title": "Microsoft açığı yapay zekaya davetiye çıkardı: ABD’nin hassas kurumlarına sızıldı",
    "summary": "NASA, ABD Enerji Bakanlığı ve Patent Ofisi dahil yaklaşık 80 kamu kurumu, Microsoft IIS yazılımındaki güvenlik açığından yararlanan yapay zeka destekli siber saldırıların hedefi oldu.",
@@ -288,17 +376,6 @@
    "url": "/haber/apple-watch-larda-tasarim-degisiyor-buyuk-watchos-guncellemesi-de-yold-477f226b/"
   },
   {
-   "id": "3f49219f",
-   "title": "Anadolu'nun kadim mutfak kültürü kapsamlı bir çalışmayla ele alındı",
-   "summary": "Anadolu'nun binlerce yıllık sofra kültürü, gastronomi mirası ve farklı medeniyetlerin mutfak geleneğine bıraktığı izler, tarihsel bir perspektifle kayıt altına alındı.",
-   "link": "https://www.aa.com.tr/tr/kultur/anadolunun-kadim-mutfak-kulturu-kapsamli-bir-calismayla-ele-alindi/4158630",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T16:31:24+00:00",
-   "url": "/haber/anadolu-nun-kadim-mutfak-kulturu-kapsamli-bir-calismayla-ele-alindi-3f49219f/"
-  },
-  {
    "id": "2f19c20f",
    "title": "Türkiye'den çıkan üç yapay zekâ filmi HBO Max'te yayınlanacak",
    "summary": "İstanbul merkezli Spongeworthy tarafından tamamen yapay zekâ ile hazırlanan üç film, HBO Max tarafından satın alındı. Filmler Türkiye'de platform üzerinden izleyiciyle buluşacak.",
@@ -321,17 +398,6 @@
    "url": "/haber/chatgpt-dots-nedir-nasil-kullanilir-3fbf03f3/"
   },
   {
-   "id": "a556fb3c",
-   "title": "Kripto piyasasına yönelik saldırılarda 2026'da yaklaşık 9 milyar dolar kayıpla rekor kırıldı",
-   "summary": "ABD merkezli yapay zeka soruşturma ve blokzinciri istihbarat şirketi TRM Labs, 2026'da kripto para piyasasına yönelik saldırılarda yaklaşık 9 milyar dolar çalındığını ve tarihin en yüksek kaybının yaşandığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kripto-piyasasina-yonelik-saldirilarda-2026da-yaklasik-9-milyar-dolar-kayipla-rekor-kirildi/4158612",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T16:20:13+00:00",
-   "url": "/haber/kripto-piyasasina-yonelik-saldirilarda-2026-da-yaklasik-9-milyar-dolar-a556fb3c/"
-  },
-  {
    "id": "83603c8e",
    "title": "Yeni yapay zekâ, robotların normalde kaldıramayacağı ağırlıkları kaldırmasını sağlıyor",
    "summary": "Araştırmacılar, insansı robotların donanımsal sınırlarını daha verimli kullanmasını sağlayan MuscleMan adlı bir yapay zekâ geliştirdi. Sistem, robotların sınırları zorlamasını sağlıyor.",
@@ -352,17 +418,6 @@
    "category": "gundem",
    "date": "2026-12-14T15:59:09+00:00",
    "url": "/haber/ingiltere-genelkurmay-baskani-rusya-avrupa-ya-karsi-hibrit-savasi-yogu-abb66ae2/"
-  },
-  {
-   "id": "4389aa94",
-   "title": "İsrail iç istihbarat teşkilatı Şabak'ın \"Eisenkot'a yönelik suikast şüphesi taşıdığı\" bildirildi",
-   "summary": "İsrail iç istihbarat teşkilatı Şin-Bet'in (Şabak), ülkedeki aşırı sağ unsurların, koltuğu Binyamin Netanyahu'dan devralan Başbakan Gadi Eisenkot'a yönelik suikast düzenleyebileceği şüphesi taşıdığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ic-istihbarat-teskilati-sabakin-eisenkota-yonelik-suikast-suphesi-tasidigi-bildirildi/4158601",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T15:57:44+00:00",
-   "url": "/haber/israil-ic-istihbarat-teskilati-sabak-in-eisenkot-a-yonelik-suikast-sup-4389aa94/"
   },
   {
    "id": "b2af840e",
@@ -552,17 +607,6 @@
    "url": "/haber/lubnan-da-hizbullah-destekcileri-neden-gunlerdir-protesto-duzenliyor-ec54cc02/"
   },
   {
-   "id": "1d59ccdf",
-   "title": "OpenAI'ın ekransız yapay zeka cihazı Dots ortaya çıktı: 2027'de piyasaya sürülebilir",
-   "summary": "OpenAI'ın Dots veya Donuts kod adlı taşınabilir yapay zeka cihazının donanım özellikleri sızdırıldı. Ekransız tasarıma sahip olması beklenen cihazın 2027'nin başlarında piyasaya çıkması bekleniyor.",
-   "link": "https://www.donanimhaber.com/openai-in-ekransiz-yapay-zeka-cihazi-dots-ortaya-cikti--214176",
-   "image": "https://www.donanimhaber.com/images/images/haber/214176/1200x675openai-in-ekransiz-yapay-zeka-cihazi-dots-ortaya-cikti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-14T14:17:00+00:00",
-   "url": "/haber/openai-in-ekransiz-yapay-zeka-cihazi-dots-ortaya-cikti-2027-de-piyasay-1d59ccdf/"
-  },
-  {
    "id": "c66d0163",
    "title": "Microsoft Solitaire Premium'a zam geldi",
    "summary": "Reklamsız oynamak için gereken abonelik, ilk sunulduğu dönemin iki katına çıktı. Üstelik bazı ücretli kullanıcılar reklamların geri geldiğini söylüyor.",
@@ -583,17 +627,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T14:07:00+00:00",
    "url": "/haber/shiftdelete-net-in-ekran-yuzu-olmak-ister-misin-yeni-calisma-arkadasla-f2e3ebb3/"
-  },
-  {
-   "id": "ac94b8c0",
-   "title": "Huawei tabletler PC'ye dönüşüyor: Uygulama sayısı 600'ü aştı",
-   "summary": "Huawei, HarmonyOS tabletlerinde desteklenen PC uygulaması sayısını 600'e yaklaştırdı. WPS Office ve WeChat gibi uygulamalarla tabletlerin dizüstü bilgisayarlara alternatif olması amaçlanıyor.",
-   "link": "https://www.donanimhaber.com/huawei-tabletler-pc-ye-donusuyor-uygulama-sayisi-600-u-asti--214171",
-   "image": "https://www.donanimhaber.com/images/images/haber/214171/1200x675huawei-tabletler-pc-ye-donusuyor-uygulama-sayisi-600-u-asti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-14T13:58:00+00:00",
-   "url": "/haber/huawei-tabletler-pc-ye-donusuyor-uygulama-sayisi-600-u-asti-ac94b8c0/"
   },
   {
    "id": "6c6deb69",
@@ -695,17 +728,6 @@
    "url": "/haber/turkiye-siber-saldirilara-ne-kadar-hazir-dbb73c27/"
   },
   {
-   "id": "03136ea7",
-   "title": "Huawei Ascend çipleri Nvidia bağımlılığını azaltabilir",
-   "summary": "Huawei, Çinli yapay zeka şirketlerinin model eğitimini giderek daha fazla Ascend platformuna taşıdığını söylüyor. Şirketin yeni hedefi 10 trilyon parametreli modeller.",
-   "link": "https://shiftdelete.net/huawei-ascend-cipleri-nvidia-bagimliligi-10-trilyon-parametre",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/12/huawei-ascend-yapay-zeka-cipi-kapak-1212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T13:09:23+00:00",
-   "url": "/haber/huawei-ascend-cipleri-nvidia-bagimliligini-azaltabilir-03136ea7/"
-  },
-  {
    "id": "d7b8137b",
    "title": "OpenAI’ın İlk Yapay Zekâ Cihazının Özellikleri Sızdırıldı: Tasarımı Çok Konuşulacak!",
    "summary": "OpenAI’ın 2027’de tanıtacağı 400 dolarlık, kameralı ve ekransız halka şeklindeki yeni yapay zekâ cihazının özellikleri ve tasarımı sızdırıldı.",
@@ -803,17 +825,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T12:21:47+00:00",
    "url": "/haber/isotlar-motor-kymco-nun-adana-daki-uretim-tesisinin-kurulum-calismalar-d6a6181f/"
-  },
-  {
-   "id": "1a33a4e3",
-   "title": "İsrail'de kabineden 7 Ekim soruşturmasına onay: 'Nerede başarısız olduğumuzu öğrenmeliyiz'",
-   "summary": "İsrail'de yeni kurulan kabine, 7 Ekim 2023'te Hamas'ın gerçekleştirdiği saldırıları ve öncesini soruşturmak üzere bir devlet soruşturma komisyonu kurulmasını oybirliğiyle onayladı.",
-   "link": "https://www.bbc.com/turkce/articles/cmx27zyjx5n7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/14f7/live/5b83b4b0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-14T12:09:02+00:00",
-   "url": "/haber/israil-de-kabineden-7-ekim-sorusturmasina-onay-nerede-basarisiz-oldugu-1a33a4e3/"
   },
   {
    "id": "c30be1ac",
@@ -1078,17 +1089,6 @@
    "category": "gundem",
    "date": "2026-12-14T08:13:05+00:00",
    "url": "/haber/istanbul-da-kisa-mola-sicaklik-6-derece-artacak-yalanci-bahar-geliyor-c4add2dd/"
-  },
-  {
-   "id": "1de28986",
-   "title": "Skoda Aralık 2026 Güncel Kampanyalar ve Kredi Fırsatları",
-   "summary": "Skoda Aralık 2026 sıfır araç fiyatları ve kampanyaları! Güncel Skoda fiyat listesini, indirimleri ve avantajlı kredi fırsatlarını inceleyin.",
-   "link": "https://www.webtekno.com/skoda-aralik-2026-fiyat-indirim-kredi-kampanya-h230341.html",
-   "image": "https://imgrosetta.webtekno.com/file/702301/702301-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-14T08:12:05+00:00",
-   "url": "/haber/skoda-aralik-2026-guncel-kampanyalar-ve-kredi-firsatlari-1de28986/"
   },
   {
    "id": "8eac02c9",
