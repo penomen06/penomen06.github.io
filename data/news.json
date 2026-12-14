@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:01:05.248693+00:00",
+ "updated": "2026-12-14T21:30:51.834286+00:00",
  "items": [
   {
    "id": "f58d8955",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-14T21:00:00+00:00",
+   "date": "2026-12-14T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-f58d8955/"
+  },
+  {
+   "id": "fd59183a",
+   "title": "G20 Liderler Zirvesi'nde diplomasiye renk katan anlar yaşandı",
+   "summary": "ABD ev sahipliğindeki G20 Liderler Zirvesi, İtalya Başbakanı Meloni’nin makam aracının kapısının karşılama töreninde ilk seferde açılmaması ve Rusya Dışişleri Bakanı Lavrov’un havalimanında kot ve tişörtle uçaktan…",
+   "link": "https://www.aa.com.tr/tr/dunya/g20-liderler-zirvesinde-diplomasiye-renk-katan-anlar-yasandi/4159105",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T21:14:41+00:00",
+   "url": "/haber/g20-liderler-zirvesi-nde-diplomasiye-renk-katan-anlar-yasandi-fd59183a/"
+  },
+  {
+   "id": "729c97c5",
+   "title": "Trump: Türkiye'ye çok sayıda F-35 vereceğiz",
+   "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile yaptığı ikili görüşmenin ardından \"Türkiye'ye çok sayıda F-35 vereceğiz. S-400'lerin gideceği ülkeyi biliyorum ama söylemem\" dedi.",
+   "link": "https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ac00/live/5500e0e0-f802-11f1-a11e-7d1d67700488.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-14T21:08:05+00:00",
+   "url": "/haber/trump-turkiye-ye-cok-sayida-f-35-verecegiz-729c97c5/"
+  },
+  {
+   "id": "3ccc9fbe",
+   "title": "Ömer Onan, Münih'te Fenerbahçe taraftarının desteğine güveniyor",
+   "summary": "Fenerbahçe Kulübünün basketboldan sorumlu yöneticisi Ömer Onan, sarı-lacivertli takımın İsrail ekipleriyle Almanya'da oynayacağı Avrupa Ligi maçlarında taraftarların İstanbul'u aratmayacak bir atmosfer oluşturacağına…",
+   "link": "https://www.aa.com.tr/tr/spor/omer-onan-munihte-fenerbahce-taraftarinin-destegine-guveniyor/4159085",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T20:59:22+00:00",
+   "url": "/haber/omer-onan-munih-te-fenerbahce-taraftarinin-destegine-guveniyor-3ccc9fbe/"
   },
   {
    "id": "10cf0261",
@@ -35,15 +68,26 @@
    "url": "/haber/g-20-zirvesi-putin-ukrayna-savasi-bir-isgal-degil-dedi-6ab60677/"
   },
   {
-   "id": "25be88b7",
-   "title": "Cumhurbaşkanı Erdoğan, ABD Başkanı Donald Trump ile görüştü",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ile ABD Başkanı Donald Trump, G20 Liderler Zirvesi kapsamında bir görüşme gerçekleştirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-abd-baskani-donald-trump-ile-gorustu/4159045",
+   "id": "65d2e559",
+   "title": "ABD Başkanı Trump: Türkiye ile F-35 konusunda anlaşmaya vardık diyebiliriz",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'la yaptığı görüşmeyi değerlendiren ABD Başkanı Donald Trump, F35 savaş uçakları konusunda, \"Bir anlaşmaya vardık diyebiliriz.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/abd-baskani-trump-turkiye-ile-f-35-konusunda-anlasmaya-vardik-diyebiliriz/4159045",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-14T20:44:31+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-abd-baskani-donald-trump-ile-gorustu-25be88b7/"
+   "url": "/haber/abd-baskani-trump-turkiye-ile-f-35-konusunda-anlasmaya-vardik-diyebili-65d2e559/"
+  },
+  {
+   "id": "23591eeb",
+   "title": "Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ile ABD Başkanı Donald Trump, G20 Liderler Zirvesi kapsamında bir görüşme gerçekleştirdi.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-966543.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/erdogan-trump-2510878.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-14T20:39:00+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-23591eeb/"
   },
   {
    "id": "2920e32c",
@@ -77,17 +121,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T20:30:00+00:00",
    "url": "/haber/dlss-5-destekleyen-laptop-modelleri-ve-secim-rehberi-04ed14df/"
-  },
-  {
-   "id": "729c97c5",
-   "title": "Erdoğan: Türkiyesiz Avrupa, kıtanın rekabet gücünü azaltır",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Zirvesi'nde yaptığı konuşmada \"Türkiyesiz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını\" söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/04da/live/935f3be0-f7fb-11f1-a177-cdd300155b36.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-14T20:27:22+00:00",
-   "url": "/haber/erdogan-turkiyesiz-avrupa-kitanin-rekabet-gucunu-azaltir-729c97c5/"
   },
   {
    "id": "ce1289fc",
@@ -310,17 +343,6 @@
    "url": "/haber/barbie-kaymakamdan-torpil-iddialarina-yanit-osym-sinav-sonucunu-paylas-b80c9ec1/"
   },
   {
-   "id": "db5036d0",
-   "title": "Futbol: Trendyol Süper Lig'de görünüm",
-   "summary": "Ligde 15. hafta mücadeleleri tamamlandı.",
-   "link": "https://www.aa.com.tr/tr/spor/futbol-trendyol-super-ligde-gorunum/4158876",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:25:32+00:00",
-   "url": "/haber/futbol-trendyol-super-lig-de-gorunum-db5036d0/"
-  },
-  {
    "id": "84ecf1cd",
    "title": "OpenAI, ChatGPT’nin Mac uygulamasını “Skydive” ile güncelledi",
    "summary": "ChatGPT’yi geliştiren OpenAI, macOS uygulaması üzerinden kullanıma sunduğu Skydive ile kullanıcıların bilgisayarlarını sesli ya da yazılı komutlar vererek inanılmaz yüksek bir hızda kontrol etmesine imkan tanıyor.…",
@@ -330,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T19:25:27+00:00",
    "url": "/haber/openai-chatgpt-nin-mac-uygulamasini-skydive-ile-guncelledi-84ecf1cd/"
-  },
-  {
-   "id": "fcbb1501",
-   "title": "Abu Dabi Veliaht Prensi Al Nahyan: G20'nin önceliklerini somut adımlara dönüştürmeyi hedefliyoruz",
-   "summary": "BAE'nin Abu Dabi Veliaht Prensi Şeyh Halid bin Muhammed bin Zayid Al Nahyan, G20'nin önceliklerini küresel ekonomiyi güçlendirecek ve sürdürülebilir kalkınmayı destekleyecek somut adımlara dönüştürmeyi hedeflediklerini…",
-   "link": "https://www.aa.com.tr/tr/dunya/abu-dabi-veliaht-prensi-al-nahyan-g20nin-onceliklerini-somut-adimlara-donusturmeyi-hedefliyoruz/4158871",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:21:26+00:00",
-   "url": "/haber/abu-dabi-veliaht-prensi-al-nahyan-g20-nin-onceliklerini-somut-adimlara-fcbb1501/"
   },
   {
    "id": "878c0111",
@@ -607,15 +618,15 @@
    "url": "/haber/openai-yapay-zeka-cihazinin-ozellikleri-sizdi-10e795f6/"
   },
   {
-   "id": "2a989c11",
-   "title": "Asgari ücret maratonunda ikinci toplantı yarın",
-   "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını yarın Çalışma ve Sosyal Güvenlik Bakanlığı'nda gerçekleştirecek.",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-yarin-966532.html",
+   "id": "13dd965c",
+   "title": "Asgari ücret maratonunda ikinci toplantı bugün",
+   "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığı'nda gerçekleştirecek.",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-bugun-966532.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/asgari-ucret-kolaj-stok-2508071.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-14T17:00:00+00:00",
-   "url": "/haber/asgari-ucret-maratonunda-ikinci-toplanti-yarin-2a989c11/"
+   "url": "/haber/asgari-ucret-maratonunda-ikinci-toplanti-bugun-13dd965c/"
   },
   {
    "id": "f45e9ee1",
@@ -1047,6 +1058,17 @@
    "url": "/haber/trafikte-akilalmaz-hareket-hem-araci-surdu-hem-fircayla-cam-sildi-af7a7851/"
   },
   {
+   "id": "02d5af7a",
+   "title": "İş insanı Abdullah Kiğılı 83 yaşında hayatını kaybetti",
+   "summary": "Türkiye'nin köklü erkek giyim markalarından Kiğılı, Yönetim Kurulu Başkanı Abdullah Kiğılı'nın 83 yaşında hayatını kaybettiğini duyurdu.",
+   "link": "https://www.bbc.com/turkce/articles/ckp804zl813lo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6fee/live/db81fef0-f79a-11f1-b408-ad166cb0a6eb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-14T08:55:03+00:00",
+   "url": "/haber/is-insani-abdullah-kigili-83-yasinda-hayatini-kaybetti-02d5af7a/"
+  },
+  {
    "id": "c0a42442",
    "title": "Trafikte tartıştığı aracın kapısına böyle yapıştı: Cezası 180 bin TL oldu",
    "summary": "Sakarya’nın Karasu ilçesinde trafikte tartıştığı sürücüyü durdurmaya çalışan kişiye 180 bin TL ceza kesildi. Aracı 2 ay trafikten men edilirken ehliyetine 30 gün el konuldu.",
@@ -1168,17 +1190,6 @@
    "url": "/haber/meclis-te-butce-maratonunda-son-hafta-c424ff2c/"
   },
   {
-   "id": "4a7e52b3",
-   "title": "Erdoğan ve Trump G-20 Zirvesi'nde görüşecek: S-400, F-35 düğümü Miami'de çözülecek mi?",
-   "summary": "Erdoğan ve Trump’ın Miami’de yapacakları görüşmenin öncelikli gündem maddesi, Türkiye’nin 2019’da çıkartıldığı F-35 savaş uçağı programına geri dönmesi olacak. Ankara, Türkiye’nin S-400 savunma sistemlerini üçüncü bir…",
-   "link": "https://www.bbc.com/turkce/articles/c623jxmmd13mo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd9f/live/ff7820b0-f7da-11f1-b390-bfacab8ed0b3.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-14T00:01:14+00:00",
-   "url": "/haber/erdogan-ve-trump-g-20-zirvesi-nde-gorusecek-s-400-f-35-dugumu-miami-de-4a7e52b3/"
-  },
-  {
    "id": "9c3f01cf",
    "title": "Mona Lisa tablosuna şöhretini kazandıran tarihi soygunun hikayesi",
    "summary": "Ağustos 1911'de Paris'teki Louvre Müzesi'nden çalınan Mona Lisa, iki yıl boyunca bulunamadı. Hırsızlığın arkasında ise kendini bir \"vatansever\" olarak tanımlayan İtalyan dekoratör Vincenzo Peruggia vardı. Mona Lisa…",
@@ -1221,17 +1232,6 @@
    "category": "gundem",
    "date": "2026-12-13T17:08:00+00:00",
    "url": "/haber/turkiye-dahil-8-ulkeden-katil-israil-e-tepki-37cd9d01/"
-  },
-  {
-   "id": "b97ee006",
-   "title": "Soğuk ve yağışlı hava etkisini sürdürecek",
-   "summary": "Türkiye genelinde yeni haftada da soğuk ve yağışlı hava etkisini sürdürecek, hava sıcaklıkları mevsim normallerinin altında seyredecek. Ankara'da salı günü karla karışık yağmur, İstanbul'da kuvvetli rüzgarla birlikte…",
-   "link": "https://www.trthaber.com/haber/turkiye/soguk-ve-yagisli-hava-etkisini-surdurecek-966414.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2420000/saganak-yagis-aa-2420758.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-13T12:02:00+00:00",
-   "url": "/haber/soguk-ve-yagisli-hava-etkisini-surdurecek-b97ee006/"
   },
   {
    "id": "f8fc4ce8",
