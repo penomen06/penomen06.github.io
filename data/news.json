@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:01:01.537195+00:00",
+ "updated": "2026-12-14T22:30:56.790822+00:00",
  "items": [
   {
    "id": "f58d8955",
@@ -9,8 +9,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-14T22:00:00+00:00",
+   "date": "2026-12-14T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-f58d8955/"
+  },
+  {
+   "id": "67b9d38f",
+   "title": "ABD'nin Ankara Büyükelçisi Barrack, İsrail ile Suriye'nin güvenlik hedeflerinin bağdaşabileceğini savundu",
+   "summary": "ABD'nin Ankara Büyükelçisi ve Suriye-Irak Özel Temsilcisi Tom Barrack, İsrail ile Suriye'nin güvenlik anlaşması müzakerelerini yeniden başlatması için fırsat bulunduğunu belirterek, güvenlik ve barış hedeflerinin…",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-ankara-buyukelcisi-barrack-israil-ile-suriyenin-guvenlik-hedeflerinin-bagdasabilecegini-savundu/4159164",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T22:14:43+00:00",
+   "url": "/haber/abd-nin-ankara-buyukelcisi-barrack-israil-ile-suriye-nin-guvenlik-hede-67b9d38f/"
+  },
+  {
+   "id": "9b82ede1",
+   "title": "Eski Yunan Başbakan, İsrail bağlantılı dinleme skandalı için meclis soruşturması sözü verdi",
+   "summary": "Eski Yunanistan Başbakanı ve Yunan Sol İttifakı Partisi (ELAS) lideri Aleksis Çipras, İsrail bağlantılı dinleme skandalı için meclis ön soruşturma komisyonu kurulmasını seçim vaadi olarak dile getirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/eski-yunan-basbakan-israil-baglantili-dinleme-skandali-icin-meclis-sorusturmasi-sozu-verdi/4159150",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T22:03:20+00:00",
+   "url": "/haber/eski-yunan-basbakan-israil-baglantili-dinleme-skandali-icin-meclis-sor-9b82ede1/"
+  },
+  {
+   "id": "3c93cb06",
+   "title": "AB Komisyonu Başkanı, G20 Zirvesi'nde Putin'e savaşa son verme çağrısı yaptı",
+   "summary": "AB Komisyonu Başkanı von der Leyen, G20 Liderler Zirvesi’nde savaşın olduğu yerde refah olmayacağını belirterek, Putin’e “Bu savaşı başlatmayı siz seçtiniz. Dilediğiniz gün son verebilirsiniz. Neden bugün olmasın?” diye…",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-komisyonu-baskani-g20-zirvesinde-putine-savasa-son-verme-cagrisi-yapti/4159149",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T22:03:16+00:00",
+   "url": "/haber/ab-komisyonu-baskani-g20-zirvesi-nde-putin-e-savasa-son-verme-cagrisi-3c93cb06/"
+  },
+  {
+   "id": "ae540b83",
+   "title": "İsrail ordusu, ateşkese rağmen Lübnan’ın doğusuna hava saldırıları düzenledi",
+   "summary": "İsrail ordusu, çerçeve anlaşması ve ateşkese rağmen Lübnan'ın doğusundaki Bekaa bölgesine hava saldırıları gerçekleştirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnan-in-dogusuna-hava-saldirilari-duzenledi/4159148",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T22:03:13+00:00",
+   "url": "/haber/israil-ordusu-ateskese-ragmen-lubnan-in-dogusuna-hava-saldirilari-duze-ae540b83/"
+  },
+  {
+   "id": "92d4a131",
+   "title": "AP'de bazı Yunan milletvekilleri, İsrail bağlantılı dinleme skandalı nedeniyle hükümeti istifaya davet etti",
+   "summary": "Avrupa Parlamentosu'nda (AP) bazı Yunan milletvekilleri, İsrail bağlantılı dinleme skandalı nedeniyle hükümeti istifaya davet ederek erken seçim düzenlenmesi talebinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/apde-bazi-yunan-milletvekilleri-israil-baglantili-dinleme-skandali-nedeniyle-hukumeti-istifaya-davet-etti/4159136",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-14T21:49:15+00:00",
+   "url": "/haber/ap-de-bazi-yunan-milletvekilleri-israil-baglantili-dinleme-skandali-ne-92d4a131/"
   },
   {
    "id": "f05c1113",
@@ -211,17 +266,6 @@
    "url": "/haber/rusya-18-bin-kilometre-menzilli-dev-sarmat-fuzesini-hizmete-aldi-bb264539/"
   },
   {
-   "id": "242d7c5d",
-   "title": "Macron, yapay zeka modellerinde güvenlik ve denetimin önemli olduğunu belirtti",
-   "summary": "Fransa Cumhurbaşkanı Emmanuel Macron, \"Yapay zeka modellerine güvenemediğimiz ve insanlarımız ya da ekonomilerimiz üzerinde olumsuz etkiler yaratmayacağından emin olamadığımız sürece yapay zekayı benimseyemeyiz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/macron-yapay-zeka-modellerinde-guvenlik-ve-denetimin-onemli-oldugunu-belirtti/4159008",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T20:12:03+00:00",
-   "url": "/haber/macron-yapay-zeka-modellerinde-guvenlik-ve-denetimin-onemli-oldugunu-b-242d7c5d/"
-  },
-  {
    "id": "07a18079",
    "title": "Türkiye, otomotivde “Made in EU” düzenlemesinin dışında kalacak gibi görünüyor",
    "summary": "BloombergHT tarafından aktarıldığı kadarıyla Avrupa Parlamentosu’nun (AP) ilgili komiteleri, Avrupa Birliği (AB) sanayisini güçlendirmeyi ve Avrupa’da üretilen ürünlere öncelik tanımayı hedefleyen “Made in EU (AB’de…",
@@ -233,17 +277,6 @@
    "url": "/haber/turkiye-otomotivde-made-in-eu-duzenlemesinin-disinda-kalacak-gibi-goru-07a18079/"
   },
   {
-   "id": "fe1a3ca8",
-   "title": "Basketbol Avrupa Ligi'nde takım sayısı 2027-28 sezonunda 24'e çıkacak",
-   "summary": "Basketbol Avrupa Ligi'nde 2027-28 sezonundan itibaren takım sayısı 20'den 24'e yükseltilecek.",
-   "link": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-takim-sayisi-2027-28-sezonunda-24e-cikacak/4158988",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:54:35+00:00",
-   "url": "/haber/basketbol-avrupa-ligi-nde-takim-sayisi-2027-28-sezonunda-24-e-cikacak-fe1a3ca8/"
-  },
-  {
    "id": "bba85ff4",
    "title": "Google'ın yapay zeka aracı Antigravity, SSD'lerin ömrünü tüketiyor olabilir",
    "summary": "Google'ın yapay zeka destekli kodlama aracı Antigravity'nin SSD'lerde aşırı disk etkinliğine neden olduğu öne sürüldü. Bir geliştirici, uygulamanın 210 TB'ya varan yazma işlemi yaptığını belirtti.",
@@ -253,17 +286,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T19:53:00+00:00",
    "url": "/haber/google-in-yapay-zeka-araci-antigravity-ssd-lerin-omrunu-tuketiyor-olab-bba85ff4/"
-  },
-  {
-   "id": "5dc78d00",
-   "title": "İngiltere rekabet otoritesi, Meta'ya \"WhatsApp'ı rakip yapay zeka ajanlarına açık tutma\" talimatı verdi",
-   "summary": "İngiltere Rekabet ve Piyasalar Otoritesi (CMA), rakip yapay zeka ajanlarının WhatsApp'a erişimini kısıtladığı gerekçesiyle Meta hakkındaki soruşturma devam ederken, şirkete bu ajanların platformda faaliyet göstermesine…",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-rekabet-otoritesi-metaya-whatsappi-rakip-yapay-zeka-ajanlarina-acik-tutma-talimati-verdi/4158976",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:48:45+00:00",
-   "url": "/haber/ingiltere-rekabet-otoritesi-meta-ya-whatsapp-i-rakip-yapay-zeka-ajanla-5dc78d00/"
   },
   {
    "id": "85d1adc8",
@@ -288,17 +310,6 @@
    "url": "/haber/android-18-e-av2-video-destegi-gelebilir-d2e8dae3/"
   },
   {
-   "id": "47ade9f0",
-   "title": "Katar Başbakanı Al Sani: Barış ve istikrar sürdürülebilir ekonomik büyümenin temelini oluşturuyor",
-   "summary": "Katar Başbakanı ve Dışişleri Bakanı Muhammed bin Abdurrahman Al Sani, barış ve istikrarın sürdürülebilir ekonomik büyüme ve ortak refahın temelini oluşturduğunu belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/katar-basbakani-al-sani-baris-ve-istikrar-surdurulebilir-ekonomik-buyumenin-temelini-olusturuyor/4158941",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:38:19+00:00",
-   "url": "/haber/katar-basbakani-al-sani-baris-ve-istikrar-surdurulebilir-ekonomik-buyu-47ade9f0/"
-  },
-  {
    "id": "9df759df",
    "title": "watchOS 27.3, yapay zeka yenilikleriyle yayınlandı",
    "summary": "Apple, Apple Watch kullanıcıları için yılın son büyük güncellemesini yayınladı. watchOS 27.3, Türkçe Siri AI ve yeni yapay zeka özellikleri, saat kadranı değişiklikleri ve daha fazlasını içeriyor.",
@@ -308,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T19:37:59+00:00",
    "url": "/haber/watchos-27-3-yapay-zeka-yenilikleriyle-yayinlandi-9df759df/"
-  },
-  {
-   "id": "ae1f170b",
-   "title": "Endonezya Cumhurbaşkanı: Filistin'de barışa giden tek yol iki devletli çözümdür",
-   "summary": "Endonezya Cumhurbaşkanı Prabowo Subianto, \"Filistin'de barışın tek yolunun iki devletli çözüm olduğunu\" söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/endonezya-cumhurbaskani-filistinde-barisa-giden-tek-yol-iki-devletli-cozumdur/4158926",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T19:36:33+00:00",
-   "url": "/haber/endonezya-cumhurbaskani-filistin-de-barisa-giden-tek-yol-iki-devletli-ae1f170b/"
   },
   {
    "id": "40393275",
