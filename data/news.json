@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:30:54.819172+00:00",
+ "updated": "2026-12-15T01:01:07.652172+00:00",
  "items": [
   {
    "id": "f58d8955",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-15T00:30:00+00:00",
+   "date": "2026-12-15T01:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-f58d8955/"
+  },
+  {
+   "id": "f554102a",
+   "title": "Suudi Arabistan'ın başkenti Riyad'da erken uyarı sistemi devreye girdi",
+   "summary": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın başkenti Riyad'da saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-girdi/4159221",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-15T00:48:56+00:00",
+   "url": "/haber/suudi-arabistan-in-baskenti-riyad-da-erken-uyari-sistemi-devreye-girdi-f554102a/"
   },
   {
    "id": "91c30551",
@@ -165,17 +176,6 @@
    "category": "gundem",
    "date": "2026-12-14T21:14:41+00:00",
    "url": "/haber/g20-liderler-zirvesi-nde-diplomasiye-renk-katan-anlar-yasandi-fd59183a/"
-  },
-  {
-   "id": "3ccc9fbe",
-   "title": "Ömer Onan, Münih'te Fenerbahçe taraftarının desteğine güveniyor",
-   "summary": "Fenerbahçe Kulübünün basketboldan sorumlu yöneticisi Ömer Onan, sarı-lacivertli takımın İsrail ekipleriyle Almanya'da oynayacağı Avrupa Ligi maçlarında taraftarların İstanbul'u aratmayacak bir atmosfer oluşturacağına…",
-   "link": "https://www.aa.com.tr/tr/spor/omer-onan-munihte-fenerbahce-taraftarinin-destegine-guveniyor/4159085",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T20:59:22+00:00",
-   "url": "/haber/omer-onan-munih-te-fenerbahce-taraftarinin-destegine-guveniyor-3ccc9fbe/"
   },
   {
    "id": "da40a275",
