@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:01:04.245749+00:00",
+ "updated": "2026-12-15T04:30:50.887358+00:00",
  "items": [
   {
    "id": "f58d8955",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-15T04:00:00+00:00",
+   "date": "2026-12-15T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-f58d8955/"
+  },
+  {
+   "id": "765616ae",
+   "title": "EA FC 27 TOTY adayları belli oldu",
+   "summary": "Arda Güler, Kenan Yıldız ve Orkun Kökçü, EA Sports FC 27 Yılın Takımı'nın 100 kişilik erkekler aday listesine girdi. Taraftar oylaması web üzerinden başladı, oyun içi oylama da yakında açılıyor.",
+   "link": "https://shiftdelete.net/ea-fc-27-toty-adaylari-belli-oldu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/15/ea-fc-27-toty-adaylari-kapak-1512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-15T04:28:22+00:00",
+   "url": "/haber/ea-fc-27-toty-adaylari-belli-oldu-765616ae/"
+  },
+  {
+   "id": "be999cd0",
+   "title": "Microsoft 365 çöktü, Teams ve OneDrive durdu",
+   "summary": "Azure'un depolama arızasının hemen ardından bu kez West Europe bölgesindeki DNS sorunu Microsoft 365 hizmetlerini aksattı. Microsoft, olayın çözüldüğünü açıkladı.",
+   "link": "https://shiftdelete.net/microsoft-365-kesinti-teams-onedrive-avrupa",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/15/microsoft-365-teams-kesinti-kapak-1512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-15T04:12:11+00:00",
+   "url": "/haber/microsoft-365-coktu-teams-ve-onedrive-durdu-be999cd0/"
   },
   {
    "id": "4e57b5ae",
@@ -693,28 +715,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T15:49:00+00:00",
    "url": "/haber/apple-watch-a-2027-de-yeni-tasarim-gelebilir-b2af840e/"
-  },
-  {
-   "id": "7f72f9b9",
-   "title": "2027'de hangi iPhone alınır? Bütçeye göre modelleri karşılaştırdık",
-   "summary": "iPhone 13'ten katlanabilir iPhone Duo'ya kadar her modeli fiyatı, kamerası ve performansıyla ele aldık. Sıfır alınacak en mantıklı modeli ve iki kez düşünmeniz gereken seçenekleri videoda bulabilirsiniz.",
-   "link": "https://shiftdelete.net/2027-hangi-iphone-alinir-sdntv",
-   "image": "https://shiftdelete.net/static/img/content/26-12/14/f98e58c5-2e9f-46f0-85f6-658d6f6a6725.jpeg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T15:26:29+00:00",
-   "url": "/haber/2027-de-hangi-iphone-alinir-butceye-gore-modelleri-karsilastirdik-7f72f9b9/"
-  },
-  {
-   "id": "a621832f",
-   "title": "Android uygulamaları Mac'te emülatörsüz açılıyor",
-   "summary": "Araç, Android 17 uygulamalarını Mac ve Linux bilgisayarlarda ayrı bir pencerede çalıştırıyor. Şimdilik geliştiricilere yönelik ve Google Play hizmetlerini desteklemiyor.",
-   "link": "https://shiftdelete.net/google-apksim-android-uygulamalari-mac-emulatorsuz",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/google-apksim-android-mac-kapak-1412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T15:22:23+00:00",
-   "url": "/haber/android-uygulamalari-mac-te-emulatorsuz-aciliyor-a621832f/"
   },
   {
    "id": "09f65324",
