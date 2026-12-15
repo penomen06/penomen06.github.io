@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:30:56.458709+00:00",
+ "updated": "2026-12-15T03:01:05.174446+00:00",
  "items": [
   {
    "id": "f58d8955",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-15T02:30:00+00:00",
+   "date": "2026-12-15T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-f58d8955/"
   },
   {
@@ -44,6 +44,17 @@
    "category": "gundem",
    "date": "2026-12-15T01:40:00+00:00",
    "url": "/haber/eyupsultan-da-otoparktaki-patlama-polisi-harekete-gecirdi-araclar-hasa-856a291a/"
+  },
+  {
+   "id": "af658805",
+   "title": "ABD Başkanı Trump, G20 Zirvesi'nde liderleri akşam yemeğinde ağırladı",
+   "summary": "ABD Başkanı Donald Trump, Miami'deki G20 Liderler Zirvesi kapsamında liderleri ve eşlerini akşam yemeğinde ağırlarken, yemeğe Cumhurbaşkanı Recep Tayyip Erdoğan ile eşi Emine Erdoğan da katıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-g20-zirvesinde-liderleri-aksam-yemeginde-agirladi/4159224",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-15T01:26:43+00:00",
+   "url": "/haber/abd-baskani-trump-g20-zirvesi-nde-liderleri-aksam-yemeginde-agirladi-af658805/"
   },
   {
    "id": "f554102a",
@@ -176,17 +187,6 @@
    "category": "gundem",
    "date": "2026-12-14T21:49:07+00:00",
    "url": "/haber/afrika-birligi-guney-afrika-nin-g20-zirvesi-nden-dislanmasindan-uzuntu-c6c78117/"
-  },
-  {
-   "id": "bc719717",
-   "title": "Güney Afrika’nın Washington Büyükelçisi \"ABD’ye ticari imtiyaz teklif ettiği\" iddialarını reddetti",
-   "summary": "Güney Afrika Cumhuriyeti'nin Washington Büyükelçisi Roelf Meyer, ülkesinin ABD ile ilişkilerini düzeltmek ve G20 Liderler Zirvesi’ne katılımını sağlamak amacıyla Washington yönetimine ticari imtiyazlar teklif ettiği…",
-   "link": "https://www.aa.com.tr/tr/dunya/guney-afrika-nin-washington-buyukelcisi-abd-ye-ticari-imtiyaz-teklif-ettigi-iddialarini-reddetti/4159123",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-14T21:34:54+00:00",
-   "url": "/haber/guney-afrika-nin-washington-buyukelcisi-abd-ye-ticari-imtiyaz-teklif-e-bc719717/"
   },
   {
    "id": "da40a275",
