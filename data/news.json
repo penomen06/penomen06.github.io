@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:30:55.392250+00:00",
+ "updated": "2026-12-15T04:01:04.245749+00:00",
  "items": [
   {
    "id": "f58d8955",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-15T03:30:00+00:00",
+   "date": "2026-12-15T04:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-f58d8955/"
+  },
+  {
+   "id": "4e57b5ae",
+   "title": "Galaxy A04 güncelleme desteği sona erdi",
+   "summary": "Samsung'un uygun fiyatlı üç telefonu artık güvenlik yaması almayacak. Türkiye'deki Galaxy A04 ve A04e sahipleri için son paketler ve yapılması gerekenler belli.",
+   "link": "https://shiftdelete.net/galaxy-a04-guncelleme-destegi-sona-erdi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/15/galaxy-a04-guncelleme-destegi-kapak-1512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-15T03:41:53+00:00",
+   "url": "/haber/galaxy-a04-guncelleme-destegi-sona-erdi-4e57b5ae/"
+  },
+  {
+   "id": "e659fb96",
+   "title": "Asgari ücrette gözler ikinci toplantıya çevrildi",
+   "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığında gerçekleştirecek.",
+   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-gozler-ikinci-toplantiya-cevrildi-966559.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/asgari-ucret-yeni-kolaj-2508070.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-15T03:32:00+00:00",
+   "url": "/haber/asgari-ucrette-gozler-ikinci-toplantiya-cevrildi-e659fb96/"
   },
   {
    "id": "619a9b03",
@@ -629,17 +651,6 @@
    "url": "/haber/openai-yapay-zeka-cihazinin-ozellikleri-sizdi-10e795f6/"
   },
   {
-   "id": "13dd965c",
-   "title": "Asgari ücret maratonunda ikinci toplantı bugün",
-   "summary": "Asgari Ücret Tespit Komisyonu, 2027 yılında geçerli olacak yeni ücreti belirlemek üzere ikinci toplantısını bugün Çalışma ve Sosyal Güvenlik Bakanlığı'nda gerçekleştirecek.",
-   "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-maratonunda-ikinci-toplanti-bugun-966532.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2508000/asgari-ucret-kolaj-stok-2508071.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-14T17:00:00+00:00",
-   "url": "/haber/asgari-ucret-maratonunda-ikinci-toplanti-bugun-13dd965c/"
-  },
-  {
    "id": "f45e9ee1",
    "title": "Bakan Kurum: Deprem bölgesinde indirimli ödeme için süre uzatılıyor",
    "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, \"Afetzede kardeşlerimizin talebi doğrultusunda indirimli ödemelerin süresini uzatmak için hazırladığımız kanun maddesini Meclis’e gönderdik, inşallah sizlerin…",
@@ -726,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-12-14T14:41:29+00:00",
    "url": "/haber/gemini-live-artik-ayni-sohbette-hem-yazmaniza-hem-konusmaniza-izin-ver-7d4015ac/"
-  },
-  {
-   "id": "ceda9883",
-   "title": "Windows.old klasörü nedir, nasıl silinir?",
-   "summary": "Büyük Windows 11 güncellemelerinden sonra kaybolan disk alanının önemli bir kısmı eski kurulumu saklayan bu klasörde duruyor. Klasörü Ayarlar'dan birkaç adımda güvenle kaldırabilirsiniz.",
-   "link": "https://shiftdelete.net/windows-old-klasoru-nedir-nasil-silinir",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/windows-old-klasoru-kapak-1412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-14T14:41:25+00:00",
-   "url": "/haber/windows-old-klasoru-nedir-nasil-silinir-ceda9883/"
   },
   {
    "id": "a995e5fc",
