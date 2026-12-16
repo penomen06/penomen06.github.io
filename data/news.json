@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:30:57.548609+00:00",
+ "updated": "2026-12-16T03:01:06.643368+00:00",
  "items": [
   {
    "id": "06914798",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-16T02:30:00+00:00",
+   "date": "2026-12-16T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-06914798/"
+  },
+  {
+   "id": "27e9003b",
+   "title": "ABD Başkanı Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü",
+   "summary": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi dolayısıyla Miami'de bulunan Çin Devlet Başkanı Şi Cinping ile görüşme gerçekleştirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-devlet-baskani-si-ile-miamide-gorustu/4160744",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T02:49:11+00:00",
+   "url": "/haber/abd-baskani-trump-cin-devlet-baskani-si-ile-miami-de-gorustu-27e9003b/"
   },
   {
    "id": "e2536404",
@@ -231,17 +242,6 @@
    "category": "teknoloji",
    "date": "2026-12-15T21:58:31+00:00",
    "url": "/haber/snapdragon-8-elite-extreme-gen-6-pahali-olabilir-5fb43178/"
-  },
-  {
-   "id": "df6ee705",
-   "title": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Miami'de gerçekleştirilen G20 Liderler Zirvesi'ndeki temaslarının ardından TSİ 00.45'te ABD'den ayrıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi/4160631",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-15T21:53:16+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-g20-liderler-zirvesi-nin-ardindan-abd-den-ayrild-df6ee705/"
   },
   {
    "id": "841c633e",
