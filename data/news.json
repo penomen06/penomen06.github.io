@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-16T19:01:12.092436+00:00",
+ "updated": "2026-12-16T19:31:02.157082+00:00",
  "items": [
+  {
+   "id": "70a69e15",
+   "title": "Oracle Database'de 24 yıllık kritik açık bulundu",
+   "summary": "Oracle24Shell adlı açık, XML DB bileşeninde kimlik doğrulaması olmadan uzaktan kod çalıştırmaya izin veriyor. 19c, 21c ve 23ai sürümleri etkileniyor, yama Aralık güncellemesinde.",
+   "link": "https://shiftdelete.net/oracle-database-24-yillik-kritik-guvenlik-acigi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/16/oracle-sunucu-kapak-1612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-16T19:27:09+00:00",
+   "url": "/haber/oracle-database-de-24-yillik-kritik-acik-bulundu-70a69e15/"
+  },
+  {
+   "id": "276541e0",
+   "title": "Bu ay izleyici ile buluşacak en dikkat çekici filmler: 16-31 Aralık 2026",
+   "summary": "Bu ay bitmeden sinemaseverlerle buluşacak filmler arasında yeni Dune ve Avengers filmleri, Once Upon a Time in Hollywood'un devam filmi ve büyük bütçeli animasyon filmi Ray Gunn gibi yapımlar var!",
+   "link": "https://www.donanimhaber.com/bu-ay-izleyici-ile-bulusacak-filmler-16-31-aralik-2026--214292",
+   "image": "https://www.donanimhaber.com/images/images/haber/214292/1200x675bu-ay-izleyici-ile-bulusacak-filmler-16-31-aralik-2026.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-16T19:21:00+00:00",
+   "url": "/haber/bu-ay-izleyici-ile-bulusacak-en-dikkat-cekici-filmler-16-31-aralik-202-276541e0/"
+  },
+  {
+   "id": "b1671592",
+   "title": "Irak: IKBY’deki petrol üretimi ve gümrük gelirleri merkezi hükümete devredilecek",
+   "summary": "Irak Hükümet Sözcüsü Haydar Abbudi, Irak Kürt Bölgesel Yönetimi’ndeki (IKBY) petrol üretimi ve gümrük gelirlerinin merkezi hükümete devredilmesi konusunda mutabakata varıldığını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/irak-ikby-deki-petrol-uretimi-ve-gumruk-gelirleri-merkezi-hukumete-devredilecek/4161918",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T19:16:23+00:00",
+   "url": "/haber/irak-ikby-deki-petrol-uretimi-ve-gumruk-gelirleri-merkezi-hukumete-dev-b1671592/"
+  },
+  {
+   "id": "e028a1a3",
+   "title": "Kafe önünde silahlı saldırıda 2 kişi öldü",
+   "summary": "Bakırköy'de bir kafenin önünde meydana gelen silahlı saldırıda 2 kişi hayatını kaybetti.",
+   "link": "https://www.ntv.com.tr/turkiye/kafe-onunde-silahli-saldirida-2-kisi-oldu-1755867",
+   "image": "https://images.ntv.com.tr/images/BAKIRKOY’DE-KAFE-ONUNDE-SILAHLI-SALDIRI_1662944_494615-985799.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-16T19:06:52+00:00",
+   "url": "/haber/kafe-onunde-silahli-saldirida-2-kisi-oldu-e028a1a3/"
+  },
+  {
+   "id": "6df0a0b8",
+   "title": "007 First Light, Prime üyelerine ücretsiz oldu",
+   "summary": "Oyun, Amazon Luna'nın Prime ile gelen Standard paketinde 1080p çözünürlükte bulutta oynanıyor. Amazon'un ülke listesinde Türkiye bulut oyun hizmeti verilen ülkeler arasında değil.",
+   "link": "https://shiftdelete.net/007-first-light-ucretsiz-oldu-amazon-prime-luna",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/16/007-first-light-luna-kapak-1612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-16T19:04:18+00:00",
+   "url": "/haber/007-first-light-prime-uyelerine-ucretsiz-oldu-6df0a0b8/"
+  },
   {
    "id": "0462c2e7",
    "title": "Motorola Razr Flex 27'nin tüm özellikleri sızdırıldı",
@@ -264,17 +319,6 @@
    "category": "gundem",
    "date": "2026-12-16T17:48:00+00:00",
    "url": "/haber/trump-in-epstein-yasa-tasarisini-imzalamasi-ya-da-veto-etmesi-icin-sur-7f9363ac/"
-  },
-  {
-   "id": "287998d5",
-   "title": "Samsung, Texas'taki yarı iletken yatırımlarını 133 milyar dolara çıkaracak",
-   "summary": "Samsung Electronics, ABD'nin Texas eyaletindeki yarı iletken üretim yatırımlarını toplam 133 milyar dolara çıkarmayı ve 3 yeni üretim tesisi kurmayı planladığını duyurdu.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/samsung-texastaki-yari-iletken-yatirimlarini-133-milyar-dolara-cikaracak/4161833",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T17:46:05+00:00",
-   "url": "/haber/samsung-texas-taki-yari-iletken-yatirimlarini-133-milyar-dolara-cikara-287998d5/"
   },
   {
    "id": "1f2e278a",
@@ -607,17 +651,6 @@
    "url": "/haber/iphone-20-pro-kamera-platosu-titanyum-olabilir-3722275c/"
   },
   {
-   "id": "6215bd15",
-   "title": "Cumhurbaşkanı Erdoğan'dan S-400, F-35 ve Made in EU açıklaması",
-   "summary": "Cumhurbaşkanı Erdoğan, S-400 sistemleri için Endonezya ile temas kurulduğunu açıkladı. F-35 tedariki ve AB'nin Made in EU düzenlemesi hakkında da değerlendirmelerde bulundu.",
-   "link": "https://www.donanimhaber.com/erdogan-dan-s-400-f-35-ve-made-in-eu-aciklamasi--214293",
-   "image": "https://www.donanimhaber.com/images/images/haber/214293/1200x675erdogan-dan-s-400-f-35-ve-made-in-eu-aciklamasi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-16T14:42:00+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dan-s-400-f-35-ve-made-in-eu-aciklamasi-6215bd15/"
-  },
-  {
    "id": "a5dee5bd",
    "title": "Telefon ödüllü canlı bilgi yarışması başladı",
    "summary": "ShiftDelete.Net'in hediyeli canlı bilgi yarışması bu akşam saat 20.00'de YouTube'da. Üç turda 24 kişi ödül kazanacak; büyük ödüller arasında HONOR X7d akıllı telefon, HiFuture APEX akıllı saat ve Bix taşınabilir güç…",
@@ -772,17 +805,6 @@
    "url": "/haber/banksy-nin-yeni-eseri-galler-de-bir-dukkan-duvarinda-ortaya-cikti-67dd66f2/"
   },
   {
-   "id": "b30cba5e",
-   "title": "Malatya'da 4,7 büyüklüğünde deprem",
-   "summary": "Malatya'nın Pütürge ilçesinde saat 13.45'te 4,7 büyüklüğünde deprem meydana geldi. İlk belirlemelere göre herhangi bir olumsuzluk yaşanmadı.",
-   "link": "https://www.ntv.com.tr/turkiye/malatyada-47-buyuklugunde-deprem-1755825",
-   "image": "https://images.ntv.com.tr/images/malatyadeprem-161415.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-16T13:29:54+00:00",
-   "url": "/haber/malatya-da-4-7-buyuklugunde-deprem-b30cba5e/"
-  },
-  {
    "id": "c3f7d241",
    "title": "Hava Kuvvetleri Komutanı Orgeneral Rafet Dalkıran, Katar’da Eurofighter Typhoon ile uçtu [Video]",
    "summary": "Milli Savunma Bakanlığı resmi ziyaret kapsamında Katar’a giden Hava Kuvvetleri Komutanı Orgeneral Rafet Dalkıran’ın, Katar Hava Kuvvetleri Komutanı Tümgeneral Faysal Bin Halid Al-Ghanim ile birlikte Eurofighter Typhoon…",
@@ -871,17 +893,6 @@
    "url": "/haber/tripp-projesi-icin-turkiye-dahil-alti-ulkenin-imzaladigi-yeni-bildirge-aae44ff4/"
   },
   {
-   "id": "c23baf5a",
-   "title": "ShiftDelete.Net sosyal medya stajyeri arıyor",
-   "summary": "Aranan nitelikler arasında teknolojiye merak, video ve görsel içerik üretimi ile yapay zeka araçlarını aktif kullanmak var. Başvuru için CV'nizi ve varsa çalışmalarınızı ik@shiftdelete.net adresine göndermeniz yeterli.",
-   "link": "https://shiftdelete.net/shiftdelete-net-sosyal-medya-stajyer-ilani",
-   "image": "https://shiftdelete.net/static/img/content/26-12/16/978af24b-b1f9-420e-ba3f-e1ab3828301c.jpeg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-16T12:48:10+00:00",
-   "url": "/haber/shiftdelete-net-sosyal-medya-stajyeri-ariyor-c23baf5a/"
-  },
-  {
    "id": "08fec1dc",
    "title": "Anthropic, OpenAI ve Meta, yabancı uyrukluları kandırıp Rus ordusuna katmaya çalışan bir ağı engelledi",
    "summary": "Anthropic, OpenAI ve Meta, iş arayanları sahte vaatlerle Rus ordusuna çekmeye çalışan ve bunun için Claude ile ChatGPT gibi yapay zeka araçlarından yararlanan bir ağı ortaya çıkardıklarını duyurdu. Arkasında Moskova…",
@@ -957,17 +968,6 @@
    "category": "gundem",
    "date": "2026-12-16T12:13:48+00:00",
    "url": "/haber/tezgahta-hareketlilik-var-sezonu-geldi-kilosu-150-lirayi-buluyor-c009b30f/"
-  },
-  {
-   "id": "1e828362",
-   "title": "Galaxy Z Fold 7 Aralık güncellemesi geldi",
-   "summary": "Samsung, Galaxy Z Fold 7 ve Z Flip 7 için Aralık 2026 güvenlik yamasını dağıtmaya başladı. Yama 6 kritik Android açığını ve 48 Samsung açığını kapatıyor.",
-   "link": "https://shiftdelete.net/galaxy-z-fold-7-aralik-guncellemesi-geldi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/16/galaxy-z-fold-7-guncelleme-kapak-1612-1797409406.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-16T12:07:37+00:00",
-   "url": "/haber/galaxy-z-fold-7-aralik-guncellemesi-geldi-1e828362/"
   },
   {
    "id": "8031ee5c",
