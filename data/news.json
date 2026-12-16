@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:30:50.853671+00:00",
+ "updated": "2026-12-16T02:01:14.125507+00:00",
  "items": [
   {
    "id": "06914798",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-16T01:30:00+00:00",
+   "date": "2026-12-16T02:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-06914798/"
+  },
+  {
+   "id": "e2536404",
+   "title": "Gazze Barış Kurulu, Trump'ın Barış Planı'na bağlılığını yineledi",
+   "summary": "Gazze Barış Kurulu, ABD Başkanı Donald Trump'ın Kapsamlı Barış Planı'nın tam olarak uygulanmasına ve Hamas'ın kalıcı olarak silahsızlandırılmasına yönelik kararlılığının sürdüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-baris-kurulu-trumpin-baris-planina-bagliligini-yineledi/4160741",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T01:40:10+00:00",
+   "url": "/haber/gazze-baris-kurulu-trump-in-baris-plani-na-bagliligini-yineledi-e2536404/"
   },
   {
    "id": "26aff0e8",
@@ -242,17 +253,6 @@
    "category": "gundem",
    "date": "2026-12-15T21:50:22+00:00",
    "url": "/haber/ingiltere-basbakani-burnham-yapay-zekadaki-gelisimi-sanayi-devrimine-b-841c633e/"
-  },
-  {
-   "id": "8a78f156",
-   "title": "G20 liderlerinden küresel ekonomik büyüme, enerji güvenliği ve inovasyon için işbirliği vurgusu",
-   "summary": "G20 liderleri, güçlü ekonomik büyümenin önündeki engelleri ele alma, enerji güvenliğini ve tedarik zincirlerinin dayanıklılığını artırma, yapay zeka gibi gelişmekte olan teknolojileri güvenle kullanma konusunda ortak…",
-   "link": "https://www.aa.com.tr/tr/dunya/g20-liderlerinden-kuresel-ekonomik-buyume-enerji-guvenligi-ve-inovasyon-icin-isbirligi-vurgusu/4160623",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-15T21:41:00+00:00",
-   "url": "/haber/g20-liderlerinden-kuresel-ekonomik-buyume-enerji-guvenligi-ve-inovasyo-8a78f156/"
   },
   {
    "id": "67a2bc66",
