@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:01:02.288115+00:00",
+ "updated": "2026-12-16T21:30:55.948947+00:00",
  "items": [
   {
    "id": "5809c29a",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-16T21:00:00+00:00",
+   "date": "2026-12-16T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-5809c29a/"
+  },
+  {
+   "id": "16ad800a",
+   "title": "İki Redis mühendisinin GitHub hesapları hacklendi: Kritik anahtarlar hedef alındı",
+   "summary": "Redis'e ait iki mühendisin GitHub hesaplarını ele geçiren saldırganlar, dokuz kod deposuna gizli bilgileri toplamaya yönelik zararlı iş akışları ekledi.",
+   "link": "https://www.donanimhaber.com/redis-e-siber-saldiri-kritik-anahtarlar-hedef-alindi--214301",
+   "image": "https://www.donanimhaber.com/images/images/haber/214301/1200x675redis-e-siber-saldiri-kritik-anahtarlar-hedef-alindi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-16T21:20:00+00:00",
+   "url": "/haber/iki-redis-muhendisinin-github-hesaplari-hacklendi-kritik-anahtarlar-he-16ad800a/"
+  },
+  {
+   "id": "3539d0d1",
+   "title": "Ukrayna Devlet Başkanı Zelenskiy, Putin'in Moskova'da görüşme davetini reddetti",
+   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rusya Devlet Başkanı Vladimir Putin'in barış müzakereleri için ülkesinin başkenti Moskova'da görüşme davetini kabul etmedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-putinin-moskovada-gorusme-davetini-reddetti/4162032",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T21:10:17+00:00",
+   "url": "/haber/ukrayna-devlet-baskani-zelenskiy-putin-in-moskova-da-gorusme-davetini-3539d0d1/"
+  },
+  {
+   "id": "d3dcf6f7",
+   "title": "Suriye'nin güneyindeki İsrail saldırısında dört BM barış gücü askeri öldürüldü",
+   "summary": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Suriye'nin güneyindeki Golan Tepeleri'nde görev yapan Nepal vatandaşı BM barış gücü askerlerinin, bulundukları mevziye İsrail topçusunun ateş açması sonucu…",
+   "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be25/live/31d26810-f987-11f1-8ec8-a5714a53bc30.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-16T21:07:39+00:00",
+   "url": "/haber/suriye-nin-guneyindeki-israil-saldirisinda-dort-bm-baris-gucu-askeri-o-d3dcf6f7/"
   },
   {
    "id": "a9818c53",
@@ -189,17 +222,6 @@
    "url": "/haber/apex-legends-filmi-geliyor-kimin-cekecegi-belli-oldu-cae6f3aa/"
   },
   {
-   "id": "d3dcf6f7",
-   "title": "Suriye'nin güneyindeki İsrail saldırısında üç BM barış gücü askeri öldürüldü",
-   "summary": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, Suriye'nin güneyindeki Golan Tepeleri'nde görev yapan Nepal vatandaşı BM barış gücü askerlerinin, bulundukları mevziye İsrail topçusunun ateş açması sonucu…",
-   "link": "https://www.bbc.com/turkce/articles/ck62py2en2plo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be25/live/31d26810-f987-11f1-8ec8-a5714a53bc30.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-16T19:33:10+00:00",
-   "url": "/haber/suriye-nin-guneyindeki-israil-saldirisinda-uc-bm-baris-gucu-askeri-old-d3dcf6f7/"
-  },
-  {
    "id": "2b1723d8",
    "title": "TBMM Başkanı Kurtulmuş: İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz ve sonuç alacağız",
    "summary": "TBMM Başkanı Kurtulmuş, \"İnşallah 'Terörsüz Türkiye' meselesini başarıyla gerçekleştireceğiz, sonuç alacağız ve bu memlekette bir daha asla terör yer bulamayacaktır.\" dedi.",
@@ -286,17 +308,6 @@
    "category": "gundem",
    "date": "2026-12-16T18:54:20+00:00",
    "url": "/haber/sans-topu-sonuclari-sorgulama-ekrani-16-aralik-mpi-sans-topu-sonuclari-a599760b/"
-  },
-  {
-   "id": "6e55ae96",
-   "title": "ABD, yapay zekanın iş gücüne etkilerini izlemeye yönelik merkezi hayata geçirdi",
-   "summary": "ABD yönetimi, yapay zeka teknolojilerinin Amerikan iş gücünü nasıl dönüştürdüğünü analiz etmek ve çalışanları yeni döneme hazırlamak için \"SI Workforce Hub\" adlı merkezi hayata geçirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abd-yapay-zekanin-is-gucune-etkilerini-izlemeye-yonelik-merkezi-hayata-gecirdi/4161890",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T18:47:53+00:00",
-   "url": "/haber/abd-yapay-zekanin-is-gucune-etkilerini-izlemeye-yonelik-merkezi-hayata-6e55ae96/"
   },
   {
    "id": "3031a8b3",
@@ -539,17 +550,6 @@
    "category": "teknoloji",
    "date": "2026-12-16T16:29:55+00:00",
    "url": "/haber/muthis-bir-organizasyon-gitex-2026-yapay-zeka-ekranlardan-cikip-sehirl-f51c022e/"
-  },
-  {
-   "id": "30bce4b3",
-   "title": "Hackintosh geri döndü: Snapdragon işlemcili Windows laptopta macOS 27 çalıştırıldı",
-   "summary": "macOS 27, Snapdragon işlemcili Windows laptopta doğrudan çalıştırıldı. Bu, Apple'ın Intel desteğini sonlandırmasının ardından Hackintosh'un geri dönüşüne dair ilk somut adım.",
-   "link": "https://www.donanimhaber.com/hackintosh-geri-dondu-windows-laptopta-macos-27-calistirildi--214279",
-   "image": "https://www.donanimhaber.com/images/images/haber/214279/1200x675hackintosh-geri-dondu-windows-laptopta-macos-27-calistirildi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-16T16:19:00+00:00",
-   "url": "/haber/hackintosh-geri-dondu-snapdragon-islemcili-windows-laptopta-macos-27-c-30bce4b3/"
   },
   {
    "id": "602d6a9a",
