@@ -1,16 +1,104 @@
 {
- "updated": "2026-12-16T15:31:23.342959+00:00",
+ "updated": "2026-12-16T16:01:05.536566+00:00",
  "items": [
   {
    "id": "17d71982",
    "title": "Tekneleri alabora olmuştu. Enes Selim'in cansız bedeni 9 gün sonra bulundu",
    "summary": "Arnavutköy'de 7 Aralık'ta teknelerinin batması sonucu kaybolan Enes Selim'in cansız bedeni bulundu.",
    "link": "https://www.ntv.com.tr/turkiye/tekneleri-alabora-olmustu-enes-selimin-cansiz-bedeni-9-gun-sonra-bulundu-1755853",
-   "image": "https://images.ntv.com.tr/images/80-660406-328704.jpg",
+   "image": "https://images.ntv.com.tr/images/AW855949_03-501801.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-16T15:29:56+00:00",
+   "date": "2026-12-16T16:00:07+00:00",
    "url": "/haber/tekneleri-alabora-olmustu-enes-selim-in-cansiz-bedeni-9-gun-sonra-bulu-17d71982/"
+  },
+  {
+   "id": "60790638",
+   "title": "Nvidia RTX 50 serisi rekor kırdı: Önceki üç nesli geride bırakıyor",
+   "summary": "GeForce RTX 50 serisi, piyasaya çıkışından sonraki ilk yılında Steam oyuncularının yüzde 10,1'ine ulaştı. Böylece son üç RTX neslini geride bırakarak Pascal'a yaklaştı.",
+   "link": "https://www.donanimhaber.com/nvidia-rtx-50-serisinden-rekor-en-hizli-benimsenen-2-seri--214280",
+   "image": "https://www.donanimhaber.com/images/images/haber/214280/1200x675nvidia-rtx-50-serisinden-rekor-en-hizli-benimsenen-2-seri.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-16T15:57:00+00:00",
+   "url": "/haber/nvidia-rtx-50-serisi-rekor-kirdi-onceki-uc-nesli-geride-birakiyor-60790638/"
+  },
+  {
+   "id": "f8ba3972",
+   "title": "Tarım ürünlerine zarar veren Etiyopya meyve sineği Yunanistan'da tespit edildi",
+   "summary": "Yunanistan'da, ilk kez tarım ürünlerine zarar veren Etiyopya meyve sineğinin tespit edildiği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/tarim-urunlerine-zarar-veren-etiyopya-meyve-sinegi-yunanistanda-tespit-edildi/4161724",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:53:59+00:00",
+   "url": "/haber/tarim-urunlerine-zarar-veren-etiyopya-meyve-sinegi-yunanistan-da-tespi-f8ba3972/"
+  },
+  {
+   "id": "9a07ba1c",
+   "title": "Jandarma arama kurtarma ekipleri, bir ayda 121 kişiyi kurtardı",
+   "summary": "Jandarma Genel Komutanlığına bağlı arama kurtarma ekiplerince bir ayda müdahale edilen 23 olayda 121 kişi kurtarıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/jandarma-arama-kurtarma-ekipleri-bir-ayda-121-kisiyi-kurtardi/4161710",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:45:45+00:00",
+   "url": "/haber/jandarma-arama-kurtarma-ekipleri-bir-ayda-121-kisiyi-kurtardi-9a07ba1c/"
+  },
+  {
+   "id": "2243527e",
+   "title": "Oracle'da 24 yıllık kritik güvenlik açığı bulundu",
+   "summary": "Oracle'da 24 yıldır varlığını sürdüren kritik açık, saldırganların herhangi bir hesaba giriş yapmadan veri tabanı sunucusunda işletim sistemi komutları çalıştırmasına imkan tanıyor.",
+   "link": "https://www.donanimhaber.com/oracle-da-24-yillik-kritik-guvenlik-acigi-bulundu--214283",
+   "image": "https://www.donanimhaber.com/images/images/haber/214283/1200x675oracle-da-24-yillik-kritik-guvenlik-acigi-bulundu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-16T15:36:00+00:00",
+   "url": "/haber/oracle-da-24-yillik-kritik-guvenlik-acigi-bulundu-2243527e/"
+  },
+  {
+   "id": "0d1e0cb5",
+   "title": "Apple ile Micron, ABD üretimi bellek çipleri için 8,5 milyar dolarlık anlaşmaya vardı",
+   "summary": "ABD'li teknoloji şirketleri Apple ile Micron Technology, ortaklıklarını genişleterek ABD'de bellek çipi üretimine yönelik yaklaşık 8,5 milyar dolarlık doğrudan finansal taahhüt içeren bir dizi stratejik anlaşmaya…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/apple-ile-micron-abd-uretimi-bellek-cipleri-icin-8-5-milyar-dolarlik-anlasmaya-vardi/4161702",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:35:21+00:00",
+   "url": "/haber/apple-ile-micron-abd-uretimi-bellek-cipleri-icin-8-5-milyar-dolarlik-a-0d1e0cb5/"
+  },
+  {
+   "id": "4de0a0a8",
+   "title": "Paris'teki UNESCO Genel Merkezi'nde \"Dünya Türk Dili Ailesi Günü\" ilk kez kutlandı",
+   "summary": "Fransa'nın başkenti Paris'teki Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO) Genel Merkezi'nde \"15 Aralık Dünya Türk Dili Ailesi Günü\" vesilesiyle ilk kez kutlama programı düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/kultur/paristeki-unesco-genel-merkezinde-dunya-turk-dili-ailesi-gunu-ilk-kez-kutlandi/4161701",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:34:23+00:00",
+   "url": "/haber/paris-teki-unesco-genel-merkezi-nde-dunya-turk-dili-ailesi-gunu-ilk-ke-4de0a0a8/"
+  },
+  {
+   "id": "eeb21907",
+   "title": "Balıkesir'de 4 büyüklüğünde deprem",
+   "summary": "Balıkesir'in Sındırgı ilçesinde saat 17.36'da 4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/balikesirde-4-buyuklugunde-deprem/4161699",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:31:22+00:00",
+   "url": "/haber/balikesir-de-4-buyuklugunde-deprem-eeb21907/"
+  },
+  {
+   "id": "1bc3b837",
+   "title": "İngiltere'de BBC'nin finansmanı için tüm hanelerden yıllık 150 sterlin alınacak",
+   "summary": "İngiltere Kültür Bakanı Lisa Nandy, BBC'nin finansmanı için 2028'den itibaren tüm hanelerden yıllık 150 sterlin, ödeme güçlüğü çeken ve indirim şartlarını karşılayan hanelerden ise yıllık 100 sterlin alınacağını…",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilterede-bbcnin-finansmani-icin-tum-hanelerden-yillik-150-sterlin-alinacak/4161694",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:29:07+00:00",
+   "url": "/haber/ingiltere-de-bbc-nin-finansmani-icin-tum-hanelerden-yillik-150-sterlin-1bc3b837/"
   },
   {
    "id": "9cdd568f",
@@ -55,6 +143,17 @@
    "category": "gundem",
    "date": "2026-12-16T15:09:54+00:00",
    "url": "/haber/hamas-gazze-baris-kurulunu-israil-in-ihlallerini-gormezden-gelmekle-su-5653bc68/"
+  },
+  {
+   "id": "886f54c8",
+   "title": "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
+   "summary": "Emine Erdoğan, Miami'deki G20 Liderler Zirvesi'nin dünya barışına, ülkelerin refahına ve gelecek nesillerin huzuruna hizmet etmesi temennisinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/emine-erdogandan-g20-liderler-zirvesine-iliskin-paylasim/4161670",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T15:07:43+00:00",
+   "url": "/haber/emine-erdogan-dan-g20-liderler-zirvesi-ne-iliskin-paylasim-886f54c8/"
   },
   {
    "id": "78a4abe5",
@@ -233,17 +332,6 @@
    "url": "/haber/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-pl-0340b0e0/"
   },
   {
-   "id": "45b4656d",
-   "title": "Polonya, bölgesel gerilimler karşısında sığınak altyapısını güçlendiriyor",
-   "summary": "Polonya, Rusya-Ukrayna Savaşı ve bölgesel güvenlik gerilimleri karşısında sığınakların inşası ve mevcut koruma yapılarının modernizasyonuna yönelik yatırımlarını sürdürüyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/polonya-bolgesel-gerilimler-karsisinda-siginak-altyapisini-guclendiriyor/4161598",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T14:28:38+00:00",
-   "url": "/haber/polonya-bolgesel-gerilimler-karsisinda-siginak-altyapisini-guclendiriy-45b4656d/"
-  },
-  {
    "id": "4bcbbd8f",
    "title": "Eski Mac'lere kritik güncelleme: Yüzlerce güvenlik açığı kapatıldı",
    "summary": "Apple, macOS Golden Gate 27.3 ile birlikte eski macOS sürümleri kullananlar için önemli bir güncelleme yayınladı. macOS Tahoe 26.7.4 ve macOS Sequoia 15.8.4, 200'den fazla güvenlik açığını gideriyor.",
@@ -253,28 +341,6 @@
    "category": "teknoloji",
    "date": "2026-12-16T14:28:00+00:00",
    "url": "/haber/eski-mac-lere-kritik-guncelleme-yuzlerce-guvenlik-acigi-kapatildi-4bcbbd8f/"
-  },
-  {
-   "id": "e3eda340",
-   "title": "Gazze'de diyaliz hastaları İsrail ablukası nedeniyle hayati tehlikeyle karşı karşıya",
-   "summary": "Ateşkese rağmen tıbbi malzeme kısıtlamasının sürdüğü Gazze'de diyaliz cihazlarının çalıştırılması ve sterilizasyonunda kullanılan sitrik asit tükenmek üzere; bu durum 683 böbrek yetmezliği hastasının hayatını tehdit…",
-   "link": "https://www.aa.com.tr/tr/dunya/gazzede-diyaliz-hastalari-israil-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya/4161581",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T14:22:26+00:00",
-   "url": "/haber/gazze-de-diyaliz-hastalari-israil-ablukasi-nedeniyle-hayati-tehlikeyle-e3eda340/"
-  },
-  {
-   "id": "0c975738",
-   "title": "AK Parti Balıkesir Milletvekili Canbey, AA \"Gazze üçlemesi\"nin önemini vurguladı",
-   "summary": "AK Parti Balıkesir Milletvekili Mustafa Canbey, Anadolu Ajansının İsrail'in Gazze'deki soykırımını belgeleyen üçlemesi \"Kanıt\", \"Tanık\" ve \"Sanık\" kitaplarının önemini vurgulayarak, Uluslararası Ceza Mahkemesine delil…",
-   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-balikesir-milletvekili-canbey-aa-gazze-uclemesinin-onemini-vurguladi/4161580",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T14:22:08+00:00",
-   "url": "/haber/ak-parti-balikesir-milletvekili-canbey-aa-gazze-uclemesi-nin-onemini-v-0c975738/"
   },
   {
    "id": "2e4f6499",
@@ -332,17 +398,6 @@
    "url": "/haber/yapay-zeka-sirketleri-rusya-nin-asker-toplama-girisimini-aciga-cikardi-d1ce7474/"
   },
   {
-   "id": "f7ae0eda",
-   "title": "Türkiye'nin F-35'leri \"hızlı bir şekilde\" alacak olması İsrail'in gündeminde",
-   "summary": "ABD Başkanı Donald Trump'ın Türkiye'nin F-35 savaş uçaklarını \"hızlı bir şekilde\" alacağını açıklaması, İsrail basınında gündem oldu.",
-   "link": "https://www.aa.com.tr/tr/dunya/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde-/4161543",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T14:16:24+00:00",
-   "url": "/haber/turkiye-nin-f-35-leri-hizli-bir-sekilde-alacak-olmasi-israil-in-gundem-f7ae0eda/"
-  },
-  {
    "id": "26c4f6cd",
    "title": "Türkiye’deki YouTube Premium aboneleri de artık uygulama simgelerini değiştirebiliyor",
    "summary": "Ücretli YouTube Premium abonelerine tanınan uygulama simgesini değiştirme imkanı artık geniş çapta sunuluyor. Çok sayıda farklı simgeyi test eden ancak şu anda yukarıdaki seçenekleri kullanıma açan şirket, özelliğe hem…",
@@ -385,17 +440,6 @@
    "category": "gundem",
    "date": "2026-12-16T14:00:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-turkiye-yi-dislayan-hicbir-politika-avrupa-da-ba-09628b40/"
-  },
-  {
-   "id": "298fe111",
-   "title": "Cumhurbaşkanı Erdoğan: Türkiye'nin küresel siyasetteki merkezi konumu bir nevi teyit edilmiş oldu",
-   "summary": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'yle ilgili, \"Türkiye'nin küresel siyasetteki merkezi konumu bir nevi teyit edilmiş oldu. Zirve, bizim açımızdan son derece başarılıydı.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-kuresel-siyasetteki-merkezi-konumu-bir-nevi-teyit-edilmis-oldu/4161405",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T13:59:52+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-turkiye-nin-kuresel-siyasetteki-merkezi-konumu-b-298fe111/"
   },
   {
    "id": "d8582ecf",
@@ -517,28 +561,6 @@
    "category": "teknoloji",
    "date": "2026-12-16T13:27:58+00:00",
    "url": "/haber/hava-kuvvetleri-komutani-orgeneral-rafet-dalkiran-katar-da-eurofighter-c3f7d241/"
-  },
-  {
-   "id": "af44bea8",
-   "title": "60 saniyede ekonomide bugün (16 Aralık 2026)",
-   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-16-aralik-2026/4161347",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T13:24:45+00:00",
-   "url": "/haber/60-saniyede-ekonomide-bugun-16-aralik-2026-af44bea8/"
-  },
-  {
-   "id": "b531d7e8",
-   "title": "60 saniyede bugün (16 Aralık 2026)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet’in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-16-aralik-2026/4161342",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T13:22:43+00:00",
-   "url": "/haber/60-saniyede-bugun-16-aralik-2026-b531d7e8/"
   },
   {
    "id": "850eb76f",
@@ -772,17 +794,6 @@
    "url": "/haber/galaxy-z-fold-7-aralik-guncellemesi-geldi-1e828362/"
   },
   {
-   "id": "112e2de9",
-   "title": "Redmi Note 18 serisi tanıtım tarihi açıklandı: İşte ilk detaylar",
-   "summary": "Xiaomi, Redmi Note 18 serisinin tanıtım tarihini açıkladı. 22 Aralık'ta Çin'de tanıtılacak ailede ilk kez Pro Max modeli yer alırken, batarya ve kamera detayları da ortaya çıktı.",
-   "link": "https://www.donanimhaber.com/redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar--214265",
-   "image": "https://www.donanimhaber.com/images/images/haber/214265/1200x675redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-16T12:03:00+00:00",
-   "url": "/haber/redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar-112e2de9/"
-  },
-  {
    "id": "8031ee5c",
    "title": "Land Rover Aralık 2026 Fiyat Listesi ve Güncel Kampanyalar",
    "summary": "Land Rover Aralık 2026 sıfır araç fiyatları ve kampanyalarını inceliyoruz. Range Rover, Defender ve Discovery güncel fiyatları, kampanyaları ve indirimleri Webtekno'da!",
@@ -825,17 +836,6 @@
    "category": "gundem",
    "date": "2026-12-16T11:45:42+00:00",
    "url": "/haber/saglik-bakanligi-8-bin-939-isci-alimi-yapacak-basvurular-ne-zaman-sart-3ab72f44/"
-  },
-  {
-   "id": "9fdb6655",
-   "title": "ABD'de süpersonik yolcu uçaklarına yönelik 50 yıllık yasak kalkıyor",
-   "summary": "ABD Kongresi, 1973'ten bu yana uygulanan karada süpersonik uçuş yasağını kaldıracak düzenlemeyi onayladı. Yeni kurallar, ses patlaması oluşturmayan yolcu uçaklarının önünü açabilir.",
-   "link": "https://www.donanimhaber.com/abd-de-supersonik-ucuslara-yonelik-50-yillik-yasak-kalkiyor--214263",
-   "image": "https://www.donanimhaber.com/images/images/haber/214263/1200x675abd-de-supersonik-ucuslara-yonelik-50-yillik-yasak-kalkiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-16T11:42:00+00:00",
-   "url": "/haber/abd-de-supersonik-yolcu-ucaklarina-yonelik-50-yillik-yasak-kalkiyor-9fdb6655/"
   },
   {
    "id": "f76533af",
