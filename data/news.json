@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:01:09.131388+00:00",
+ "updated": "2026-12-17T01:31:05.707923+00:00",
  "items": [
   {
    "id": "5809c29a",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-17T01:00:00+00:00",
+   "date": "2026-12-17T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-5809c29a/"
+  },
+  {
+   "id": "6ec60983",
+   "title": "Suudi Arabistan'ın doğu bölgesinde erken uyarı sistemi devreye alındı",
+   "summary": "Suudi Arabistan Sivil Savunma Müdürlüğü, ülkenin doğu bölgesi için erken uyarı sisteminin devreye alındığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-dogu-bolgesinde-erken-uyari-sistemi-devreye-alindi/4162087",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T01:07:56+00:00",
+   "url": "/haber/suudi-arabistan-in-dogu-bolgesinde-erken-uyari-sistemi-devreye-alindi-6ec60983/"
   },
   {
    "id": "a2f171c1",
@@ -77,6 +88,17 @@
    "category": "gundem",
    "date": "2026-12-16T22:49:18+00:00",
    "url": "/haber/bm-genel-kurulu-filistin-in-kendi-kaderini-tayin-etme-hakkini-9-a-kars-4388479c/"
+  },
+  {
+   "id": "7c38c570",
+   "title": "ABD'de sağlık harcamaları 2025'te 5,7 trilyon dolara yükseldi",
+   "summary": "ABD Medicare ve Medicaid Hizmetleri Merkezleri (CMS), ülkedeki ulusal sağlık harcamalarının 2025'te yüzde 7,6 artarak 5,7 trilyon dolara ulaştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-saglik-harcamalari-2025te-5-7-trilyon-dolara-yukseldi/4162056",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-16T22:25:27+00:00",
+   "url": "/haber/abd-de-saglik-harcamalari-2025-te-5-7-trilyon-dolara-yukseldi-7c38c570/"
   },
   {
    "id": "2df71f1d",
@@ -275,28 +297,6 @@
    "category": "gundem",
    "date": "2026-12-16T19:52:05+00:00",
    "url": "/haber/lubnan-da-hizbullah-destekcileri-beyrut-ta-bazi-yollari-trafige-kapata-cf9cb120/"
-  },
-  {
-   "id": "9acb2023",
-   "title": "Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
-   "summary": "TBMM Genel Kurulunda, Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçeleri kabul edildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanliginin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi/4161950",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T19:49:25+00:00",
-   "url": "/haber/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanliginin-2027-yili-9acb2023/"
-  },
-  {
-   "id": "6791a336",
-   "title": "Rusya'da yaklaşık 300 Amerikan şirketi faaliyetlerini sürdürüyor",
-   "summary": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkede yaklaşık 300 Amerikan şirketinin faaliyet gösterdiğini, Amerikan şirketlerinin yalnızca yüzde 17'sinin Rusya'dan ayrıldığını söyledi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-yaklasik-300-amerikan-sirketi-faaliyetlerini-surduruyor/4161940",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T19:46:15+00:00",
-   "url": "/haber/rusya-da-yaklasik-300-amerikan-sirketi-faaliyetlerini-surduruyor-6791a336/"
   },
   {
    "id": "cae6f3aa",
