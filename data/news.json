@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:31:05.707923+00:00",
+ "updated": "2026-12-17T02:01:06.121980+00:00",
  "items": [
   {
    "id": "5809c29a",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-17T01:30:00+00:00",
+   "date": "2026-12-17T02:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-5809c29a/"
+  },
+  {
+   "id": "7ba0d02e",
+   "title": "Ankara'da gece saatlerinde soğuk hava etkili oldu",
+   "summary": "Ankara genelinde gece saatlerinde etkili olan soğuk hava nedeniyle su birikintileri ve bazı parklardaki havuzlar dondu.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-gece-saatlerinde-soguk-hava-etkili-oldu/4162088",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T01:10:37+00:00",
+   "url": "/haber/ankara-da-gece-saatlerinde-soguk-hava-etkili-oldu-7ba0d02e/"
   },
   {
    "id": "6ec60983",
@@ -275,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-16T20:00:23+00:00",
    "url": "/haber/abd-de-stk-lerden-israil-in-alikoydugu-filistinli-doktor-ebu-safiyye-n-b87e4f26/"
-  },
-  {
-   "id": "9ad8ec52",
-   "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
-   "summary": "Google, \"13 yaşından küçük çocuklar için Gemini sohbet robotunu ve yapay zeka destekli arama özelliklerini ebeveynlerin onayını almadan varsayılan olarak etkinleştirdiği\" yönündeki iddiaları çözüme kavuşturmak üzere 1…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak/4161954",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-16T19:53:16+00:00",
-   "url": "/haber/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-ar-9ad8ec52/"
   },
   {
    "id": "cf9cb120",
