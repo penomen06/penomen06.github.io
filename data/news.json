@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-17T16:01:08.921533+00:00",
+ "updated": "2026-12-17T16:29:20.309188+00:00",
  "items": [
+  {
+   "id": "ae46f65f",
+   "title": "Cloudflare, 1.1.1.1'in gizlilik sözünü geri çekiyor",
+   "summary": "Cloudflare, 1.1.1.1'in gizlilik politikasında önemli bir değişikliğe gidiyor. Şirket, DNS sorgularının diğer verilerle birleştirilmesini yasaklayan taahhüdünü kaldıracak.",
+   "link": "https://www.donanimhaber.com/cloudflare-1-1-1-1-in-gizlilik-sozunu-geri-cekiyor--214342",
+   "image": "https://www.donanimhaber.com/images/images/haber/214342/1200x675cloudflare-1-1-1-1-in-gizlilik-sozunu-geri-cekiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-17T16:24:00+00:00",
+   "url": "/haber/cloudflare-1-1-1-1-in-gizlilik-sozunu-geri-cekiyor-ae46f65f/"
+  },
+  {
+   "id": "2c1dc471",
+   "title": "Quantum System yapay zeka sunucularını tanıttı",
+   "summary": "Yerli üretici Quantum System'in yapay zeka sunucusu ailesi 12 modelden oluşuyor. En güçlü model sekiz Nvidia H200 ile şirket içi dil modeli eğitimini hedefliyor.",
+   "link": "https://shiftdelete.net/quantum-system-yapay-zeka-sunucusu-gitex-h200",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/17/quantum-yapay-zeka-sunucusu-kapak-1712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-17T16:18:56+00:00",
+   "url": "/haber/quantum-system-yapay-zeka-sunucularini-tanitti-2c1dc471/"
+  },
+  {
+   "id": "8f4863fb",
+   "title": "Peru'da meydana gelen heyelanda 13 kişi hayatını kaybetti",
+   "summary": "Peru'nun orta-batısındaki heyelanda ilk belirlemelere göre 13 kişi yaşamını yitirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/peruda-meydana-gelen-heyelanda-13-kisi-hayatini-kaybetti/4163011",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T16:07:57+00:00",
+   "url": "/haber/peru-da-meydana-gelen-heyelanda-13-kisi-hayatini-kaybetti-8f4863fb/"
+  },
+  {
+   "id": "ec59e5ca",
+   "title": "Alman Silahlı Kuvvetlerinden Rheinmetall'e 1 milyar avroyu aşan mühimmat siparişi",
+   "summary": "Alman Silahlı Kuvvetlerinin (Bundeswehr), savunma sanayisi şirketi Rheinmetall'e 1 milyar avroyu aşan tutarda topçu mühimmatı siparişi verdiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/alman-silahli-kuvvetlerinden-rheinmetalle-1-milyar-avroyu-asan-muhimmat-siparisi/4163010",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T16:07:39+00:00",
+   "url": "/haber/alman-silahli-kuvvetlerinden-rheinmetall-e-1-milyar-avroyu-asan-muhimm-ec59e5ca/"
+  },
+  {
+   "id": "e646c15d",
+   "title": "Yeryüzü Avukatları Derneği, Yunanistan’ın Batı Trakya Türk Azınlığı'na yönelik hak ihlallerine ilişkin raporunu açıkladı",
+   "summary": "WOLAS, Batı Trakya Müslüman Türk Azınlığı'na yönelik hak ihlallerini hukuki belgeler, mahkeme kararları ve saha verileriyle incelediği \"Kimliğin İnkarı: Yunanistan’ın Batı Trakya Türk Azınlığına Yönelik Hak İhlalleri\"…",
+   "link": "https://www.aa.com.tr/tr/gundem/yeryuzu-avukatlari-dernegi-yunanistan-in-bati-trakya-turk-azinligina-yonelik-hak-ihlallerine-iliskin-raporunu-acikladi/4163007",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T16:04:15+00:00",
+   "url": "/haber/yeryuzu-avukatlari-dernegi-yunanistan-in-bati-trakya-turk-azinligi-na-e646c15d/"
+  },
+  {
+   "id": "8f15aa50",
+   "title": "Belçika'da geçici hükümet erken seçim sürecinin önünü açtı",
+   "summary": "Belçika'da geçici başbakanlık görevini sürdüren Bart De Wever, Federal Parlamento'nun kendiliğinden feshine ve erken seçimlere yol açacak Anayasa'da değişiklik yapılmasına yönelik çalışmalara başladıklarını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/belcikada-gecici-hukumet-erken-secim-surecinin-onunu-acti/4163006",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T16:03:23+00:00",
+   "url": "/haber/belcika-da-gecici-hukumet-erken-secim-surecinin-onunu-acti-8f15aa50/"
+  },
+  {
+   "id": "0a79e00a",
+   "title": "BMGK'de, BM Genel Sekreteri'nin yerine geçecek ismi belirlemek için yapılan oylamada uzlaşma sağlanamadı",
+   "summary": "Birleşmiş Milletler Güvenlik Konseyi (BMGK), Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres'in yerine geçecek ismi belirlemek için yapılan 11'inci oylamada da uzlaşmaya varamadı.",
+   "link": "https://www.aa.com.tr/tr/dunya/bmgkde-bm-genel-sekreterinin-yerine-gececek-ismi-belirlemek-icin-yapilan-oylamada-uzlasma-saglanamadi/4163004",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T16:01:26+00:00",
+   "url": "/haber/bmgk-de-bm-genel-sekreteri-nin-yerine-gececek-ismi-belirlemek-icin-yap-0a79e00a/"
+  },
   {
    "id": "dd6b57c8",
    "title": "Google Arama'da yeni dönem: Üç sayfadan sonra hesapla giriş yapmak gerekecek",
@@ -299,28 +376,6 @@
    "url": "/haber/codlean-dijital-fabrikasini-vr-ile-gezdik-8f47e3ea/"
   },
   {
-   "id": "3bc47846",
-   "title": "Kırmızı bültenle aranan organize suç örgütü üyesi Kerem Akarsu, İtalya'dan Türkiye'ye iade ediliyor",
-   "summary": "Kırmızı bültenle aranan yeni nesil organize suç örgütü üyesi Kerem Akarsu, yakalandığı İtalya'dan Türkiye'ye getiriliyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-aranan-organize-suc-orgutu-uyesi-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor/4162938",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T14:57:17+00:00",
-   "url": "/haber/kirmizi-bultenle-aranan-organize-suc-orgutu-uyesi-kerem-akarsu-italya-3bc47846/"
-  },
-  {
-   "id": "ba31fb94",
-   "title": "İsrail ordusu ateşkese rağmen Lübnan'ın güneyinde bir okulu patlayıcılarla yıktı",
-   "summary": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki Nebatiye vilayetine bağlı Rab es-Selasin beldesinde bir devlet okulunu patlayıcılarla havaya uçurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyinde-bir-okulu-patlayicilarla-yikti/4162933",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T14:47:32+00:00",
-   "url": "/haber/israil-ordusu-ateskese-ragmen-lubnan-in-guneyinde-bir-okulu-patlayicil-ba31fb94/"
-  },
-  {
    "id": "e8cb6caf",
    "title": "MEB Akademi başvuru sonuçları açıklandı",
    "summary": "MEB Akademi başvuru sonuçları e-Devlet girişiyle sorgulanabiliyor. Asıl listede olmak kayıt için yetmiyor; kayıt hakkı kazananlar 4 Şubat 2027'de ayrıca ilan edilecek.",
@@ -330,28 +385,6 @@
    "category": "teknoloji",
    "date": "2026-12-17T14:33:58+00:00",
    "url": "/haber/meb-akademi-basvuru-sonuclari-aciklandi-e8cb6caf/"
-  },
-  {
-   "id": "b8ef7970",
-   "title": "Arnavutköy'de 167 yetim aile için inşa edilecek Kardeş Aile Sosyal Konut Projesi'nin temeli atıldı",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığının Arnavutköy'de tahsis ettiği araziye 167 yetim aile için yapılacak \"Kardeş Aile Sosyal Konut Projesi\"nin temeli, Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir…",
-   "link": "https://www.aa.com.tr/tr/gundem/arnavutkoyde-167-yetim-aile-icin-insa-edilecek-kardes-aile-sosyal-konut-projesinin-temeli-atildi/4162918",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T14:32:03+00:00",
-   "url": "/haber/arnavutkoy-de-167-yetim-aile-icin-insa-edilecek-kardes-aile-sosyal-kon-b8ef7970/"
-  },
-  {
-   "id": "d769ceac",
-   "title": "İsrail'de Filistinli annelerin öldürülmesini savunan eski bakan, Savunma Bakanlığı Genel Müdürü olarak atandı",
-   "summary": "İsrail Savunma Bakanı Avigdor Liberman, aşırılıkçı fikirleriyle tanınan ve Filistinli annelerin öldürülmesini savunan eski bakan Ayelet Shaked'i Savunma Bakanlığı Genel Müdürü olarak atadı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-filistinli-annelerin-oldurulmesini-savunan-eski-bakan-savunma-bakanligi-genel-muduru-olarak-atandi/4162911",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T14:28:55+00:00",
-   "url": "/haber/israil-de-filistinli-annelerin-oldurulmesini-savunan-eski-bakan-savunm-d769ceac/"
   },
   {
    "id": "4b6b840e",
@@ -462,17 +495,6 @@
    "category": "gundem",
    "date": "2026-12-17T14:04:15+00:00",
    "url": "/haber/gazze-de-israil-in-evsiz-biraktigi-filistinli-aileler-cocuklarini-koru-7e637700/"
-  },
-  {
-   "id": "ef58a92d",
-   "title": "AB, İsrail'le ilişkilerde işgal altındaki Filistin topraklarını gasbeden yerleşimler konusunda ilerleme bekliyor",
-   "summary": "Avrupa Birliği Komisyonu Sözcüsü Anouar El Anouni, İsrail'in Batı Şeria'da 3 bin 104 yasa dışı konut planını onaylamasının ardından, AB'nin yerleşimler konusunda ilerleme beklediğini belirtti ancak kararın ikili…",
-   "link": "https://www.aa.com.tr/tr/dunya/ab-israille-iliskilerde-isgal-altindaki-filistin-topraklarini-gasbeden-yerlesimler-konusunda-ilerleme-bekliyor/4162855",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T13:55:31+00:00",
-   "url": "/haber/ab-israil-le-iliskilerde-isgal-altindaki-filistin-topraklarini-gasbede-ef58a92d/"
   },
   {
    "id": "02f974e4",
@@ -783,17 +805,6 @@
    "url": "/haber/laptop-sogutma-sistemi-oyun-performansini-nasil-etkiler-6ed95cff/"
   },
   {
-   "id": "d474d022",
-   "title": "KB5135566 0x800f081f hatasına çözüm geldi",
-   "summary": "KB5135566 0x800f081f hatası veren Windows 11 bilgisayarlar artık Windows Update üzerinden kendiliğinden onarılıyor. Onarım başlamazsa Ayarlar'daki Kurtarma bölümünden Windows'u dosyalarınızı silmeden yeniden…",
-   "link": "https://shiftdelete.net/windows-11-kb5135566-0x800f081f-hatasi-cozumu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/17/windows-11-kb5135566-kapak-1712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-17T11:54:46+00:00",
-   "url": "/haber/kb5135566-0x800f081f-hatasina-cozum-geldi-d474d022/"
-  },
-  {
    "id": "4fe8699d",
    "title": "İstanbul Havalimanı Avrupa'nın en yoğun havalimanı oldu",
    "summary": "İstanbul Havalimanı, günlük ortalama uçuşta Paris ve Madrid'i geride bırakarak Avrupa'nın zirvesine yerleşti. Sabiha Gökçen Havalimanı da ilk 10'da yer aldı.",
@@ -869,17 +880,6 @@
    "category": "gundem",
    "date": "2026-12-17T10:50:00+00:00",
    "url": "/haber/son-dakika-mugla-da-deprem-mi-oldu-az-once-deprem-mugla-da-nerede-oldu-fc454fba/"
-  },
-  {
-   "id": "5676d622",
-   "title": "Marvel, Avengers: Doomsday ile dibi gördü: Rotten Tomatoes puanı bugüne kadarki en düşüğü",
-   "summary": "Bu hafta sinemaseverlerle buluşacak olan Avengers: Doomsday, eleştirmenler tarafından adeta yerden yere vuruluyor. Rotten Tomatoes'ta en düşük puanı alan Marvel filmi oldu.",
-   "link": "https://www.donanimhaber.com/marvel-avengers-doomsday-ile-dibi-gordu-en-dusuk-puanli-film--214312",
-   "image": "https://www.donanimhaber.com/images/images/haber/214312/1200x675marvel-avengers-doomsday-ile-dibi-gordu-en-dusuk-puanli-film.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-17T10:44:00+00:00",
-   "url": "/haber/marvel-avengers-doomsday-ile-dibi-gordu-rotten-tomatoes-puani-bugune-k-5676d622/"
   },
   {
    "id": "89856a69",
