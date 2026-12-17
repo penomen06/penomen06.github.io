@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:01:26.571165+00:00",
+ "updated": "2026-12-17T11:31:06.065220+00:00",
  "items": [
   {
    "id": "5809c29a",
@@ -9,8 +9,118 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-17T11:00:00+00:00",
+   "date": "2026-12-17T11:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-5809c29a/"
+  },
+  {
+   "id": "d9d30cf5",
+   "title": "ABD Adalet Bakanlığı da yapay zeka destekli siber saldırıya uğradı",
+   "summary": "ABD Adalet Bakanlığı, Microsoft'un IIS güvenlik açığından yararlanan yapay zeka destekli bir siber saldırıya uğradı. Saldırıda federal çalışanların bazı verilerinin ele geçirildiği bildirildi.",
+   "link": "https://www.donanimhaber.com/abd-adalet-bakanligi-da-siber-saldiriya-ugradi--214321",
+   "image": "https://www.donanimhaber.com/images/images/haber/214321/1200x675abd-adalet-bakanligi-da-siber-saldiriya-ugradi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-17T11:25:00+00:00",
+   "url": "/haber/abd-adalet-bakanligi-da-yapay-zeka-destekli-siber-saldiriya-ugradi-d9d30cf5/"
+  },
+  {
+   "id": "e5051031",
+   "title": "Erdoğan S-400'ler konusunda Endonezya temasını doğruladı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'nden dönüşünde uçakta S-400'ler ve bağlantılı olarak F-35'lerle ilgili açıklamalar yaptı. Erdoğan, Rus yapımı füzeler konusunda Endonezya ile \"temasları olduğunu\"…",
+   "link": "https://www.bbc.com/turkce/articles/cmj6lj468plpo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc0f/live/94032740-f95f-11f1-86f1-6bc2a33d8627.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-17T11:12:46+00:00",
+   "url": "/haber/erdogan-s-400-ler-konusunda-endonezya-temasini-dogruladi-e5051031/"
+  },
+  {
+   "id": "d9c63d98",
+   "title": "AB ile Ukrayna arasında stratejik savunma sanayisi ortaklığı mutabakatı imzalandı",
+   "summary": "Avrupa Birliği (AB) ile Ukrayna arasında savunma sanayisinde işbirliğinin güçlendirilmesi amacıyla stratejik ortaklık mutabakat zaptı imzalandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-ile-ukrayna-arasinda-stratejik-savunma-sanayisi-ortakligi-mutabakati-imzalandi/4162637",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T11:12:23+00:00",
+   "url": "/haber/ab-ile-ukrayna-arasinda-stratejik-savunma-sanayisi-ortakligi-mutabakat-d9c63d98/"
+  },
+  {
+   "id": "c766b26f",
+   "title": "Avro Bölgesi'nde enflasyon enerji fiyatlarındaki yavaşlamayla kasımda yüzde 3,7'ye geriledi",
+   "summary": "Avro Bölgesi'nde yıllık enflasyon, enerji fiyatlarındaki artış hızının yavaşlamasının etkisiyle kasımda yüzde 3,7 oldu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/avro-bolgesinde-enflasyon-enerji-fiyatlarindaki-yavaslamayla-kasimda-yuzde-3-7ye-geriledi/4162635",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-17T11:10:17+00:00",
+   "url": "/haber/avro-bolgesi-nde-enflasyon-enerji-fiyatlarindaki-yavaslamayla-kasimda-c766b26f/"
+  },
+  {
+   "id": "8b9db95f",
+   "title": "Jeep Aralık 2026 Güncel Fiyatlar, İndirimler ve Kampanyalar",
+   "summary": "Jeep Aralık 2026 sıfır araç fiyatları ve kampanyaları! Jeep modellerinin güncel fiyatlarını, indirimleri, kredi ve fırsatlarını inceleyin.",
+   "link": "https://www.webtekno.com/jeep-aralik-2026-fiyat-indirim-kredi-kampanya-h230524.html",
+   "image": "https://imgrosetta.webtekno.com/file/669517/669517-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-17T11:10:14+00:00",
+   "url": "/haber/jeep-aralik-2026-guncel-fiyatlar-indirimler-ve-kampanyalar-8b9db95f/"
+  },
+  {
+   "id": "84856a04",
+   "title": "Eski Çalışanların İddiaları Ortalığı Karıştırdı: OpenAI ve Anthropic Hakkında Ağır Suçlamalar",
+   "summary": "Eski araştırmacılar, OpenAI ve Anthropic'in rekabette geri kalmamak için yapay zekâ güvenlik standartlarını esnettiğini iddia etti.",
+   "link": "https://www.webtekno.com/openai-ve-anthropic-hakkinda-agir-suclamalar-h230812.html",
+   "image": "https://imgrosetta.webtekno.com/file/703465/703465-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-17T11:09:54+00:00",
+   "url": "/haber/eski-calisanlarin-iddialari-ortaligi-karistirdi-openai-ve-anthropic-ha-84856a04/"
+  },
+  {
+   "id": "b1c84bf4",
+   "title": "Google, Gmail’de Büyük Tepki Çeken Kararından Vazgeçti!",
+   "summary": "Google geri adım atarak üçüncü taraf adresler için Gmail'de başka adresten gönderme özelliğini korudu ancak Gmailify ve POP desteğini bitiriyor.",
+   "link": "https://www.webtekno.com/google-gmail-buyuk-tepki-ceken-kararindan-vazgecti-h230803.html",
+   "image": "https://imgrosetta.webtekno.com/file/703432/703432-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-17T11:09:36+00:00",
+   "url": "/haber/google-gmail-de-buyuk-tepki-ceken-kararindan-vazgecti-b1c84bf4/"
+  },
+  {
+   "id": "9e97310e",
+   "title": "Böyle Şeyleri Özlemiştik: Maserati’den Tasarımda Şov Yapan Martı Kanatlı Yeni Süper Otomobil",
+   "summary": "Maserati, martı kanatlı kapılara ve Nettuno tabanlı yeni V8 motora sahip iddialı GT konsepti Tridente ile lüks segmentte güçlü bir dönüşe hazırlanıyor.",
+   "link": "https://www.webtekno.com/maserati-marti-kanatli-yeni-super-otomobil-h230798.html",
+   "image": "https://imgrosetta.webtekno.com/file/703420/703420-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-17T11:09:21+00:00",
+   "url": "/haber/boyle-seyleri-ozlemistik-maserati-den-tasarimda-sov-yapan-marti-kanatl-9e97310e/"
+  },
+  {
+   "id": "d214251f",
+   "title": "1972 And Dağları uçak kazasından sağ çıkanların hayat kurtaran kararları",
+   "summary": "Ekim 1972'de Uruguaylı bir rugby takımı, And Dağları'nın ücra bir bölgesinde mahsur kaldı. Sağ kurtulanlar yardım bulmak için yola çıkmadan önce dondurucu soğuğa ve açlık sınırındaki koşullara nasıl dayandıklarını…",
+   "link": "https://www.bbc.com/turkce/articles/cv5y11rw5j9ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f74d/live/49ba7950-f9f4-11f1-8fa1-a54610e984de.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-17T11:05:53+00:00",
+   "url": "/haber/1972-and-daglari-ucak-kazasindan-sag-cikanlarin-hayat-kurtaran-kararla-d214251f/"
+  },
+  {
+   "id": "997541ba",
+   "title": "Euro NCAP'ten 2 yıldız alan elektrikli Twingo ortalığı karıştırdı: Renault'dan savunma",
+   "summary": "Euro NCAP testlerinden yalnızca 2 yıldız alan yeni Renault Twingo için Fransız üreticiden dikkat çeken açıklama geldi. Renault, düşük puanın arkasındaki bilinçli tercihi açıkladı.",
+   "link": "https://www.donanimhaber.com/euro-ncap-ten-2-yildiz-alan-elektrikli-twingo-ortaligi-karistirdi--214320",
+   "image": "https://www.donanimhaber.com/images/images/haber/214320/1200x675euro-ncap-ten-2-yildiz-alan-elektrikli-twingo-ortaligi-karistirdi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-17T11:02:00+00:00",
+   "url": "/haber/euro-ncap-ten-2-yildiz-alan-elektrikli-twingo-ortaligi-karistirdi-rena-997541ba/"
   },
   {
    "id": "7fb70ca9",
@@ -244,17 +354,6 @@
    "url": "/haber/sarp-yamactaki-zeytinlige-200-metrelik-teleferik-hattiyla-ulasiyor-37865c2c/"
   },
   {
-   "id": "fc70ae1a",
-   "title": "AYM, hisseli arazilerin fiili kullanıma göre müstakil hale getirilmesini sağlayan ibareyi iptal etti",
-   "summary": "Anayasa Mahkemesi (AYM), hisseli arsa ve arazilerin fiili kullanım esasına göre idare tarafından müstakil hale getirilebilmesini öngören düzenlemeyi Anayasa'ya aykırı bularak iptal etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/aym-hisseli-arazilerin-fiili-kullanima-gore-mustakil-hale-getirilmesini-saglayan-ibareyi-iptal-etti/4162508",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T10:04:29+00:00",
-   "url": "/haber/aym-hisseli-arazilerin-fiili-kullanima-gore-mustakil-hale-getirilmesin-fc70ae1a/"
-  },
-  {
    "id": "04d1ff94",
    "title": "YİTED Balıkesir'de yapay zeka için kuruldu",
    "summary": "Sanayi, akademi ve gençleri yapay zeka projelerinde buluşturmayı hedefleyen dernek, kurucu ekibinde akademisyenleri ve iş insanlarını bir araya getiriyor.",
@@ -286,17 +385,6 @@
    "category": "teknoloji",
    "date": "2026-12-17T10:02:00+00:00",
    "url": "/haber/gta-6-da-ilginc-hata-ultimate-edition-ogeleri-kayboluyor-d08be445/"
-  },
-  {
-   "id": "20013c02",
-   "title": "Trump ile Eisenkot, salı günü ABD'de bir araya gelecek",
-   "summary": "ABD Başkanı Donald Trump ile İsrail Başbakanı Gadi Eisenkot, 22 Aralık Salı günü bir araya gelecek.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-ile-eisenkot-sali-gunu-abdde-bir-araya-gelecek/4162499",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-17T10:01:31+00:00",
-   "url": "/haber/trump-ile-eisenkot-sali-gunu-abd-de-bir-araya-gelecek-20013c02/"
   },
   {
    "id": "5d4d8ef8",
@@ -1003,28 +1091,6 @@
    "url": "/haber/yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti-6690a028/"
   },
   {
-   "id": "9e1afde5",
-   "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
-   "summary": "OpenAI'ın GPT-6.3 Astra modeli, akıllı telefon ekranını görmeden yalnızca kullanıcının başparmak hareketlerini analiz ederek telefon şifrelerini tahmin etmeyi başardı.",
-   "link": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
-   "image": "https://www.donanimhaber.com/images/images/haber/214299/1200x675gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-16T20:05:00+00:00",
-   "url": "/haber/gpt-6-3-astra-telefon-sifresini-yalnizca-parmak-hareketlerinden-tahmin-9e1afde5/"
-  },
-  {
-   "id": "cae6f3aa",
-   "title": "Apex Legends filmi geliyor: Kimin çekeceği belli oldu",
-   "summary": "Son yılların en popüler battle royale oyunlarından Apex Legends sinemaya uyarlanıyor. Electronic Arts, bu sevilen oyunun filmini çekmesi için dikkat çekici bir yönetmenle anlaştı.",
-   "link": "https://www.donanimhaber.com/apex-legends-filmi-geliyor--214294",
-   "image": "https://www.donanimhaber.com/images/images/haber/214294/1200x675apex-legends-filmi-geliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-16T19:45:00+00:00",
-   "url": "/haber/apex-legends-filmi-geliyor-kimin-cekecegi-belli-oldu-cae6f3aa/"
-  },
-  {
    "id": "48ff722c",
    "title": "Hrant Dink cinayetinde yeni raporlar: Aile ve avukatlar Ogün Samast'ın rolünü sorguluyor",
    "summary": "Gazeteci ve yazar Hrant Dink'in 19 Ocak 2007'de öldürülmesine ilişkin yeni bulgular içeren iki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu. Dink ailesi, avukatları ve bağımsız araştırma şirketlerinin…",
@@ -1045,17 +1111,6 @@
    "category": "gundem",
    "date": "2026-12-16T16:09:10+00:00",
    "url": "/haber/avrupa-birligi-nin-made-in-eu-tasarisina-turkiye-den-ne-tepki-verildi-3e1e243d/"
-  },
-  {
-   "id": "e5051031",
-   "title": "Erdoğan S-400'ler konusunda Endonezya temasını doğruladı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, G20 Liderler Zirvesi'nden dönüşünde uçakta S-400'ler ve bağlantılı olarak F-35'lerle ilgili açıklamalar yaptı. Erdoğan, Rus yapımı füzeler konusunda Endonezya ile \"temasları olduğunu\"…",
-   "link": "https://www.bbc.com/turkce/articles/cmj6lj468plpo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bc0f/live/94032740-f95f-11f1-86f1-6bc2a33d8627.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-16T14:59:45+00:00",
-   "url": "/haber/erdogan-s-400-ler-konusunda-endonezya-temasini-dogruladi-e5051031/"
   },
   {
    "id": "8d9eedcf",
@@ -1100,50 +1155,6 @@
    "category": "teknoloji",
    "date": "2026-12-16T14:17:33+00:00",
    "url": "/haber/abd-de-4-eyalet-yapay-zeka-sirketlerine-dava-acti-para-cezasindan-cok-80ebf895/"
-  },
-  {
-   "id": "a474616e",
-   "title": "Apple, App Store’da Grup Aboneliklerini Kullanıma Sundu",
-   "summary": "Apple, App Store'da tek seferde 100 kişiye kadar ekip aboneliği satın alıp yönetmeyi sağlayan Group Purchases özelliğini kullanıma sundu.",
-   "link": "https://www.webtekno.com/apple-app-store-grup-aboneliklerini-kullanima-sundu-h230779.html",
-   "image": "https://imgrosetta.webtekno.com/file/703363/703363-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-16T14:17:21+00:00",
-   "url": "/haber/apple-app-store-da-grup-aboneliklerini-kullanima-sundu-a474616e/"
-  },
-  {
-   "id": "d2d2e4b4",
-   "title": "Spotify Profil Tasarımı Değişiyor: İşte Yeni Özel Mesajlaşma ve Paylaşım Butonları!",
-   "summary": "Spotify, kullanıcı profillerini ortalanmış yeni düzen, özel mesajlaşma ve paylaşım butonlarıyla baştan tasarlıyor.",
-   "link": "https://www.webtekno.com/spotify-profil-tasarimi-degisiyor-h230773.html",
-   "image": "https://imgrosetta.webtekno.com/file/703337/703337-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-16T14:17:12+00:00",
-   "url": "/haber/spotify-profil-tasarimi-degisiyor-iste-yeni-ozel-mesajlasma-ve-paylasi-d2d2e4b4/"
-  },
-  {
-   "id": "0c89d6a4",
-   "title": "Meta'nın Yapay Zekâsı Muse İçin Windows Uygulaması Yayınlandı",
-   "summary": "Meta, Muse için x64 ve ARM64 destekli yerel Windows masaüstü uygulamasını Microsoft Store üzerinden kullanıma sundu.",
-   "link": "https://www.webtekno.com/meta-muse-windows-uygulamasi-yayinlandi-h230770.html",
-   "image": "https://imgrosetta.webtekno.com/file/703300/703300-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-16T13:41:44+00:00",
-   "url": "/haber/meta-nin-yapay-zekasi-muse-icin-windows-uygulamasi-yayinlandi-0c89d6a4/"
-  },
-  {
-   "id": "4e827975",
-   "title": "Tek Kan Örneğiyle 100’e Yakın Kanser Türünü Tarayan Galleri Testine FDA Onayı Geldi (Peki Uzmanlar Neden İkiye Bölündü?)",
-   "summary": "ABD Gıda ve İlaç Dairesi (FDA), tek bir kan örneğiyle 100’e yakın kanser türünü tarayabilen Galleri testine onay verdi. Ancak erken teşhis konusunda umut veren testin klinik araştırmalarda kanser vakalarının önemli bir…",
-   "link": "https://www.webtekno.com/fda-galleri-kanser-kan-testi-onayi-h230767.html",
-   "image": "https://imgrosetta.webtekno.com/file/703342/703342-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-16T13:41:35+00:00",
-   "url": "/haber/tek-kan-ornegiyle-100-e-yakin-kanser-turunu-tarayan-galleri-testine-fd-4e827975/"
   },
   {
    "id": "67dd66f2",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-15T17:11:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-tum-ulkeleri-barisin-tesisine-yonelik-calismalar-8bd9724d/"
-  },
-  {
-   "id": "dbaa1280",
-   "title": "'Acun Ilıcalı'nın beyin takımı ve profesör': Hull City imkansızlıkları nasıl alt üst ediyor?",
-   "summary": "Hull City'nin Tottenham'ı yenerek altıncı sıraya yükselmesinin ardından, BBC Spor Servisi, Kaplanlar'ın Premier Lig'e yükseldiklerinden beri nasıl beklentilerin aksine bir performans sergilediklerini inceliyor.",
-   "link": "https://www.bbc.com/turkce/articles/c62e89x37g4wo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6ab6/live/388b3a10-f649-11f1-998e-cbcd9eefb829.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-15T10:42:48+00:00",
-   "url": "/haber/acun-ilicali-nin-beyin-takimi-ve-profesor-hull-city-imkansizliklari-na-dbaa1280/"
   }
  ]
 }
