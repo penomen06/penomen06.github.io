@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18T04:31:09.933749+00:00",
+ "updated": "2026-12-18T05:01:03.846932+00:00",
  "items": [
+  {
+   "id": "89dc2088",
+   "title": "Şarj istasyonu ayağınıza geliyor! Türkiye'de geliştirilen ChargeBot",
+   "summary": "Türkiye'de geliştirilen otonom şarj robotu ChargeBot, elektrikli otomobillerin ayağına 80 kW'a kadar hızlı şarj hizmeti getiriyor. Peki, bu teknoloji nasıl çalışıyor ve ne gibi avantajlar sunuyor?",
+   "link": "https://www.donanimhaber.com/sarj-istasyonu-ayaginiza-geliyor-chargebot-u-konustuk--214349",
+   "image": "https://www.donanimhaber.com/images/images/haber/214349/1200x675sarj-istasyonu-ayaginiza-geliyor-chargebot-u-konustuk.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-18T05:00:11+00:00",
+   "url": "/haber/sarj-istasyonu-ayaginiza-geliyor-turkiye-de-gelistirilen-chargebot-89dc2088/"
+  },
   {
    "id": "b38dd757",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 18 Aralık 2026",
@@ -9,8 +20,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-18T04:30:00+00:00",
+   "date": "2026-12-18T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b38dd757/"
+  },
+  {
+   "id": "569f7444",
+   "title": "Samsung ABD'de üç yeni çip fabrikası kuracak",
+   "summary": "Yatırımın 75 milyar doları Teksas'ın Taylor kentindeki üç yeni tesise ayrılıyor. Fabrikalar, yapay zeka çipleri için kritik olan HBM bellek katmanlarını da üretecek.",
+   "link": "https://shiftdelete.net/samsung-abd-teksas-uc-yeni-cip-fabrikasi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/samsung-taylor-cip-fabrikasi-kapak-1812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-18T04:41:02+00:00",
+   "url": "/haber/samsung-abd-de-uc-yeni-cip-fabrikasi-kuracak-569f7444/"
   },
   {
    "id": "749d0fc4",
@@ -629,17 +651,6 @@
    "url": "/haber/pentagon-askeri-yapay-zeka-altyapisi-icin-50-milyar-dolar-istiyor-b33a61c9/"
   },
   {
-   "id": "ae46f65f",
-   "title": "Cloudflare, 1.1.1.1'in gizlilik sözünü geri çekiyor",
-   "summary": "Cloudflare, 1.1.1.1'in gizlilik politikasında önemli bir değişikliğe gidiyor. Şirket, DNS sorgularının diğer verilerle birleştirilmesini yasaklayan taahhüdünü kaldıracak.",
-   "link": "https://www.donanimhaber.com/cloudflare-1-1-1-1-in-gizlilik-sozunu-geri-cekiyor--214342",
-   "image": "https://www.donanimhaber.com/images/images/haber/214342/1200x675cloudflare-1-1-1-1-in-gizlilik-sozunu-geri-cekiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-17T16:24:00+00:00",
-   "url": "/haber/cloudflare-1-1-1-1-in-gizlilik-sozunu-geri-cekiyor-ae46f65f/"
-  },
-  {
    "id": "2c1dc471",
    "title": "Quantum System yapay zeka sunucularını tanıttı",
    "summary": "Yerli üretici Quantum System'in yapay zeka sunucusu ailesi 12 modelden oluşuyor. En güçlü model sekiz Nvidia H200 ile şirket içi dil modeli eğitimini hedefliyor.",
@@ -660,17 +671,6 @@
    "category": "gundem",
    "date": "2026-12-17T15:56:33+00:00",
    "url": "/haber/kirmizi-bultenle-aranan-suc-orgutu-uyesi-italya-dan-turkiye-ye-getiril-2276cf2d/"
-  },
-  {
-   "id": "297b7ec7",
-   "title": "TSMC Teksas'ta 2 nm çip fabrikası kuruyor",
-   "summary": "TSMC Teksas fabrikası, şirketin ABD'deki üçüncü üretim yeri olacak ve 2.000'den fazla kişiye doğrudan iş sağlayacak. Arazi alımı başladı, ekipman siparişleri verildi.",
-   "link": "https://shiftdelete.net/tsmc-teksas-2nm-fabrika-brazos-county-22-6-milyar-dolar",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/17/tsmc-teksas-2nm-fabrika-kapak-1712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-17T15:46:20+00:00",
-   "url": "/haber/tsmc-teksas-ta-2-nm-cip-fabrikasi-kuruyor-297b7ec7/"
   },
   {
    "id": "1bac4e2f",
