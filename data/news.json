@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:01:11.581210+00:00",
+ "updated": "2026-12-18T23:31:02.107672+00:00",
  "items": [
   {
    "id": "9286eba6",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-18T23:00:00+00:00",
+   "date": "2026-12-18T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9286eba6/"
+  },
+  {
+   "id": "51ab3f19",
+   "title": "ABD'de sigorta şirketi CEO'su cinayetinin zanlısı Luigi Mangione'ye 35 yıl hapis cezası",
+   "summary": "Luigi Mangione, UnitedHealthcare yöneticisi Brian Thompson'ı takip ederek öldürmekten 35 yıldan fazla hapis cezasına çarptırıldı. 28 yaşındaki Mangione, ABD'de artan sağlık hizmetleri maliyetlerine ilişkin tartışmaların…",
+   "link": "https://www.bbc.com/turkce/articles/cknv4vzry8pmo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc3/live/dc891360-fb37-11f1-92f7-d98120b0a54f.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-18T23:20:02+00:00",
+   "url": "/haber/abd-de-sigorta-sirketi-ceo-su-cinayetinin-zanlisi-luigi-mangione-ye-35-51ab3f19/"
+  },
+  {
+   "id": "aec843bf",
+   "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+   "summary": "Claude yapay zeka modellerinin geliştiricisi Anthropic'in piyasa değeri, hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıktı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-/4164316",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-18T23:04:47+00:00",
+   "url": "/haber/anthropic-in-piyasa-degeri-2-trilyon-dolari-asti-aec843bf/"
+  },
+  {
+   "id": "80ecaa2d",
+   "title": "Trump, hiçbir ülkeye ticaret açığı vermek istemediklerini söyledi",
+   "summary": "ABD Başkanı Donald Trump, Güney Kore Devlet Başkanı Lee Jae Myung ile bu ülkeye verdikleri ticaret açığını görüşeceklerini belirterek, hiçbir ülkeye açık vermek istemediklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-hicbir-ulkeye-ticaret-acigi-vermek-istemediklerini-soyledi/4164315",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-18T23:02:08+00:00",
+   "url": "/haber/trump-hicbir-ulkeye-ticaret-acigi-vermek-istemediklerini-soyledi-80ecaa2d/"
   },
   {
    "id": "445656ec",
@@ -365,17 +398,6 @@
    "url": "/haber/amed-sportif-faaliyetler-sahasinda-goztepe-yi-maglup-etti-26d6ddbb/"
   },
   {
-   "id": "55b1eb51",
-   "title": "Fenerbahçe, Kasımpaşa'ya 2 puan bıraktı",
-   "summary": "Trendyol Süper Lig'in 16. haftasında Kasımpaşa'ya konuk olan Fenerbahçe, rakibiyle golsüz berabere kalarak 2 puan yitirdi.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-kasimpasaya-2-puan-birakti/4164203",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-18T18:57:13+00:00",
-   "url": "/haber/fenerbahce-kasimpasa-ya-2-puan-birakti-55b1eb51/"
-  },
-  {
    "id": "957fbacd",
    "title": "Huawei’den büyük hedef: 2027'de 2 milyon AI çipi üretecek",
    "summary": "Huawei, 2027'de yapay zeka çipi sevkiyatını 2 milyon adedin üzerine çıkarmayı hedefliyor. Ancak Çin'deki üretim ve bellek sıkıntısı bu planı sekteye uğratabilir.",
@@ -396,17 +418,6 @@
    "category": "gundem",
    "date": "2026-12-18T18:42:58+00:00",
    "url": "/haber/11-ilde-uyusturucu-operasyonunda-98-gozalti-900-milyon-liralik-mal-var-ad535f14/"
-  },
-  {
-   "id": "fa9a0067",
-   "title": "Trabzonspor, sahasında Galatasaray MCT Technic'i mağlup etti",
-   "summary": "Türkiye Sigorta Basketbol Süper Ligi'nin 12. haftasında Trabzonspor, sahasında Galatasaray MCT Technic'i 80-78 yenerek ligde 5 maç aradan sonra galibiyet aldı.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-sahasinda-galatasaray-mct-technici-maglup-etti/4164189",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-18T18:42:25+00:00",
-   "url": "/haber/trabzonspor-sahasinda-galatasaray-mct-technic-i-maglup-etti-fa9a0067/"
   },
   {
    "id": "dc1ff7fe",
@@ -1100,17 +1111,6 @@
    "category": "gundem",
    "date": "2026-12-18T07:55:00+00:00",
    "url": "/haber/gazze-de-33-gunluk-bir-bebek-soguktan-hayatini-kaybetti-65e61cf4/"
-  },
-  {
-   "id": "9d585b67",
-   "title": "'Siber güvenlikte kaos dönemi başladı': Bir yapay zeka aracı siber saldırıları nasıl hızlandırıyor?",
-   "summary": "Hacker saldırılarındaki benzeri görülmemiş küresel artışta hiçbir sektör güvende görünmüyor. Büyük markalar, seyahat ve ulaşım şirketleri, finans ve sağlık kuruluşları, hatta siber güvenlik şirketleri de saldırıların…",
-   "link": "https://www.bbc.com/turkce/articles/cw4gnnr8r5rvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bb2b/live/1603a4a0-fab8-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-18T07:46:41+00:00",
-   "url": "/haber/siber-guvenlikte-kaos-donemi-basladi-bir-yapay-zeka-araci-siber-saldir-9d585b67/"
   },
   {
    "id": "3221d91f",
