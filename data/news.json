@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:30:56.879749+00:00",
+ "updated": "2026-12-18T03:01:06.904039+00:00",
  "items": [
   {
    "id": "b38dd757",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-18T02:30:00+00:00",
+   "date": "2026-12-18T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b38dd757/"
   },
   {
@@ -99,6 +99,17 @@
    "category": "gundem",
    "date": "2026-12-17T22:56:07+00:00",
    "url": "/haber/abd-de-ulkeye-gelenlerden-daha-fazla-kisi-ayrildi-nufus-artisi-yavasla-a8cdcb14/"
+  },
+  {
+   "id": "c626d1e3",
+   "title": "Trabzonspor, UEFA Konferans Liginde son 16 turuna yükseldi",
+   "summary": "Trabzonspor, UEFA Konferans Ligi’nde Kızılyıldız’a 2-1 yenilmesine rağmen doğrudan son 16 turuna yükseldi.",
+   "link": "https://www.trthaber.com/haber/spor/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi-967002.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/trabzonspr-2511735.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-17T22:12:00+00:00",
+   "url": "/haber/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi-c626d1e3/"
   },
   {
    "id": "17baa239",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-16T08:17:00+00:00",
    "url": "/haber/fahis-fiyat-ve-stokculugun-cezasi-27-7-milyon-liraya-cikiyor-ee87149b/"
-  },
-  {
-   "id": "29b020a9",
-   "title": "Yapay zeka çağının kaygıları 2026'nın yılın kelimelerine yön verdi",
-   "summary": "Dünyanın önde gelen sözlük kurumlarının 2026 yılı için belirlediği \"yılın kelimeleri\", yapay zeka teknolojilerinin hızla yaygınlaşmasıyla birlikte artan toplumsal endişeleri ve insanın teknoloji karşısındaki konumuna…",
-   "link": "https://www.trthaber.com/haber/dunya/yapay-zeka-caginin-kaygilari-2026nin-yilin-kelimelerine-yon-verdi-966750.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2340000/yapay-zeka-2341213.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-16T08:03:00+00:00",
-   "url": "/haber/yapay-zeka-caginin-kaygilari-2026-nin-yilin-kelimelerine-yon-verdi-29b020a9/"
   },
   {
    "id": "8bd9724d",
