@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:30:56.581439+00:00",
+ "updated": "2026-12-19T22:01:04.637189+00:00",
  "items": [
   {
    "id": "d23b845e",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T21:30:00+00:00",
+   "date": "2026-12-19T22:00:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "6a0fb6b3",
+   "title": "Van Muradiye'de 5,7 büyüklüğünde deprem",
+   "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-1756344",
+   "image": "https://images.ntv.com.tr/images/mainart-son-dakika-haber-520714.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T21:58:04+00:00",
+   "url": "/haber/van-muradiye-de-5-7-buyuklugunde-deprem-6a0fb6b3/"
+  },
+  {
+   "id": "197772fc",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-19T21:49:00+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-197772fc/"
   },
   {
    "id": "355386f4",
@@ -673,17 +695,6 @@
    "url": "/haber/spor-arabalarin-fren-kaliperleri-neden-renkli-aa3fa1f3/"
   },
   {
-   "id": "1e7f1c1b",
-   "title": "Bahçeli: MHP 15. Olağan Büyük Kongresi 7 Şubat'ta yapılacak",
-   "summary": "MHP Genel Başkanı Devlet Bahçeli, 15. Olağan Büyük Kongresi'nin 7 Şubat 2027'de yapılacağını bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/bahceli-15-olagan-buyuk-kongresi-7-subatta-yapilacak-1756267",
-   "image": "https://images.ntv.com.tr/images/bahcelidevletbahçeli-681529(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T12:57:15+00:00",
-   "url": "/haber/bahceli-mhp-15-olagan-buyuk-kongresi-7-subat-ta-yapilacak-1e7f1c1b/"
-  },
-  {
    "id": "384dd5c3",
    "title": "Kayıp Malezya uçağının esrarı enkaz bulunursa çözülebilecek mi?",
    "summary": "Malaysia Havayolları'na ait uçak 2014'te kayboldu ve hala en büyük havacılık gizemlerinden biri. Pekti, enkaz bulunsa bile ne olduğuna dair bir şey öğrenebilir miyiz?",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-18T12:41:00+00:00",
    "url": "/haber/ab-uyesi-ulkeler-made-in-eu-kriterlerini-iceren-duzenlemede-anlasamadi-060119f5/"
-  },
-  {
-   "id": "218a1ff5",
-   "title": "Cuma hutbesinde dezenformasyon uyarısı",
-   "summary": "Diyanet İşleri Başkanlığı tarafından bu haftaki cuma namazında okunan hutbede, dijital dünyada hızla yayılan dezenformasyon, yalan haber ve bilgi kirliliğine dikkat çekilerek, vatandaşlara sosyal medyada karşılaştıkları…",
-   "link": "https://www.trthaber.com/haber/gundem/cuma-hutbesinde-dezenformasyon-uyarisi-967087.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2068000/ayasofya-namaz-aa-2068943.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-18T12:28:00+00:00",
-   "url": "/haber/cuma-hutbesinde-dezenformasyon-uyarisi-218a1ff5/"
   },
   {
    "id": "e45f67df",
