@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-19T14:01:06.231001+00:00",
+ "updated": "2026-12-19T14:30:57.360828+00:00",
  "items": [
+  {
+   "id": "d88eafb9",
+   "title": "Bulut oyunlarında HDR10+ devri GeForce NOW ile başlıyor",
+   "summary": "Samsung ve NVIDIA, 2027'nin ilk yarısında HDR10+ GAMING ve HDR10+ ADAPTIVE teknolojilerini GeForce NOW'a getiriyor. Böylece GeForce NOW, bu formatları destekleyen ilk bulut oyun hizmeti olacak.",
+   "link": "https://www.donanimhaber.com/bulut-oyunlarinda-hdr10-devri-geforce-now-ile-basliyor--214423",
+   "image": "https://www.donanimhaber.com/images/images/haber/214423/1200x675bulut-oyunlarinda-hdr10-devri-geforce-now-ile-basliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-19T14:30:00+00:00",
+   "url": "/haber/bulut-oyunlarinda-hdr10-devri-geforce-now-ile-basliyor-d88eafb9/"
+  },
+  {
+   "id": "00a097f6",
+   "title": "Dışişleri Bakanı Fidan, 17. Büyükelçiler Konferansı'nda katılımcılara hitap etti",
+   "summary": "Dışişleri Bakanı Hakan Fidan, Antalya'da düzenlenen 17. Büyükelçiler Konferansı'nda genel değerlendirme toplantısında hitapta bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-17-buyukelciler-konferansinda-katilimcilara-hitap-etti/4164654",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T14:20:09+00:00",
+   "url": "/haber/disisleri-bakani-fidan-17-buyukelciler-konferansi-nda-katilimcilara-hi-00a097f6/"
+  },
+  {
+   "id": "1e2575cb",
+   "title": "Anthropic, Claude ile LLM eğitimini kısıtlıyor",
+   "summary": "Yeni Opus modeli tokenizer, mimari ve optimizer gibi ön eğitim çalışmalarını durduracak. Engeller tüm kullanıcılara varsayılan olarak uygulanacak, iş daha eski bir Claude modeline aktarılacak.",
+   "link": "https://shiftdelete.net/anthropic-claude-llm-on-egitim-engeli",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/anthropic-claude-llm-egitimi-kapak-1912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-19T14:09:50+00:00",
+   "url": "/haber/anthropic-claude-ile-llm-egitimini-kisitliyor-1e2575cb/"
+  },
+  {
+   "id": "93ebf9a7",
+   "title": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+   "summary": "Gelecek yıl için enerji verimliliğinde uygulanacak destek bedeli üst limiti, Verimlilik Artırıcı Proje Destek Programında 34 milyon 632 bin 551 liraya, Enerji ve Karbon Azaltım Destek Programı'nda 23 milyon 88 bin 366…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu/4164647",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T14:00:21+00:00",
+   "url": "/haber/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-93ebf9a7/"
+  },
   {
    "id": "073f8110",
    "title": "Redmi Note 18 Pro Max, 10.080 mAh'lik dev bataryayla geliyor",
@@ -11,6 +55,39 @@
    "category": "teknoloji",
    "date": "2026-12-19T14:00:00+00:00",
    "url": "/haber/redmi-note-18-pro-max-10-080-mah-lik-dev-bataryayla-geliyor-073f8110/"
+  },
+  {
+   "id": "54f591c0",
+   "title": "El Nino'nun etkisiyle atmosferdeki karbondioksit artış hızı rekor seviyeye ulaştı",
+   "summary": "Bilim insanları, süper El Nino hava olayı ve iklim değişikliğinin etkisiyle atmosferdeki karbondioksit birikim hızının son 10 yılın ortalamasının yaklaşık iki katına çıktığını belirledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-seviyeye-ulasti/4164644",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T13:56:46+00:00",
+   "url": "/haber/el-nino-nun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-rekor-sevi-54f591c0/"
+  },
+  {
+   "id": "be2941b5",
+   "title": "KKTC Meclisi'nin yeni dönem milletvekilleri yemin ederek göreve başladı",
+   "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde (KKTC) 6 Aralık genel seçimleri sonucu Cumhuriyet Meclisi'ne girmeye hak kazanan 50 milletvekili, yemin ederek görevine başladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/kktc-meclisinin-yeni-donem-milletvekilleri-yemin-ederek-goreve-basladi/4164638",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T13:52:05+00:00",
+   "url": "/haber/kktc-meclisi-nin-yeni-donem-milletvekilleri-yemin-ederek-goreve-baslad-be2941b5/"
+  },
+  {
+   "id": "d6c99684",
+   "title": "Palandöken Kayak Merkezi'nde hafta sonu yoğunluğu yaşanıyor",
+   "summary": "Palandöken Kayak Merkezi, hafta sonunda çok sayıda ziyaretçiye ev sahipliği yapıyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/palandoken-kayak-merkezinde-hafta-sonu-yogunlugu-yasaniyor/4164634",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T13:43:14+00:00",
+   "url": "/haber/palandoken-kayak-merkezi-nde-hafta-sonu-yogunlugu-yasaniyor-d6c99684/"
   },
   {
    "id": "5a6f453c",
@@ -233,39 +310,6 @@
    "url": "/haber/tusiad-baskani-diren-den-ab-ye-turkiye-yi-made-in-eu-yaklasimina-dahil-de9eaced/"
   },
   {
-   "id": "83c4d636",
-   "title": "Fransa'da Safran firmasına ait fabrikada çıkan yangında 4 kişi yaralandı",
-   "summary": "Fransa'nın Molsheim kentinde Fransız savunma ve havacılık firması Safran'a ait fabrikada çıkan yangında 4 kişinin yaralandığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/fransada-safran-firmasina-ait-fabrikada-cikan-yanginda-4-kisi-yaralandi/4164588",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T12:08:11+00:00",
-   "url": "/haber/fransa-da-safran-firmasina-ait-fabrikada-cikan-yanginda-4-kisi-yaralan-83c4d636/"
-  },
-  {
-   "id": "1d48e204",
-   "title": "İran Genelkurmay Başkanından ABD halkına: Yeni çatışmada çocuklarınızın hayatı tehlikeye girecek",
-   "summary": "İran Genelkurmay Başkanı Ali Abdullahi, ABD ile İran arasında yeni bir çatışma yaşanması halinde Amerikan askerlerinin önceki savaşa kıyasla daha büyük tehlikeyle karşı karşıya kalacağı uyarısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-genelkurmay-baskanindan-abd-halkina-yeni-catismada-cocuklarinizin-hayati-tehlikeye-girecek-/4164587",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T12:06:02+00:00",
-   "url": "/haber/iran-genelkurmay-baskanindan-abd-halkina-yeni-catismada-cocuklarinizin-1d48e204/"
-  },
-  {
-   "id": "67178105",
-   "title": "İstanbul'daki yasa dışı cinsiyet değişikliği işlemlerine ilişkin soruşturmada 19 zanlı tutuklandı",
-   "summary": "İstanbul merkezli 13 ilde yasal şartlar sağlanmadan ve sahte sağlık raporları kullanılarak cinsiyet değişikliği amacıyla yasa dışı işlemler yaptığı belirlenen suç örgütüne yönelik operasyonda gözaltına alınan 40…",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbuldaki-yasa-disi-cinsiyet-degisikligi-islemlerine-iliskin-sorusturmada-19-zanli-tutuklandi/4164586",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T12:04:33+00:00",
-   "url": "/haber/istanbul-daki-yasa-disi-cinsiyet-degisikligi-islemlerine-iliskin-sorus-67178105/"
-  },
-  {
    "id": "2ee0b3e7",
    "title": "GPT-Live-1.2 tanıtıldı: ChatGPT artık aynı anda dinleyebiliyor, konuşabiliyor ve görebiliyor",
    "summary": "OpenAI'ın yeni modeli GPT-Live-1.2, kullanıcıları dinlerken konuşabiliyor, telefon kamerasından gelen görüntüleri analiz edebiliyor ve ekran paylaşımı üzerinden adım adım rehberlik sunabiliyor.",
@@ -286,17 +330,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T11:58:44+00:00",
    "url": "/haber/android-18-de-sistem-uygulamalari-gruplanabilir-475ade9f/"
-  },
-  {
-   "id": "d6cee8f2",
-   "title": "İstanbul Aile Vakfınca \"4. Aile Çalıştayı\" düzenlendi",
-   "summary": "İstanbul Aile Vakfı, Büyük Aile Platformunun desteğiyle \"Sosyo-Kültürel Dayanıklılıktan Toplumsal Mukavemete\" temasıyla \"4. Aile Çalıştayı\"nı düzenledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbul-aile-vakfinca-4-aile-calistayi-duzenlendi/4164574",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T11:52:16+00:00",
-   "url": "/haber/istanbul-aile-vakfinca-4-aile-calistayi-duzenlendi-d6cee8f2/"
   },
   {
    "id": "17d6c4fa",
@@ -561,17 +594,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T09:09:54+00:00",
    "url": "/haber/skydance-ve-xbox-halo-yu-sinemaya-warcraft-i-ise-televizyona-tasiyacak-c49a871a/"
-  },
-  {
-   "id": "c3ef44e7",
-   "title": "555 yıllık hat sanatı mirası, dijital erişime açıldı",
-   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, en eskisi 1471'e tarihlenen 253 murakkanın ilk kez toplu bir katalog halinde dijital erişime açıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/kultur/555-yillik-hat-sanati-mirasi-dijital-erisime-acildi/4164485",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T09:09:01+00:00",
-   "url": "/haber/555-yillik-hat-sanati-mirasi-dijital-erisime-acildi-c3ef44e7/"
   },
   {
    "id": "20204e4f",
@@ -882,17 +904,6 @@
    "url": "/haber/son-dakika-kirklareli-de-deprem-mi-oldu-az-once-deprem-kirklareli-de-n-2234632a/"
   },
   {
-   "id": "e8f1d57f",
-   "title": "Ekran kartı fiyatları, satışları vurdu: Çin'de GPU krizi derinleşiyor",
-   "summary": "Çin'de ekran kartı sevkiyatları Kasım ayında yıllık bazda yüzde 56 geriledi. Yüksek fiyatlar, sınırlı RTX 50 stokları ve zayıflayan talep GPU pazarını baskılıyor.",
-   "link": "https://www.donanimhaber.com/ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor--214398",
-   "image": "https://www.donanimhaber.com/images/images/haber/214398/1200x675ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-19T06:30:00+00:00",
-   "url": "/haber/ekran-karti-fiyatlari-satislari-vurdu-cin-de-gpu-krizi-derinlesiyor-e8f1d57f/"
-  },
-  {
    "id": "447ce834",
    "title": "Govee cihazları uzaktan ele geçirilebiliyordu",
    "summary": "Uygulamaya gömülü tek bir anahtar, akıllı ampullerden su ısıtıcılarına kadar milyonlarca cihazın kontrolünü yabancılara açıyordu. Açıklar kapatıldı ama kullanıcıların birkaç ayarı kontrol etmesi gerekiyor.",
@@ -924,17 +935,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T05:33:52+00:00",
    "url": "/haber/redmi-pad-3-ozellikleri-ve-fiyati-belli-oldu-4a263cef/"
-  },
-  {
-   "id": "93b224d9",
-   "title": "Meta Muse sohbetleri reklamlarda kullanılacak",
-   "summary": "Yeni Interests bağlayıcısı, Muse'a anlattıklarınızdan bir ilgi özeti çıkarıp Facebook ve Instagram'a aktarıyor. Özellik yeni kullanıcılarda varsayılan olarak açık, reklam kullanımı ise 31 Mart'tan önce başlamayacak.",
-   "link": "https://shiftdelete.net/meta-muse-sohbetleri-reklam-interests",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/meta-muse-interests-reklam-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T04:59:49+00:00",
-   "url": "/haber/meta-muse-sohbetleri-reklamlarda-kullanilacak-93b224d9/"
   },
   {
    "id": "695c93cd",
