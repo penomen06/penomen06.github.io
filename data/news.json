@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-19T11:30:56.689579+00:00",
+ "updated": "2026-12-19T12:01:28.446016+00:00",
  "items": [
+  {
+   "id": "2ee0b3e7",
+   "title": "GPT-Live-1.2 tanıtıldı: ChatGPT artık aynı anda dinleyebiliyor, konuşabiliyor ve görebiliyor",
+   "summary": "OpenAI'ın yeni modeli GPT-Live-1.2, kullanıcıları dinlerken konuşabiliyor, telefon kamerasından gelen görüntüleri analiz edebiliyor ve ekran paylaşımı üzerinden adım adım rehberlik sunabiliyor.",
+   "link": "https://www.donanimhaber.com/gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor--214408",
+   "image": "https://www.donanimhaber.com/images/images/haber/214408/1200x675gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-19T12:00:00+00:00",
+   "url": "/haber/gpt-live-1-2-tanitildi-chatgpt-artik-ayni-anda-dinleyebiliyor-konusabi-2ee0b3e7/"
+  },
+  {
+   "id": "4fefae55",
+   "title": "İstanbul'un 13 ilçesinde saatlerce sürecek. 19 Aralık BEDAŞ ilçe ilçe elektrik kesintisi",
+   "summary": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 19 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 13 ilçede 8 saatlik elektrik kesintisi yaşanacak. Peki, hangi ilçelerde elektrik…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-elektrik-kesintisi-1756219",
+   "image": "https://images.ntv.com.tr/images/iStock-1306651798-958790.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T11:59:57+00:00",
+   "url": "/haber/istanbul-un-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-e-4fefae55/"
+  },
+  {
+   "id": "475ade9f",
+   "title": "Android 18'de sistem uygulamaları gruplanabilir",
+   "summary": "Android 18 Beta 2 kodlarında ortaya çıkan yeni Ayarlar bölümü, birlikte çalışan gizli paketleri tek bir hizmet altında toplayabilir. Böylece bildirim ve pil ekranlarında karışık listeler sadeleşebilir.",
+   "link": "https://shiftdelete.net/android-18-sistem-uygulamalari-hizmet-gruplari",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/android-18-sistem-uygulamalari-kapak-1912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-19T11:58:44+00:00",
+   "url": "/haber/android-18-de-sistem-uygulamalari-gruplanabilir-475ade9f/"
+  },
+  {
+   "id": "d6cee8f2",
+   "title": "İstanbul Aile Vakfınca \"4. Aile Çalıştayı\" düzenlendi",
+   "summary": "İstanbul Aile Vakfı, Büyük Aile Platformunun desteğiyle \"Sosyo-Kültürel Dayanıklılıktan Toplumsal Mukavemete\" temasıyla \"4. Aile Çalıştayı\"nı düzenledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbul-aile-vakfinca-4-aile-calistayi-duzenlendi/4164574",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T11:52:16+00:00",
+   "url": "/haber/istanbul-aile-vakfinca-4-aile-calistayi-duzenlendi-d6cee8f2/"
+  },
+  {
+   "id": "384dd5c3",
+   "title": "Kayıp Malezya uçağının esrarı enkaz bulunursa çözülebilecek mi?",
+   "summary": "Malaysia Havayolları'na ait uçak 2014'te kayboldu ve hala en büyük havacılık gizemlerinden biri. Pekti, enkaz bulunsa bile ne olduğuna dair bir şey öğrenebilir miyiz?",
+   "link": "https://www.bbc.com/turkce/articles/cqp8302d5vl8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ff9a/live/ca5afac0-f568-11f1-a11e-7d1d67700488.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-19T11:39:31+00:00",
+   "url": "/haber/kayip-malezya-ucaginin-esrari-enkaz-bulunursa-cozulebilecek-mi-384dd5c3/"
+  },
   {
    "id": "8928f73c",
    "title": "Samsung Galaxy Buds 4 uyuduğunuzda müziği kapatacak",
@@ -17,7 +72,7 @@
    "title": "WhatsApp emoji klavyesi Android'de yenileniyor",
    "summary": "Arama düğmesinin yerini her sekmede görünen bir arama çubuğu alıyor, sekme geçişi ise ekranın altına iniyor. Yeni tasarım şimdilik bazı Android beta kullanıcılarında.",
    "link": "https://shiftdelete.net/whatsapp-emoji-klavyesi-android-yeni-tasarim-beta",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/11/whatsapp-orijinal-kalite-kapak-1112.jpg",
+   "image": "https://ares.shiftdelete.net/2026/10/whatsappin-yeni-ios-guncellemesi-sohbet-arayuzunu-degistiriyor.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-19T11:26:40+00:00",
@@ -330,17 +385,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T09:32:26+00:00",
    "url": "/haber/turknet-tek-fiyat-donemi-sona-erdi-iste-yeni-fiyatlar-38b3916f/"
-  },
-  {
-   "id": "8fa52aa7",
-   "title": "Yolcu taşımada kullanılan taksi, minibüs ve otobüslerde kamera zorunluluğunda takvim değişti",
-   "summary": "Taksi, taksi dolmuş, ticari yolcu taşımacılığında kullanılan minibüs ve otobüsler ile belediye toplu taşıma araçlarında kamera sistemi ve görüntü kayıt cihazı bulundurma şartının uygulanacağı takvimde değişikliğe…",
-   "link": "https://www.aa.com.tr/tr/gundem/yolcu-tasimada-kullanilan-taksi-minibus-ve-otobuslerde-kamera-zorunlulugunda-takvim-degisti/4164495",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T09:30:01+00:00",
-   "url": "/haber/yolcu-tasimada-kullanilan-taksi-minibus-ve-otobuslerde-kamera-zorunlul-8fa52aa7/"
   },
   {
    "id": "9b5f2055",
@@ -761,17 +805,6 @@
    "url": "/haber/govee-cihazlari-uzaktan-ele-gecirilebiliyordu-447ce834/"
   },
   {
-   "id": "4fefae55",
-   "title": "İstanbul'un 13 ilçesinde saatlerce sürecek. 19 Aralık BEDAŞ ilçe ilçe elektrik kesintisi",
-   "summary": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 19 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 13 ilçede 8 saatlik elektrik kesintisi yaşanacak. Peki, hangi ilçelerde elektrik…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-elektrik-kesintisi-1756219",
-   "image": "https://images.ntv.com.tr/images/iStock-1306651798-958790.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T06:21:59+00:00",
-   "url": "/haber/istanbul-un-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-e-4fefae55/"
-  },
-  {
    "id": "3979fa74",
    "title": "Oppo A7 Ultra'nın tanıtım tarihi belli oldu",
    "summary": "A serisinin ilk Ultra modeli, Guinness onaylı yüksek irtifa düşme testiyle dikkat çekiyor. Telefon, OPPO'nun bugüne kadarki en büyük bataryasını taşıyor.",
@@ -924,28 +957,6 @@
    "category": "teknoloji",
    "date": "2026-12-18T20:50:00+00:00",
    "url": "/haber/greyhound-un-devam-filmi-geliyor-ilk-goruntuleri-ve-yayin-tarihi-payla-146ba5f1/"
-  },
-  {
-   "id": "c531bdbc",
-   "title": "Bayraktar TB2 gökyüzünde 1,5 milyon uçuş saatini aştı",
-   "summary": "Bayraktar TB2, envantere girdiği 2014 yılından bu yana 1,5 milyon uçuş saatini geride bıraktı. Bayraktar TB2, askeri operasyonlardan afet yönetimine kadar farklı alanlarda görev yapıyor.",
-   "link": "https://www.donanimhaber.com/bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti--214396",
-   "image": "https://www.donanimhaber.com/images/images/haber/214396/1200x675bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-18T20:46:48+00:00",
-   "url": "/haber/bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti-c531bdbc/"
-  },
-  {
-   "id": "dc3004f4",
-   "title": "Avengers: Secret Wars ne zaman çıkacak?",
-   "summary": "Russo kardeşlerin yönettiği film, Avengers: Doomsday'in hikayesini sürdürecek. Kadroda şimdilik kesinleşen tek isim Doctor Doom rolündeki Robert Downey Jr.",
-   "link": "https://shiftdelete.net/avengers-secret-wars-ne-zaman-cikacak",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/avengers-secret-wars-doctor-doom-kapak-1812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-18T19:08:46+00:00",
-   "url": "/haber/avengers-secret-wars-ne-zaman-cikacak-dc3004f4/"
   },
   {
    "id": "8334e7a0",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-18T07:15:00+00:00",
    "url": "/haber/hakemler-dosyasi-sorusturmasinda-6-supheli-gozaltina-alindi-4e81c7bf/"
-  },
-  {
-   "id": "21918f55",
-   "title": "Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?",
-   "summary": "İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya'ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?",
-   "link": "https://www.bbc.com/turkce/articles/c3pw44jnxknvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee0e/live/e4314d70-fa75-11f1-b462-6bbda1ac84cb.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-18T00:51:32+00:00",
-   "url": "/haber/tarih-oncesindeki-dev-eklembacaklilar-ne-kadar-buyuktu-21918f55/"
   },
   {
    "id": "5fb0cebd",
