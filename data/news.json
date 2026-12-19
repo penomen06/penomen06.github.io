@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-19T22:31:06.233258+00:00",
+ "updated": "2026-12-19T23:01:13.141864+00:00",
  "items": [
-  {
-   "id": "d23b845e",
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
-   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 20 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-20-aralik-2026-1756342",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T22:30:00+00:00",
-   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
-  },
   {
    "id": "6a0f4001",
    "title": "Van'da 5,7 büyüklüğünde deprem",
@@ -20,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/vandeprem-434759.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T22:23:12+00:00",
+   "date": "2026-12-19T23:00:52+00:00",
    "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
+  },
+  {
+   "id": "d23b845e",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
+   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 20 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-20-aralik-2026-1756342",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T23:00:00+00:00",
+   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "60208590",
+   "title": "Deprem anı güvenlik kamerasında",
+   "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi. Deprem anı ve yaşanan panik bir restoranın güvenlik kamerasına yansıdı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-deprem-ani-guvenlik-kamerasinda-1756347",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-20014539-339958.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T22:48:49+00:00",
+   "url": "/haber/deprem-ani-guvenlik-kamerasinda-60208590/"
+  },
+  {
+   "id": "4a17c317",
+   "title": "Akdeniz'de 4 büyüklüğünde deprem",
+   "summary": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/akdenizde-4-buyuklugunde-deprem/4164853",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T22:28:12+00:00",
+   "url": "/haber/akdeniz-de-4-buyuklugunde-deprem-4a17c317/"
   },
   {
    "id": "eab17df5",
@@ -396,17 +418,6 @@
    "category": "gundem",
    "date": "2026-12-19T16:56:33+00:00",
    "url": "/haber/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-bc54437d/"
-  },
-  {
-   "id": "5887dd3b",
-   "title": "Berlin'de Filistin'e destek gösterisi düzenlendi",
-   "summary": "Almanya'nın başkenti Berlin'de Filistin’e destek gösterisi yapıldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/berlinde-filistine-destek-gosterisi-duzenlendi/4164727",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T16:54:59+00:00",
-   "url": "/haber/berlin-de-filistin-e-destek-gosterisi-duzenlendi-5887dd3b/"
   },
   {
    "id": "5d929147",
@@ -792,17 +803,6 @@
    "category": "gundem",
    "date": "2026-12-19T09:51:10+00:00",
    "url": "/haber/turistik-dogu-ekspresi-nin-yeni-sezon-seferleri-21-aralik-ta-basliyor-0c35f6cc/"
-  },
-  {
-   "id": "f3aac682",
-   "title": "Gazete ve haber siteleri için yeni dönem. Yapay zekayla otomatik içerik üretilemeyecek",
-   "summary": "Resmi Gazete'de yayımlanan yönetmelikle haber sitelerinin ziyaretçi trafiği ve içerik üretimine yeni kurallar getirildi. Gazetelerin asgari satış fiyatları artırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/gazete-ve-haber-siteleri-icin-yeni-donem-yapay-zekayla-otomatik-icerik-uretilemeyecek-1756264",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_379b941df3c8e0747e02de9ee9a7dcbf-822558.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T09:48:30+00:00",
-   "url": "/haber/gazete-ve-haber-siteleri-icin-yeni-donem-yapay-zekayla-otomatik-icerik-f3aac682/"
   },
   {
    "id": "8ebc87e0",
