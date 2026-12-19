@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:01:04.637189+00:00",
+ "updated": "2026-12-19T22:31:06.233258+00:00",
  "items": [
   {
    "id": "d23b845e",
@@ -9,24 +9,46 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T22:00:01+00:00",
+   "date": "2026-12-19T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
   },
   {
-   "id": "6a0fb6b3",
-   "title": "Van Muradiye'de 5,7 büyüklüğünde deprem",
-   "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-1756344",
-   "image": "https://images.ntv.com.tr/images/mainart-son-dakika-haber-520714.jpg",
+   "id": "6a0f4001",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
+   "image": "https://images.ntv.com.tr/images/vandeprem-434759.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T21:58:04+00:00",
-   "url": "/haber/van-muradiye-de-5-7-buyuklugunde-deprem-6a0fb6b3/"
+   "date": "2026-12-19T22:23:12+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
+  },
+  {
+   "id": "eab17df5",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "Van'ın Muradiye ilçesinde saat 00.36'da 5,7 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem/4164844",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T22:16:20+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-eab17df5/"
+  },
+  {
+   "id": "55bbba1a",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 20 Aralık 2026",
+   "summary": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 20 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-20-aralik-2026-1756346",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T22:10:00+00:00",
+   "url": "/haber/son-dakika-van-da-deprem-mi-oldu-az-once-deprem-van-da-nerede-oldu-van-55bbba1a/"
   },
   {
    "id": "197772fc",
    "title": "Van'da 5,7 büyüklüğünde deprem",
-   "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu.",
+   "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. Ekipler saha taramalarına başladı.",
    "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -396,17 +418,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T16:49:20+00:00",
    "url": "/haber/modern-warfare-4-kisa-sureligine-ucretsiz-oldu-5d929147/"
-  },
-  {
-   "id": "d9e4413c",
-   "title": "OpenAI araştırmacıları, yapay zeka ajanlarının aldığı kararları anlamakta zorlanıyor",
-   "summary": "ABD merkezli teknoloji şirketi OpenAI, kendi araştırmacılarının çalışmalarında kullandıkları yapay zeka ajanlarının aldığı kararları anlamakta zorlandığını ortaya koyan bir şirket içi araştırmasını yayımladı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-arastirmacilari-yapay-zeka-ajanlarinin-aldigi-kararlari-anlamakta-zorlaniyor/4164723",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T16:48:16+00:00",
-   "url": "/haber/openai-arastirmacilari-yapay-zeka-ajanlarinin-aldigi-kararlari-anlamak-d9e4413c/"
   },
   {
    "id": "7e84b195",
@@ -792,17 +803,6 @@
    "category": "gundem",
    "date": "2026-12-19T09:48:30+00:00",
    "url": "/haber/gazete-ve-haber-siteleri-icin-yeni-donem-yapay-zekayla-otomatik-icerik-f3aac682/"
-  },
-  {
-   "id": "dfea52f2",
-   "title": "Halkbank Gençİz Zirvesi 7 bin genci bir araya getirdi",
-   "summary": "Halkbank Genel Müdürü Recep Süleyman Özdil, gençlerin hayallerini gerçeğe dönüştürmek için yanlarında olmaya devam edeceklerini vurguladı.",
-   "link": "https://www.ntv.com.tr/turkiye/halkbank-genciz-zirvesi-7-bin-genci-bir-araya-getirdi-1756263",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-19105128-806834.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T09:47:04+00:00",
-   "url": "/haber/halkbank-genciz-zirvesi-7-bin-genci-bir-araya-getirdi-dfea52f2/"
   },
   {
    "id": "8ebc87e0",
