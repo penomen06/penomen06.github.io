@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T06:01:11.532322+00:00",
+ "updated": "2026-12-19T06:31:01.390905+00:00",
  "items": [
+  {
+   "id": "e8f1d57f",
+   "title": "Ekran kartı fiyatları, satışları vurdu: Çin'de GPU krizi derinleşiyor",
+   "summary": "Çin'de ekran kartı sevkiyatları Kasım ayında yıllık bazda yüzde 56 geriledi. Yüksek fiyatlar, sınırlı RTX 50 stokları ve zayıflayan talep GPU pazarını baskılıyor.",
+   "link": "https://www.donanimhaber.com/ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor--214398",
+   "image": "https://www.donanimhaber.com/images/images/haber/214398/1200x675ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-19T06:30:00+00:00",
+   "url": "/haber/ekran-karti-fiyatlari-satislari-vurdu-cin-de-gpu-krizi-derinlesiyor-e8f1d57f/"
+  },
   {
    "id": "9286eba6",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 19 Aralık 2026",
@@ -9,8 +20,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T06:00:00+00:00",
+   "date": "2026-12-19T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9286eba6/"
+  },
+  {
+   "id": "447ce834",
+   "title": "Govee cihazları uzaktan ele geçirilebiliyordu",
+   "summary": "Uygulamaya gömülü tek bir anahtar, akıllı ampullerden su ısıtıcılarına kadar milyonlarca cihazın kontrolünü yabancılara açıyordu. Açıklar kapatıldı ama kullanıcıların birkaç ayarı kontrol etmesi gerekiyor.",
+   "link": "https://shiftdelete.net/govee-cihazlari-guvenlik-acigi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/govee-akilli-ev-guvenlik-acigi-kapak-1912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-19T06:26:01+00:00",
+   "url": "/haber/govee-cihazlari-uzaktan-ele-gecirilebiliyordu-447ce834/"
+  },
+  {
+   "id": "4fefae55",
+   "title": "İstanbul'un 13 ilçesinde saatlerce sürecek. 19 Aralık BEDAŞ ilçe ilçe elektrik kesintisi",
+   "summary": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 19 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 13 ilçede 8 saatlik elektrik kesintisi yaşanacak. Peki, hangi ilçelerde elektrik…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-elektrik-kesintisi-1756219",
+   "image": "https://images.ntv.com.tr/images/iStock-1306651798-958790.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T06:21:59+00:00",
+   "url": "/haber/istanbul-un-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-e-4fefae55/"
+  },
+  {
+   "id": "3979fa74",
+   "title": "Oppo A7 Ultra'nın tanıtım tarihi belli oldu",
+   "summary": "A serisinin ilk Ultra modeli, Guinness onaylı yüksek irtifa düşme testiyle dikkat çekiyor. Telefon, OPPO'nun bugüne kadarki en büyük bataryasını taşıyor.",
+   "link": "https://shiftdelete.net/oppo-a7-ultra-tanitim-tarihi-belli-oldu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/oppo-a7-ultra-kapak-1912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-19T06:03:25+00:00",
+   "url": "/haber/oppo-a7-ultra-nin-tanitim-tarihi-belli-oldu-3979fa74/"
   },
   {
    "id": "4a263cef",
@@ -22,17 +66,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T05:33:52+00:00",
    "url": "/haber/redmi-pad-3-ozellikleri-ve-fiyati-belli-oldu-4a263cef/"
-  },
-  {
-   "id": "4fefae55",
-   "title": "İstanbul'un 13 ilçesinde saatlerce sürecek. 19 Aralık BEDAŞ ilçe ilçe elektrik kesintisi",
-   "summary": "Boğaziçi Elektrik Dağıtım A.Ş. (BEDAŞ) tarafından 19 Aralık tarihli planlı kesinti programı yayınlandı. İstanbul Avrupa Yakası'nda bulunan 13 ilçede 8 saatlik elektrik kesintisi yaşanacak. Peki, hangi ilçelerde elektrik…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-elektrik-kesintisi-1756219",
-   "image": "https://images.ntv.com.tr/images/iStock-1306651798-958790.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T05:31:23+00:00",
-   "url": "/haber/istanbul-un-13-ilcesinde-saatlerce-surecek-19-aralik-bedas-ilce-ilce-e-4fefae55/"
   },
   {
    "id": "cb4bb28a",
@@ -552,17 +585,6 @@
    "url": "/haber/tod-coktu-mu-tod-yayin-donma-sorunu-18-aralik-2026-8334e7a0/"
   },
   {
-   "id": "168bdd2d",
-   "title": "Apple, iki iPhone'un daha servis desteğini kesti",
-   "summary": "Apple, iPhone XS Max ve iPhone 6s Plus'ı resmen eskiyen ürünler listesine ekledi. Bu cihazlara sahip kullanıcılar artık Apple mağazaları ve yetkili servis sağlayıcılarda onarım hizmeti alamayacak.",
-   "link": "https://www.donanimhaber.com/apple-iki-iphone-un-daha-servis-destegini-kesti--214385",
-   "image": "https://www.donanimhaber.com/images/images/haber/214385/1200x675apple-iki-iphone-un-daha-servis-destegini-kesti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-18T17:42:00+00:00",
-   "url": "/haber/apple-iki-iphone-un-daha-servis-destegini-kesti-168bdd2d/"
-  },
-  {
    "id": "d1676f4a",
    "title": "Karakulak vurdu, 1 milyon lira ceza yedi",
    "summary": "Aydın'da nesli tükenme tehlikesi altındaki bir karakulağı öldüren kişiye 1 milyon 115 bin 943 TL para cezası uygulandı.",
@@ -706,17 +728,6 @@
    "url": "/haber/bakan-kacir-made-in-eu-icin-ab-ye-seslendi-45cf0988/"
   },
   {
-   "id": "2c0e1cb9",
-   "title": "Xiaomi yeni Mijia el fenerini tanıttı",
-   "summary": "Mijia markalı yeni fener, ayarlanabilir başlığı, 5.000 mAh pili ve acil durum modlarıyla öne çıkıyor. Ürün Çin'de kitlesel fonlama kampanyasıyla satışa sunulacak.",
-   "link": "https://shiftdelete.net/xiaomi-mijia-el-feneri-tanitildi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/mijia-el-feneri-kapak-1812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-18T15:31:57+00:00",
-   "url": "/haber/xiaomi-yeni-mijia-el-fenerini-tanitti-2c0e1cb9/"
-  },
-  {
    "id": "81dab0dc",
    "title": "Justin Timberlake belgeselinde küçükken istismara uğradığını anlattı",
    "summary": "Pop yıldızı ve oyuncu hakkında çekilen bir televizyon dizisinde, istismarın bir Baptist kreşinde gerçekleştiği belirtiliyor.",
@@ -726,17 +737,6 @@
    "category": "gundem",
    "date": "2026-12-18T15:23:51+00:00",
    "url": "/haber/justin-timberlake-belgeselinde-kucukken-istismara-ugradigini-anlatti-81dab0dc/"
-  },
-  {
-   "id": "dfcd11da",
-   "title": "Galaxy S27 Pro ekranı Ultra ile aynı olabilir",
-   "summary": "Koreli bir tedarikçiye dayanan sızıntıya göre iki model aynı M16 OLED malzemeyi kullanacak. Ancak gizlilik ekranı özelliğinde fark sürebilir.",
-   "link": "https://shiftdelete.net/galaxy-s27-pro-ekrani-ultra-m16-oled",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/galaxy-s27-pro-ekran-m16-kapak-1812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-18T15:16:37+00:00",
-   "url": "/haber/galaxy-s27-pro-ekrani-ultra-ile-ayni-olabilir-dfcd11da/"
   },
   {
    "id": "2624f6fc",
