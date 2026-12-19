@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:01:19.169167+00:00",
+ "updated": "2026-12-19T00:31:22.930894+00:00",
  "items": [
   {
    "id": "9286eba6",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T00:00:00+00:00",
+   "date": "2026-12-19T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9286eba6/"
+  },
+  {
+   "id": "695c93cd",
+   "title": "'İnsan hayvanat bahçeleri': Eğlence ve eğitim kisvesi altında ırkçılık nasıl meşrulaştı?",
+   "summary": "Bir yüzyılı aşkın süre boyunca yerli halklar, Afrikalılar, Asyalılar ve sömürgeleştirilmiş diğer toplulukların üyeleri, Avrupa ve Kuzey Amerika'da ücret ödeyerek gelen kalabalıklara canlı sergi nesneleri olarak…",
+   "link": "https://www.bbc.com/turkce/articles/c9rkgke23xxmo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06d5/live/8e0c2cb0-fb3f-11f1-a096-a738c34967b6.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-19T00:03:25+00:00",
+   "url": "/haber/insan-hayvanat-bahceleri-eglence-ve-egitim-kisvesi-altinda-irkcilik-na-695c93cd/"
+  },
+  {
+   "id": "ae87f423",
+   "title": "Rapor: İsrailli casus yazılım şirketi Candiru, Android güvenlik açığıyla WeChat kullanıcılarını hedef aldı",
+   "summary": "İsrailli casus yazılım şirketi Candiru'nun, WeChat'in Android uygulamasında, kullanıcının bağlantı adresine veya dosyaya tıklamasına gerek kalmadan çalışan bir güvenlik açığıyla WeChat kullanıcılarını hedef aldığı…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-wechat-kullanicilarini-hedef-aldi/4164325",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-18T23:33:00+00:00",
+   "url": "/haber/rapor-israilli-casus-yazilim-sirketi-candiru-android-guvenlik-acigiyla-ae87f423/"
+  },
+  {
+   "id": "97a71139",
+   "title": "İstanbul Başakşehir, Süper Lig'de bugün Erzurumspor FK ile karşılaşacak",
+   "summary": "İstanbul Başakşehir, Trendyol Süper Lig'in 16. haftasında bugün sahasında Erzurumspor FK ile mücadele edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-super-ligde-bugun-erzurumspor-fk-ile-karsilasacak/4164323",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-18T23:31:22+00:00",
+   "url": "/haber/istanbul-basaksehir-super-lig-de-bugun-erzurumspor-fk-ile-karsilasacak-97a71139/"
   },
   {
    "id": "ff480cee",
@@ -22,6 +55,17 @@
    "category": "gundem",
    "date": "2026-12-18T23:30:34+00:00",
    "url": "/haber/irak-basbakani-zeydi-ketaib-hizbullah-in-cekildigi-curf-es-sahar-da-in-ff480cee/"
+  },
+  {
+   "id": "e5e7897f",
+   "title": "Nijerya'da ülke içinde yerinden edilenlerin sayısı 3,7 milyona ulaştı",
+   "summary": "Nijerya'da güvenlik sorunları, iklim değişikliği ve topluluklar arası çatışmalar nedeniyle ülke içinde yerinden edilen kişilerin sayısının 3,7 milyona ulaştığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/nijeryada-ulke-icinde-yerinden-edilenlerin-sayisi-3-7-milyona-ulasti/4164320",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-18T23:27:42+00:00",
+   "url": "/haber/nijerya-da-ulke-icinde-yerinden-edilenlerin-sayisi-3-7-milyona-ulasti-e5e7897f/"
   },
   {
    "id": "50cffc4f",
@@ -332,28 +376,6 @@
    "url": "/haber/007-first-light-in-devam-oyunu-geliyor-calismalara-resmen-baslandi-47269159/"
   },
   {
-   "id": "394100a9",
-   "title": "Lübnan'da Hizbullah destekçilerinin gösterilerinin 18. gününde de olaylar çıktı",
-   "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararına karşı başlatılan gösterilerin 18. gününde de başkent Beyrut'taki Hükümet Sarayı çevresinde olaylar çıktı.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterilerinin-18-gununde-de-olaylar-cikti/4164226",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-18T19:32:37+00:00",
-   "url": "/haber/lubnan-da-hizbullah-destekcilerinin-gosterilerinin-18-gununde-de-olayl-394100a9/"
-  },
-  {
-   "id": "b57ff9ec",
-   "title": "Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor",
-   "summary": "ABD'li teknoloji şirketi Microsoft, yapay zeka destekli saldırıların mevcut şifreleme algoritmalarındaki zayıflıkları ortaya çıkarma riskini artırması üzerine, \"Kuantum Sonrası Kriptografi\" standartlarına geçiş hedefini…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-kuantum-sonrasi-kriptografiye-gecis-surecini-hizlandiriyor/4164225",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-18T19:31:24+00:00",
-   "url": "/haber/microsoft-kuantum-sonrasi-kriptografiye-gecis-surecini-hizlandiriyor-b57ff9ec/"
-  },
-  {
    "id": "ca7911d4",
    "title": "Yasa dışı cinsiyet değiştirme soruşturmasında 20 kişi hakkında tutuklama talebi",
    "summary": "Yasa dışı cinsiyet değişikliği soruşturmasında gözaltına alınan 40 kişiden 20'si hakkında tutuklama talep edildi.",
@@ -418,17 +440,6 @@
    "category": "gundem",
    "date": "2026-12-18T18:42:58+00:00",
    "url": "/haber/11-ilde-uyusturucu-operasyonunda-98-gozalti-900-milyon-liralik-mal-var-ad535f14/"
-  },
-  {
-   "id": "dc1ff7fe",
-   "title": "Başkentin simgelerinden Atakule, Katar Milli Günü'ne özel ışıklandırıldı",
-   "summary": "Başkentin simgelerinden Atakule, Katar Milli Günü dolayısıyla Katar bayrağının renklerine büründü.",
-   "link": "https://www.aa.com.tr/tr/gundem/baskentin-simgelerinden-atakule-katar-milli-gunune-ozel-isiklandirildi/4164187",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-18T18:37:33+00:00",
-   "url": "/haber/baskentin-simgelerinden-atakule-katar-milli-gunu-ne-ozel-isiklandirild-dc1ff7fe/"
   },
   {
    "id": "a5f482c6",
@@ -1122,17 +1133,6 @@
    "category": "gundem",
    "date": "2026-12-18T07:37:08+00:00",
    "url": "/haber/gazze-de-gorev-yapacak-polislerin-egitimi-icin-baris-kurulu-ve-misir-a-3221d91f/"
-  },
-  {
-   "id": "551b6bf2",
-   "title": "Epstein belgelerinin yayımlanması yasalaştı, Trump 'Saklayacak bir şeyim yok' dedi",
-   "summary": "ABD Kongresi'nin iki kanadı Temsilciler Meclisi ve Senato, ABD Başkanı Donald Trump'ın cinsel suçlardan hüküm giyen ve cezaevinde ölen Jeffrey Epstein ile ilgili belgelerin kamuoyuna açıklanmasını sağlayacak yasa…",
-   "link": "https://www.bbc.com/turkce/articles/cm3wgg13x1vwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2974/live/b462af50-fa50-11f1-8842-a7f17367fb32.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-18T07:20:22+00:00",
-   "url": "/haber/epstein-belgelerinin-yayimlanmasi-yasalasti-trump-saklayacak-bir-seyim-551b6bf2/"
   },
   {
    "id": "4e81c7bf",
