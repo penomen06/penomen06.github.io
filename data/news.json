@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-19T15:31:02.155408+00:00",
+ "updated": "2026-12-19T16:01:11.575786+00:00",
  "items": [
+  {
+   "id": "f751cfcc",
+   "title": "WhatsApp'ın yeni sohbet çubuğu iPhone kullanıcılarına geliyor",
+   "summary": "WhatsApp, Android'in ardından iOS için de sohbet çubuğunu yeniden tasarlıyor. Yeni arayüz, genişletilmiş metin alanı ve birleşik mesaj kontrolleriyle mesajlaşma deneyimini iyileştiriyor.",
+   "link": "https://www.donanimhaber.com/whatsapp-in-yeni-sohbet-cubugu-iphone-kullanicilarina-geliyor--214415",
+   "image": "https://www.donanimhaber.com/images/images/haber/214415/1200x675whatsapp-in-yeni-sohbet-cubugu-iphone-kullanicilarina-geliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-19T16:00:00+00:00",
+   "url": "/haber/whatsapp-in-yeni-sohbet-cubugu-iphone-kullanicilarina-geliyor-f751cfcc/"
+  },
+  {
+   "id": "3434f9e8",
+   "title": "Linux Mint 27 yayınlandı",
+   "summary": "Adrien kod adlı LTS sürüm; hazırda bekletme, RAR destekli arşiv yöneticisi ve Steam oyunlarını da gösteren sistem izleyiciyle Windows'tan geçenlere tanıdık araçlar getiriyor.",
+   "link": "https://shiftdelete.net/linux-mint-27-yayinlandi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/linux-mint-27-kapak-1912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-19T15:56:11+00:00",
+   "url": "/haber/linux-mint-27-yayinlandi-3434f9e8/"
+  },
+  {
+   "id": "93dd0996",
+   "title": "Ukrayna: 11 Aralık'ta Kiev'deki araç \"Rusya'nın talimatıyla\" patlatıldı",
+   "summary": "Ukrayna Güvenlik Servisi (SBU), 11 Aralık'ta Kiev'de bir araçta yaşanan patlamanın, Rusya'nın talimatıyla yapıldığını öne sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-11-aralikta-kievdeki-arac-rusyanin-talimatiyla-patlatildi/4164697",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T15:47:25+00:00",
+   "url": "/haber/ukrayna-11-aralik-ta-kiev-deki-arac-rusya-nin-talimatiyla-patlatildi-93dd0996/"
+  },
+  {
+   "id": "47b032a4",
+   "title": "Avrupa, kendi insanlı uzay uçuşu programını başlatmak için ilk adımı attı",
+   "summary": "Avrupa, kendi astronotlarını uzaya göndermek için harekete geçti. ESA üyesi ülkeler, bağımsız insanlı uzay uçuşu programının hazırlıklarına başlanmasını onayladı.",
+   "link": "https://www.donanimhaber.com/avrupa-kendi-insanli-uzay-ucusu-programini-baslatiyor--214403",
+   "image": "https://www.donanimhaber.com/images/images/haber/214403/1200x675avrupa-kendi-insanli-uzay-ucusu-programini-baslatiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-19T15:30:00+00:00",
+   "url": "/haber/avrupa-kendi-insanli-uzay-ucusu-programini-baslatmak-icin-ilk-adimi-at-47b032a4/"
+  },
   {
    "id": "6dc82b19",
    "title": "ChatGPT for Marketing eklentisi kullanıma açıldı",
@@ -253,17 +297,6 @@
    "category": "gundem",
    "date": "2026-12-19T13:43:14+00:00",
    "url": "/haber/palandoken-kayak-merkezi-nde-hafta-sonu-yogunlugu-yasaniyor-d6c99684/"
-  },
-  {
-   "id": "5a6f453c",
-   "title": "Gençlik ve Spor Bakanı Bak: Barınmada 1 milyon yatak kapasitesine ulaştık",
-   "summary": "Gençlik ve Spor Bakanı Osman Aşkın Bak, \"Barınma konusunda Sayın Cumhurbaşkanımızın vizyonuyla gerçekten devasa adımlar attık. 1 milyon yatak kapasitesine ulaştık. Türkiye'nin dört bir yanında hizmet veriyoruz.\"…",
-   "link": "https://www.aa.com.tr/tr/gundem/genclik-ve-spor-bakani-bak-barinmada-1-milyon-yatak-kapasitesine-ulastik/4164631",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T13:32:35+00:00",
-   "url": "/haber/genclik-ve-spor-bakani-bak-barinmada-1-milyon-yatak-kapasitesine-ulast-5a6f453c/"
   },
   {
    "id": "93ecc6f0",
@@ -794,17 +827,6 @@
    "url": "/haber/rimac-nevera-nin-uretimi-71-aracin-ardindan-sona-erdi-633aa057/"
   },
   {
-   "id": "45980528",
-   "title": "GeForce RTX 3070 Ti tekrar satışa çıktı: 3080 Ti GPU'su ve dahası",
-   "summary": "Gainward, GeForce RTX 3070 Ti ekran kartını Çin'de yeniden satışa sundu. RTX 3080 Ti'dan alınan GPU'yu kullanan model, 320W güç tüketimiyle geliyor. İşte detaylar...",
-   "link": "https://www.donanimhaber.com/geforce-rtx-3070-ti-tekrar-satisa-cikti-3080-ti-gpu-su-ve-dahasi--214399",
-   "image": "https://www.donanimhaber.com/images/images/haber/214399/1200x675geforce-rtx-3070-ti-tekrar-satisa-cikti-3080-ti-gpu-su-ve-dahasi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-19T08:30:00+00:00",
-   "url": "/haber/geforce-rtx-3070-ti-tekrar-satisa-cikti-3080-ti-gpu-su-ve-dahasi-45980528/"
-  },
-  {
    "id": "7fa0760d",
    "title": "Müzik platformu Audiomack erişime engellendi",
    "summary": "İfade Özgürlüğü Derneği tarafından yapılan açıklamaya göre dünya genelinde aylık 60 milyondan fazla dinleyicisi bulunan müzik platformu Audiomack’in resmi web sitesi, yasa dışı bahis gerekçesiyle, Siber Güvenlik…",
@@ -904,17 +926,6 @@
    "url": "/haber/konut-piyasasinda-neler-oluyor-uzmanlar-gelismeleri-nasil-yorumluyor-2698e1e9/"
   },
   {
-   "id": "62435d83",
-   "title": "Çinli Geely, Volvo'nun iki fabrikasını birden devralıyor",
-   "summary": "Çinli otomotiv devi Geely, Volvo'nun Belçika'daki fabrikasının yüzde 75'ini devralmak üzere anlaşmaya vardı. Tesiste Volvo'nun yanı sıra grubun diğer markalarına ait otomobiller de üretilecek.",
-   "link": "https://www.donanimhaber.com/cinli-geely-volvo-nun-iki-fabrikasini-birden-devraliyor--214411",
-   "image": "https://www.donanimhaber.com/images/images/haber/214411/1200x675cinli-geely-volvo-nun-iki-fabrikasini-birden-devraliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-19T08:00:00+00:00",
-   "url": "/haber/cinli-geely-volvo-nun-iki-fabrikasini-birden-devraliyor-62435d83/"
-  },
-  {
    "id": "7d520543",
    "title": "ASELSAN'ın TOLUN F mühimmatı tek sortide dört hedefi vurdu",
    "summary": "ASELSAN'ın geliştirdiği yeni nesil akıllı mühimmat TOLUN F, dörtlü atış testini başarıyla tamamladı. F-16 savaş uçağından atılan mühimmatlar dört hedefi vurdu.",
@@ -924,17 +935,6 @@
    "category": "gundem",
    "date": "2026-12-19T07:39:24+00:00",
    "url": "/haber/aselsan-in-tolun-f-muhimmati-tek-sortide-dort-hedefi-vurdu-7d520543/"
-  },
-  {
-   "id": "f30d4b87",
-   "title": "Almanya Patriot alımı için Raytheon ile anlaştı",
-   "summary": "Kamyona monteli yeni ateş birimleri, Ukrayna'daki deneyimlerle tasarlandı ve sistemin hızla yer değiştirebilmesini sağlayacak. Üretimde Avrupa sanayisi de tasarımdan son entegrasyona kadar görev alacak.",
-   "link": "https://shiftdelete.net/almanya-patriot-ates-birimi-raytheon-sozlesme",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/almanya-patriot-ates-birimi-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T07:27:34+00:00",
-   "url": "/haber/almanya-patriot-alimi-icin-raytheon-ile-anlasti-f30d4b87/"
   },
   {
    "id": "090ae9ea",
