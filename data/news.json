@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-19T23:01:13.141864+00:00",
+ "updated": "2026-12-19T23:31:17.548001+00:00",
  "items": [
-  {
-   "id": "6a0f4001",
-   "title": "Van'da 5,7 büyüklüğünde deprem",
-   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
-   "image": "https://images.ntv.com.tr/images/vandeprem-434759.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T23:00:52+00:00",
-   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
-  },
   {
    "id": "d23b845e",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
@@ -20,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T23:00:00+00:00",
+   "date": "2026-12-19T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "6a0f4001",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
+   "image": "https://images.ntv.com.tr/images/vandeprem-434759.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-19T23:13:15+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
   },
   {
    "id": "60208590",
@@ -70,9 +70,9 @@
   {
    "id": "197772fc",
    "title": "Van'da 5,7 büyüklüğünde deprem",
-   "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. Ekipler saha taramalarına başladı.",
+   "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremin ardından 26 artçı sarsıntı meydana geldiğini, 27 ihbar alındığını açıkladı. Saha tarama çalışmalarına destek vermek üzere…",
    "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-depremdha-2512057.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-19T21:49:00+00:00",
