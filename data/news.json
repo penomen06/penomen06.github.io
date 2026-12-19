@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:11:12.029186+00:00",
+ "updated": "2026-12-19T21:30:56.581439+00:00",
  "items": [
   {
    "id": "d23b845e",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-19T21:00:00+00:00",
+   "date": "2026-12-19T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "355386f4",
+   "title": "İsrail'de Netanyahu destekçileri, Eisenkot hükümetini protesto etmek için yine sokağa indi",
+   "summary": "İsrail'de ana muhalefet lideri Binyamin Netanyahu’nun çağrısıyla Tel Aviv’deki Kaplan Meydanı ve ülkenin pek çok noktasında toplanan göstericiler, Gadi Eisenkot hükümetine karşı protestolarını sürdürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilde-netanyahu-destekcileri-eisenkot-hukumetini-protesto-etmek-icin-yine-sokaga-indi/4164840",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-19T21:13:11+00:00",
+   "url": "/haber/israil-de-netanyahu-destekcileri-eisenkot-hukumetini-protesto-etmek-ic-355386f4/"
   },
   {
    "id": "ff611713",
@@ -396,17 +407,6 @@
    "category": "gundem",
    "date": "2026-12-19T16:44:16+00:00",
    "url": "/haber/bahar-i-sokak-ortasinda-oldurup-arabayla-uzerinden-gecti-5c50748d/"
-  },
-  {
-   "id": "c2fa2611",
-   "title": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
-   "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi/4164715",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T16:38:55+00:00",
-   "url": "/haber/iran-hurmuz-bogazi-nin-dogusunda-iki-petrol-tankerinde-patlama-meydana-c2fa2611/"
   },
   {
    "id": "cf546a76",
