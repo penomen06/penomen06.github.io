@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:01:17.348095+00:00",
+ "updated": "2026-12-20T05:30:58.237172+00:00",
  "items": [
   {
    "id": "d23b845e",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-20T05:00:00+00:00",
+   "date": "2026-12-20T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "b253180d",
+   "title": "Grok Bot artık CarPlay'de kullanılabiliyor",
+   "summary": "Ajanınızı telefon eder gibi arayıp toplantı saatini değiştirmek gibi işler verebiliyorsunuz. Böylece CarPlay ekranında artık Grok ve Grok Bot olmak üzere iki ayrı uygulama yer alıyor.",
+   "link": "https://shiftdelete.net/grok-bot-carplay-destegi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/grok-bot-carplay-kapak-2012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-20T05:27:24+00:00",
+   "url": "/haber/grok-bot-artik-carplay-de-kullanilabiliyor-b253180d/"
+  },
+  {
+   "id": "4367812c",
+   "title": "Hyundai Elantra'dan start-stop sistemi kalkıyor",
+   "summary": "Sürücülerin trafik ışığında kapatmaya alıştığı Idle Stop & Go, yeni Elantra'nın üst donanımlarında bulunmayacak. EPA bu sistem için verilen emisyon kredisini kaldırdığı için üreticilerin start-stop kullanma zorunluluğu…",
+   "link": "https://shiftdelete.net/hyundai-elantra-start-stop-sistemi-kaldirildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/hyundai-elantra-2027-kapak-2012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-20T05:26:22+00:00",
+   "url": "/haber/hyundai-elantra-dan-start-stop-sistemi-kalkiyor-4367812c/"
+  },
+  {
+   "id": "d13cef7f",
+   "title": "iPhone Air 2 daha kalın, çift kameralı olabilir",
+   "summary": "Max Tech'ten Vadim Yuryev'in paylaştığı maketler, ikinci kameranın kamera çıkıntısını belirgin biçimde büyüttüğünü gösteriyor. Telefon ayrıca iPhone Duo'nun flaşını ve mikrofonunu alabilir.",
+   "link": "https://shiftdelete.net/iphone-air-2-daha-kalin-cift-kamerali-olabilir",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/iphone-air-2-kalinlik-kapak-2012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-20T05:24:14+00:00",
+   "url": "/haber/iphone-air-2-daha-kalin-cift-kamerali-olabilir-d13cef7f/"
+  },
+  {
+   "id": "7695e7ac",
+   "title": "GitHub'da sahte çözüm yorumu virüs bulaştırıyor",
+   "summary": "OpenAI Codex ve Claude Code depolarındaki hata bildirimlerine yazılan yorumlar, tek satırlık PowerShell komutuyla bilgisayara zararlı yükleyici indiriyor. Bir yazılımcı komutu çalıştırdı bile.",
+   "link": "https://shiftdelete.net/github-sahte-cozum-yorumu-zararli-yazilim-codex-claude-code",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/github-sahte-cozum-yorumu-zararli-yazilim-kapak-2012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-20T05:11:31+00:00",
+   "url": "/haber/github-da-sahte-cozum-yorumu-virus-bulastiriyor-7695e7ac/"
   },
   {
    "id": "b67369d7",
@@ -508,17 +552,6 @@
    "url": "/haber/bahar-i-sokak-ortasinda-oldurup-arabayla-uzerinden-gecti-5c50748d/"
   },
   {
-   "id": "cf546a76",
-   "title": "1000xRESIST Epic Games'te ücretsiz oldu",
-   "summary": "Peabody Ödülü kazanan bilim kurgu macerası, Epic Games Store'un yıl sonu gizemli oyun kampanyasında 24 saatliğine ücretsiz. Oyunda Türkçe dil desteği ise bulunmuyor.",
-   "link": "https://shiftdelete.net/1000xresist-epic-games-ucretsiz",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/1000xresist-epic-games-ucretsiz-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T16:37:03+00:00",
-   "url": "/haber/1000xresist-epic-games-te-ucretsiz-oldu-cf546a76/"
-  },
-  {
    "id": "456ed876",
    "title": "Erken evrende rekor kıran kara delik çifti keşfedildi",
    "summary": "NASA'nın Chandra teleskobunu kullanan astronomlar, erken evrende birbirine yalnızca 570 ışık yılı uzaklıkta bulunan iki süper kütleli kara delik keşfetti. Bu keşif, yeni bir rekora işaret ediyor.",
@@ -528,17 +561,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T16:30:00+00:00",
    "url": "/haber/erken-evrende-rekor-kiran-kara-delik-cifti-kesfedildi-456ed876/"
-  },
-  {
-   "id": "f9fbd919",
-   "title": "Nvidia Cascade-3 açık kodlama modeli yayınlandı",
-   "summary": "30 milyar parametreli model, her adımda yalnızca 3 milyar parametreyi kullanıyor ve Claude Code gibi araçlarla çalışıyor. Model, yaklaşık 1 milyon eğitim ortamında yetiştirildi.",
-   "link": "https://shiftdelete.net/nvidia-cascade-3-acik-kodlama-modeli",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/nvidia-nemotron-cascade-3-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T16:28:53+00:00",
-   "url": "/haber/nvidia-cascade-3-acik-kodlama-modeli-yayinlandi-f9fbd919/"
   },
   {
    "id": "a1a2c8fe",
@@ -574,17 +596,6 @@
    "url": "/haber/whatsapp-in-yeni-sohbet-cubugu-iphone-kullanicilarina-geliyor-f751cfcc/"
   },
   {
-   "id": "3434f9e8",
-   "title": "Linux Mint 27 yayınlandı",
-   "summary": "Adrien kod adlı LTS sürüm; hazırda bekletme, RAR destekli arşiv yöneticisi ve Steam oyunlarını da gösteren sistem izleyiciyle Windows'tan geçenlere tanıdık araçlar getiriyor.",
-   "link": "https://shiftdelete.net/linux-mint-27-yayinlandi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/linux-mint-27-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T15:56:11+00:00",
-   "url": "/haber/linux-mint-27-yayinlandi-3434f9e8/"
-  },
-  {
    "id": "47b032a4",
    "title": "Avrupa, kendi insanlı uzay uçuşu programını başlatmak için ilk adımı attı",
    "summary": "Avrupa, kendi astronotlarını uzaya göndermek için harekete geçti. ESA üyesi ülkeler, bağımsız insanlı uzay uçuşu programının hazırlıklarına başlanmasını onayladı.",
@@ -594,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T15:30:00+00:00",
    "url": "/haber/avrupa-kendi-insanli-uzay-ucusu-programini-baslatmak-icin-ilk-adimi-at-47b032a4/"
-  },
-  {
-   "id": "6dc82b19",
-   "title": "ChatGPT for Marketing eklentisi kullanıma açıldı",
-   "summary": "Yeni Marketing eklentisi, marka kılavuzlarını ve geçmiş kampanyaları okuyup e-posta, reklam ve video üretiyor. Eklenti Türkiye'deki Plus, Pro ve Business abonelerine de açılıyor.",
-   "link": "https://shiftdelete.net/chatgpt-for-marketing-eklentisi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/chatgpt-for-marketing-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T15:29:49+00:00",
-   "url": "/haber/chatgpt-for-marketing-eklentisi-kullanima-acildi-6dc82b19/"
   },
   {
    "id": "5f9d89cd",
