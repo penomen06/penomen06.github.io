@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T03:31:04.582754+00:00",
+ "updated": "2026-12-20T04:01:07.971621+00:00",
  "items": [
+  {
+   "id": "6a0f4001",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
+   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T03:34:00+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
+  },
   {
    "id": "d23b845e",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
@@ -55,17 +66,6 @@
    "category": "gundem",
    "date": "2026-12-20T01:42:01+00:00",
    "url": "/haber/avustralya-da-perakende-zincirleri-aldi-ve-kmart-siber-guvenlik-ihlall-2995a317/"
-  },
-  {
-   "id": "6a0f4001",
-   "title": "Van'da 5,7 büyüklüğünde deprem",
-   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
-   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-20T01:33:15+00:00",
-   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
   },
   {
    "id": "0781bbe2",
@@ -134,15 +134,15 @@
    "url": "/haber/son-dakika-van-da-deprem-mi-oldu-az-once-deprem-van-da-nerede-oldu-van-55bbba1a/"
   },
   {
-   "id": "197772fc",
-   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "id": "6b916fa5",
+   "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
    "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremin ardından 27 ihbar alındığını açıkladı. Saha tarama çalışmalarına destek vermek üzere Erzurum, Bitlis, Hakkari ve…",
-   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-depremdha-2512057.jpg",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-2512059.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-19T21:49:00+00:00",
-   "url": "/haber/van-da-5-7-buyuklugunde-deprem-197772fc/"
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-5-kisi-yaralandi-6b916fa5/"
   },
   {
    "id": "355386f4",
