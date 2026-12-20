@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T07:01:08.004123+00:00",
+ "updated": "2026-12-20T07:31:03.990366+00:00",
  "items": [
+  {
+   "id": "eb81f945",
+   "title": "Grafik tasarım ve video düzenleme için monitör nasıl seçilir?",
+   "summary": "Grafik tasarım ve video düzenleme için monitör seçerken çözünürlük, panel türü ve renk doğruluğu büyük önem taşıyor. İşte farklı bütçelere uygun monitör önerileri.",
+   "link": "https://www.donanimhaber.com/grafik-tasarim-icin-monitor-tavsiyeleri-ve-onerileri--214369",
+   "image": "https://www.donanimhaber.com/images/images/haber/214369/1200x675grafik-tasarim-icin-monitor-tavsiyeleri-ve-onerileri.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-20T07:30:00+00:00",
+   "url": "/haber/grafik-tasarim-ve-video-duzenleme-icin-monitor-nasil-secilir-eb81f945/"
+  },
   {
    "id": "d23b845e",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
@@ -9,8 +20,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-20T07:00:00+00:00",
+   "date": "2026-12-20T07:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "1b1a821c",
+   "title": "NBA'de Dallas Mavericks, Cooper Flagg'in 48 sayı attığı maçı kazandı",
+   "summary": "Amerikan Basketbol Ligi'nde (NBA) Dallas Mavericks, Chicago Bulls'u 128-107 yendi.",
+   "link": "https://www.aa.com.tr/tr/spor/nbade-dallas-mavericks-cooper-flaggin-48-sayi-attigi-maci-kazandi/4164932",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T07:25:11+00:00",
+   "url": "/haber/nba-de-dallas-mavericks-cooper-flagg-in-48-sayi-attigi-maci-kazandi-1b1a821c/"
+  },
+  {
+   "id": "a6821559",
+   "title": "PSN hesabı canlı destek üzerinden çalındı",
+   "summary": "Saldırgan yalnızca kullanıcı kimliği ve bir işlem numarasıyla hesabın e-postasını değiştirdi. PlayStation temsilcisi, bu bilginin başka bir destek çalışanından gelmiş olabileceğini söyledi.",
+   "link": "https://shiftdelete.net/psn-hesabi-canli-destek-uzerinden-calindi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/psn-hesabi-ps5-kapak-2012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-20T07:23:17+00:00",
+   "url": "/haber/psn-hesabi-canli-destek-uzerinden-calindi-a6821559/"
+  },
+  {
+   "id": "89235bc1",
+   "title": "İstanbul'da gündüz bahar, gece kış. Sıcaklık 15 derecelere çıkacak ancak salı gününe dikkat",
+   "summary": "Soğuk geçen günlerin ardından İstanbul'da bu hafta sıcaklıklar 15 dereceye kadar yükselecek. Bahar tadında bir hafta geçirecek kentte, salı günü hariç yağış beklenmiyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-gunduz-bahar-gece-kis-sicaklik-15-derecelere-cikacak-ancak-sali-gunune-dikkat-1756376",
+   "image": "https://images.ntv.com.tr/images/AA-20261217-43389296-43389286-SUNSET_IN_ISTANBUL-658406.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T07:22:25+00:00",
+   "url": "/haber/istanbul-da-gunduz-bahar-gece-kis-sicaklik-15-derecelere-cikacak-ancak-89235bc1/"
+  },
+  {
+   "id": "e0b0477d",
+   "title": "İsrail'in ateşkese rağmen Gazze'ye düzenlediği saldırıda 2 Filistinli hayatını kaybetti",
+   "summary": "İsrail ordusunun Gazze Şeridi'nin orta kesimine düzenlediği saldırıda 2 Filistinli hayatını kaybetti, çok sayıda kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirida-2-filistinli-hayatini-kaybetti/4164924",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T07:11:40+00:00",
+   "url": "/haber/israil-in-ateskese-ragmen-gazze-ye-duzenledigi-saldirida-2-filistinli-e0b0477d/"
+  },
+  {
+   "id": "0ad7731c",
+   "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
+   "summary": "Milli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanarak hastaneye sevk edilen Piyade Er Mehmet Emin Topuz'un, tüm müdahalelere rağmen kurtarılamayarak şehit olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu/4164920",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T07:03:22+00:00",
+   "url": "/haber/van-da-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-0ad7731c/"
   },
   {
    "id": "397a1de1",
@@ -431,28 +497,6 @@
    "url": "/haber/ps5-ne-kadar-elektrik-harcar-f2e807bb/"
   },
   {
-   "id": "df85e64b",
-   "title": "CSO Ada Ankara'da 50 çocuk baterist şarkıcı Ümit Sayın'la sahne aldı",
-   "summary": "Serdar Ceylan Bateri Çocuk Orkestrası, CSO Ada Ankara'da düzenlenen yeni yıl konserinde, 1990'lı yıllara damga vuran eserleri şarkıcı Ümit Sayın eşliğinde sanatseverlerle buluşturdu.",
-   "link": "https://www.aa.com.tr/tr/kultur/cso-ada-ankarada-50-cocuk-baterist-sarkici-umit-sayinla-sahne-aldi/4164814",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T19:57:44+00:00",
-   "url": "/haber/cso-ada-ankara-da-50-cocuk-baterist-sarkici-umit-sayin-la-sahne-aldi-df85e64b/"
-  },
-  {
-   "id": "802dc822",
-   "title": "Polonya'nın \"Mazowsze\" halk dansları topluluğu İstanbul'da sahne aldı",
-   "summary": "Polonya'nın köklü sanat topluluklarından \"Mazowsze\" Devlet Halk Dansları ve Şarkıları Topluluğu, Türkiye turnesi kapsamında İstanbul'da sanatseverlerle buluştu.",
-   "link": "https://www.aa.com.tr/tr/kultur/polonyanin-mazowsze-halk-danslari-toplulugu-istanbulda-sahne-aldi/4164804",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T19:44:59+00:00",
-   "url": "/haber/polonya-nin-mazowsze-halk-danslari-toplulugu-istanbul-da-sahne-aldi-802dc822/"
-  },
-  {
    "id": "8e71b990",
    "title": "Halo filmi geliyor: Xbox ve Skydance ortaklığında hazırlanacak",
    "summary": "Xbox ve Skydance, sevilen oyun serilerini ekrana uyarlamak için anlaşma imzalandı. Bu anlaşma kapsamında hayata geçirilecek ilk projelerden biri de Halo filmi olacak.",
@@ -484,17 +528,6 @@
    "category": "gundem",
    "date": "2026-12-19T19:21:00+00:00",
    "url": "/haber/abd-istihbarati-sirbistan-daki-patlamadan-rusya-sorumlu-1d7e97f0/"
-  },
-  {
-   "id": "cbfdec1f",
-   "title": "Arap Koalisyonu: Hudeyde'deki Ras İsa Limanı'nda Husilere ait hayati kaynakları hedef aldık",
-   "summary": "Yemen'deki meşru hükümeti destekleyen Arap Koalisyonu, Hudeyde kentindeki Ras İsa Limanı'nda Husilere ait \"hayati kaynakların\" hedef alındığını ve bölgeye “kaçak malzeme” taşıyan 3 gemiye müdahale edildiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-hudeydedeki-ras-isa-limaninda-husilere-ait-hayati-kaynaklari-hedef-aldik/4164789",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T19:08:50+00:00",
-   "url": "/haber/arap-koalisyonu-hudeyde-deki-ras-isa-limani-nda-husilere-ait-hayati-ka-cbfdec1f/"
   },
   {
    "id": "857da43d",
@@ -618,28 +651,6 @@
    "url": "/haber/woofen-eeg-basligi-kopeklerin-ruh-halini-ve-tercihlerini-olcuyor-d3dfb75a/"
   },
   {
-   "id": "5d929147",
-   "title": "Modern Warfare 4 kısa süreliğine ücretsiz oldu",
-   "summary": "Ücretsiz denemede hikayenin ilk iki görevi, seçili çok oyunculu listeler ve DMZ'nin tamamı açık. Xbox'ta Game Pass aboneliği de gerekmiyor.",
-   "link": "https://shiftdelete.net/modern-warfare-4-ucretsiz-deneme",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/modern-warfare-4-ucretsiz-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T16:49:20+00:00",
-   "url": "/haber/modern-warfare-4-kisa-sureligine-ucretsiz-oldu-5d929147/"
-  },
-  {
-   "id": "5c50748d",
-   "title": "Bahar'ı sokak ortasında öldürüp arabayla üzerinden geçti",
-   "summary": "Şırnak'ta 21 yaşındaki Bahar Şimşek, B.O. isimli şahıs tarafından evinin önünde silahla öldürüldü. Zanlının cinayet sonrası Bahar'ın otomobille üzerinden geçtiği görüntüler ortaya çıktı.",
-   "link": "https://www.ntv.com.tr/turkiye/bahari-sokak-ortasinda-oldurup-arabayla-uzerinden-gecti-1756328",
-   "image": "https://images.ntv.com.tr/images/SILAHLI-SALDIRIDA-OLEN-BAHAR’IN-ARKADASI_1667734_495971copy-892013(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T16:44:16+00:00",
-   "url": "/haber/bahar-i-sokak-ortasinda-oldurup-arabayla-uzerinden-gecti-5c50748d/"
-  },
-  {
    "id": "456ed876",
    "title": "Erken evrende rekor kıran kara delik çifti keşfedildi",
    "summary": "NASA'nın Chandra teleskobunu kullanan astronomlar, erken evrende birbirine yalnızca 570 ışık yılı uzaklıkta bulunan iki süper kütleli kara delik keşfetti. Bu keşif, yeni bir rekora işaret ediyor.",
@@ -737,17 +748,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T14:00:00+00:00",
    "url": "/haber/redmi-note-18-pro-max-10-080-mah-lik-dev-bataryayla-geliyor-073f8110/"
-  },
-  {
-   "id": "93ecc6f0",
-   "title": "Monitör alırken ergonomik ayak ve yükseklik ayarı neden önemli?",
-   "summary": "Monitörün ergonomik standa sahip olması sağlık açısından önemli. Peki, monitör yükseliği nasıl olmalı, kaç cm uzaklıkta olmalı? İşte yanıtı ve 2026'da alınabilecek ergonomik monitörler:",
-   "link": "https://www.donanimhaber.com/monitor-alirken-ergonomik-ayak-ve-yukseklik-ayari-neden-onemli--214347",
-   "image": "https://www.donanimhaber.com/images/images/haber/214347/1200x675monitor-alirken-ergonomik-ayak-ve-yukseklik-ayari-neden-onemli.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-19T13:30:00+00:00",
-   "url": "/haber/monitor-alirken-ergonomik-ayak-ve-yukseklik-ayari-neden-onemli-93ecc6f0/"
   },
   {
    "id": "a8bd4acf",
