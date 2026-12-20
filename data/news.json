@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-20T10:44:41.845188+00:00",
+ "updated": "2026-12-20T11:01:14.557479+00:00",
  "items": [
+  {
+   "id": "ab74f8ee",
+   "title": "Robotikte dengeleri sarsan hamle: Çinli insansı robot olduğu yerde üç takla attı",
+   "summary": "EngineAI firmasının insansı robotu T800, 1.080 derece dönerek yerinde üçlü takla attı ve iki ayağı üzerine kusursuz indi. 1,73 metrelik T800'ün bu şovu robotikte dengeleri sarsacak nitelikte.",
+   "link": "https://www.donanimhaber.com/cinli-insansi-robottan-dunyada-bir-ilk-oldugu-yerde-uc-takla-att--214441",
+   "image": "https://www.donanimhaber.com/images/images/haber/214441/1200x675cinli-insansi-robottan-dunyada-bir-ilk-oldugu-yerde-uc-takla-att.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-20T11:00:00+00:00",
+   "url": "/haber/robotikte-dengeleri-sarsan-hamle-cinli-insansi-robot-oldugu-yerde-uc-t-ab74f8ee/"
+  },
+  {
+   "id": "f93c8685",
+   "title": "Türk Yıldızları, Konya'daki eğitim uçuşunun görüntülerini paylaştı",
+   "summary": "Türk Hava Kuvvetlerinin akrobasi timi Türk Yıldızları, Konya'da gerçekleştirilen eğitim uçuşundan görüntüler paylaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turk-yildizlari-konyadaki-egitim-ucusunun-goruntulerini-paylasti/4165075",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T10:56:20+00:00",
+   "url": "/haber/turk-yildizlari-konya-daki-egitim-ucusunun-goruntulerini-paylasti-f93c8685/"
+  },
+  {
+   "id": "7bcba972",
+   "title": "Anthropic, Rattle programlama dilini tanıttı",
+   "summary": "Rust'a benzeyen açık kaynak dil, yapay zekanın yazdığı kodun doğruluğunu matematiksel olarak kanıtlamayı hedefliyor. Şimdilik yalnızca x86-64 Linux'ta çalışan bir araştırma önizlemesi.",
+   "link": "https://shiftdelete.net/anthropic-rattle-programlama-dili",
+   "image": "https://ares.shiftdelete.net/2026/10/anthropic-claude-fable-5-5-icin-geri-sayim-basladi.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-20T10:47:07+00:00",
+   "url": "/haber/anthropic-rattle-programlama-dilini-tanitti-7bcba972/"
+  },
   {
    "id": "d763a9a1",
    "title": "22 gün önce evlilik teklif etmişti. 19 yaşındaki İrem'i silahla öldürdü",
@@ -365,17 +398,6 @@
    "url": "/haber/steam-kis-indirimi-nde-5-buyuk-oyun-ucuzladi-abbcb153/"
   },
   {
-   "id": "da346f69",
-   "title": "Avrasya Tüneli'nden ülke ekonomisine 10 yılda 3,1 milyar dolarlık katkı",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, İstanbul'un Avrupa ve Anadolu yakalarını birbirine bağlayan Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/avrasya-tunelinden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katki/4164999",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T08:46:47+00:00",
-   "url": "/haber/avrasya-tuneli-nden-ulke-ekonomisine-10-yilda-3-1-milyar-dolarlik-katk-da346f69/"
-  },
-  {
    "id": "e0b12445",
    "title": "Sinop'ta heyelan. Tahliye edilen 2 ev yıkıldı",
    "summary": "Sinop'un Türkeli ilçesinde heyelan nedeniyle daha önce tedbir amaçlı tahliye edilen 2 ev yıkıldı.",
@@ -510,7 +532,7 @@
   {
    "id": "3744acf5",
    "title": "Van'da 5,7'lik depremin ardından 205 artçı sarsıntı oldu",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 5,7 büyüklüğünde meydana gelen depremin ardından yaralanan 5 kişinin tedavilerinin devam ettiğini ve en büyüğü 3,6 olan 205 artçı sarsıntı meydana geldiğini…",
+   "summary": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 5,7 büyüklüğünde meydana gelen depremin ardından yaralanan 5 kişiden 2'sinin taburcu edildiğini ve en büyüğü 3,6 olan 205 artçı sarsıntı meydana geldiğini…",
    "link": "https://www.trthaber.com/haber/turkiye/vanda-57lik-depremin-ardindan-205-artci-sarsinti-oldu-967213.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/van-deprem-aa-2512080.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -750,17 +772,6 @@
    "url": "/haber/erzurum-da-kutup-sogugu-ucagin-kapisi-dondu-0781bbe2/"
   },
   {
-   "id": "3ce3c8b9",
-   "title": "iCloud Mail çalışmıyorsa iPhone'da ne yapmalı?",
-   "summary": "E-postalar gelmiyor, gitmiyor ya da Giden Kutusu'nda bekliyorsa önce Apple'ın sistem durumunu, Anında İlet ayarını ve iCloud saklama alanınızı kontrol edin.",
-   "link": "https://shiftdelete.net/icloud-mail-calismiyor-iphone-cozum",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/icloud-mail-calismiyor-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-19T20:38:55+00:00",
-   "url": "/haber/icloud-mail-calismiyorsa-iphone-da-ne-yapmali-3ce3c8b9/"
-  },
-  {
    "id": "37081dec",
    "title": "Google yeni yapay zekâsı Gemini Helium'u tanıttı: Hem daha hızlı, hem daha ucuz",
    "summary": "Google, henüz bir ay önce tanıttığı Gemini Hydrogen modelinin yerini alacak yeni yapay zekâ modeli Gemini Helium'u duyurdu. Yeni model, kodlama maliyetlerini yüzde 30'a kadar düşürüyor.",
@@ -836,17 +847,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T17:30:00+00:00",
    "url": "/haber/super-iletkenlikte-tarihi-gelisme-sicaklik-rekoru-kirildi-a30392a3/"
-  },
-  {
-   "id": "d3dfb75a",
-   "title": "Woofen EEG başlığı köpeklerin ruh halini ve tercihlerini ölçüyor",
-   "summary": "Woofen EEG başlığı, köpeklerin beyin sinyallerini yapay zekâ ile analiz ederek ruh hali, uyku düzeni ve beslenme tercihlerini izlemeyi hedefliyor. Cihaz, CES 2027'de görücüye çıkacak.",
-   "link": "https://www.donanimhaber.com/woofen-eeg-basligi-kopeklerin-ruh-halini-ve-tercihlerini-olcuyor--214417",
-   "image": "https://www.donanimhaber.com/images/images/haber/214417/1200x675woofen-eeg-basligi-kopeklerin-ruh-halini-ve-tercihlerini-olcuyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-19T17:00:00+00:00",
-   "url": "/haber/woofen-eeg-basligi-kopeklerin-ruh-halini-ve-tercihlerini-olcuyor-d3dfb75a/"
   },
   {
    "id": "1876ad3a",
