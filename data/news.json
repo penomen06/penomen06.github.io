@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:30:58.237172+00:00",
+ "updated": "2026-12-20T06:01:09.956443+00:00",
  "items": [
   {
    "id": "d23b845e",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-20T05:30:00+00:00",
+   "date": "2026-12-20T06:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "8e37521e",
+   "title": "Van'daki 5.7'lik depremde 2 evde kısmi hasar oluştu, 5 kişi yaralandı",
+   "summary": "Van'ın Muradiye ilçesi 5,7 büyüklüğündeki depremle sarsıldı. Çevre illerde de hissedilen sarsıntıda bazı ahırlarda çökme meydana gelirken 5 kişinin de yaralandığı açıklandı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-vandaki-57lik-depremde-2-evde-kismi-hasar-olustu-5-kisi-yaralandi-1756368",
+   "image": "https://images.ntv.com.tr/images/XCXC-319294.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T05:52:54+00:00",
+   "url": "/haber/van-daki-5-7-lik-depremde-2-evde-kismi-hasar-olustu-5-kisi-yaralandi-8e37521e/"
+  },
+  {
+   "id": "6a0f4001",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
+   "image": "https://images.ntv.com.tr/images/AA-20261220-43407093-43407090-VANDA_57_BUYUKLUGUNDE_DEPREM-492079.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T05:52:40+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
+  },
+  {
+   "id": "93d1c763",
+   "title": "Yarıyıl tatili (sömestr) takvimi 2026-2027 belli oldu. 15 tatil ne zaman, hangi ayda başlıyor?",
+   "summary": "Yarıyıl tatilinin başlayacağı tarih milyonlarca öğrencinin gündeminde yer almaya devam ediyor. 2026-2027 eğitim öğretim yılının sona ermesine kısa bir zaman kala öğrencilerde 1. dönem karne heyecanı başladı. Karnelerini…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yariyil-tatili-somestr-takvimi-2026-2027-belli-oldu-15-tatil-ne-zaman-hangi-ayda-basliyor-1756365",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_3fb4aa71cf1163b6f6ed8ee6433ccaeb-288894.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T05:43:44+00:00",
+   "url": "/haber/yariyil-tatili-somestr-takvimi-2026-2027-belli-oldu-15-tatil-ne-zaman-93d1c763/"
+  },
+  {
+   "id": "9b39f560",
+   "title": "Herkes panikle kaçtı, o kulaklık yüzünden depremi fark etmedi",
+   "summary": "Van'ın Muradiye ilçesinde 5.7 büyüklüğündeki deprem sırasında çorbacıdaki bir müşteri, taktığı kulaklık nedeniyle arka masalarda panik yaşayan müşterilerin seslerini duymadı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-herkes-panikle-kacti-o-kulaklik-yuzunden-depremi-fark-etmedi-1756364",
+   "image": "https://images.ntv.com.tr/images/CORBACIDA-PANIK-YASANDI-O-TAKTIGI-KULAK_1668098_496103-294709.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T05:37:14+00:00",
+   "url": "/haber/herkes-panikle-kacti-o-kulaklik-yuzunden-depremi-fark-etmedi-9b39f560/"
   },
   {
    "id": "b253180d",
@@ -99,17 +143,6 @@
    "category": "gundem",
    "date": "2026-12-20T04:16:00+00:00",
    "url": "/haber/van-da-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-b3f2f5ec/"
-  },
-  {
-   "id": "6a0f4001",
-   "title": "Van'da 5,7 büyüklüğünde deprem",
-   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
-   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-20T03:34:00+00:00",
-   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
   },
   {
    "id": "799965ca",
@@ -706,17 +739,6 @@
    "url": "/haber/anthropic-kendi-programlama-dili-rattle-i-tanitti-rust-tan-10-kat-hizl-d965b05d/"
   },
   {
-   "id": "e8668ea3",
-   "title": "Küçük çocuk G20 Zirvesi'nde gördü, Cumhurbaşkanı Erdoğan'dan istedi",
-   "summary": "Cumhurbaşkanlığı İletişim Merkezi'ne (CİMER) başvuran anne, 9 yaşındaki oğlunun talebiyle Cumhurbaşkanı Recep Tayyip Erdoğan'ın G20 Zirvesi'nde kullandığı kalemi istedi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-kucuk-cocuk-g20-zirvesinde-gordu-cumhurbaskani-erdogandan-istedi-1756320",
-   "image": "https://images.ntv.com.tr/images/AA-20261215-43370385-43370382-21_G20_LIDERLER_ZIRVESI-508023.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T13:21:41+00:00",
-   "url": "/haber/kucuk-cocuk-g20-zirvesi-nde-gordu-cumhurbaskani-erdogan-dan-istedi-e8668ea3/"
-  },
-  {
    "id": "a8bd4acf",
    "title": "Gezi tutuklusu Tayfun Kahraman: 'Beni öldürmelerine izin vermeyin'",
    "summary": "İstanbul 13. Ağır Ceza Mahkemesi ikinci kez Anayasa Mahkemesi'nin (AYM) Kahraman hakkında verdiği hak ihlali kararına uymayarak tutukluluğunun devamına hükmetti.",
@@ -726,17 +748,6 @@
    "category": "gundem",
    "date": "2026-12-19T13:04:10+00:00",
    "url": "/haber/gezi-tutuklusu-tayfun-kahraman-beni-oldurmelerine-izin-vermeyin-a8bd4acf/"
-  },
-  {
-   "id": "9311c0d6",
-   "title": "İnfaz düzenlemesi hazırlığı",
-   "summary": "AK Parti, infaz değişikliği düzenlemesine ilişkin çalışmalarını sürdürüyor. Parti kaynaklarından edinilen bilgiye göre, infaz sürelerinin 1/2 oranında eşitlenmesi planlanıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/infaz-duzenlemesi-hazirligi-1756316",
-   "image": "https://images.ntv.com.tr/images/meclis-217021-401684.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T13:02:36+00:00",
-   "url": "/haber/infaz-duzenlemesi-hazirligi-9311c0d6/"
   },
   {
    "id": "aa3fa1f3",
@@ -759,17 +770,6 @@
    "category": "gundem",
    "date": "2026-12-19T11:39:31+00:00",
    "url": "/haber/kayip-malezya-ucaginin-esrari-enkaz-bulunursa-cozulebilecek-mi-384dd5c3/"
-  },
-  {
-   "id": "9eb363d1",
-   "title": "Heykeli daha hayattayken dikildi. Antalya'nın \"Fenerci Teyze\"si hayatını kaybetti",
-   "summary": "Antalya'da üç kızının geçimini sağlamak için 28 yıl deniz feneri gardiyanlığı yapan ve \"Fenerci Teyze\" olarak tanınan Fatma Doman, 100 yaşına aylar kala hayatını kaybetti.",
-   "link": "https://www.ntv.com.tr/turkiye/heykeli-daha-hayattayken-dikildi-antalyanin-fenerci-teyzesi-hayatini-kaybetti-1756244",
-   "image": "https://images.ntv.com.tr/images/AW857780_04-239508.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T10:41:38+00:00",
-   "url": "/haber/heykeli-daha-hayattayken-dikildi-antalya-nin-fenerci-teyze-si-hayatini-9eb363d1/"
   },
   {
    "id": "52e25c76",
