@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T06:01:09.956443+00:00",
+ "updated": "2026-12-20T06:31:12.112161+00:00",
  "items": [
+  {
+   "id": "59219df1",
+   "title": "Gemini Decision 2 duyuruldu: Saniyeler içinde yüzlerce yanıt veriyor!",
+   "summary": "Google, daha hızlı ve doğru sonuçlar sunan Gemini Decision 2 modelini yayınladı. Yeni model, büyük veri kümelerini analiz ederek yüzlerce soruya tek adımda yanıt verebiliyor.",
+   "link": "https://www.donanimhaber.com/gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit--214433",
+   "image": "https://www.donanimhaber.com/images/images/haber/214433/1200x675gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-20T06:30:00+00:00",
+   "url": "/haber/gemini-decision-2-duyuruldu-saniyeler-icinde-yuzlerce-yanit-veriyor-59219df1/"
+  },
   {
    "id": "d23b845e",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 20 Aralık 2026",
@@ -9,8 +20,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-20T06:00:00+00:00",
+   "date": "2026-12-20T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-d23b845e/"
+  },
+  {
+   "id": "69466ff7",
+   "title": "Trabzonspor, sahasında Kocaelispor ile karşılaşacak",
+   "summary": "Trabzonspor, Trendyol Süper Lig'in 16. haftasında yarın sahasında Kocaelispor ile mücadele edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-sahasinda-kocaelispor-ile-karsilasacak/4164893",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T06:06:45+00:00",
+   "url": "/haber/trabzonspor-sahasinda-kocaelispor-ile-karsilasacak-69466ff7/"
+  },
+  {
+   "id": "d84fbdff",
+   "title": "Emniyet Genel Müdürlüğü (EGM) 75 komiser yardımcısı alacak. PAEM polis alımı başvurusu ne zaman?",
+   "summary": "Emniyet Genel Müdürlüğü (EGM) 75 komiser yardımcısı alımı için süreci başlattı. Polis Amirleri Eğitimi Merkezine (PAEM) 67 erkek, 8 kadın aday olmak üzere toplam 75 öğrenci alımı yapılacak. Peki, 2026-2027 PAEM polis…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-emniyet-genel-mudurlugu-egm-75-komiser-yardimcisi-alacak-paem-polis-alimi-basvurusu-ne-zaman-1756370",
+   "image": "https://images.ntv.com.tr/images/thumbs_b2_12d5ee0f627508e2033109769bf33856-959173.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T06:05:32+00:00",
+   "url": "/haber/emniyet-genel-mudurlugu-egm-75-komiser-yardimcisi-alacak-paem-polis-al-d84fbdff/"
+  },
+  {
+   "id": "6a0f4001",
+   "title": "Van'da 5,7 büyüklüğünde deprem",
+   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
+   "image": "https://images.ntv.com.tr/images/AA-20261220-43407093-43407090-VANDA_57_BUYUKLUGUNDE_DEPREM-492079.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-20T06:05:27+00:00",
+   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
   },
   {
    "id": "8e37521e",
@@ -22,17 +66,6 @@
    "category": "gundem",
    "date": "2026-12-20T05:52:54+00:00",
    "url": "/haber/van-daki-5-7-lik-depremde-2-evde-kismi-hasar-olustu-5-kisi-yaralandi-8e37521e/"
-  },
-  {
-   "id": "6a0f4001",
-   "title": "Van'da 5,7 büyüklüğünde deprem",
-   "summary": "20 Aralık 2026 Van Muradiye depremi. Muradiye depremi.Van depremi.Van son depremler.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi-profesor-okan-tuysuz-artcilara-dikkat-cekti-1756344",
-   "image": "https://images.ntv.com.tr/images/AA-20261220-43407093-43407090-VANDA_57_BUYUKLUGUNDE_DEPREM-492079.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-20T05:52:40+00:00",
-   "url": "/haber/van-da-5-7-buyuklugunde-deprem-6a0f4001/"
   },
   {
    "id": "93d1c763",
@@ -398,17 +431,6 @@
    "url": "/haber/arap-koalisyonu-hudeyde-deki-ras-isa-limani-nda-husilere-ait-hayati-ka-cbfdec1f/"
   },
   {
-   "id": "97ad887f",
-   "title": "A Milli Kadın Basketbol Takımı'nın ilk kaptanı Feriha Çamlıbel Altınoğlu vefat etti",
-   "summary": "Türkiye Basketbol Federasyonu (TBF), A Milli Kadın Basketbol Takımı'nın ilk kaptanı Feriha Çamlıbel Altınoğlu'nun vefat ettiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/spor/a-milli-kadin-basketbol-takiminin-ilk-kaptani-feriha-camlibel-altinoglu-vefat-etti/4164785",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-19T19:03:04+00:00",
-   "url": "/haber/a-milli-kadin-basketbol-takimi-nin-ilk-kaptani-feriha-camlibel-altinog-97ad887f/"
-  },
-  {
    "id": "7a819f69",
    "title": "NATO yetkilisi, üye ülkelerdeki şirketlerin savaş ihtimaline hazırlıklı olması gerektiğini belirtti",
    "summary": "NATO'nun inovasyon, hibrit tehditler ve siber güvenlikten sorumlu üst düzey yetkilisi James Appathurai, ittifak üyesi ülkelerdeki şirketlerin olası bir savaşa karşı hazırlıklı olması gerektiğini söyledi.",
@@ -673,17 +695,6 @@
    "url": "/haber/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-47ec0570/"
   },
   {
-   "id": "8ef6de51",
-   "title": "8 ayda yediği cezaların makbuzu boyunu aştı: \"Artık pişmanım\"",
-   "summary": "Motosikletli kurye olarak çalışan Şenol Bilgin'e, 8 ay içerisinde trafik kurallarını ihlal ettiği gerekçesiyle 15 ayrı ceza kesildi. Cezalarını ödeyen Bilgin'e verilen makbuz, neredeyse boyunu aştı.",
-   "link": "https://www.ntv.com.tr/turkiye/8-ayda-yedigi-cezalarin-makbuzu-boyunu-asti-artik-pismanim-1756322",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-19174010-461600.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-19T14:46:51+00:00",
-   "url": "/haber/8-ayda-yedigi-cezalarin-makbuzu-boyunu-asti-artik-pismanim-8ef6de51/"
-  },
-  {
    "id": "fd44ef5c",
    "title": "Epstein belgeleri: Trump'ın vetosu aşıldı ancak yeni dosyalar açıklanabilecek mi?",
    "summary": "Trump yönetimi, yeni Epstein yasasına karşı uzun soluklu bir hukuki sürece hazırlanıyor. Hukukçular bunun yeni belgelerin yayınlanmasını geciktirebileceğini söylüyor.",
@@ -726,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-12-19T13:30:00+00:00",
    "url": "/haber/monitor-alirken-ergonomik-ayak-ve-yukseklik-ayari-neden-onemli-93ecc6f0/"
-  },
-  {
-   "id": "d965b05d",
-   "title": "Anthropic kendi programlama dili Rattle’ı tanıttı: Rust’tan 10 kat hızlı",
-   "summary": "Anthropic, yapay zeka tarafından yazılan programların doğruluğunu matematiksel olarak kanıtlamayı hedefleyen Rattle adlı programlama dilini tanıttı. Rust’tan 10 kat daha yüksek hız vadediyor.",
-   "link": "https://www.donanimhaber.com/anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli--214416",
-   "image": "https://www.donanimhaber.com/images/images/haber/214416/1200x675anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-19T13:22:12+00:00",
-   "url": "/haber/anthropic-kendi-programlama-dili-rattle-i-tanitti-rust-tan-10-kat-hizl-d965b05d/"
   },
   {
    "id": "a8bd4acf",
