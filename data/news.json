@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-20T18:01:24.088262+00:00",
+ "updated": "2026-12-20T18:31:01.748493+00:00",
  "items": [
+  {
+   "id": "ec54cc02",
+   "title": "Lübnan'da on binlerce Hizbullah destekçisi başkent Beyrut'ta protesto düzenledi",
+   "summary": "Lübnan'da Hizbullah destekçileri üç haftadır protestolar düzenliyor. Hizbullah'ın talepleri neler, Lübnan hükümeti protestolara nasıl yanıt veriyor? Prof. Dr. Yasin Atlıoğlu, protestoların nedenlerini ve Lübnan'daki…",
+   "link": "https://www.bbc.com/turkce/articles/cvkg5w3jdggxo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c47/live/8f478800-fca1-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-20T18:15:21+00:00",
+   "url": "/haber/lubnan-da-on-binlerce-hizbullah-destekcisi-baskent-beyrut-ta-protesto-ec54cc02/"
+  },
+  {
+   "id": "3e7b7efa",
+   "title": "Beşiktaş zirve yolunda fırsatı kaçırmadı",
+   "summary": "Çaykur Rizespor'u 3-0 yenen Beşiktaş, puanını 35'e yükselterek ilk sıradaki Galatasaray'la arasındaki farkı 4 puana indirdi.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-zirve-yolunda-firsati-kacirmadi-/4165360",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T18:09:12+00:00",
+   "url": "/haber/besiktas-zirve-yolunda-firsati-kacirmadi-3e7b7efa/"
+  },
+  {
+   "id": "6d8d9190",
+   "title": "İkizlerden biri Kayseri semalarındaki helikopter ambulansta biri hastanede dünyaya geldi",
+   "summary": "Sağlık Bakanı Kemal Memişoğlu, ikizlere 36 haftalık hamile kadının doğumunun hastaneye nakledildiği helikopter ambulansta başladığını, ilk bebeğin burada doğduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ikizlerden-biri-kayseri-semalarindaki-helikopter-ambulansta-biri-hastanede-dunyaya-geldi/4165359",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T18:06:41+00:00",
+   "url": "/haber/ikizlerden-biri-kayseri-semalarindaki-helikopter-ambulansta-biri-hasta-6d8d9190/"
+  },
   {
    "id": "105a0be0",
    "title": "Elektrikli hiper otomobil Rimac Nevera üretimden kalktı: Halefi gelmeyecek",
@@ -211,6 +244,17 @@
    "url": "/haber/habas-otomobil-ne-zaman-cikacak-40a9f0df/"
   },
   {
+   "id": "4527dee4",
+   "title": "Lübnan ile Suriye arasındaki son kara sınır kapısı da açıldı",
+   "summary": "Suriye ile Lübnan arasında yer alan Arida Sınır Kapısı'nın yeniden açılmasıyla iki ülke arasındaki 5 kara sınır kapısının tamamında yolcu geçişleri ve ticari hareketlilik yeniden başladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-ile-suriye-arasindaki-son-kara-sinir-kapisi-da-acildi/4165320",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T16:57:03+00:00",
+   "url": "/haber/lubnan-ile-suriye-arasindaki-son-kara-sinir-kapisi-da-acildi-4527dee4/"
+  },
+  {
    "id": "9c71908a",
    "title": "Yılbaşı için en iyi tablet hediyeleri",
    "summary": "Yılbaşı tablet hediyesi arayanlar buraya! Farklı bütçelere ve kullanım ihtiyaçlarına hitap eden tablet modellerini bir araya getirdik. Peki, yılbaşı hediyesi olarak hangi tablet alınır?",
@@ -231,6 +275,17 @@
    "category": "gundem",
    "date": "2026-12-20T16:42:54+00:00",
    "url": "/haber/van-daki-5-7-buyuklugunde-depremde-can-kaybi-yok-360e8537/"
+  },
+  {
+   "id": "71510e50",
+   "title": "Gazze'de sığındığı çadır İsrail bombardımanında yanan Filistinli anne: Sözünü ettikleri barış nerede?",
+   "summary": "Nusayrat Mülteci Kampı'nda yaşayan Ummu Ahmed Ferecullah, \"Eşimi ve 3 çocuğumu kaybettim, 13 yetimin bakımını üstlendim. Bir yıl sonra kurduğumuz düzenimiz de kül oldu. Şimdi yeniden evsiz ve sahipsiz kaldık.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzede-sigindigi-cadir-israil-bombardimaninda-yanan-filistinli-anne-sozunu-ettikleri-baris-nerede/4165306",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-20T16:36:57+00:00",
+   "url": "/haber/gazze-de-sigindigi-cadir-israil-bombardimaninda-yanan-filistinli-anne-71510e50/"
   },
   {
    "id": "0039cbba",
@@ -354,17 +409,6 @@
    "url": "/haber/davet-ten-la-bola-negra-ya-2026-nin-en-iyi-26-filmi-74c88904/"
   },
   {
-   "id": "506996f5",
-   "title": "Yemen’in kuşatma altındaki Taiz kentinde orduyla Husiler arasında çatışmalar sürüyor",
-   "summary": "Yemen ordusunun son saatlerde düzenlediği 1574 operasyonda 298 Husi mensubunun etkisiz hale getirildiği öne sürüldü",
-   "link": "https://www.aa.com.tr/tr/dunya/yemen-in-kusatma-altindaki-taiz-kentinde-orduyla-husiler-arasinda-catismalar-suruyor/4165284",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T15:57:39+00:00",
-   "url": "/haber/yemen-in-kusatma-altindaki-taiz-kentinde-orduyla-husiler-arasinda-cati-506996f5/"
-  },
-  {
    "id": "eb36b331",
    "title": "Huawei Mate X8 2 TB sürümü satışa çıktı",
    "summary": "Katlanabilir telefonun en üst yapılandırması, 1 TB'lık modele göre 4.000 yuan daha pahalı. Koleksiyoncu Sürümü yalnızca çevrim içi kanallarda ve iki renkte satılıyor.",
@@ -376,17 +420,6 @@
    "url": "/haber/huawei-mate-x8-2-tb-surumu-satisa-cikti-eb36b331/"
   },
   {
-   "id": "66988b42",
-   "title": "Cumhurbaşkanı Erdoğan'dan şehit Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Van'ın Başkale ilçesinde görevi başında rahatsızlanarak şehit olan Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı gönderdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-sehit-piyade-er-mehmet-emin-topuzun-ailesine-bassagligi-mesaji/4165283",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T15:56:29+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dan-sehit-piyade-er-mehmet-emin-topuz-un-ailesin-66988b42/"
-  },
-  {
    "id": "27444281",
    "title": "Aksaray'da silahlı saldırı: Çocuk hayatını kaybetti, babası yaralandı",
    "summary": "Aksaray'ın merkez ilçesinde silahlı saldırıda çocuk yaşamını yitirdi, babası ağır yaralandı.",
@@ -396,17 +429,6 @@
    "category": "gundem",
    "date": "2026-12-20T15:48:26+00:00",
    "url": "/haber/aksaray-da-silahli-saldiri-cocuk-hayatini-kaybetti-babasi-yaralandi-27444281/"
-  },
-  {
-   "id": "788e334f",
-   "title": "\"Dune\" filminin Çin'deki prömiyeri kostüm tasarımcısının Dalai Lama yorumu nedeniyle iptal edildi",
-   "summary": "\"Dune\" film serisinin üçüncü filmi \"Dune: Çöl Gezegeni Bölüm Üç\"ün Çin'deki prömiyeri ve ön gösterimleri, filmin kostüm tasarımcısının ana karakterin giydiği kıyafetin Dalai Lama'nın giysisinden esinlendiğine ilişkin…",
-   "link": "https://www.aa.com.tr/tr/dunya/dune-filminin-cindeki-promiyeri-kostum-tasarimcisinin-dalai-lama-yorumu-nedeniyle-iptal-edildi/4165278",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T15:40:46+00:00",
-   "url": "/haber/dune-filminin-cin-deki-promiyeri-kostum-tasarimcisinin-dalai-lama-yoru-788e334f/"
   },
   {
    "id": "8a7bf989",
@@ -429,17 +451,6 @@
    "category": "teknoloji",
    "date": "2026-12-20T15:30:00+00:00",
    "url": "/haber/2026-da-yapay-zeka-dunyasinda-neler-oldu-one-cikan-13-gelisme-d556b3a4/"
-  },
-  {
-   "id": "54ca81b3",
-   "title": "İsrail'de psikolojik tedavi görenlerin sayısı Gazze saldırılarını da kapsayan dönemde yüzde 85,5 arttı",
-   "summary": "Depresyon ve kaygı bozukluğu tedavisi için reçete yazılan çocuk ve ergenlerin sayısı 2025'te yüzde 68 artışla 23 bin 995'e ulaştı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-psikolojik-tedavi-gorenlerin-sayisi-gazze-saldirilarini-da-kapsayan-donemde-yuzde-85-5-artti/4165274",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T15:26:20+00:00",
-   "url": "/haber/israil-de-psikolojik-tedavi-gorenlerin-sayisi-gazze-saldirilarini-da-k-54ca81b3/"
   },
   {
    "id": "bf694154",
@@ -902,17 +913,6 @@
    "category": "gundem",
    "date": "2026-12-19T14:57:00+00:00",
    "url": "/haber/yikanmak-uzere-firmaya-gonderilen-halinin-icinden-altin-cikti-47ec0570/"
-  },
-  {
-   "id": "a8bd4acf",
-   "title": "Gezi tutuklusu Tayfun Kahraman: 'Beni öldürmelerine izin vermeyin'",
-   "summary": "İstanbul 13. Ağır Ceza Mahkemesi ikinci kez Anayasa Mahkemesi'nin (AYM) Kahraman hakkında verdiği hak ihlali kararına uymayarak tutukluluğunun devamına hükmetti.",
-   "link": "https://www.bbc.com/turkce/articles/cq7424v97gwyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c04/live/4e298060-fbae-11f1-9e45-9b61e08bd868.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-19T13:04:10+00:00",
-   "url": "/haber/gezi-tutuklusu-tayfun-kahraman-beni-oldurmelerine-izin-vermeyin-a8bd4acf/"
   },
   {
    "id": "aa3fa1f3",
