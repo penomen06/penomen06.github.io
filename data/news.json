@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-21T22:31:04.027962+00:00",
+ "updated": "2026-12-21T23:01:17.807734+00:00",
  "items": [
-  {
-   "id": "a4cedca0",
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
-   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 22 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-22-aralik-2026-1756623",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T22:30:00+00:00",
-   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
-  },
   {
    "id": "73f28a61",
    "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi sağ kurtarıldı",
@@ -20,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-21T22:24:31+00:00",
+   "date": "2026-12-21T23:00:44+00:00",
    "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurt-73f28a61/"
+  },
+  {
+   "id": "a4cedca0",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
+   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 22 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-22-aralik-2026-1756623",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T23:00:00+00:00",
+   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
+  },
+  {
+   "id": "d67523f5",
+   "title": "Bartın'daki maden faciasında ölü sayısı 4'e yükseldi",
+   "summary": "Bartın'ın Amasra ilçesindeki maden ocağında meydana gelen göçükte yaralanan madencilerden biri, hastanede 14 gün sonra hayatını kaybetti. Olayda hayatını kaybeden madenci sayısı 4'e yükseldi.",
+   "link": "https://www.ntv.com.tr/turkiye/bartindaki-maden-faciasinda-olu-sayisi-4e-yukseldi-1756626",
+   "image": "https://images.ntv.com.tr/images/bartınmaden-343206.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T22:56:26+00:00",
+   "url": "/haber/bartin-daki-maden-faciasinda-olu-sayisi-4-e-yukseldi-d67523f5/"
+  },
+  {
+   "id": "137c0955",
+   "title": "Sağlık Bakanlığı, 8 bin 939 sürekli işçi alımı yapacak",
+   "summary": "Sağlık Bakanlığı, taşra teşkilatında istihdam edilmek üzere 8 bin 939 sürekli işçi alımı yapacak. Başvurular 22-28 Aralık tarihleri arasında Türkiye İş Kurumu (İŞKUR) üzerinden gerçekleştirilecek.",
+   "link": "https://www.ntv.com.tr/turkiye/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-1756625",
+   "image": "https://images.ntv.com.tr/images/sağlıkbakanlığı-889228.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T22:34:11+00:00",
+   "url": "/haber/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-137c0955/"
+  },
+  {
+   "id": "22f49fd8",
+   "title": "Kuveyt ordusu, füze ve İHA saldırılarını önlemeye çalıştığını duyurdu",
+   "summary": "Kuveyt ordusu, hava savunma sistemlerinin füze ve insansız hava aracı (İHA) saldırılarını önlemeye çalıştığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu/4166634",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T22:21:19+00:00",
+   "url": "/haber/kuveyt-ordusu-fuze-ve-iha-saldirilarini-onlemeye-calistigini-duyurdu-22f49fd8/"
   },
   {
    "id": "af61d029",
@@ -319,17 +352,6 @@
    "category": "gundem",
    "date": "2026-12-21T19:25:06+00:00",
    "url": "/haber/ibb-davasi-esas-hakkindaki-1-234-sayfalik-mutalaa-mahkemeye-sunuldu-73109c4c/"
-  },
-  {
-   "id": "695b44c9",
-   "title": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'ında mayına çarpan 2 petrol tankerinde patlama meydana geldi",
-   "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'ında mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-hurmuz-bogaziinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi/4166485",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T19:19:31+00:00",
-   "url": "/haber/iran-devrim-muhafizlari-ordusu-hurmuz-bogazi-inda-mayina-carpan-2-petr-695b44c9/"
   },
   {
    "id": "42b2601a",
@@ -717,17 +739,6 @@
    "url": "/haber/7-faili-mechul-dosyasi-yeniden-acildi-27-supheli-hakkinda-islem-yapild-20a12218/"
   },
   {
-   "id": "102a3de5",
-   "title": "Van'da 5,4 büyüklüğünde deprem",
-   "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. Muradiye'de 20 Aralık'ta da 5,7'lik deprem olmuştu.",
-   "link": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43417954-43417949-VANDA_54_BUYUKLUGUNDE_DEPREM-649406.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T15:17:03+00:00",
-   "url": "/haber/van-da-5-4-buyuklugunde-deprem-102a3de5/"
-  },
-  {
    "id": "a0b71b29",
    "title": "Nothing ve CMF 2027'de 7 telefon çıkarabilir",
    "summary": "Sızan model numaralarına göre telefonların beşi Nothing, ikisi CMF adıyla gelecek. Listedeki A036 kodlu model ise 4 GB RAM ve 5.200 mAh batarya ile görüldü.",
@@ -957,17 +968,6 @@
    "category": "gundem",
    "date": "2026-12-21T12:44:55+00:00",
    "url": "/haber/made-in-eu-konusunda-yine-uzlasma-saglanamadi-gorusmeler-2027-ye-kaldi-06f3e669/"
-  },
-  {
-   "id": "07542188",
-   "title": "Van'daki deprem ne anlama geliyor? \"15 yıldır biriken stres fayı kırdı\"",
-   "summary": "Van'da meydana gelen 5,7 büyüklüğündeki depremin ardından artçı sarsıntılar sürüyor. Uzmanlar bu depremin 2011'de meydana gelen Van depreminin oluşturduğu stresin bir sonucu olduğuna işaret ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-vandaki-deprem-ne-anlama-geliyor-15-yildir-biriken-stres-fayi-kirdi-1756579",
-   "image": "https://images.ntv.com.tr/images/AA-20261220-43408534-43408528-DEPREMIN_YASANDIGI_MURADIYE_ILCESI_DRONLA_GORUNTULENDI-775194.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T12:31:29+00:00",
-   "url": "/haber/van-daki-deprem-ne-anlama-geliyor-15-yildir-biriken-stres-fayi-kirdi-07542188/"
   },
   {
    "id": "dd105ea6",
