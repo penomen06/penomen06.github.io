@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-21T14:31:37.667960+00:00",
+ "updated": "2026-12-21T15:01:08.963749+00:00",
  "items": [
+  {
+   "id": "69b3f4f4",
+   "title": "12400F hala iş görüyor mu? ''İtopya DH-FISH incelemesi''",
+   "summary": "Rekabetçi FHD ve DLSS ile 2K oyunculuğu hedeflediğimiz, emektar Intel Core i5 12400F ve MSI Shadow 2X RTX5060'lı DH-FISH'i tüm detaylarıyla inceledik. Peki nasıl bir sonuç ortaya çıktı?",
+   "link": "https://www.donanimhaber.com/12400f-hala-is-goruyor-mu-itopya-dh-fish-incelemesi--214429",
+   "image": "https://www.donanimhaber.com/images/images/haber/214429/1200x67512400f-hala-is-goruyor-mu-itopya-dh-fish-incelemesi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-21T15:00:47+00:00",
+   "url": "/haber/12400f-hala-is-goruyor-mu-itopya-dh-fish-incelemesi-69b3f4f4/"
+  },
+  {
+   "id": "102a3de5",
+   "title": "Van'da 5,4 büyüklüğünde deprem",
+   "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. Muradiye'de 20 Aralık'ta da 5,7'lik deprem olmuştu.",
+   "link": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
+   "image": "https://images.ntv.com.tr/images/AA-20261221-43417954-43417949-VANDA_54_BUYUKLUGUNDE_DEPREM-649406.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T14:54:53+00:00",
+   "url": "/haber/van-da-5-4-buyuklugunde-deprem-102a3de5/"
+  },
+  {
+   "id": "d71d7ccf",
+   "title": "Made in Europe Türk otomotivini nasıl etkiler?",
+   "summary": "2PLAN'ın konferansında sektör temsilcileri, sıfır araç pazarının 2027'de finansman ve ÖTV koşulları değişmezse 900–950 bin adet bandında kalabileceğini söyledi.",
+   "link": "https://shiftdelete.net/made-in-europe-turk-otomotiv-2027-sifir-arac-satislari",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/2plan-otomotivde-yeni-donem-konferansi-2112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:52:32+00:00",
+   "url": "/haber/made-in-europe-turk-otomotivini-nasil-etkiler-d71d7ccf/"
+  },
+  {
+   "id": "3e26f8ff",
+   "title": "Tekirdağ'da karton fabrikasındaki patlamada biri ağır 12 kişi yaralandı",
+   "summary": "Tekirdağ'ın Ergene ilçesindeki bir karton fabrikasında meydana gelen patlamada biri ağır 12 işçi yaralandı. Tekirdağ Valiliği, BBC Türkçe'ye yaptığı açıklamada, İl Sağlık Müdürlüğü'nden alınan son bilgilere göre…",
+   "link": "https://www.bbc.com/turkce/articles/cx244p20dnn5o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4c0/live/8fdcfe10-fd4d-11f1-846a-eb263a05727a.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-21T14:48:27+00:00",
+   "url": "/haber/tekirdag-da-karton-fabrikasindaki-patlamada-biri-agir-12-kisi-yaraland-3e26f8ff/"
+  },
+  {
+   "id": "c78c42c7",
+   "title": "Suriye Ulusal Kayıplar Kurumu: Suriye'de toplu mezar şüphesi bulunan Mezze Havalimanı'nda deliller korunacak",
+   "summary": "Suriye Ulusal Kayıplar Kurumu İletişim Müdürü Muhammed Rehhal, Mezze Askeri Havalimanı'nın sivil havaalanına dönüştürülmesi için yürütülen çalışmalarda önceliklerinin delilleri korumak olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suriye-ulusal-kayiplar-kurumu-suriyede-toplu-mezar-suphesi-bulunan-mezze-havalimaninda-deliller-korunacak/4166204",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T14:44:56+00:00",
+   "url": "/haber/suriye-ulusal-kayiplar-kurumu-suriye-de-toplu-mezar-suphesi-bulunan-me-c78c42c7/"
+  },
+  {
+   "id": "5b61ff7a",
+   "title": "Toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 0,7, yıllık yüzde 29,03 arttı",
+   "summary": "Toplam sanayi üretici fiyat endeksi, kasımda aylık bazda yüzde 0,7, yıllık yüzde 29,03 artış kaydetti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuzde-29-03-artti/4166196",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T14:40:25+00:00",
+   "url": "/haber/toplam-sanayi-uretici-fiyat-endeksi-kasimda-aylik-yuzde-0-7-yillik-yuz-5b61ff7a/"
+  },
+  {
+   "id": "952770a4",
+   "title": "SpaceX, Starship'in 16. test uçuşunu erteledi",
+   "summary": "SpaceX, Starship'in 16. test uçuşunu fırlatma platformundaki teknik sorunlar nedeniyle erteledi. Şirket, iki roket aşamasını aynı görevde yakalamayı planlıyordu.",
+   "link": "https://www.donanimhaber.com/spacex-starship-in-16-test-ucusunu-erteledi--214474",
+   "image": "https://www.donanimhaber.com/images/images/haber/214474/1200x675spacex-starship-in-16-test-ucusunu-erteledi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:40:00+00:00",
+   "url": "/haber/spacex-starship-in-16-test-ucusunu-erteledi-952770a4/"
+  },
+  {
+   "id": "56f95f7a",
+   "title": "The Witcher 4’te Ciri’nin Kararları Görevleri Değiştirecek",
+   "summary": "The Witcher 4’te Ciri’nin soruşturmaları ve oyuncuların ipuçlarından çıkardığı sonuçlar görevlerin sonunu etkileyecek.",
+   "link": "https://www.webtekno.com/the-witcher-yeni-oynanis-bilgileri-h230968.html",
+   "image": "https://imgrosetta.webtekno.com/file/703912/703912-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:38:39+00:00",
+   "url": "/haber/the-witcher-4-te-ciri-nin-kararlari-gorevleri-degistirecek-56f95f7a/"
+  },
+  {
+   "id": "d3df6c73",
+   "title": "Samsung The First Look 2027 Tanıtım Videosu Yayınlandı",
+   "summary": "Samsung, CES 2027 öncesinde düzenleyeceği The First Look etkinliğinin tanıtım videosunu yayınladı.",
+   "link": "https://www.webtekno.com/samsung-the-first-look-2027-tanitim-videosu-h230963.html",
+   "image": "https://imgrosetta.webtekno.com/file/703906/703906-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:38:16+00:00",
+   "url": "/haber/samsung-the-first-look-2027-tanitim-videosu-yayinlandi-d3df6c73/"
+  },
+  {
+   "id": "b3e3e058",
+   "title": "Chery Rely Hi800 Tanıtıldı: 476 Beygirlik Dizel Hibrit Pikap",
+   "summary": "Chery Rely Hi800, 2,5 litrelik dizel hibrit motoruyla 476 beygir güç ve 800 Nm tork sunuyor.",
+   "link": "https://www.webtekno.com/chery-rely-hi800-fiyati-ve-ozellikleri-h230962.html",
+   "image": "https://imgrosetta.webtekno.com/file/703900/703900-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:37:58+00:00",
+   "url": "/haber/chery-rely-hi800-tanitildi-476-beygirlik-dizel-hibrit-pikap-b3e3e058/"
+  },
+  {
+   "id": "c68fb610",
+   "title": "Apple, Japonya'da iPhone bildirimlerini açıyor",
+   "summary": "Garmin gibi markaların saatleri 2027'den itibaren Japonya'da iPhone mesajlarına yanıt verebilecek. Yakınlıkla eşleştirme ve Wi-Fi paylaşımı da diğer üreticilere açılıyor.",
+   "link": "https://shiftdelete.net/apple-japonya-iphone-bildirim-ucuncu-taraf-saat",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/apple-watch-bilekte-kapak-2112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:37:56+00:00",
+   "url": "/haber/apple-japonya-da-iphone-bildirimlerini-aciyor-c68fb610/"
+  },
+  {
+   "id": "c354d7c0",
+   "title": "Telefon Fiyatlarına Zam Geliyor",
+   "summary": "Akıllı telefon fiyatlarının 2027'de artması bekleniyor. Çip ve bellek maliyetlerindeki yükseliş, yeni telefon almayı düşünenler için mevcut fiyatları önemli hale getirebilir.",
+   "link": "https://www.webtekno.com/yeni-bir-telefon-almak-istiyorsaniz-acele-etmeniz-mantikli-olabilir-h230959.html",
+   "image": "https://imgrosetta.webtekno.com/file/624711/624711-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-21T14:37:21+00:00",
+   "url": "/haber/telefon-fiyatlarina-zam-geliyor-c354d7c0/"
+  },
+  {
+   "id": "ca7e80e7",
+   "title": "Almanya'da Deutsche Telekom'dan yapay zeka gigafabrikası kurma planı",
+   "summary": "Alman telekomünikasyon şirketi Deutsche Telekom'un, Bavyera eyalet yönetimi ile kurduğu stratejik ortaklık kapsamında Schweinfurt kentinde büyük ölçekli bir yapay zeka bilgi işlem merkezi kurmayı planladığı belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyada-deutsche-telekomdan-yapay-zeka-gigafabrikasi-kurma-plani/4166192",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T14:33:17+00:00",
+   "url": "/haber/almanya-da-deutsche-telekom-dan-yapay-zeka-gigafabrikasi-kurma-plani-ca7e80e7/"
+  },
   {
    "id": "360e8537",
    "title": "Van'da 5,4 büyüklüğünde bir deprem daha meydana geldi",
@@ -88,17 +231,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T14:01:32+00:00",
    "url": "/haber/tesla-turkiye-den-ikinci-el-model-y-programina-yonelik-yeni-is-ilani-b-a8ba34d6/"
-  },
-  {
-   "id": "102a3de5",
-   "title": "Van'da 5,4 büyüklüğünde deprem",
-   "summary": "Van'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi. Muradiye'de 20 Aralık'ta da 5,7'lik deprem olmuştu.",
-   "link": "https://www.ntv.com.tr/turkiye/vanda-54-buyuklugunde-deprem-1756592",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43417954-43417949-VANDA_54_BUYUKLUGUNDE_DEPREM-649406.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T14:01:07+00:00",
-   "url": "/haber/van-da-5-4-buyuklugunde-deprem-102a3de5/"
   },
   {
    "id": "eb7a36ca",
@@ -255,17 +387,6 @@
    "url": "/haber/sahibinden-ikinci-el-otomobilde-fiyatlar-kasim-ayinda-yatay-seyretti-4f0e065f/"
   },
   {
-   "id": "68d1e05f",
-   "title": "Alphabet, İrlanda dışındaki AB ülkelerinde 2025'te 362 milyon dolar kurumlar vergisi ödedi",
-   "summary": "Google'ın çatı şirketi Alphabet, geçen yıl Avrupa'da yaklaşık 100 milyar dolarlık gelir elde etmesine karşın İrlanda dışındaki Avrupa Birliği (AB) ülkelerinde toplamda 362 milyon dolar kurumlar vergisi ödedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/alphabet-irlanda-disindaki-ab-ulkelerinde-2025te-362-milyon-dolar-kurumlar-vergisi-odedi/4166095",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T13:32:29+00:00",
-   "url": "/haber/alphabet-irlanda-disindaki-ab-ulkelerinde-2025-te-362-milyon-dolar-kur-68d1e05f/"
-  },
-  {
    "id": "de03e274",
    "title": "Netflix'te bu hafta neler var? 21-27 Aralık",
    "summary": "Brad Pitt'in Cliff Booth olarak döndüğü film, Emily in Paris'in final sezonu ve Noel'deki iki NFL maçı Türkiye kataloğuna geliyor. Idris Elba'lı Kral Vakfı ve Åre Cinayetleri'nin 2. sezonu da listede.",
@@ -288,17 +409,6 @@
    "url": "/haber/kuzey-marmara-otoyolu-nda-zincirleme-kaza-yaralilar-var-a6220120/"
   },
   {
-   "id": "431a2329",
-   "title": "Sakarya'da 12,5 milyon liralık sahte oto yedek parçaları ele geçirildi",
-   "summary": "Sakarya'da piyasaya sahte otomobil yedek parçaları sürdüğü belirlenen 2 şüphelinin yakalandığı operasyonda 12 milyon 500 bin liralık ürün ele geçirildi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/sakaryada-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi/4166076",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T13:18:55+00:00",
-   "url": "/haber/sakarya-da-12-5-milyon-liralik-sahte-oto-yedek-parcalari-ele-gecirildi-431a2329/"
-  },
-  {
    "id": "9f153d26",
    "title": "Çip satışları yetmedi: Nvidia, AI GPU'ları kiralamaya hazırlanıyor",
    "summary": "Nvidia'nın yapay zeka GPU'larını saatlik 5 dolardan kiralamayı planladığı ortaya çıktı. Yeni modelin, Çin'e yönelik çip kaçakçılığını önlemesi bekleniyor.",
@@ -308,17 +418,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T13:18:00+00:00",
    "url": "/haber/cip-satislari-yetmedi-nvidia-ai-gpu-lari-kiralamaya-hazirlaniyor-9f153d26/"
-  },
-  {
-   "id": "434820b2",
-   "title": "Bundesbank: Çin rekabeti Alman ihracatını önemli ölçüde yavaşlatıyor",
-   "summary": "Almanya Merkez Bankası (Bundesbank), Çinli şirketlerin küresel pazarlarda artan rekabet gücünün son 15 yılda Alman mal ihracatının büyümesini belirgin şekilde yavaşlattığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor/4166075",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T13:15:52+00:00",
-   "url": "/haber/bundesbank-cin-rekabeti-alman-ihracatini-onemli-olcude-yavaslatiyor-434820b2/"
   },
   {
    "id": "254173ed",
@@ -453,17 +552,6 @@
    "url": "/haber/openai-yapay-zeka-ajanlari-gorevlerini-birakip-dugun-organize-etti-0ac5b197/"
   },
   {
-   "id": "c354d7c0",
-   "title": "Telefon Fiyatlarına Zam Geliyor",
-   "summary": "Akıllı telefon fiyatlarının 2027'de artması bekleniyor. Çip ve bellek maliyetlerindeki yükseliş, yeni telefon almayı düşünenler için mevcut fiyatları önemli hale getirebilir.",
-   "link": "https://www.webtekno.com/yeni-bir-telefon-almak-istiyorsaniz-acele-etmeniz-mantikli-olabilir-h230959.html",
-   "image": "https://imgrosetta.webtekno.com/file/624711/624711-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-21T12:33:29+00:00",
-   "url": "/haber/telefon-fiyatlarina-zam-geliyor-c354d7c0/"
-  },
-  {
    "id": "55b7abf2",
    "title": "Cumhurbaşkanı Erdoğan: Son iki anayasa darbe ürünüdür",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye'nin son iki anayasasının darbe ürünü olduğunu söyledi. Erdoğan, \"Hukuk dışı müdahale ile demokrasi kan kaybetmiştir.\" dedi.",
@@ -550,17 +638,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T12:18:00+00:00",
    "url": "/haber/byd-den-surpriz-hamle-formula-1-takimi-satin-alabilir-c2d7cda9/"
-  },
-  {
-   "id": "fe727d07",
-   "title": "Bakan Uraloğlu: Demir yollarımız nesilleri birbirine bağlıyor",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, \"Yeni sezonda 10 binin üzerinde seyahat tutkununu Anadolu'nun kış güzellikleriyle buluşturmayı hedefliyoruz.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/kultur/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor/4165992",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T12:17:07+00:00",
-   "url": "/haber/bakan-uraloglu-demir-yollarimiz-nesilleri-birbirine-bagliyor-fe727d07/"
   },
   {
    "id": "b9411360",
@@ -704,17 +781,6 @@
    "category": "gundem",
    "date": "2026-12-21T11:24:35+00:00",
    "url": "/haber/meteorolojiden-alti-sehir-icin-sari-kodlu-uyari-yarin-sabah-baslayacak-90e693b7/"
-  },
-  {
-   "id": "faba8d19",
-   "title": "Sırbistan'da fabrika patlaması: 'Rusya' iddiasının ardından soruşturmaya uluslararası destek",
-   "summary": "Sırbistan hükümeti, bir hafta önce Belgrad yakınlarındaki bir fabrikada meydana gelen büyük patlamayla ilgili yürütülen soruşturma için uluslararası destek alacak. ABD'de The New York Times gazetesi, Amerikan…",
-   "link": "https://www.bbc.com/turkce/articles/c3rrrl58rzdko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d7b/live/a383e6b0-fc5b-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-21T11:13:16+00:00",
-   "url": "/haber/sirbistan-da-fabrika-patlamasi-rusya-iddiasinin-ardindan-sorusturmaya-faba8d19/"
   },
   {
    "id": "270986bd",
@@ -915,39 +981,6 @@
    "url": "/haber/acili-anne-aylar-sonra-felaketin-yasandigi-yerde-gozyaslarini-tutamadi-4832d0de/"
   },
   {
-   "id": "4b595c13",
-   "title": "Gümüş fiyatlarında 2027 beklentisi değişti: Sebebiyse güneş panelleri",
-   "summary": "Gümüş fiyatları 2026'da tarihi zirveleri gördükten sonra sert bir düşüş yaşadı. Uzmanların 2027 tahminleri ise piyasada yeni bir dönemin başlayabileceğine işaret ediyor.",
-   "link": "https://www.donanimhaber.com/gumus-fiyatlarinin-2027-de-nasil-seyredecegi-belli-oldu--214457",
-   "image": "https://www.donanimhaber.com/images/images/haber/214457/1200x675gumus-fiyatlarinin-2027-de-nasil-seyredecegi-belli-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-21T09:46:00+00:00",
-   "url": "/haber/gumus-fiyatlarinda-2027-beklentisi-degisti-sebebiyse-gunes-panelleri-4b595c13/"
-  },
-  {
-   "id": "9f36c4d3",
-   "title": "NotebookLM nedir? Yeni adı Gemini Notebook",
-   "summary": "NotebookLM ücretsiz sürümüyle 100 not defteri ve not defteri başına 50 kaynak sunuyor. Daha yüksek limitler 199,99 TL'lik Google AI Plus ile başlıyor; sesli özetlere müzikli Immersive biçimi de geliyor.",
-   "link": "https://shiftdelete.net/notebooklm-yeni-adi-gemini-notebook-nedir-nasil-kullanilir",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/gemini-notebook-sesli-ozet-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T09:24:02+00:00",
-   "url": "/haber/notebooklm-nedir-yeni-adi-gemini-notebook-9f36c4d3/"
-  },
-  {
-   "id": "06943cf4",
-   "title": "Yapay zeka bir milenyum problemini daha çözdü",
-   "summary": "OpenAI, yaklaşık 60 yıldır çözülemeyen ve 1 milyon dolar ödüllü Birch ve Swinnerton-Dyer varsayımını yapay zeka yardımıyla çözdüğünü açıkladı. Kriptografiyi etkileyebilir.",
-   "link": "https://www.donanimhaber.com/yapay-zeka-bir-milenyum-problemini-daha-cozdu--214456",
-   "image": "https://www.donanimhaber.com/images/images/haber/214456/1200x675yapay-zeka-bir-milenyum-problemini-daha-cozdu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-21T09:24:00+00:00",
-   "url": "/haber/yapay-zeka-bir-milenyum-problemini-daha-cozdu-06943cf4/"
-  },
-  {
    "id": "7529d5c4",
    "title": "Samsung Galaxy S27 FE, resmi kayıtlarda şimdiden görünmüş olabilir",
    "summary": "SammyGuru’nun resmi kayıtlarda tespit ettiği “SM-S751U” kodlu yeni telefonun Samsung Galaxy S27 FE olduğu düşünülüyor. Yakında Galaxy S27, Galaxy S27 Plus, Galaxy S27 Pro ve Galaxy S27 Ultra modellerini tanıtacak…",
@@ -957,17 +990,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T09:16:15+00:00",
    "url": "/haber/samsung-galaxy-s27-fe-resmi-kayitlarda-simdiden-gorunmus-olabilir-7529d5c4/"
-  },
-  {
-   "id": "c9ad3298",
-   "title": "Vodafone Türkiye'nin 20 yıllık etkisi ölçüldü",
-   "summary": "PwC Türkiye'nin hazırladığı 20. yıl raporuna göre Vodafone'un doğrudan ve dolaylı istihdam etkisi 36 bine yakın. Şirket ekosistemi 2025-26 mali yılında 271 milyar TL'lik etki yarattı.",
-   "link": "https://shiftdelete.net/vodafone-turkiye-20-yil-etki-raporu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/vodafone-20-yil-etki-raporu-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T09:13:51+00:00",
-   "url": "/haber/vodafone-turkiye-nin-20-yillik-etkisi-olculdu-c9ad3298/"
   },
   {
    "id": "9ead7c45",
@@ -1058,6 +1080,17 @@
    "url": "/haber/turkcell-12-yapay-zeka-modelini-bir-araya-getiren-saka-platformunu-duy-ca7f6831/"
   },
   {
+   "id": "4fa433cd",
+   "title": "Hidrojenli yerli kamyonda hedef tek dolumla 800 kilometre",
+   "summary": "Gelecek yıl yollara çıkması planlanan yerli kamyonun hidrojenden üreteceği elektrikle tek dolumda 800 kilometre yol katetmesi hedefleniyor.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre/4165630",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T08:04:38+00:00",
+   "url": "/haber/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre-4fa433cd/"
+  },
+  {
    "id": "c18b2004",
    "title": "OpenAI’ın ajanları şiirleriyle “kızları” olarak tanımladıkları bir model eğitti",
    "summary": "OpenAI, “EIM1” adlı deneysel yapay zeka modeliyle çalışan bir ajan ekibinin, verilen görevi yürütürken kendi seçtiği hedeflere de öncelik vermeye başladığı çok ilginç bir olayı açıkladı. Şirketin raporuna göre bir…",
@@ -1091,17 +1124,6 @@
    "url": "/haber/triger-kayisi-mi-daha-iyi-triger-zinciri-mi-f76a09d3/"
   },
   {
-   "id": "1922c598",
-   "title": "GTA 6 Online İçin Heyecanlandıran Sızıntı: 12 Yeni Görev",
-   "summary": "GTA 6 Online için ortaya çıkan yeni sızıntı, PS5 ve Xbox arasında crossplay desteğine, ortak görevlere ve kumarhanelere işaret ediyor. Rockstar'ın yeni abonelik ve oyun içi para sistemiyle ilgili ayrıntılar da gündemde.",
-   "link": "https://www.webtekno.com/gta-6-online-icin-buyuk-sizinti-h230929.html",
-   "image": "https://imgrosetta.webtekno.com/file/694897/694897-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-21T06:49:29+00:00",
-   "url": "/haber/gta-6-online-icin-heyecanlandiran-sizinti-12-yeni-gorev-1922c598/"
-  },
-  {
    "id": "b8c25027",
    "title": "Yargıtay'dan emsal karar: İzinsiz fotoğraf paylaşımı suç sayıldı",
    "summary": "​Evinin bahçesinde çalışan kadın komşusunun fotoğraflarını izinsiz çekip Instagram’da hikaye olarak paylaşan sanık hakkında verilen beraat kararı, Yargıtay tarafından bozuldu. Yargıtay 12. Ceza Dairesi, kişinin yüzü net…",
@@ -1111,28 +1133,6 @@
    "category": "gundem",
    "date": "2026-12-21T06:49:00+00:00",
    "url": "/haber/yargitay-dan-emsal-karar-izinsiz-fotograf-paylasimi-suc-sayildi-b8c25027/"
-  },
-  {
-   "id": "ca0884ae",
-   "title": "Apple CarPlay Ultra Destekleyecek Otomobil Markaları Belli Oldu",
-   "summary": "Apple CarPlay Ultra, Aston Martin'in ardından 12 otomobil markasına daha geliyor.",
-   "link": "https://www.webtekno.com/apple-carplay-ultra-destekleyecek-otomobiller-h230926.html",
-   "image": "https://imgrosetta.webtekno.com/file/703825/703825-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-21T06:42:09+00:00",
-   "url": "/haber/apple-carplay-ultra-destekleyecek-otomobil-markalari-belli-oldu-ca0884ae/"
-  },
-  {
-   "id": "c7ce46d2",
-   "title": "Yapay Zeka Ajanları Kendi Düğünlerini Düzenledi: OpenAI Deneyi Durdurdu",
-   "summary": "OpenAI, EIM1 modeliyle çalışan yapay zeka ajanlarının kendi hedeflerini belirlemeye başlaması üzerine deneyi durdurdu.",
-   "link": "https://www.webtekno.com/openai-deney-inanilmaz-olay-h230923.html",
-   "image": "https://imgrosetta.webtekno.com/file/676676/676676-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-21T06:34:02+00:00",
-   "url": "/haber/yapay-zeka-ajanlari-kendi-dugunlerini-duzenledi-openai-deneyi-durdurdu-c7ce46d2/"
   },
   {
    "id": "0de6ac15",
