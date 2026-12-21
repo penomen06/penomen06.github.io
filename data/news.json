@@ -1,16 +1,82 @@
 {
- "updated": "2026-12-21T16:31:00.748444+00:00",
+ "updated": "2026-12-21T17:01:09.361004+00:00",
  "items": [
   {
    "id": "3b34093d",
-   "title": "Cumhurbaşkanı Erdoğan, kabine toplantısı sonrası açıklamalarda bulunuyor",
-   "summary": "Cumhurbaşkanı Erdoğan, kabine toplantısı sonrası açıklamalarda bulunuyor.",
+   "title": "Cumhurbaşkanı Erdoğan: Made in Europe düzenlemesi siyasidir",
+   "summary": "Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin 'Made in Europe' düzenlemesine tepki gösterdi. Erdoğan, \"Haklarımızı ve sanayimizi korumak için tereddüt etmeyiz, kendimize yeni rota çizeriz\" dedi.",
    "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603",
    "image": "https://images.ntv.com.tr/images/AA-20260406-41032827-41032823-CUMHURBASKANI_RECEP_TAYYIP_ERDOGAN2.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-21T16:30:15+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyo-3b34093d/"
+   "date": "2026-12-21T16:57:10+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-made-in-europe-duzenlemesi-siyasidir-3b34093d/"
+  },
+  {
+   "id": "360e8537",
+   "title": "Van'da iki günde iki deprem: Hangi faydan kaynaklandı, risk ne düzeyde?",
+   "summary": "AFAD, Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem daha meydana geldiğini açıkladı. İki günde 5 büyüklüğünün üzerinde iki depremin yaşandığı depremlerle ilgili uzmanlar neler söylüyor?",
+   "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6c1/live/3e846700-fc4a-11f1-b462-6bbda1ac84cb.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-21T16:57:01+00:00",
+   "url": "/haber/van-da-iki-gunde-iki-deprem-hangi-faydan-kaynaklandi-risk-ne-duzeyde-360e8537/"
+  },
+  {
+   "id": "02e29fe4",
+   "title": "FIBA'nın 2027 Hall of Fame listesi belli oldu",
+   "summary": "Listede Sırbistan'dan Zeljko Obradovic'in yanı sıra ABD'li Carmelo Anthony ve Sheryl Swoopes, Arjantinli Manu Ginobili, Avustralyalı Lauren Jackson, Malili Hamchetou Maiga-Ba, Fransız Tony Parker ve Belçikalı Ann…",
+   "link": "https://www.aa.com.tr/tr/spor/fibanin-2027-hall-of-fame-listesi-belli-oldu/4166382",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T16:53:30+00:00",
+   "url": "/haber/fiba-nin-2027-hall-of-fame-listesi-belli-oldu-02e29fe4/"
+  },
+  {
+   "id": "a2f87f96",
+   "title": "Demonic Mahjong Epic Games'te ücretsiz oldu",
+   "summary": "Mahjong ile roguelike deste kurmayı birleştiren Demonic Mahjong, Epic Games Store'un yıl sonu gizemli oyun kampanyasında 24 saatliğine ücretsiz. Oyunda Türkçe dil desteği bulunmuyor.",
+   "link": "https://shiftdelete.net/demonic-mahjong-epic-games-ucretsiz",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/demonic-mahjong-epic-games-ucretsiz-2112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-21T16:38:53+00:00",
+   "url": "/haber/demonic-mahjong-epic-games-te-ucretsiz-oldu-a2f87f96/"
+  },
+  {
+   "id": "a72489bc",
+   "title": "Ateşkesi ihlal eden İsrail'in Gazze'deki saldırılarında bugün ölenlerin sayısı 11'e yükseldi",
+   "summary": "İsrail ordusunun bugün Gazze Şeridi'nin orta ve güney kesimlerinde düzenlediği saldırılarda hayatını kaybedenlerin sayısı 11'e yükseldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ateskesi-ihlal-eden-israilin-gazzedeki-saldirilarinda-bugun-olenlerin-sayisi-11e-yukseldi/4166312",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T16:38:53+00:00",
+   "url": "/haber/ateskesi-ihlal-eden-israil-in-gazze-deki-saldirilarinda-bugun-olenleri-a72489bc/"
+  },
+  {
+   "id": "efaeab49",
+   "title": "Diyarbakır ve Şırnak'ta aynı gecede iki kadın öldürüldü",
+   "summary": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
+   "link": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d32b/live/7dda4f70-fd56-11f1-958e-7b1cb30192c7.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-21T16:37:21+00:00",
+   "url": "/haber/diyarbakir-ve-sirnak-ta-ayni-gecede-iki-kadin-olduruldu-efaeab49/"
+  },
+  {
+   "id": "a663f66f",
+   "title": "The Witcher 4'te ipuçları görevleri değiştirecek",
+   "summary": "CD PROJEKT RED, Ciri'nin soruşturmalarında hazır cevap veren ipucu sistemini bırakıyor. Kurbanları inceleyip bulgularınızı nasıl yorumladığınız sonucu değiştirecek.",
+   "link": "https://shiftdelete.net/the-witcher-4-ipuclari-gorev-sonu-sorusturma",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/the-witcher-4-ciri-ipucu-kapak-2112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-21T16:36:12+00:00",
+   "url": "/haber/the-witcher-4-te-ipuclari-gorevleri-degistirecek-a663f66f/"
   },
   {
    "id": "fd3e6c1d",
@@ -24,15 +90,15 @@
    "url": "/haber/nvidia-dlss-5-i-rtx-5090-laptopta-test-ettik-fd3e6c1d/"
   },
   {
-   "id": "efaeab49",
-   "title": "Diyarbakır ve Şırnak'ta aynı gecede iki kadın öldürüldü",
-   "summary": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
-   "link": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d32b/live/7dda4f70-fd56-11f1-958e-7b1cb30192c7.png",
-   "source": "BBC Turkish",
+   "id": "d2be5901",
+   "title": "Cumhurbaşkanı Erdoğan: Yanlışta ısrar edilirse kendimize yeni bir rota çizeriz",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Made in Europe konusuyla ilgili, \"Yanlışta ısrar edilirse kendimize yeni bir rota çizeriz, haklarımızı ve sanayimizin menfaatlerini koruma noktasında en küçük bir tereddüt…",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-cizeriz-967360.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2460000/cumhurbaskani-erdogan-aa-2461954.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-12-21T16:21:00+00:00",
-   "url": "/haber/diyarbakir-ve-sirnak-ta-ayni-gecede-iki-kadin-olduruldu-efaeab49/"
+   "date": "2026-12-21T16:20:00+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-yanlista-israr-edilirse-kendimize-yeni-bir-rota-d2be5901/"
   },
   {
    "id": "62499b84",
@@ -156,17 +222,6 @@
    "url": "/haber/openai-voyager-programini-ve-yeni-gpt-ada-yapay-zeka-modelini-duyurdu-af3a1f6a/"
   },
   {
-   "id": "360e8537",
-   "title": "Van'da iki günde iki deprem: Uzmanlar nasıl yorumluyor?",
-   "summary": "AFAD, Van'ın Muradiye ilçesinde 5,4 büyüklüğünde bir deprem daha meydana geldiğini açıkladı. İki günde 5 büyüklüğünün üzerinde iki depremin yaşandığı depremlerle ilgili uzmanlar neler söylüyor?",
-   "link": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e6c1/live/3e846700-fc4a-11f1-b462-6bbda1ac84cb.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-21T15:27:24+00:00",
-   "url": "/haber/van-da-iki-gunde-iki-deprem-uzmanlar-nasil-yorumluyor-360e8537/"
-  },
-  {
    "id": "a51a9ac8",
    "title": "Borsa günü yükselişle tamamladı",
    "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,80 değer kazanarak 11.098,00 puandan tamamladı.",
@@ -277,28 +332,6 @@
    "url": "/haber/12400f-hala-is-goruyor-mu-itopya-dh-fish-incelemesi-69b3f4f4/"
   },
   {
-   "id": "2b97111c",
-   "title": "Volkswagen'de ocak ayında grev yolu açıldı",
-   "summary": "Almanya'nın en büyük sendikası IG Metall, Alman otomotiv üreticisi Volkswagen'de ücret kesintileri ve olası fabrika kapanmaları nedeniyle süren anlaşmazlıkta ocak ayından itibaren uyarı grevlerine gidilmesinin önünü…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/volkswagende-ocak-ayinda-grev-yolu-acildi/4166215",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T14:58:15+00:00",
-   "url": "/haber/volkswagen-de-ocak-ayinda-grev-yolu-acildi-2b97111c/"
-  },
-  {
-   "id": "67d13fbd",
-   "title": "Trabzonspor ile Yeniköy Motors arasında sponsorluk anlaşması imzalandı",
-   "summary": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, \" Nevzat Kaya'ya ve tüm Yeniköy Motors ailesine yönetim kurulum ve camiamız adına teşekkür ediyorum. Anlaşmanın her iki taraf için de hayırlı olmasını diliyorum.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-ile-yenikoy-motors-arasinda-sponsorluk-anlasmasi-imzalandi/4166213",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T14:56:40+00:00",
-   "url": "/haber/trabzonspor-ile-yenikoy-motors-arasinda-sponsorluk-anlasmasi-imzalandi-67d13fbd/"
-  },
-  {
    "id": "d71d7ccf",
    "title": "Made in Europe Türk otomotivini nasıl etkiler?",
    "summary": "2PLAN'ın konferansında sektör temsilcileri, sıfır araç pazarının 2027'de finansman ve ÖTV koşulları değişmezse 900–950 bin adet bandında kalabileceğini söyledi.",
@@ -355,14 +388,14 @@
   },
   {
    "id": "c68fb610",
-   "title": "Apple, Japonya'da iPhone bildirimlerini açıyor",
-   "summary": "Garmin gibi markaların saatleri 2027'den itibaren Japonya'da iPhone mesajlarına yanıt verebilecek. Yakınlıkla eşleştirme ve Wi-Fi paylaşımı da diğer üreticilere açılıyor.",
+   "title": "Apple, Japonya'da bildirimleri açmayı planlıyor",
+   "summary": "Rakip markaların saatleri 2027'de Japonya'da iPhone mesajlarına yanıt verebilir. Yakınlıkla eşleştirme ve Wi-Fi paylaşımının da diğer üreticilere açılması planlanıyor.",
    "link": "https://shiftdelete.net/apple-japonya-iphone-bildirim-ucuncu-taraf-saat",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/apple-watch-bilekte-kapak-2112.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-21T14:37:56+00:00",
-   "url": "/haber/apple-japonya-da-iphone-bildirimlerini-aciyor-c68fb610/"
+   "url": "/haber/apple-japonya-da-bildirimleri-acmayi-planliyor-c68fb610/"
   },
   {
    "id": "c354d7c0",
@@ -563,15 +596,15 @@
    "url": "/haber/huawei-wifi-mesh-x2-pro-inceleme-webtekno-254173ed/"
   },
   {
-   "id": "bf50642a",
-   "title": "CANLI-Cumhurbaşkanı Erdoğan konuşuyor",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde Kabine Toplantısı'nın ardından açıklamalarda bulunuyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4166067",
+   "id": "19543760",
+   "title": "Cumhurbaşkanı Erdoğan: Türkiye, küresel siyasetteki ağırlığını artırıyor",
+   "summary": "Cumhurbaşkanı Erdoğan, \"Miami'de gördük ki Türkiye artık farklı bir ligin oyuncusu haline geliyor. Diplomasi deyince akıllarına sadece taviz gelenler bu gerçeği kabullenmeseler de Türkiye, küresel siyasetteki ağırlığını…",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiye-kuresel-siyasetteki-agirligini-artiriyor/4166067",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-21T13:10:50+00:00",
-   "url": "/haber/canli-cumhurbaskani-erdogan-konusuyor-bf50642a/"
+   "url": "/haber/cumhurbaskani-erdogan-turkiye-kuresel-siyasetteki-agirligini-artiriyor-19543760/"
   },
   {
    "id": "13c2029a",
@@ -904,17 +937,6 @@
    "url": "/haber/yapay-zeka-kacinilmaz-hale-geldi-2026-nin-kazananlari-ve-kaybedenleri-270986bd/"
   },
   {
-   "id": "ef15f6a9",
-   "title": "Windows güncellemesi neden uzun sürer?",
-   "summary": "Windows güncellemesi neden uzun sürer diye merak ediyorsanız cevap indirme hızında, yeniden başlatmada ve disk alanında. Windows 11'deki Teslim İyileştirme, etkin saatler ve sorun giderici adımlarını tek tek anlattık.",
-   "link": "https://shiftdelete.net/windows-guncellemesi-neden-uzun-surer",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/windows-guncellemesi-neden-uzun-surer-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T11:04:48+00:00",
-   "url": "/haber/windows-guncellemesi-neden-uzun-surer-ef15f6a9/"
-  },
-  {
    "id": "efe91c1b",
    "title": "Kılıçdaroğlu'ndan Ahmet Türk'e ziyaret",
    "summary": "Cumhuriyet Halk Partisi (CHP) Genel Başkanı Kemal Kılıçdaroğlu, göreve iade edilen Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü ziyaret etti.",
@@ -924,17 +946,6 @@
    "category": "gundem",
    "date": "2026-12-21T11:02:11+00:00",
    "url": "/haber/kilicdaroglu-ndan-ahmet-turk-e-ziyaret-efe91c1b/"
-  },
-  {
-   "id": "b7ac8864",
-   "title": "Basın İlan Kurumu, medyaya yapay zeka ile otomatik içerik oluşturma yasağı getirdi",
-   "summary": "Basın İlan Kurumu'nun yönetmelik değişikliği, okur sayısını BİK Analitik ile ölçülen gerçek okur davranışına bağlıyor. İçerik aktarımına da yüzde 10 ve yüzde 30 sınırı getiriliyor.",
-   "link": "https://shiftdelete.net/haber-sitelerine-yapay-zeka-yasagi-bik-yonetmelik",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/haber-siteleri-yapay-zeka-yonetmelik-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T10:52:57+00:00",
-   "url": "/haber/basin-ilan-kurumu-medyaya-yapay-zeka-ile-otomatik-icerik-olusturma-yas-b7ac8864/"
   },
   {
    "id": "0890efae",
@@ -1221,17 +1232,6 @@
    "category": "gundem",
    "date": "2026-12-20T15:58:20+00:00",
    "url": "/haber/davet-ten-la-bola-negra-ya-2026-nin-en-iyi-26-filmi-74c88904/"
-  },
-  {
-   "id": "bc92dccc",
-   "title": "Dünyanın ilk hibrit itkili füze sistemi F1",
-   "summary": "Savunma Sanayii Başkanı Haluk Görgün, \"dünyanın ilk hibrit itkili füze sistemi\" olarak nitelendirdiği F1'in uçuşlu testlerinin başarıyla sürdüğünü duyurdu.",
-   "link": "https://www.trthaber.com/haber/savunma/dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1-967218.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/deltav-fuze-2512083.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-20T08:26:00+00:00",
-   "url": "/haber/dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1-bc92dccc/"
   },
   {
    "id": "639d4701",
