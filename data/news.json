@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T19:31:06.140775+00:00",
+ "updated": "2026-12-21T19:46:42.275479+00:00",
  "items": [
+  {
+   "id": "e31093ad",
+   "title": "Yabancı sevgilisinin 1,5 yıldır gümrükte takılıp kaldığını sanıyor, 2 milyon lira gönderdi",
+   "summary": "58 yaşındaki bir adam yabancı sevgilisinin 1,5 yıldır gümrükte takılı kaldığını sanıyor. Eşref amca sevgilisini kurtarmak için televizyon programlarına çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/yabanci-sevgilisinin-15-yildir-gumrukte-takilip-kaldigini-saniyor-2-milyon-lira-gonderdi-1756614",
+   "image": "https://images.ntv.com.tr/images/yapayzekasevgilimansetcopys-699797.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T19:46:06+00:00",
+   "url": "/haber/yabanci-sevgilisinin-1-5-yildir-gumrukte-takilip-kaldigini-saniyor-2-m-e31093ad/"
+  },
+  {
+   "id": "4137a354",
+   "title": "Trabzonspor'da puan kayıpları sürdü",
+   "summary": "Kocaelispor'a sahasında 1-0 yenilen bordo-mavililer, bu sezonki resmi maçlarda ilk kez art arda 3 yenilgi yaşadı .",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T19:44:23+00:00",
+   "url": "/haber/trabzonspor-da-puan-kayiplari-surdu-4137a354/"
+  },
   {
    "id": "b899ea54",
    "title": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
@@ -9,8 +31,41 @@
    "image": "https://images.ntv.com.tr/images/imamoglumansetcopy-346538(2).jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-21T19:30:31+00:00",
+   "date": "2026-12-21T19:42:52+00:00",
    "url": "/haber/ibb-ye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-b899ea54/"
+  },
+  {
+   "id": "4b48af82",
+   "title": "iOS 27.3.1 güncellemesi ve fazlası yayınlandı",
+   "summary": "Apple, tespit edilen güvenlik açıklarını kapatmaya yönelik olarak iOS 27.3.1, iPadOS 27.3.1,, watchOS 27.3.1, visionOS 27.3.1, HomeView software 27.3.1, HomePod Software 27.3.1, macOS Golden Gate 27.3.1, macOS 26.7.5,…",
+   "link": "https://www.log.com.tr/ios-27-3-1-guncellemesi-ve-fazlasi-yayinlandi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/apple-in-ios-27-ozelinde-siri-ve-klavye-icin-yeni-planlari-ortaya-cikti-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-21T19:38:36+00:00",
+   "url": "/haber/ios-27-3-1-guncellemesi-ve-fazlasi-yayinlandi-4b48af82/"
+  },
+  {
+   "id": "f1e305b7",
+   "title": "Trendyol Süper Lig'de görünüm",
+   "summary": "Trendyol Süper Lig'in 16. haftası bugün oynanan tek maçla tamamlandı.",
+   "link": "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-gorunum/4166497",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T19:31:15+00:00",
+   "url": "/haber/trendyol-super-lig-de-gorunum-f1e305b7/"
+  },
+  {
+   "id": "73109c4c",
+   "title": "İBB Davası: Esas hakkındaki 1234 sayfalık mütalaa dosyaya sunuldu",
+   "summary": "İstanbul Büyükşehir Belediyesi'nde (İBB) yolsuzluk iddiasıyla açılan ve Ekrem İmamoğlu dahil 400'ü aşkın sanığın yargılandığı davada savcılık, esas hakkındaki mütalaasını mahkemeye sundu.",
+   "link": "https://www.bbc.com/turkce/articles/c6kggwqnevdko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f14c/live/4a180a50-fd70-11f1-857b-116d6e26972c.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-21T19:25:06+00:00",
+   "url": "/haber/ibb-davasi-esas-hakkindaki-1234-sayfalik-mutalaa-dosyaya-sunuldu-73109c4c/"
   },
   {
    "id": "9e596d7b",
@@ -26,7 +81,7 @@
   {
    "id": "5896898d",
    "title": "İmamoğlu Çıkar Amaçlı Suç Örgütü davasında 1234 sayfalık mütalaa",
-   "summary": "İmamoğlu Çıkar Amaçlı Suç Örgütü davasında mütalaa verildi. 1234 sayfalık mütalaada Ekrem İmamoğlu ana iddianamedeki gibi suç örgütü lideri olarak yer alıyor.",
+   "summary": "İmamoğlu Çıkar Amaçlı Suç Örgütü davasında mütalaa verildi. 1234 sayfalık mütalaada Ekrem İmamoğlu ana iddianamedeki gibi suç örgütü lideri olarak yer alıyor. Ertelenen duruşma 4 Ocak 2027'de görülecek.",
    "link": "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-967375.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2416000/ekrem-imamoglu-stok-2416167.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -255,17 +310,6 @@
    "url": "/haber/net-sifir-zirvesi-nde-hakki-alkan-konustu-76f78697/"
   },
   {
-   "id": "c74e1f50",
-   "title": "TFF Yönetim Kurulu yarın olağanüstü gündem maddesiyle toplanacak",
-   "summary": "Türkiye Futbol Federasyonu (TFF) Yönetim Kurulu, yarın saat 11.00'de olağanüstü gündem maddesiyle toplanacak.",
-   "link": "https://www.aa.com.tr/tr/spor/tff-yonetim-kurulu-yarin-olaganustu-gundem-maddesiyle-toplanacak/4166401",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T17:11:43+00:00",
-   "url": "/haber/tff-yonetim-kurulu-yarin-olaganustu-gundem-maddesiyle-toplanacak-c74e1f50/"
-  },
-  {
    "id": "3b34093d",
    "title": "Cumhurbaşkanı Erdoğan: Made in Europe düzenlemesi siyasidir",
    "summary": "Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin 'Made in Europe' düzenlemesine tepki gösterdi. Erdoğan, \"Haklarımızı ve sanayimizi korumak için tereddüt etmeyiz, kendimize yeni rota çizeriz\" dedi.",
@@ -275,17 +319,6 @@
    "category": "gundem",
    "date": "2026-12-21T17:09:42+00:00",
    "url": "/haber/cumhurbaskani-erdogan-made-in-europe-duzenlemesi-siyasidir-3b34093d/"
-  },
-  {
-   "id": "9dce5e83",
-   "title": "Dünyada bu hafta bir dizi etkinlik sanatseverlerle buluşacak",
-   "summary": "Dünyanın farklı şehirlerinde bu hafta festivallerden konserlere, sahne performanslarından sergilere birçok etkinlik sanatseverlerle buluşacak.",
-   "link": "https://www.aa.com.tr/tr/kultur/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak/4166399",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T17:09:34+00:00",
-   "url": "/haber/dunyada-bu-hafta-bir-dizi-etkinlik-sanatseverlerle-bulusacak-9dce5e83/"
   },
   {
    "id": "59d0d205",
@@ -429,17 +462,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T15:29:07+00:00",
    "url": "/haber/openai-voyager-programini-ve-yeni-gpt-ada-yapay-zeka-modelini-duyurdu-af3a1f6a/"
-  },
-  {
-   "id": "90e693b7",
-   "title": "Meteorolojiden altı şehir için sarı kodlu uyarı: Yarın sabah başlayacak",
-   "summary": "Türkiye'nin batısı yeni bir yağışlı hava sisteminin etkisi altına girecek. Meteroloji Genel Müdürlüğü altı şehir için sarı kodlu uyarıda bulundu.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-alti-sehir-icin-sari-kodlu-uyari-yarin-sabah-baslayacak-1756577",
-   "image": "https://images.ntv.com.tr/images/saganak-geliyor-2-573429.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T15:22:20+00:00",
-   "url": "/haber/meteorolojiden-alti-sehir-icin-sari-kodlu-uyari-yarin-sabah-baslayacak-90e693b7/"
   },
   {
    "id": "20a12218",
@@ -1135,17 +1157,6 @@
    "url": "/haber/trafik-sigortasinda-surus-aliskanliklari-donemi-01efe746/"
   },
   {
-   "id": "ca7f6831",
-   "title": "Turkcell, 12 yapay zeka modelini bir araya getiren “Saka” platformunu duyurdu",
-   "summary": "Turkcell, 12 yapay zeka modelini bir araya getiren Saka platformu hakkında yaptığı açıklamada, “Turkcell, yazılım ve ürün geliştirme süreçlerinde yapay zeka kullanımını yaygınlaştırmak için Saka platformunu geliştirdi.…",
-   "link": "https://www.log.com.tr/turkcell-12-yapay-zeka-modelini-bir-araya-getiren-saka-platformunu-duyurdu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2024/07/iddia-turkiye-varlik-fonu-turkcell-deki-hissesini-satmayi-degerlendiriyor-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-21T08:16:06+00:00",
-   "url": "/haber/turkcell-12-yapay-zeka-modelini-bir-araya-getiren-saka-platformunu-duy-ca7f6831/"
-  },
-  {
    "id": "f0ac7c5d",
    "title": "ABDnin savaş gemisi ihtiyacı: Türk tersaneleri bu işi başarabilir",
    "summary": "Türkiye-ABD hattında gözler her ne kadar F-35 meselesinde olsa da arka planda savaş gemileri için de ciddi bir süreç yürütülüyor… ABD’nin savaş gemisi ihtiyacına işaret eden uzmanlar gerek yeni inşa gerek…",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-20T15:58:20+00:00",
    "url": "/haber/davet-ten-la-bola-negra-ya-2026-nin-en-iyi-26-filmi-74c88904/"
-  },
-  {
-   "id": "639d4701",
-   "title": "Orta Asya'da yeni nesil cumhurbaşkanı kızlarının yükselişi",
-   "summary": "Orta Asya ülkelerinde Cumhurbaşkanlarının kızlarının ön plana çıkması bir yandan kadın haklarının geliştirilmesi açısından önemli bir gelişme, bir yandan da kayırmacılık olarak görülüyor.",
-   "link": "https://www.bbc.com/turkce/articles/cmqlqqlp0dgvo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c71/live/9f56ab00-fc4b-11f1-a39e-c17bbadd4c5a.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-20T08:02:57+00:00",
-   "url": "/haber/orta-asya-da-yeni-nesil-cumhurbaskani-kizlarinin-yukselisi-639d4701/"
   },
   {
    "id": "3f4bb602",
