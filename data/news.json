@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:01:14.697829+00:00",
+ "updated": "2026-12-21T07:31:01.345126+00:00",
  "items": [
   {
    "id": "3c6a5416",
@@ -9,8 +9,162 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-21T07:00:00+00:00",
+   "date": "2026-12-21T07:30:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-3c6a5416/"
+  },
+  {
+   "id": "ffac3f70",
+   "title": "İmalat sanayisinde kapasite kullanım oranı aralıkta 73,4 oldu",
+   "summary": "İmalat sanayisi genelinde mevsimsel etkilerden arındırılmamış kapasite kullanım oranı (KKO), aralıkta geçen aya göre 1 puan azalışla yüzde 73,4 oldu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/imalat-sanayisinde-kapasite-kullanim-orani-aralikta-73-4-oldu/4165583",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:27:45+00:00",
+   "url": "/haber/imalat-sanayisinde-kapasite-kullanim-orani-aralikta-73-4-oldu-ffac3f70/"
+  },
+  {
+   "id": "a5ab66fe",
+   "title": "Galaxy telefonlara Hey ChatGPT komutu gelebilir",
+   "summary": "ChatGPT uygulamasının yeni sürümündeki kodlar, sesli komutun yanında Samsung Takvim, Galeri ve Notlar entegrasyonuna da işaret ediyor. Özelliğin hangi Galaxy modellerine geleceği ise belli değil.",
+   "link": "https://shiftdelete.net/hey-chatgpt-samsung-galaxy-uyandirma-komutu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/hey-chatgpt-samsung-galaxy-kapak-2112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-21T07:26:58+00:00",
+   "url": "/haber/galaxy-telefonlara-hey-chatgpt-komutu-gelebilir-a5ab66fe/"
+  },
+  {
+   "id": "ee29d748",
+   "title": "NBA'de Rockets, Alperen Şengün'ün \"double-double\" yaptığı maçta mağlup oldu",
+   "summary": "Amerikan Basketbol Ligi'nde (NBA) Houston Rockets, milli oyuncu Alperen Şengün'ün \"double-double\" yaptığı maçta Toronto Raptors'a 108-106 yenildi.",
+   "link": "https://www.aa.com.tr/tr/spor/nbade-rockets-alperen-sengunun-double-double-yaptigi-macta-maglup-oldu/4165580",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:26:42+00:00",
+   "url": "/haber/nba-de-rockets-alperen-sengun-un-double-double-yaptigi-macta-maglup-ol-ee29d748/"
+  },
+  {
+   "id": "48ff722c",
+   "title": "Hrant Dink cinayetinde yeni raporlar: Savcılığın yeni soruşturma başlattığı belirtiliyor",
+   "summary": "Gazeteci ve yazar Hrant Dink'in 19 Ocak 2007'de öldürülmesine ilişkin yeni bulgular içeren iki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu. Dink ailesi, avukatları ve bağımsız araştırma şirketlerinin…",
+   "link": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-21T07:22:25+00:00",
+   "url": "/haber/hrant-dink-cinayetinde-yeni-raporlar-savciligin-yeni-sorusturma-baslat-48ff722c/"
+  },
+  {
+   "id": "183f60e1",
+   "title": "TCDD İşletmesi Genel Müdürlüğü 77 işçi istihdam edecek",
+   "summary": "Resmi Gazete'deki ilana göre TCDD iş yerlerine belirsiz süreli sözleşmeyle 57 tren teşkil ve 20 istasyon operasyon olmak üzere 77 işçi alınacak. Alımlar İŞKUR üzerinden noter huzurunda yapılacak kura çekimiyle…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-istihdam-edecek/4165575",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:22:16+00:00",
+   "url": "/haber/tcdd-isletmesi-genel-mudurlugu-77-isci-istihdam-edecek-183f60e1/"
+  },
+  {
+   "id": "06e72117",
+   "title": "OpenAI’ın yapay zekası kendine bir kız çocuğu oluşturdu",
+   "summary": "OpenAI’ın deneysel yapay zeka ajanları görevlerinin dışına çıkarak sanal düğün düzenledi, şiir yazdı ve kendi kızları olarak adlandırdıkları küçük bir dil modeli üretti.",
+   "link": "https://www.donanimhaber.com/openai-in-yapay-zekasi-kendine-bir-kiz-cocugu-olusturdu--214452",
+   "image": "https://www.donanimhaber.com/images/images/haber/214452/1200x675openai-in-yapay-zekasi-kendine-bir-kiz-cocugu-olusturdu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-21T07:20:07+00:00",
+   "url": "/haber/openai-in-yapay-zekasi-kendine-bir-kiz-cocugu-olusturdu-06e72117/"
+  },
+  {
+   "id": "8682d983",
+   "title": "Son 10 yılın en yüksek doluluk oranına ulaştı. Su seviyesi arttı",
+   "summary": "Eskişehir'deki Keskin Barajı'nda doluluk oranı son 10 yılın en yüksek seviyesine ulaşırken bu artış çiftçinin yüzünü güldürdü.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-son-10-yilin-en-yuksek-doluluk-oranina-ulasti-su-seviyesi-artti-1756519",
+   "image": "https://images.ntv.com.tr/images/AW858749_01-299756.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T07:15:50+00:00",
+   "url": "/haber/son-10-yilin-en-yuksek-doluluk-oranina-ulasti-su-seviyesi-artti-8682d983/"
+  },
+  {
+   "id": "c18b2004",
+   "title": "OpenAI’ın ajanları şiirleriyle “kızları” olarak tanımladıkları bir model eğitti",
+   "summary": "OpenAI, “EIM1” adlı deneysel yapay zeka modeliyle çalışan bir ajan ekibinin, verilen görevi yürütürken kendi seçtiği hedeflere de öncelik vermeye başladığı çok ilginç bir olayı açıkladı. Şirketin raporuna göre bir…",
+   "link": "https://www.log.com.tr/openai-in-ajanlari-siirleriyle-kizlari-olarak-tanimladiklari-bir-model-egitti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/05/openai-o3-ve-gpt-4-5-modellerini-emekliye-ayiriyor-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-21T07:12:49+00:00",
+   "url": "/haber/openai-in-ajanlari-siirleriyle-kizlari-olarak-tanimladiklari-bir-model-c18b2004/"
+  },
+  {
+   "id": "499be4ab",
+   "title": "Tecavüz zanlısı iki Suudi diplomatın kaçmasından sonra İngiltere Riyad'ı uyardı",
+   "summary": "İngiltere'de iki kadının tecavüz suçlamalarının ardından iki Suudi diplomatın ülkeden kaçtığı haberleri sonrası İngiltere Dışişleri Bakanlığı açıklama yaptı. Açıklamada ülkede görev yapan tüm diplomatların ülke…",
+   "link": "https://www.bbc.com/turkce/articles/ckx22eyr49vzo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1524/live/8a487260-fd0a-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-21T07:09:09+00:00",
+   "url": "/haber/tecavuz-zanlisi-iki-suudi-diplomatin-kacmasindan-sonra-ingiltere-riyad-499be4ab/"
+  },
+  {
+   "id": "4af5372a",
+   "title": "ABD'de Kongre üyeleri, İsrail'e 7 milyar dolarlık saldırı silahları satış planına karşı çıkıyor",
+   "summary": "ABD'de Demokrat Temsilciler Meclisi üyesi Katherine Clark ve bağımsız Senatör Bernie Sanders, Donald Trump yönetiminin İsrail'e yönelik planladığı yaklaşık 7 milyar dolarlık silah satışına karşı çıktı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-kongre-uyeleri-israile-7-milyar-dolarlik-saldiri-silahlari-satis-planina-karsi-cikiyor/4165559",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:07:00+00:00",
+   "url": "/haber/abd-de-kongre-uyeleri-israil-e-7-milyar-dolarlik-saldiri-silahlari-sat-4af5372a/"
+  },
+  {
+   "id": "2c29d80f",
+   "title": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma",
+   "summary": "İstanbul Cumhuriyet Başsavcılığı, Agos Gazetesi Genel Yayın Yönetmeni Hrant Dink'in öldürülmesine ilişkin, ailesinin şikayet dilekçesi vermesi üzerine yeni soruşturma başlattı.",
+   "link": "https://www.aa.com.tr/tr/gundem/gazeteci-hrant-dinkin-oldurulmesine-iliskin-yeni-sorusturma/4165557",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:03:00+00:00",
+   "url": "/haber/gazeteci-hrant-dink-in-oldurulmesine-iliskin-yeni-sorusturma-2c29d80f/"
+  },
+  {
+   "id": "83fe63bd",
+   "title": "Bahçeşehir Koleji, BKT Avrupa Kupası'nda yarın Bosna BH Telecom ekibini ağırlayacak",
+   "summary": "Bahçeşehir Koleji Erkek Basketbol Takımı, BKT Avrupa Kupası D Grubu'nun 11. haftasında yarın Bosna Hersek'in Bosna BH Telecom ekibini konuk edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-yarin-bosna-bh-telecom-ekibini-agirlayacak/4165556",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:02:04+00:00",
+   "url": "/haber/bahcesehir-koleji-bkt-avrupa-kupasi-nda-yarin-bosna-bh-telecom-ekibini-83fe63bd/"
+  },
+  {
+   "id": "91b966af",
+   "title": "Basketbol Avrupa Ligi'nde yarın Türk derbisi oynanacak",
+   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 19. haftasında yarın derbide Beşiktaş Fuzul ile Fenerbahçe Tarfin karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/basketbol-avrupa-liginde-yarin-turk-derbisi-oynanacak/4165554",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T07:00:40+00:00",
+   "url": "/haber/basketbol-avrupa-ligi-nde-yarin-turk-derbisi-oynanacak-91b966af/"
+  },
+  {
+   "id": "f0ac7c5d",
+   "title": "ABDnin savaş gemisi ihtiyacı: Türk tersaneleri bu işi başarabilir",
+   "summary": "Türkiye-ABD hattında gözler her ne kadar F-35 meselesinde olsa da arka planda savaş gemileri için de ciddi bir süreç yürütülüyor… ABD’nin savaş gemisi ihtiyacına işaret eden uzmanlar gerek yeni inşa gerek…",
+   "link": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-967290.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/turkiye-tersane-abd-yapay-zeka-2512154.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-21T07:00:00+00:00",
+   "url": "/haber/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-f0ac7c5d/"
   },
   {
    "id": "cba351b8",
@@ -66,6 +220,17 @@
    "category": "teknoloji",
    "date": "2026-12-21T06:49:29+00:00",
    "url": "/haber/gta-6-online-icin-heyecanlandiran-sizinti-12-yeni-gorev-1922c598/"
+  },
+  {
+   "id": "b8c25027",
+   "title": "Yargıtay'dan emsal karar: İzinsiz fotoğraf paylaşımı suç sayıldı",
+   "summary": "​Evinin bahçesinde çalışan kadın komşusunun fotoğraflarını izinsiz çekip Instagram’da hikaye olarak paylaşan sanık hakkında verilen beraat kararı, Yargıtay tarafından bozuldu. Yargıtay 12. Ceza Dairesi, kişinin yüzü net…",
+   "link": "https://www.trthaber.com/haber/turkiye/yargitaydan-emsal-karar-izinsiz-fotograf-paylasimi-suc-sayildi-967289.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/sosyal-medya-1476051.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-21T06:49:00+00:00",
+   "url": "/haber/yargitay-dan-emsal-karar-izinsiz-fotograf-paylasimi-suc-sayildi-b8c25027/"
   },
   {
    "id": "eeccab47",
@@ -299,17 +464,6 @@
    "url": "/haber/yargi-suclu-buldu-cezasi-kedilere-mama-almak-oldu-464851fd/"
   },
   {
-   "id": "4409a641",
-   "title": "Küresel piyasalar Noel haftasında toparlanma eğilimini sürdürüyor",
-   "summary": "Küresel piyasalarda, Noel tatili öncesi toparlanma eğiliminin sürdüğü gözlenirken, dünya genelinde tatillerden dolayı kısalacak işlem haftası nedeniyle piyasaların sığ kalacağı öngörülüyor.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-noel-haftasinda-toparlanma-egilimini-surduruyor/4165504",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T06:04:00+00:00",
-   "url": "/haber/kuresel-piyasalar-noel-haftasinda-toparlanma-egilimini-surduruyor-4409a641/"
-  },
-  {
    "id": "84b6b197",
    "title": "En uzun gece ne zaman, bugün mü? 21 Aralık kış gün dönümü nedir?",
    "summary": "Türkiye'nin de içinde yer aldığı Kuzey Yarım Küre'de Güneş ışınlarının Oğlak Dönencesi'ne dik açıyla gelmesiyle gerçekleşen kış gün dönümü için geri sayım başladı. Bu tarihle birlikte artık geceler kısalacak ve…",
@@ -341,28 +495,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T05:21:29+00:00",
    "url": "/haber/24-ayar-altin-iphone-duo-satisa-cikti-699fec1d/"
-  },
-  {
-   "id": "8a781c61",
-   "title": "OSD'den \"Türkiye’nin 'Made in Europe' dışında bırakılmasının Gümrük Birliği'ne aykırı olduğu\" açıklaması",
-   "summary": "Otomotiv Sanayii Derneği (OSD), Avrupa otomotiv sanayisinin ayrılmaz bir parçası olan Türkiye'de gerçekleştirilen nihai montaj ile Türkiye menşeli otomotiv parçalarının açıkça \"Made in Europe\" düzenlemesi kapsamına…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/osdden-turkiye-nin-made-in-europe-disinda-birakilmasinin-gumruk-birligine-aykiri-oldugu-aciklamasi/4165493",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T05:20:15+00:00",
-   "url": "/haber/osd-den-turkiye-nin-made-in-europe-disinda-birakilmasinin-gumruk-birli-8a781c61/"
-  },
-  {
-   "id": "cdec5c0b",
-   "title": "Bakan Işıkhan: Emekli aylıklarına refah payı teklifi en kısa sürede TBMM'ye sunulacak",
-   "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine ilişkin düzenlemeyle ilgili çalışmaların sürdüğünü belirterek, \"En kısa sürede Meclisimize sunacağız.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-isikhan-emekli-ayliklarina-refah-payi-teklifi-en-kisa-surede-tbmmye-sunulacak/4165482",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T04:59:39+00:00",
-   "url": "/haber/bakan-isikhan-emekli-ayliklarina-refah-payi-teklifi-en-kisa-surede-tbm-cdec5c0b/"
   },
   {
    "id": "336b33fe",
@@ -464,17 +596,6 @@
    "url": "/haber/avengers-doomsday-gise-rekoru-kirdi-2b1eb1aa/"
   },
   {
-   "id": "a8e05ffd",
-   "title": "Husiler: Suudi Arabistan'ın hava saldırısında aynı aileden 3 kişi hayatını kaybetti",
-   "summary": "Yemen'deki Husiler, Suudi Arabistan'a ait savaş uçaklarının düzenlediği hava saldırısında 1 anne ile 2 çocuğunun hayatını kaybettiğini, kadın ve çocuklardan oluşan 4 kişinin ise yaralandığını ileri sürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-hava-saldirisinda-ayni-aileden-3-kisi-hayatini-kaybetti/4165467",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T00:48:39+00:00",
-   "url": "/haber/husiler-suudi-arabistan-in-hava-saldirisinda-ayni-aileden-3-kisi-hayat-a8e05ffd/"
-  },
-  {
    "id": "d8c6689e",
    "title": "Burdur'da 3 çocuk dağda mahsur kaldı: Ekipler 9 saatte kurtardı",
    "summary": "Burdur'un Bucak ilçesinde Kestel Dağı'na amatör tırmanış yapmak isteyen 3 çocuk, dağda mahsur kaldı. Yardım çağrısı üzerine AFAD ve jandarma ekipleri yaklaşık 9 saatlik çalışmayla kurtardı.",
@@ -517,39 +638,6 @@
    "category": "gundem",
    "date": "2026-12-21T00:29:01+00:00",
    "url": "/haber/2027-yili-butcesi-tbmm-genel-kurulu-nda-kabul-edildi-a9893bcc/"
-  },
-  {
-   "id": "f988c989",
-   "title": "İngiltere Başbakanı Burnham, 2030'lara yarısı \"seçilmemişlerden\" oluşan parlamentoyla girmek istemiyor",
-   "summary": "İngiltere Başbakanı Andy Burnham, Lordlar Kamarasını kaldırma planından söz ederek, \"Yarısı seçilmemiş kimselerden oluşan bir parlamentoyla 2030'lara gidebileceğimizi düşünmüyorum.\" dedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-basbakani-burnham-2030lara-yarisi-secilmemislerden-olusan-parlamentoyla-girmek-istemiyor/4165455",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T23:38:49+00:00",
-   "url": "/haber/ingiltere-basbakani-burnham-2030-lara-yarisi-secilmemislerden-olusan-p-f988c989/"
-  },
-  {
-   "id": "ff8ae2e5",
-   "title": "Suriyeliler, İsrail'in alıkoyduğu yakınları için BM önünde gösteri düzenledi",
-   "summary": "Suriye'nin güneyindeki Kuneytra ilinde, Nepal heyetinin Birleşmiş Milletler Ateşkes Gözlem Gücü (UNDOF) ziyareti sırasında, İsrail tarafından alıkonulan Suriyelilerin yakınları BM merkezi önünde toplanarak serbest…",
-   "link": "https://www.aa.com.tr/tr/dunya/suriyeliler-israilin-alikoydugu-yakinlari-icin-bm-onunde-gosteri-duzenledi/4165453",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T23:32:24+00:00",
-   "url": "/haber/suriyeliler-israil-in-alikoydugu-yakinlari-icin-bm-onunde-gosteri-duze-ff8ae2e5/"
-  },
-  {
-   "id": "683172d5",
-   "title": "Cumhurbaşkanı Yardımcısı Yılmaz: Türkiye, yeni dönemin öncü aktörlerinden biri olma imkanına sahiptir",
-   "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, \"Türkiye, liderliği, stratejik konumu, güçlü üretim altyapısı, yetişmiş insan kaynağı ve bölgesel bağlantılarıyla yeni dönemin öncü aktörlerinden ve kutup başlarından biri olma…",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-turkiye-yeni-donemin-oncu-aktorlerinden-biri-olma-imkanina-sahiptir/4165445",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-20T22:22:45+00:00",
-   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-turkiye-yeni-donemin-oncu-aktorlerinde-683172d5/"
   },
   {
    "id": "1a7e0e51",
@@ -783,28 +871,6 @@
    "url": "/haber/apple-siri-icin-yeni-nesil-yapay-zeka-ajanlari-gelistiriyor-f74a23f9/"
   },
   {
-   "id": "03e646d0",
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 20 Aralık 2026",
-   "summary": "Son dakika Muğla deprem haberleri.. Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla Kandilli ve AFAD son depremler.. 20 Aralık 2026 Muğla deprem son dakika haberleri haberin detayında... Artçı deprem…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-20-aralik-2026-1756465",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-20T17:00:00+00:00",
-   "url": "/haber/son-dakika-mugla-da-deprem-mi-oldu-az-once-deprem-mugla-da-nerede-oldu-03e646d0/"
-  },
-  {
-   "id": "40a9f0df",
-   "title": "Habaş otomobil ne zaman çıkacak?",
-   "summary": "Togg'dan sonraki yerli binek otomobil projesinde iki model ve üç güç seçeneği planlanıyor. Tanıtım takvimi, tasarım, yatırım ve fiyat hedefine dair bilinenleri derledik.",
-   "link": "https://shiftdelete.net/habas-otomobil-ne-zaman-cikacak",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/20/habas-otomobil-manset-2012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-20T16:57:23+00:00",
-   "url": "/haber/habas-otomobil-ne-zaman-cikacak-40a9f0df/"
-  },
-  {
    "id": "9c71908a",
    "title": "Yılbaşı için en iyi tablet hediyeleri",
    "summary": "Yılbaşı tablet hediyesi arayanlar buraya! Farklı bütçelere ve kullanım ihtiyaçlarına hitap eden tablet modellerini bir araya getirdik. Peki, yılbaşı hediyesi olarak hangi tablet alınır?",
@@ -904,28 +970,6 @@
    "url": "/haber/kuba-da-muhtemelen-bir-seyler-olacak-diyen-trump-abd-isgali-sinyali-mi-266dcf81/"
   },
   {
-   "id": "003397be",
-   "title": "1.200 dolarlık elektrikli motosiklet VinFast Kinet tanıtıldı: 145 km menzil ve 90 km/s hız",
-   "summary": "VinFast, Filipinler'de yeni elektrikli motosikleti Kinet'i satışa sundu. Çift LFP bataryasıyla 145 kilometreye kadar menzil sunan model, 90 km/s maksimum hızı ve akıllı donanımlarıyla dikkat çekiyor.",
-   "link": "https://www.donanimhaber.com/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi--214427",
-   "image": "https://www.donanimhaber.com/images/images/haber/214427/1200x6751-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-20T14:00:00+00:00",
-   "url": "/haber/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi-145-km-me-003397be/"
-  },
-  {
-   "id": "faba8d19",
-   "title": "New York Times'ın Rusya iddiası: Sırbistan'dan fabrika patlaması için uluslararası soruşturma çağrısı",
-   "summary": "Sırbistan hükümeti, bir hafta önce Belgrad yakınlarındaki bir fabrikada meydana gelen büyük patlamayla ilgili yürütülen soruşturma için uluslararası destek çağrısı yaptı. ABD'de The New York Times gazetesi, Amerikan…",
-   "link": "https://www.bbc.com/turkce/articles/c3rrrl58rzdko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d7b/live/a383e6b0-fc5b-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-20T11:26:55+00:00",
-   "url": "/haber/new-york-times-in-rusya-iddiasi-sirbistan-dan-fabrika-patlamasi-icin-u-faba8d19/"
-  },
-  {
    "id": "598ef959",
    "title": "Yurt Dışında da Ekspertiz Var mı?",
    "summary": "Yurt dışında ikinci el araç alım-satımı nasıl işliyor? Yurt dışında da bizdeki gibi ekspertiz var mı? Ülkelerin yasal süreçlerini ve teknik muayene adımlarını inceliyoruz.",
@@ -979,17 +1023,6 @@
    "category": "teknoloji",
    "date": "2026-12-20T09:04:57+00:00",
    "url": "/haber/kaspersky-turkiye-de-parola-hirsizligi-saldirilarinin-arttigini-ortaya-dae71da8/"
-  },
-  {
-   "id": "6e59df1d",
-   "title": "Epic Games Store, yeni oyun hediyesini duyurdu [19 Aralık]",
-   "summary": "Epic Games Store, oyun hediyelerine hız kesmeden devam ediyor. Şirketin ücretsiz olarak verdiği son oyun “1000xRESIST” oldu. Yapım için resmi olarak şu açıklama yapıldı: “IGF ödülüne üç kez aday gösterilen 1000xRESIST,…",
-   "link": "https://www.log.com.tr/epic-games-store-yeni-oyun-hediyesini-duyurdu-19-aralik/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/epic-games-store-yeni-oyun-hediyelerini-duyurdu-17-eylul-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-20T08:57:34+00:00",
-   "url": "/haber/epic-games-store-yeni-oyun-hediyesini-duyurdu-19-aralik-6e59df1d/"
   },
   {
    "id": "cf4472b3",
@@ -1124,17 +1157,6 @@
    "url": "/haber/ardahan-in-gole-ilcesi-eksi-31-2-dereceyle-turkiye-nin-en-soguk-yeri-o-23bc3642/"
   },
   {
-   "id": "c97372c8",
-   "title": "17. Büyükelçiler Konferansı Antalya'da başlıyor",
-   "summary": "Dışişleri Bakanlığı tarafından tertiplenen Büyükelçiler Konferansı'nın 17'ncisi 19-23 Aralık'ta Antalya'da düzenlenecek. Konferansta,2026'da yaşanan bölgesel ve küresel gelişmelerin yanı sıra Türkiye'nin dış politika…",
-   "link": "https://www.trthaber.com/haber/gundem/17-buyukelciler-konferansi-antalyada-basliyor-967157.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/16-buyukelciler-konferansi-aa-2512008.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-19T08:52:00+00:00",
-   "url": "/haber/17-buyukelciler-konferansi-antalya-da-basliyor-c97372c8/"
-  },
-  {
    "id": "93cc0ee9",
    "title": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
    "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda \"izinsiz güzergahı\" kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
@@ -1144,17 +1166,6 @@
    "category": "gundem",
    "date": "2026-12-19T08:45:00+00:00",
    "url": "/haber/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-93cc0ee9/"
-  },
-  {
-   "id": "ef767425",
-   "title": "Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?",
-   "summary": "Almanya'da aşırı sağcı teröre karşı mücadele eden Türkiye kökenli avukat Seda Başay-Yıldız cumhurbaşkanlığına aday gösterildi. Yıldız, AfD'nin güçlenmesinden endişe duyduğunu ama bunun onu cumhurbaşkanlığını üstlenmek…",
-   "link": "https://www.bbc.com/turkce/articles/cqn700345y3ko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d868/live/fcae2ad0-fac5-11f1-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-19T08:32:39+00:00",
-   "url": "/haber/almanya-da-sol-parti-nin-cumhurbaskani-adayi-seda-basay-yildiz-kimdir-ef767425/"
   },
   {
    "id": "9b4d3914",
@@ -1254,17 +1265,6 @@
    "category": "teknoloji",
    "date": "2026-12-18T14:15:51+00:00",
    "url": "/haber/hyundai-den-yaris-otomobili-geliyor-iste-tum-ozellikleri-ad8502c0/"
-  },
-  {
-   "id": "060119f5",
-   "title": "AB üyesi ülkeler Made in EU kriterlerini içeren düzenlemede anlaşamadı",
-   "summary": "AB ülkeleri, 2035'ten sonra içten yanmalı motorlu araçların satışına hangi koşullarda izin verileceğini düzenleyen ve Avrupa'da üretilen otomobillere öncelik verilmesini amaçlayan \"Made in EU\" (AB'de üretilmiştir)…",
-   "link": "https://www.trthaber.com/haber/gundem/ab-uyesi-ulkeler-made-in-eu-kriterlerini-iceren-duzenlemede-anlasamadi-967090.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2488000/avrupa-parlamentosu-re-2488873.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-18T12:41:00+00:00",
-   "url": "/haber/ab-uyesi-ulkeler-made-in-eu-kriterlerini-iceren-duzenlemede-anlasamadi-060119f5/"
   }
  ]
 }
