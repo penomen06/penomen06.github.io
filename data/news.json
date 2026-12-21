@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-21T16:01:12.996519+00:00",
+ "updated": "2026-12-21T16:31:00.748444+00:00",
  "items": [
+  {
+   "id": "3b34093d",
+   "title": "Cumhurbaşkanı Erdoğan, kabine toplantısı sonrası açıklamalarda bulunuyor",
+   "summary": "Cumhurbaşkanı Erdoğan, kabine toplantısı sonrası açıklamalarda bulunuyor.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603",
+   "image": "https://images.ntv.com.tr/images/AA-20260406-41032827-41032823-CUMHURBASKANI_RECEP_TAYYIP_ERDOGAN2.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T16:30:15+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyo-3b34093d/"
+  },
+  {
+   "id": "fd3e6c1d",
+   "title": "Nvidia DLSS 5'i RTX 5090 laptopta test ettik",
+   "summary": "Nvidia DLSS 5'i RTX 5090 ekran kartlı bir laptopta Hogwarts Legacy ve War Thunder ile denedik. Nöral görüntü oluşturmayı açıp kapatarak doku, ışık ve yansımalardaki farkı yakından gördük.",
+   "link": "https://shiftdelete.net/nvidia-dlss-5-test-hogwarts-legacy-war-thunder",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/sdntv-G0mRxbSsaFo.webp",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-21T16:30:00+00:00",
+   "url": "/haber/nvidia-dlss-5-i-rtx-5090-laptopta-test-ettik-fd3e6c1d/"
+  },
   {
    "id": "efaeab49",
    "title": "Diyarbakır ve Şırnak'ta aynı gecede iki kadın öldürüldü",
@@ -9,7 +31,7 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d32b/live/7dda4f70-fd56-11f1-958e-7b1cb30192c7.png",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2026-12-21T15:56:46+00:00",
+   "date": "2026-12-21T16:21:00+00:00",
    "url": "/haber/diyarbakir-ve-sirnak-ta-ayni-gecede-iki-kadin-olduruldu-efaeab49/"
   },
   {
@@ -66,6 +88,17 @@
    "category": "teknoloji",
    "date": "2026-12-21T15:41:58+00:00",
    "url": "/haber/yeni-snapdragon-32-gb-ram-destegiyle-gelebilir-724d3643/"
+  },
+  {
+   "id": "cb2ddca7",
+   "title": "AYM Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti",
+   "summary": "Anayasa Mahkemesi (AYM) Başkanı Kadir Özkaya, görevini Muhterem İnce'ye devretti.",
+   "link": "https://www.aa.com.tr/tr/gundem/aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti/4166245",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T15:40:04+00:00",
+   "url": "/haber/aym-baskani-kadir-ozkaya-gorevini-muhterem-ince-ye-devretti-cb2ddca7/"
   },
   {
    "id": "0698ece3",
@@ -277,17 +310,6 @@
    "url": "/haber/made-in-europe-turk-otomotivini-nasil-etkiler-d71d7ccf/"
   },
   {
-   "id": "c78c42c7",
-   "title": "Suriye Ulusal Kayıplar Kurumu: Suriye'de toplu mezar şüphesi bulunan Mezze Havalimanı'nda deliller korunacak",
-   "summary": "Suriye Ulusal Kayıplar Kurumu İletişim Müdürü Muhammed Rehhal, Mezze Askeri Havalimanı'nın sivil havaalanına dönüştürülmesi için yürütülen çalışmalarda önceliklerinin delilleri korumak olduğunu söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriye-ulusal-kayiplar-kurumu-suriyede-toplu-mezar-suphesi-bulunan-mezze-havalimaninda-deliller-korunacak/4166204",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T14:44:56+00:00",
-   "url": "/haber/suriye-ulusal-kayiplar-kurumu-suriye-de-toplu-mezar-suphesi-bulunan-me-c78c42c7/"
-  },
-  {
    "id": "952770a4",
    "title": "SpaceX, Starship'in 16. test uçuşunu erteledi",
    "summary": "SpaceX, Starship'in 16. test uçuşunu fırlatma platformundaki teknik sorunlar nedeniyle erteledi. Şirket, iki roket aşamasını aynı görevde yakalamayı planlıyordu.",
@@ -354,17 +376,6 @@
    "url": "/haber/telefon-fiyatlarina-zam-geliyor-c354d7c0/"
   },
   {
-   "id": "ca7e80e7",
-   "title": "Almanya'da Deutsche Telekom'dan yapay zeka gigafabrikası kurma planı",
-   "summary": "Alman telekomünikasyon şirketi Deutsche Telekom'un, Bavyera eyalet yönetimi ile kurduğu stratejik ortaklık kapsamında Schweinfurt kentinde büyük ölçekli bir yapay zeka bilgi işlem merkezi kurmayı planladığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanyada-deutsche-telekomdan-yapay-zeka-gigafabrikasi-kurma-plani/4166192",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T14:33:17+00:00",
-   "url": "/haber/almanya-da-deutsche-telekom-dan-yapay-zeka-gigafabrikasi-kurma-plani-ca7e80e7/"
-  },
-  {
    "id": "3c90c0f0",
    "title": "Team Türkiye Olimpik Sporcular Zirvesi Antalya'da başladı",
    "summary": "Gençlik ve Spor Bakanlığının işbirliğiyle Türkiye Milli Olimpiyat Komitesi (TMOK) tarafından sporcuların gelecek oyunlara hazırlık sürecine katkı sağlamayı hedefleyen Team Türkiye Olimpik Sporcular Zirvesi Antalya'da…",
@@ -396,6 +407,17 @@
    "category": "teknoloji",
    "date": "2026-12-21T14:20:00+00:00",
    "url": "/haber/lg-gram-pro-2027-tanitildi-16-inc-ekran-990-gram-agirlik-8a5d1434/"
+  },
+  {
+   "id": "ca0ed1a7",
+   "title": "Cumhurbaşkanı Erdoğan, 15 Temmuz şehidi Ömer Halisdemir'in kızı ile damadını kabul etti",
+   "summary": "",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemirin-kizi-ile-damadini-kabul-etti/4166157",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T14:15:36+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-15-temmuz-sehidi-omer-halisdemir-in-kizi-ile-dam-ca0ed1a7/"
   },
   {
    "id": "eef03f25",
@@ -539,6 +561,17 @@
    "category": "teknoloji",
    "date": "2026-12-21T13:13:39+00:00",
    "url": "/haber/huawei-wifi-mesh-x2-pro-inceleme-webtekno-254173ed/"
+  },
+  {
+   "id": "bf50642a",
+   "title": "CANLI-Cumhurbaşkanı Erdoğan konuşuyor",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde Kabine Toplantısı'nın ardından açıklamalarda bulunuyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/canli-cumhurbaskani-erdogan-konusuyor/4166067",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-21T13:10:50+00:00",
+   "url": "/haber/canli-cumhurbaskani-erdogan-konusuyor-bf50642a/"
   },
   {
    "id": "13c2029a",
@@ -926,17 +959,6 @@
    "url": "/haber/31-aralik-yarim-gun-mu-yilbasi-tatili-kac-gun-2027-resmi-tatil-takvimi-7eea8763/"
   },
   {
-   "id": "8e62fffb",
-   "title": "2 balığın kilo fiyatı 100 lira. Tezgahta en çok satılan balık",
-   "summary": "Rize'de balıkçı tezgahlarında istavrit ve mezgitin kilogramı 100 liradan satışa sunuluyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-2-baligin-kilo-fiyati-100-lira-tezgahta-en-cok-satilan-balik-1756570",
-   "image": "https://images.ntv.com.tr/images/2-451036.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T10:32:32+00:00",
-   "url": "/haber/2-baligin-kilo-fiyati-100-lira-tezgahta-en-cok-satilan-balik-8e62fffb/"
-  },
-  {
    "id": "43854a8d",
    "title": "Yapay zeka modellerinin enerji tüketimini radikal ölçüde azaltan yöntem geliştirildi",
    "summary": "Araştırmacılar, enerji tüketimini yüzde 96 azaltan yeni bir yapay zeka mimarisi geliştirdi. Yalnızca 2,5 watt güçle saniyede 100 kelime üretebilen model, akıllı telefonlarda çalışabilir.",
@@ -957,17 +979,6 @@
    "category": "gundem",
    "date": "2026-12-21T10:26:00+00:00",
    "url": "/haber/isikhan-asgari-ucret-tespit-komisyonu-nun-yapisina-iliskin-calistay-du-2b5b42c2/"
-  },
-  {
-   "id": "4510c83b",
-   "title": "Google AI Plus öğrenci teklifi için süre doluyor",
-   "summary": "Türkiye'deki üniversite öğrencilerine 12 ay ücretsiz verilen plan için son başvuru günü yaklaşıyor. Ücretsiz yıl bitince abonelik otomatik olarak ücretliye dönüyor.",
-   "link": "https://shiftdelete.net/google-ai-plus-ogrenci-teklifi-son-tarih",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/google-ai-plus-ogrenci-teklifi-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T10:22:02+00:00",
-   "url": "/haber/google-ai-plus-ogrenci-teklifi-icin-sure-doluyor-4510c83b/"
   },
   {
    "id": "3bd7916d",
@@ -1100,17 +1111,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T08:16:06+00:00",
    "url": "/haber/turkcell-12-yapay-zeka-modelini-bir-araya-getiren-saka-platformunu-duy-ca7f6831/"
-  },
-  {
-   "id": "4fa433cd",
-   "title": "Hidrojenli yerli kamyonda hedef tek dolumla 800 kilometre",
-   "summary": "Gelecek yıl yollara çıkması planlanan yerli kamyonun hidrojenden üreteceği elektrikle tek dolumda 800 kilometre yol katetmesi hedefleniyor.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre/4165630",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T08:04:38+00:00",
-   "url": "/haber/hidrojenli-yerli-kamyonda-hedef-tek-dolumla-800-kilometre-4fa433cd/"
   },
   {
    "id": "f0ac7c5d",
