@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:31:07.415212+00:00",
+ "updated": "2026-12-22T23:01:19.865815+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T22:30:01+00:00",
+   "date": "2026-12-22T23:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "50ff9f0b",
+   "title": "Arap Koalisyonu: Suudi Arabistan'ın batısına yönelik füze ve İHA saldırıları engellendi",
+   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husiler tarafından Suudi Arabistan'ın batı bölgesine fırlatılan bir seyir füzesi ile bir insansız hava aracının (İHA) imha…",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi/4167926",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T22:42:31+00:00",
+   "url": "/haber/arap-koalisyonu-suudi-arabistan-in-batisina-yonelik-fuze-ve-iha-saldir-50ff9f0b/"
   },
   {
    "id": "3dd96ab7",
@@ -231,17 +242,6 @@
    "category": "gundem",
    "date": "2026-12-22T20:51:42+00:00",
    "url": "/haber/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbul-da-yap-718e5a17/"
-  },
-  {
-   "id": "24d88ec3",
-   "title": "Dışişleri Bakanlığından Sudan'daki maden kazasında hayatını kaybedenler için taziye mesajı",
-   "summary": "Dışişleri Bakanlığı, Sudan'ın Kassala eyaletinde meydana gelen maden kazası sonucu hayatını kaybedenler için taziye mesajı yayımladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligindan-sudandaki-maden-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4167849",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T20:51:29+00:00",
-   "url": "/haber/disisleri-bakanligindan-sudan-daki-maden-kazasinda-hayatini-kaybedenle-24d88ec3/"
   },
   {
    "id": "56e9e579",
