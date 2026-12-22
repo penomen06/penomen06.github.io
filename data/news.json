@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T05:01:11.473017+00:00",
+ "updated": "2026-12-22T05:31:05.388663+00:00",
  "items": [
+  {
+   "id": "4eb151ad",
+   "title": "Sağlık Bakanlığı 8 bin 939 işçi alımı. Başvuru nasıl yapılır? Alımı yapılacak kadrolar belli oldu",
+   "summary": "Sağlık Bakanlığı'nın taşra teşkilatında istihdam edeceği 8 bin 939 sürekli işçi alımına ilişkin resmi ilan 22 Aralık 2026 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdi. İlanın yayımlanmasıyla birlikte Türkiye İş…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-basvuru-nasil-yapilir-alimi-yapilacak-kadrolar-belli-oldu-1756648",
+   "image": "https://images.ntv.com.tr/images/iStock-1989926635-603742.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:30:04+00:00",
+   "url": "/haber/saglik-bakanligi-8-bin-939-isci-alimi-basvuru-nasil-yapilir-alimi-yapi-4eb151ad/"
+  },
   {
    "id": "a4cedca0",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
@@ -9,8 +20,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T05:00:00+00:00",
+   "date": "2026-12-22T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
+  },
+  {
+   "id": "b5955386",
+   "title": "Uçakta powerbank kuralları Ocak'ta değişiyor",
+   "summary": "100 ile 160 Wh arasındaki modeller için havayolu onayıyla taşıma seçeneği kalkıyor. Kişi başına en fazla iki powerbank sınırı geliyor; uçakta powerbank şarj etmek de yasak.",
+   "link": "https://shiftdelete.net/ucakta-powerbank-kurallari-ocakta-degisiyor",
+   "image": "https://shiftdelete.net/static/img/content/26-12/22/powerbank-ucak-yasak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T05:23:18+00:00",
+   "url": "/haber/ucakta-powerbank-kurallari-ocak-ta-degisiyor-b5955386/"
+  },
+  {
+   "id": "d64c21c5",
+   "title": "Alihan Kuriş örgütüne operasyon: 38 gözaltı kararı",
+   "summary": "Liderliğini Alihan Kuriş'in yaptığı değerlendiren suç örgütüne yönelik operasyonda 38 şüpheli hakkında gözaltı kararı verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/alihan-kuris-orgutune-operasyon-38-gozalti-karari-1756651",
+   "image": "https://images.ntv.com.tr/images/alihan-kuriş-211136.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:21:19+00:00",
+   "url": "/haber/alihan-kuris-orgutune-operasyon-38-gozalti-karari-d64c21c5/"
+  },
+  {
+   "id": "b899ea54",
+   "title": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
+   "summary": "İBB'ye yönelik yolsuzluk davasında Ekrem İmamoğlu için 377 yıla kadar hapis cezası istendi.",
+   "link": "https://www.ntv.com.tr/turkiye/ibbye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-istendi-1756616",
+   "image": "https://images.ntv.com.tr/images/imamoglumansetcopy-346538(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:06:14+00:00",
+   "url": "/haber/ibb-ye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-b899ea54/"
   },
   {
    "id": "8a1261a3",
@@ -20,7 +64,7 @@
    "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T04:53:15+00:00",
+   "date": "2026-12-22T05:05:15+00:00",
    "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-9-kisi-kurtaril-8a1261a3/"
   },
   {
@@ -69,14 +113,14 @@
   },
   {
    "id": "43a83892",
-   "title": "ABD çip ihracat yasası Trump'ın onayına gitti",
+   "title": "Çip ihracat yasası onaya gitti! Çin darbe alacak",
    "summary": "Temsilciler Meclisi'nden 331'e karşı 0 oyla geçen yasa, Nvidia Blackwell gibi gelişmiş çiplerin Çin'e satışını yasaklıyor. Türkiye dahil yurt dışına giden veri merkezi çiplerine de takip şartı geliyor.",
    "link": "https://shiftdelete.net/abd-cip-ihracat-yasasi-export-controls-modernization-act",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/abd-kongre-capitol-cip-ihracat-yasasi-2212.jpg",
+   "image": "https://ares.shiftdelete.net/2025/08/abd-cip.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-22T04:02:29+00:00",
-   "url": "/haber/abd-cip-ihracat-yasasi-trump-in-onayina-gitti-43a83892/"
+   "url": "/haber/cip-ihracat-yasasi-onaya-gitti-cin-darbe-alacak-43a83892/"
   },
   {
    "id": "8cd39eea",
@@ -297,17 +341,6 @@
    "category": "gundem",
    "date": "2026-12-21T22:20:35+00:00",
    "url": "/haber/suudi-arabistan-in-dogu-bolgesinde-saldiri-tehdidine-karsi-erken-uyari-af61d029/"
-  },
-  {
-   "id": "b899ea54",
-   "title": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
-   "summary": "İBB'ye yönelik yolsuzluk davasında Ekrem İmamoğlu için 377 yıla kadar hapis cezası istendi.",
-   "link": "https://www.ntv.com.tr/turkiye/ibbye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-istendi-1756616",
-   "image": "https://images.ntv.com.tr/images/imamoglumansetcopy-346538(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T21:47:44+00:00",
-   "url": "/haber/ibb-ye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-b899ea54/"
   },
   {
    "id": "4f06ac37",
@@ -567,7 +600,7 @@
    "title": "Xbox Elite Series 3 özel kapaklarla gelebilir",
    "summary": "Yeni görsellerde kumanda Xbox'ın 25. yılı, Fable ve Halo temalı ön kapaklarla görünüyor. Kapaklar, kumandayı yenisini almadan kişiselleştirmenin daha ucuz yolu olabilir.",
    "link": "https://shiftdelete.net/xbox-elite-series-3-degistirilebilir-on-kapak",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/xbox-elite-series-2-core-kirmizi-mavi-2112.jpg",
+   "image": "https://shiftdelete.net/static/img/content/26-12/22/c3eqlw3iykwfejnyxusaar-1200-80jpg.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-21T17:42:53+00:00",
@@ -627,17 +660,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T17:12:20+00:00",
    "url": "/haber/net-sifir-zirvesi-nde-hakki-alkan-konustu-76f78697/"
-  },
-  {
-   "id": "3b34093d",
-   "title": "Cumhurbaşkanı Erdoğan: Made in Europe düzenlemesi siyasidir",
-   "summary": "Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin 'Made in Europe' düzenlemesine tepki gösterdi. Erdoğan, \"Haklarımızı ve sanayimizi korumak için tereddüt etmeyiz, kendimize yeni rota çizeriz\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-kabine-toplantisi-sonrasi-aciklamalarda-bulunuyor-1756603",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43419531-43419524-CUMHURBASKANLIGI_KABINESI_TOPLANTISI_SONA_ERDI-269011.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T17:09:42+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-made-in-europe-duzenlemesi-siyasidir-3b34093d/"
   },
   {
    "id": "59d0d205",
@@ -781,28 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T15:55:00+00:00",
    "url": "/haber/amd-radeon-rx-9000-ekran-kartlarina-zam-ertelendi-b761a306/"
-  },
-  {
-   "id": "62499b84",
-   "title": "Bu köyde güneş 13.00'da doğuyor, yalnızca üç saat görebiliyorlar",
-   "summary": "Karaman'da Daran köyünde vatandaşlar kış aylarında güneşi yaklaşık 3 saat görebiliyor. Köy sakinleri güneşin bazen 12.30, bazen de 13.00'de doğduğunu belirtiyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bu-koyde-gunes-1300da-doguyor-yalnizca-uc-saat-gorebiliyorlar-1756608",
-   "image": "https://images.ntv.com.tr/images/AW859258_01-751046.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T15:54:32+00:00",
-   "url": "/haber/bu-koyde-gunes-13-00-da-doguyor-yalnizca-uc-saat-gorebiliyorlar-62499b84/"
-  },
-  {
-   "id": "724d3643",
-   "title": "Yeni Snapdragon 32 GB RAM desteğiyle gelebilir",
-   "summary": "Snapdragon 8 Elite Extreme Gen 7 olması beklenen SM8A75, 64 bit LPDDR5X arayüzünü koruyabilir. Bu durumda bellek bant genişliği 84,8 GB/sn ile önceki nesilde kalacak.",
-   "link": "https://shiftdelete.net/snapdragon-32-gb-ram-sm8a75",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/snapdragon-8-elite-gen-6-ikili-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T15:41:58+00:00",
-   "url": "/haber/yeni-snapdragon-32-gb-ram-destegiyle-gelebilir-724d3643/"
   },
   {
    "id": "af3a1f6a",
