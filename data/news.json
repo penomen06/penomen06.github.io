@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:01:11.696859+00:00",
+ "updated": "2026-12-22T21:31:05.546795+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T21:00:00+00:00",
+   "date": "2026-12-22T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "67f43fbb",
+   "title": "Samsung, Exynos Modem 2700'ü tanıttı: Galaxy S27 serisine uydudan 5G geliyor",
+   "summary": "Samsung, Exynos Modem 2700'ü resmen tanıttı. Uydu üzerinden 5G bağlantısı ve yapay zeka destekli NPU ile gelen yeni modem, Galaxy S27 serisinin bazı modellerinde kullanılacak.",
+   "link": "https://www.donanimhaber.com/samsung-exynos-modem-2700-u-tanitti-uydudan-5g-destegi-sunuyor--214536",
+   "image": "https://www.donanimhaber.com/images/images/haber/214536/1200x675samsung-exynos-modem-2700-u-tanitti-uydudan-5g-destegi-sunuyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-22T21:20:00+00:00",
+   "url": "/haber/samsung-exynos-modem-2700-u-tanitti-galaxy-s27-serisine-uydudan-5g-gel-67f43fbb/"
+  },
+  {
+   "id": "c86c2239",
+   "title": "SpaceX, hem Starship hem de Super Heavy’yi Mechazilla’ya indirmeyi başardı",
+   "summary": "Elon Musk’ın başarılı özel uzay şirketi SpaceX, Starship için gerçekleştirdiği 15. denemede önemli bir başarıya daha imza atmıştı. Kalkıştan sonra 26 yeni Starlink uydusunu yörüngeye bırakan Starship, yörüngede bir süre…",
+   "link": "https://www.log.com.tr/spacex-hem-starship-hem-de-super-heavyi-mechazillaya-indirmeyi-basardi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_10-18-07_Fm6Uw-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-22T21:18:41+00:00",
+   "url": "/haber/spacex-hem-starship-hem-de-super-heavy-yi-mechazilla-ya-indirmeyi-basa-c86c2239/"
+  },
+  {
+   "id": "fd62f4ec",
+   "title": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde gerçekleştirilen ve Türkiye Bilişim Derneği tarafından düzenlenen \"Türkiye Bilişim Ödülleri 2026\" sahiplerini buldu.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-bilisim-odulleri-2026-sahiplerini-buldu/4167858",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T21:00:40+00:00",
+   "url": "/haber/turkiye-bilisim-odulleri-2026-sahiplerini-buldu-fd62f4ec/"
   },
   {
    "id": "0da511f1",
@@ -266,17 +299,6 @@
    "url": "/haber/ticaret-bakani-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-veril-5a69604a/"
   },
   {
-   "id": "2e91d358",
-   "title": "Fenerbahçe Tarfin, deplasmanda Beşiktaş Fuzul'ü 90-71 yendi",
-   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 19. haftasındaki Türk derbisinde Fenerbahçe Tarfin, deplasmanda Beşiktaş Fuzul'ü 90-71 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-deplasmanda-besiktas-fuzulu-90-71-yendi/4167784",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T19:15:01+00:00",
-   "url": "/haber/fenerbahce-tarfin-deplasmanda-besiktas-fuzul-u-90-71-yendi-2e91d358/"
-  },
-  {
    "id": "250e2db2",
    "title": "Avrupa'da elektrikliler, benzinli ve dizelin toplamını geçti",
    "summary": "Avrupa Birliği'nde kasım ayında elektrikli otomobil satışları yüzde 61,9 arttı. Elektrikliler, benzinli ve dizel otomobillerin toplamını 100 bin adetten fazla geride bıraktı.",
@@ -286,6 +308,17 @@
    "category": "teknoloji",
    "date": "2026-12-22T19:10:00+00:00",
    "url": "/haber/avrupa-da-elektrikliler-benzinli-ve-dizelin-toplamini-gecti-250e2db2/"
+  },
+  {
+   "id": "2e2342bd",
+   "title": "Envanterdeki KIZILELMA sayısı 5'e ulaştı",
+   "summary": "Savunma Sanayii Başkanı Prof. Dr. Haluk Görgün, 2 BAYRAKTAR KIZILELMA İnsansız Savaş Uçağının daha teslim edilmesiyle envanterdeki KIZILELMA sayısının 5'e ulaştığını açıkladı.",
+   "link": "https://www.trthaber.com/haber/savunma/envanterdeki-kizilelma-sayisi-5e-ulasti-967528.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kizilelma-2512732.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-22T19:03:00+00:00",
+   "url": "/haber/envanterdeki-kizilelma-sayisi-5-e-ulasti-2e2342bd/"
   },
   {
    "id": "b9bcf4b5",
@@ -506,17 +539,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T16:12:01+00:00",
    "url": "/haber/tiktok-turkiye-ekonomisine-nasil-katki-sagladi-4607804c/"
-  },
-  {
-   "id": "4020ba00",
-   "title": "Türkiye ve İngiltere elektrikli araçlarda anlaştı: Neler değişecek?",
-   "summary": "Türkiye ile İngiltere arasında imzalanan yeni kararla elektrikli araçların ve bataryalarının ticaretinde uygulanan menşe kurallarına 2029 yılı sonuna kadar esneklik getiriliyor.",
-   "link": "https://www.donanimhaber.com/elektrikli-araclarda-turkiye-ve-ingiltere-den-kritik-anlasma--214519",
-   "image": "https://www.donanimhaber.com/images/images/haber/214519/1200x675elektrikli-araclarda-turkiye-ve-ingiltere-den-kritik-anlasma.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-22T16:00:00+00:00",
-   "url": "/haber/turkiye-ve-ingiltere-elektrikli-araclarda-anlasti-neler-degisecek-4020ba00/"
   },
   {
    "id": "63c419b4",
@@ -1113,17 +1135,6 @@
    "url": "/haber/openai-yeni-ust-duzey-siber-guvenlik-modeli-gpt-6-2-cyber-i-duyurdu-08c6091d/"
   },
   {
-   "id": "c564dcec",
-   "title": "Microsoft CEO’su Satya Nadella’dan yapay zeka şirketlerine siber güvenlik eleştirisi",
-   "summary": "Microsoft CEO’su Satya Nadella, pazar günü kişisel blog sayfasında yayımladığı “The asymmetry of fire and new physics of cyber” başlıklı yazıda, yapay zeka şirketlerini yalnızca kriz yaratmakla değil, aynı zamanda bu…",
-   "link": "https://www.log.com.tr/microsoft-ceosu-satya-nadelladan-yapay-zeka-sirketlerine-siber-guvenlik-elestirisi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_09-59-53_R6tjO-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-22T07:01:59+00:00",
-   "url": "/haber/microsoft-ceo-su-satya-nadella-dan-yapay-zeka-sirketlerine-siber-guven-c564dcec/"
-  },
-  {
    "id": "e4daa25f",
    "title": "Kanada neden vatandaşlarından nakit para bulundurmalarını istiyor?",
    "summary": "Kanada'da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor.",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-21T12:47:00+00:00",
    "url": "/haber/van-da-5-4-buyuklugunde-deprem-670363af/"
-  },
-  {
-   "id": "2d07994a",
-   "title": "Gazze'de 12 günlük bir kız bebek soğuktan hayatını kaybetti",
-   "summary": "Katil İsrail'in ateşkes anlaşmasına rağmen saldırıları sürdürerek insani yardımların girişini kısıtladığı Gazze Şeridi'nde 12 günlük bir kız bebek daha soğuk hava nedeniyle yaşamını yitirdi.",
-   "link": "https://www.trthaber.com/haber/dunya/gazzede-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-967343.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2316000/gazze-bebek-aa-2317811.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-21T12:10:00+00:00",
-   "url": "/haber/gazze-de-12-gunluk-bir-kiz-bebek-soguktan-hayatini-kaybetti-2d07994a/"
   },
   {
    "id": "adf6a033",
