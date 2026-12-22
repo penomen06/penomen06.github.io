@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:01:13.260763+00:00",
+ "updated": "2026-12-22T00:31:01.366006+00:00",
  "items": [
   {
    "id": "a4cedca0",
@@ -9,19 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T00:00:00+00:00",
+   "date": "2026-12-22T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
   },
   {
-   "id": "73f28a61",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi sağ kurtarıldı",
+   "id": "71c4df22",
+   "title": "SpaceX, Ay'a dönüş projesinde kullanılacak Starship Flight 16 isimli uzay aracını başarıyla fırlattı",
+   "summary": "ABD merkezli SpaceX şirketi, Starship Flight 16 isimli yaklaşık 40 katlı bina yüksekliğindeki uzay aracını Teksas'taki uzay üssünden başarıyla fırlattı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-aya-donus-projesinde-kullanilacak-starship-flight-16-isimli-uzay-aracini-basariyla-firlatti/4166667",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T00:19:47+00:00",
+   "url": "/haber/spacex-ay-a-donus-projesinde-kullanilacak-starship-flight-16-isimli-uz-71c4df22/"
+  },
+  {
+   "id": "bebe7e37",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi kurtarıldı, 6 kişi enkaz altında",
    "summary": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, 6 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurtarildi-1756622",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-kurtarildi-6-kisi-enkaz-altinda-1756622",
    "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-21T23:55:48+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurt-73f28a61/"
+   "date": "2026-12-22T00:15:40+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-kurtaril-bebe7e37/"
+  },
+  {
+   "id": "dfcce7ad",
+   "title": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
+   "summary": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü düzenlemesine onay verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T00:13:46+00:00",
+   "url": "/haber/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay-dfcce7ad/"
+  },
+  {
+   "id": "7f18d739",
+   "title": "Çatı çöktü, molozlar sokağa savruldu. 4 katlı bina tahliye edildi",
+   "summary": "Ümraniye’de 4 katlı binanın çatısından kopan beton parçalarının sokağa düştü. Park halindeki 3 otomobilde hasar meydana gelirken, bina tedbir amacıyla tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/cati-coktu-molozlar-sokaga-savruldu-4-katli-bina-tahliye-edildi-1756628",
+   "image": "https://images.ntv.com.tr/images/ISTANBUL---UMRANIYE’DE-CATISINDAN-BETON-_1670894_496928-112966.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T00:02:09+00:00",
+   "url": "/haber/cati-coktu-molozlar-sokaga-savruldu-4-katli-bina-tahliye-edildi-7f18d739/"
   },
   {
    "id": "b66bc496",
@@ -310,17 +343,6 @@
    "url": "/haber/hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-fbe53cc6/"
   },
   {
-   "id": "4137a354",
-   "title": "Trabzonspor'da puan kayıpları sürdü",
-   "summary": "Kocaelispor'a sahasında 1-0 yenilen bordo-mavililer, bu sezonki resmi maçlarda ilk kez art arda 3 yenilgi yaşadı .",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonsporda-puan-kayiplari-surdu/4166501",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T19:44:23+00:00",
-   "url": "/haber/trabzonspor-da-puan-kayiplari-surdu-4137a354/"
-  },
-  {
    "id": "4b48af82",
    "title": "iOS 27.3.1 güncellemesi ve fazlası yayınlandı",
    "summary": "Apple, tespit edilen güvenlik açıklarını kapatmaya yönelik olarak iOS 27.3.1, iPadOS 27.3.1, watchOS 27.3.1, visionOS 27.3.1, tvOS 23.7.1, HomeView software 27.3.1, HomePod Software 27.3.1, macOS Golden Gate 27.3.1,…",
@@ -330,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T19:38:36+00:00",
    "url": "/haber/ios-27-3-1-guncellemesi-ve-fazlasi-yayinlandi-4b48af82/"
-  },
-  {
-   "id": "f1e305b7",
-   "title": "Trendyol Süper Lig'de görünüm",
-   "summary": "Trendyol Süper Lig'in 16. haftası bugün oynanan tek maçla tamamlandı.",
-   "link": "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-gorunum/4166497",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T19:31:15+00:00",
-   "url": "/haber/trendyol-super-lig-de-gorunum-f1e305b7/"
   },
   {
    "id": "7b81d619",
@@ -869,17 +880,6 @@
    "category": "gundem",
    "date": "2026-12-21T13:55:32+00:00",
    "url": "/haber/avrupa-kraliyet-ailelerinin-bu-yilki-noel-kartlarinda-hangi-fotografla-5ed11c47/"
-  },
-  {
-   "id": "66b6fff5",
-   "title": "İstanbul'da nostaljik kırmızı otobüs dönemi",
-   "summary": "İstanbul Büyükşehir Belediyesi'nin yeni aldığı 20 otobüs ile 35 metrobüs hizmete alındı. Yeni otobüslerin rengi yapılan anketle belirlenmişti.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-nostaljik-kirmizi-otobus-donemi-1756600",
-   "image": "https://images.ntv.com.tr/images/kırmızımetrobüs-632169.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T13:50:21+00:00",
-   "url": "/haber/istanbul-da-nostaljik-kirmizi-otobus-donemi-66b6fff5/"
   },
   {
    "id": "6c9258f2",
