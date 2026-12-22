@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-22T01:01:14.342224+00:00",
+ "updated": "2026-12-22T01:31:22.117508+00:00",
  "items": [
+  {
+   "id": "b38d18b2",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 7 kişi kurtarıldı, 5 kişi enkaz altında",
+   "summary": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 7 kişi sağ kurtarıldı, 5 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-7-kisi-kurtarildi-5-kisi-enkaz-altinda-1756622",
+   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T01:30:17+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-7-kisi-kurtaril-b38d18b2/"
+  },
   {
    "id": "a4cedca0",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
@@ -9,8 +20,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T01:00:00+00:00",
+   "date": "2026-12-22T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
+  },
+  {
+   "id": "64b471e3",
+   "title": "Lübnan'da Hizbullah destekçileri Beyrut'ta bazı yolları trafiğe kapatarak gösterilerini sürdürdü",
+   "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararını protesto eden Hizbullah destekçileri, gösterilerin 21. gününde başkent Beyrut'ta bazı yolları trafiğe kapattı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyrutta-bazi-yollari-trafige-kapatarak-gosterilerini-surdurdu/4166672",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T01:08:24+00:00",
+   "url": "/haber/lubnan-da-hizbullah-destekcileri-beyrut-ta-bazi-yollari-trafige-kapata-64b471e3/"
+  },
+  {
+   "id": "b9e86f7b",
+   "title": "Lübnan'da Hizbullah destekçilerinin gösterileri turizm sektörünü olumsuz etkiledi",
+   "summary": "Lübnan'da hükümetin, Hizbullah'a ait olduğu belirtilen patlayıcı yüklü kamyonla ilgili davayı Yüksek Yargı Konseyine sevk etme kararına karşı çıkan örgüt destekçilerinin gösterileri, Noel ve yılbaşı tatili öncesinde…",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olumsuz-etkiledi/4166671",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T01:04:27+00:00",
+   "url": "/haber/lubnan-da-hizbullah-destekcilerinin-gosterileri-turizm-sektorunu-olums-b9e86f7b/"
   },
   {
    "id": "71c4df22",
@@ -22,17 +55,6 @@
    "category": "gundem",
    "date": "2026-12-22T00:19:47+00:00",
    "url": "/haber/spacex-ay-a-donus-projesinde-kullanilacak-starship-flight-16-isimli-uz-71c4df22/"
-  },
-  {
-   "id": "bebe7e37",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi kurtarıldı, 6 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, 6 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-kurtarildi-6-kisi-enkaz-altinda-1756622",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T00:15:40+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-kurtaril-bebe7e37/"
   },
   {
    "id": "75b73830",
@@ -253,28 +275,6 @@
    "category": "gundem",
    "date": "2026-12-21T20:23:08+00:00",
    "url": "/haber/husiler-suudi-arabistan-in-yemen-e-yonelik-saldirilarinda-28-sivil-hay-0627c589/"
-  },
-  {
-   "id": "d143b378",
-   "title": "AK Parti Genel Başkan Yardımcısı Terzioğlu, şehit aileleri ve gazilerle bir araya geldi",
-   "summary": "AK Parti Genel Başkan Yardımcısı ve Sosyal Politikalar Başkanı Hülya Terzioğlu, Türkiye Harp Malulü Gaziler, Şehit Dul ve Yetimleri Derneğini ziyaret ederek, şehit aileleri ve gazilerle bir araya geldi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-bir-araya-geldi/4166519",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T20:08:12+00:00",
-   "url": "/haber/ak-parti-genel-baskan-yardimcisi-terzioglu-sehit-aileleri-ve-gazilerle-d143b378/"
-  },
-  {
-   "id": "05d55e6f",
-   "title": "Rusya, Arktik'te 2 trilyon metreküp rezervli gaz sahasını devreye aldı",
-   "summary": "Rusya Devlet Başkanı Vladimir Putin, Arktik bölgesinde yaklaşık 2 trilyon metreküp doğal gaz rezervine sahip Harasavey sahasını devreye aldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-arktikte-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi/4166516",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T20:04:53+00:00",
-   "url": "/haber/rusya-arktik-te-2-trilyon-metrekup-rezervli-gaz-sahasini-devreye-aldi-05d55e6f/"
   },
   {
    "id": "0388cfb1",
