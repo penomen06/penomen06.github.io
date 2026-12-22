@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:01:13.195798+00:00",
+ "updated": "2026-12-22T22:31:07.415212+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T22:00:00+00:00",
+   "date": "2026-12-22T22:30:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "3dd96ab7",
+   "title": "SpaceX'ten tarihi başarı: Starship'in iki aşaması da başarıyla yakalandı!",
+   "summary": "SpaceX, Starship'in 16. test uçuşunda hem Super Heavy güçlendiricisini hem de üst aşamayı yakalayarak tarihi bir başarıya imza attı.",
+   "link": "https://www.donanimhaber.com/spacex-ten-tarihi-basari-starship-in-iki-asamasi-da-yakalandi--214540",
+   "image": "https://www.donanimhaber.com/images/images/haber/214540/1200x675spacex-ten-tarihi-basari-starship-in-iki-asamasi-da-yakalandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-22T22:20:52+00:00",
+   "url": "/haber/spacex-ten-tarihi-basari-starship-in-iki-asamasi-da-basariyla-yakaland-3dd96ab7/"
+  },
+  {
+   "id": "e9d6cecf",
+   "title": "Inter'i 2-1 yenen Lazio, İtalya Süper Kupası'nın sahibi oldu",
+   "summary": "İtalya Süper Kupası'nın (Supercoppa Italiana) sahibi Inter'i 2-1 yenen Lazio oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/interi-2-1-yenen-lazio-italya-super-kupasinin-sahibi-oldu/4167913",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T22:12:41+00:00",
+   "url": "/haber/inter-i-2-1-yenen-lazio-italya-super-kupasi-nin-sahibi-oldu-e9d6cecf/"
+  },
+  {
+   "id": "3174d986",
+   "title": "SpaceX, uzay aracı ve itici roketiyle \"çifte yakalama\" gerçekleştirdi",
+   "summary": "ABD merkezli uzay aracı ve roket üreticisi SpaceX, 16. Starship test uçuşunda uzay aracı ile itici roketini, fırlatma kulesinin mekanik kollarıyla yakaladı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T21:58:37+00:00",
+   "url": "/haber/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi-3174d986/"
   },
   {
    "id": "94e241bd",
@@ -123,6 +156,39 @@
    "url": "/haber/israil-askerleri-isgal-altindaki-bati-seria-ya-duzenledigi-baskinda-bi-6d1150e3/"
   },
   {
+   "id": "dee15fbf",
+   "title": "Lübnan'da Hükümet Sarayı çevresinde Hizbullah destekçileri ile güvenlik güçleri arasında olaylar çıktı",
+   "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararına karşı başlatılan gösterilerin 22. gününde, Beyrut'taki Hükümet Sarayı çevresinde bir kez daha gerginlik yaşandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenlik-gucleri-arasinda-olaylar-cikti/4167870",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T21:09:55+00:00",
+   "url": "/haber/lubnan-da-hukumet-sarayi-cevresinde-hizbullah-destekcileri-ile-guvenli-dee15fbf/"
+  },
+  {
+   "id": "d36d4ab3",
+   "title": "Bazı ilaçların fiyatlandırılmasında 5 ülkenin fiyat ortalaması esas alınacak",
+   "summary": "Sağlık Bakanlığınca yapılan düzenlemeyle bazı ilaçların fiyatlandırılmasında, Bakanlıkça yayımlanmış ülkeler arasında ürünün en düşük fabrika çıkış fiyatının bulunduğu 5 ülke verisinin aritmetik ortalama hesabı…",
+   "link": "https://www.aa.com.tr/tr/gundem/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak/4167868",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T21:08:20+00:00",
+   "url": "/haber/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-al-d36d4ab3/"
+  },
+  {
+   "id": "1b2a5f25",
+   "title": "Doğu Akdeniz açıkları için fırtına uyarısı",
+   "summary": "Meteoroloji Genel Müdürlüğü, Doğu Akdeniz açıkları için fırtına uyarısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/dogu-akdeniz-aciklari-icin-firtina-uyarisi/4167867",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T21:07:50+00:00",
+   "url": "/haber/dogu-akdeniz-aciklari-icin-firtina-uyarisi-1b2a5f25/"
+  },
+  {
    "id": "fd62f4ec",
    "title": "Türkiye Bilişim Ödülleri 2026 sahiplerini buldu",
    "summary": "Cumhurbaşkanlığı İletişim Başkanlığı himayesinde gerçekleştirilen ve Türkiye Bilişim Derneği tarafından düzenlenen \"Türkiye Bilişim Ödülleri 2026\" sahiplerini buldu.",
@@ -178,17 +244,6 @@
    "url": "/haber/disisleri-bakanligindan-sudan-daki-maden-kazasinda-hayatini-kaybedenle-24d88ec3/"
   },
   {
-   "id": "ddf90510",
-   "title": "Nobel ödüllü bilim insanı Hinton'dan yapay zekaya vergi uyarısı",
-   "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekanın, kitlesel işsizliğe yol açabileceğine ve bu nedenle hükümetin vergi tabanını kaybedebileceğine işaret ederek, \"Hükümet, yapay zekayı vergilendirmek için bir yol…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-hintondan-yapay-zekaya-vergi-uyarisi/4167838",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T20:43:36+00:00",
-   "url": "/haber/nobel-odullu-bilim-insani-hinton-dan-yapay-zekaya-vergi-uyarisi-ddf90510/"
-  },
-  {
    "id": "56e9e579",
    "title": "Konya'da feci kaza. 4 kişi hayatını kaybetti",
    "summary": "Konya'da bir otomobil, yol kenarında bulunan ağaca çarptı. Araçtaki 4 kişi yaşamını yitirdi.",
@@ -211,17 +266,6 @@
    "url": "/haber/redmi-note-18-ve-note-18-pro-dev-bataryalariyla-tanitildi-4e6630e3/"
   },
   {
-   "id": "a5ec3515",
-   "title": "Gazzeli ressamlar, Galata Köprüsü’ndeki Gazze yürüyüşü için Türkiye’ye çizimleriyle teşekkür etti",
-   "summary": "Gazze Şeridi’nde bir grup Filistinli ressam, Türk halkının Filistin’le dayanışmasına teşekkür etmek için İsrail’in Nusayrat bölgesinde yıktığı bir binanın enkazına Türk bayrağı çizdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/-gazzeli-ressamlar-galata-koprusu-ndeki-gazze-yuruyusu-icin-turkiye-ye-cizimleriyle-tesekkur-etti/4167831",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T20:36:47+00:00",
-   "url": "/haber/gazzeli-ressamlar-galata-koprusu-ndeki-gazze-yuruyusu-icin-turkiye-ye-a5ec3515/"
-  },
-  {
    "id": "932acd89",
    "title": "Cumhurbaşkanı Erdoğan: Türk ismi dar bir alana sıkıştırılamaz",
    "summary": "Cumhurbaşkanı Erdoğan, Türk sineması tartışmasına ilişkin, \"Amerikan sineması gibi tabirleri rahatça kullananların söz konusu Türk sineması olunca farklı bir tavır içine girmeleri izaha muhtaç\" dedi.",
@@ -233,28 +277,6 @@
    "url": "/haber/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-932acd89/"
   },
   {
-   "id": "f3285b99",
-   "title": "ABD'nin Küba'ya yönelik olası operasyon planlarını hızlandırdığı iddia edildi",
-   "summary": "ABD'nin Küba'ya yönelik olası askeri veya gizli operasyonlara ilişkin planlamalarını hızlandırdığı öne sürüldü.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-edildi/4167816",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T20:20:44+00:00",
-   "url": "/haber/abd-nin-kuba-ya-yonelik-olasi-operasyon-planlarini-hizlandirdigi-iddia-f3285b99/"
-  },
-  {
-   "id": "aa4581ea",
-   "title": "Katar, LNG tankerinin Basra Körfezi'nde vurulduğunu açıkladı",
-   "summary": "Katar Gaz Taşımacılık Şirketi Nakilat ortak mülkiyetindeki Al Shamal isimli sıvılaştırılmış doğal gaz (LNG) tankerine Basra Körfezi'nde kimliği belirsiz bir cismin isabet ettiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/katar-lng-tankerinin-basra-korfezinde-vuruldugunu-acikladi/4167815",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T20:18:08+00:00",
-   "url": "/haber/katar-lng-tankerinin-basra-korfezi-nde-vuruldugunu-acikladi-aa4581ea/"
-  },
-  {
    "id": "cd00b268",
    "title": "Asus, CES’te tanıtacağı 5 yeni OLED monitör gösterdi",
    "summary": "Asus, CES 2027'de 750 Hz'e varan yenileme hızları sunan beş yeni OLED oyuncu monitörünü tanıtacak. Şirket ayrıca ısı dağıtımını iyileştiren ThermalBridge teknolojisini duyurdu.",
@@ -264,17 +286,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T20:16:00+00:00",
    "url": "/haber/asus-ces-te-tanitacagi-5-yeni-oled-monitor-gosterdi-cd00b268/"
-  },
-  {
-   "id": "840a7c8b",
-   "title": "Trump, Beyaz Saray İletişim Direktörlüğüne Jarrod Agen'i atadı",
-   "summary": "ABD Başkanı Donald Trump'ın Beyaz Saray İletişim Direktörlüğü görevine Ulusal Enerji Hakimiyeti Konseyi İcra Direktörü Jarrod Agen'i atadığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-beyaz-saray-iletisim-direktorlugune-jarrod-ageni-atadi/4167812",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T20:14:58+00:00",
-   "url": "/haber/trump-beyaz-saray-iletisim-direktorlugune-jarrod-agen-i-atadi-840a7c8b/"
   },
   {
    "id": "56b8b2d8",
@@ -506,17 +517,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T16:50:00+00:00",
    "url": "/haber/yapay-zeka-gundemini-konustuk-chatgpt-skydive-ve-siri-ai-21d642d8/"
-  },
-  {
-   "id": "8a096fb6",
-   "title": "Manuel camlı, ekransız ve ucuz elektrikli pick-up Slate üretime girdi",
-   "summary": "Slate Auto, manuel camları ve ekransız sade kabiniyle dikkat çeken elektrikli pick-up modelinin üretimine başladı. Modüler yapıdaki araç, aksesuarlarla SUV'a da dönüştürülebiliyor.",
-   "link": "https://www.donanimhaber.com/manuel-camli-ekransiz-elektrikli-pick-up-slate-uretime-girdi--214532",
-   "image": "https://www.donanimhaber.com/images/images/haber/214532/1200x675manuel-camli-ekransiz-elektrikli-pick-up-slate-uretime-girdi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-22T16:42:00+00:00",
-   "url": "/haber/manuel-camli-ekransiz-ve-ucuz-elektrikli-pick-up-slate-uretime-girdi-8a096fb6/"
   },
   {
    "id": "5caa5a8e",
