@@ -1,6 +1,248 @@
 {
- "updated": "2026-12-22T08:01:11.430464+00:00",
+ "updated": "2026-12-22T08:30:58.809014+00:00",
  "items": [
+  {
+   "id": "f9bbaf9f",
+   "title": "DOSYA: Dünyada El Nino etkisi",
+   "summary": "El Nino hava olayı küresel sıcaklık rekorunun kırılmasında etkili olurken, pek çok ülkeyi sel ve kuraklık riskine karşı alarma geçirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/dosya-dunyada-el-nino-etkisi/4166961",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:29:59+00:00",
+   "url": "/haber/dosya-dunyada-el-nino-etkisi-f9bbaf9f/"
+  },
+  {
+   "id": "3fe61bc3",
+   "title": "Nvidia skandalından sonra ABD Kongresi'nden yapay zeka çipleri ihracatına kısıtlama",
+   "summary": "ABD Kongresi, Amerikan yapımı yapay zekâ çiplerini kullanan ekipmanlar üreten ülkelere yönelik ihracat denetimleri getiren ve şirketlere, kısıtlamalara tabi ülkelere kaçakçılığı önlemek amacıyla yarı iletkenlerin…",
+   "link": "https://www.bbc.com/turkce/articles/cvrll8k99yz4o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f953/live/6e0b9000-fddc-11f1-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-22T08:28:04+00:00",
+   "url": "/haber/nvidia-skandalindan-sonra-abd-kongresi-nden-yapay-zeka-cipleri-ihracat-3fe61bc3/"
+  },
+  {
+   "id": "a493eedb",
+   "title": "Irak basını: Basra Limanı'nda bir petrol tankeri kaynağı belirsiz bir mühimmatla hedef alındı",
+   "summary": "Irak basını, Basra Limanı'nda bir petrol tankerinin kaynağı belirsiz bir mühimmatla hedef alındığını açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/irak-basini-basra-limaninda-bir-petrol-tankeri-kaynagi-belirsiz-bir-muhimmatla-hedef-alindi/4166950",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:24:55+00:00",
+   "url": "/haber/irak-basini-basra-limani-nda-bir-petrol-tankeri-kaynagi-belirsiz-bir-m-a493eedb/"
+  },
+  {
+   "id": "1e2c8a88",
+   "title": "AYM Başkanı İnce'den ilk mesajlar. \"Bireysel başvuruyu işler tutmak önceliklerimiz arasında\"",
+   "summary": "Anayasa Mahkemesi (AYM) Başkanı Muhterem İnce, \"Anayasa Mahkemesi olarak insan haklarının hiçbir ayrım gözetilmeksizin korunmasına katkıda bulunmayı sürdüreceğiz.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/aym-baskani-inceden-ilk-mesajlar-bireysel-basvuruyu-isler-tutmak-onceliklerimiz-arasinda-1756705",
+   "image": "https://images.ntv.com.tr/images/muhterem-ince-139925.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T08:24:38+00:00",
+   "url": "/haber/aym-baskani-ince-den-ilk-mesajlar-bireysel-basvuruyu-isler-tutmak-once-1e2c8a88/"
+  },
+  {
+   "id": "7300b238",
+   "title": "ABD'de fırtına yaklaşık 275 bin haneyi elektriksiz bıraktı",
+   "summary": "ABD'nin batısında etkili olan fırtına, yaklaşık 275 bin hanenin elektriksiz kalmasına yol açtı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-firtina-yaklasik-275-bin-haneyi-elektriksiz-birakti/4166941",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:22:40+00:00",
+   "url": "/haber/abd-de-firtina-yaklasik-275-bin-haneyi-elektriksiz-birakti-7300b238/"
+  },
+  {
+   "id": "ccee7ea6",
+   "title": "AB, Rus LNG'sine alternatif ararken Moskova yeni pazarlara yöneliyor",
+   "summary": "Avrupa Birliği'nin (AB) 1 Ocak 2027'de Rusya'dan sıvılaştırılmış doğal gaz (LNG) ithalatını tamamen durdurmasıyla ABD'nin Avrupa pazarındaki ağırlığının artması, Rusya'nın LNG ihracatında ise Asya pazarlarına yönelmesi…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-rus-lngsine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor/4166934",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:20:13+00:00",
+   "url": "/haber/ab-rus-lng-sine-alternatif-ararken-moskova-yeni-pazarlara-yoneliyor-ccee7ea6/"
+  },
+  {
+   "id": "d8275b3c",
+   "title": "Bu kış soğuk ataklarıyla geçecek: Beş bölge için uyarı yapıldı, İstanbul'a kar yağacak mı?",
+   "summary": "Bu kış sıcaklıkların mevsim normallerinin üzerinde seyretmesi bekleniyor. Kış boyunca soğuk atakları gerçekleşeceğini belirten uzmanlar, bu ataklar içinde kar yağışları görüleceğine işaret ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bu-kis-soguk-ataklariyla-gececek-bes-bolge-icin-uyari-yapildi-istanbula-kar-yagacak-mi-1756713",
+   "image": "https://images.ntv.com.tr/images/AA-20250223-37139336-37139333-ISTANBULDA_KAR_YAGISI_ARALIKLARLA_ETKILI_OLUYOR-764544.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T08:18:19+00:00",
+   "url": "/haber/bu-kis-soguk-ataklariyla-gececek-bes-bolge-icin-uyari-yapildi-istanbul-d8275b3c/"
+  },
+  {
+   "id": "5d7c324b",
+   "title": "Konya'daki binanın çökme anı",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, 11 kişi sağ kurtarıldı. Enkaz altındaki 1 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/video-konyadaki-binanin-cokme-ani-1756712",
+   "image": "https://images.ntv.com.tr/images/sdfdsfds-456418.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T08:15:56+00:00",
+   "url": "/haber/konya-daki-binanin-cokme-ani-5d7c324b/"
+  },
+  {
+   "id": "df3c658c",
+   "title": "Trabzonspor, Süper Lig'de 218 gün sonra sahasında kaybetti",
+   "summary": "Trendyol Süper Lig'in 16. haftasında Kocaelispor'a 1-0 mağlup olan Trabzonspor, sahasında 218 gün sonra kaybetti.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-super-ligde-218-gun-sonra-sahasinda-kaybetti/4166928",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:15:44+00:00",
+   "url": "/haber/trabzonspor-super-lig-de-218-gun-sonra-sahasinda-kaybetti-df3c658c/"
+  },
+  {
+   "id": "100e72e8",
+   "title": "Uçak içi temizlik görevlileri 12 dakikalık temizlik mesaisiyle zamana karşı yarışıyor",
+   "summary": "TGS bünyesinde görevli her biri 7 kişiden oluşan uçak içi temizlik ekipleri, iki sefer arasında uçak tipine göre 12 ile 27 dakikada kabinleri temizleyerek yeni yolculara hazırlıyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/ucak-ici-temizlik-gorevlileri-12-dakikalik-temizlik-mesaisiyle-zamana-karsi-yarisiyor/4166923",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:13:35+00:00",
+   "url": "/haber/ucak-ici-temizlik-gorevlileri-12-dakikalik-temizlik-mesaisiyle-zamana-100e72e8/"
+  },
+  {
+   "id": "3d1b8f57",
+   "title": "“Yeni” GeForce RTX 3070 Ti ekran kartları pazara sunuluyor",
+   "summary": "2027 yılına girmemize çok az bir zaman kalmışken, birden fazla üreticiden yeni GeForce RTX 3070 Ti ekran kartları geldi. Beş yaşındaki kartın yeni versiyonlarını listelemeye başlayan Gainward, GIGABYTE ve MSI gibi…",
+   "link": "https://www.log.com.tr/yeni-geforce-rtx-3070-ti-ekran-kartlari-pazara-sunuluyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_11-08-41_dBxQX-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-22T08:12:42+00:00",
+   "url": "/haber/yeni-geforce-rtx-3070-ti-ekran-kartlari-pazara-sunuluyor-3d1b8f57/"
+  },
+  {
+   "id": "f814d8ba",
+   "title": "Konya'da binanın kısmen çökmesine tanık olan kişi olay anını anlattı",
+   "summary": "Konya'nın Karatay ilçesindeki 6 katlı binanın kısmen çökmesine şahit olan Mevlüt Koçkeçeci, yaşananları AA muhabiriyle paylaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/konyada-binanin-kismen-cokmesine-tanik-olan-kisi-olay-anini-anlatti/4166920",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:12:27+00:00",
+   "url": "/haber/konya-da-binanin-kismen-cokmesine-tanik-olan-kisi-olay-anini-anlatti-f814d8ba/"
+  },
+  {
+   "id": "e67b6557",
+   "title": "Savunmada Türkiye modeli: Küresel rekabette yeni güç",
+   "summary": "Geldiğimiz noktada Türkiye, savunma sanayisinde \"yapabilir miyiz?\" eşiğini aşarak seri üretim, sürdürülebilir ihracat ve doktrin belirleme dönemine girdi.",
+   "link": "https://www.aa.com.tr/tr/analiz/savunmada-turkiye-modeli-kuresel-rekabette-yeni-guc/4166918",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:11:56+00:00",
+   "url": "/haber/savunmada-turkiye-modeli-kuresel-rekabette-yeni-guc-e67b6557/"
+  },
+  {
+   "id": "92aafaa5",
+   "title": "Apple, tüm Mac'lere güvenlik güncellemesi gönderdi",
+   "summary": "Apple, macOS 27.3.1 güncellemesiyle birlikte macOS Golden Gate sürümünü çalıştıramayan Mac'ler için macOS 26.7.5, macOS 15.8.5 ve macOS 14.8.10 sürümlerini yayınladı.",
+   "link": "https://www.donanimhaber.com/apple-tum-mac-lere-guvenlik-guncellemesi-gonderdi--214500",
+   "image": "https://www.donanimhaber.com/images/images/haber/214500/1200x675apple-tum-mac-lere-guvenlik-guncellemesi-gonderdi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-22T08:10:22+00:00",
+   "url": "/haber/apple-tum-mac-lere-guvenlik-guncellemesi-gonderdi-92aafaa5/"
+  },
+  {
+   "id": "7364ae55",
+   "title": "İsa Aras Mersinli'nin Discord yazışmaları ortaya çıktı: \"İşler harika gidiyor\"",
+   "summary": "Kahramanmaraş'taki okul saldırısını gerçekleştiren İsa Aras Mersinli'nin Discord uygulamasındaki yazışmaları ortaya çıktı. Mersinli'nin yazışmalarda saldırı hazırlıklarından söz ettiği belirlendi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-isa-aras-mersinlinin-discord-yazismalari-ortaya-cikti-isler-harika-gidiyor-1756693",
+   "image": "https://images.ntv.com.tr/images/kahramanmara_C5_9Fsald_C4_B1r_C4_B1s_C4_B1-959212-379987.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T08:09:01+00:00",
+   "url": "/haber/isa-aras-mersinli-nin-discord-yazismalari-ortaya-cikti-isler-harika-gi-7364ae55/"
+  },
+  {
+   "id": "75fc5ee0",
+   "title": "Yapay güneş: Uzak bir hayal mi yakın bir gelecek mi?",
+   "summary": "Füzyon, uzun vadede dünyanın enerji ihtiyacının karşılanması, fosil yakıtlara bağımlılığın azaltılması, enerji arz güvenliğinin sağlanması ve iklim değişikliğiyle mücadele açısından küresel enerji sistemini…",
+   "link": "https://www.aa.com.tr/tr/analiz/yapay-gunes-uzak-bir-hayal-mi-yakin-bir-gelecek-mi/4166911",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:07:56+00:00",
+   "url": "/haber/yapay-gunes-uzak-bir-hayal-mi-yakin-bir-gelecek-mi-75fc5ee0/"
+  },
+  {
+   "id": "a895e2e1",
+   "title": "Nadir hastalık araştırmalarında hasta temsilcilerine de danışılacak",
+   "summary": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumunun da katıldığı uluslararası çağrı kapsamında hasta temsilcileri, yeni tanımlanan nadir hastalıklara ilişkin araştırma projelerinin hem hazırlık hem de değerlendirme…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nadir-hastalik-arastirmalarinda-hasta-temsilcilerine-de-danisilacak/4166908",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:06:59+00:00",
+   "url": "/haber/nadir-hastalik-arastirmalarinda-hasta-temsilcilerine-de-danisilacak-a895e2e1/"
+  },
+  {
+   "id": "91bb23b1",
+   "title": "Aşırı sıcaklık, kuraklık ve sel riskleri bölgelere göre büyük farklar gösteriyor",
+   "summary": "Pasifik Okyanusu'nda deniz yüzey suyunun ısınmasıyla başlayan El Nino, dünya genelinde etkilediği bölgelerin bir kısmında aşırı yağışlara, bazılarında ise kuraklık ve orman yangınlarına neden olabiliyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-gosteriyor-/4166898",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:04:54+00:00",
+   "url": "/haber/asiri-sicaklik-kuraklik-ve-sel-riskleri-bolgelere-gore-buyuk-farklar-g-91bb23b1/"
+  },
+  {
+   "id": "74c23a47",
+   "title": "Küresel piyasalarda yüksek faiz dönemi dengeleri değiştiriyor",
+   "summary": "ABD'de yüzde 2,2'nin üzerine çıkarak son 20 yılın zirvesini gören 10 yıllık reel faizler \"ucuz para\" dönemini kapatırken, tahviller yeniden hisse senetleriyle rekabet edebilecek düzeye geldi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor/4166897",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:04:53+00:00",
+   "url": "/haber/kuresel-piyasalarda-yuksek-faiz-donemi-dengeleri-degistiriyor-74c23a47/"
+  },
+  {
+   "id": "ac4bb413",
+   "title": "İstanbul'da kasım ayında yağışlar önceki yıla göre yüzde 136 arttı",
+   "summary": "İTÜ bünyesinde Avrupa Orta Vadeli Hava Tahminleri Merkezinin ERA5 verileri kullanılarak yapılan çalışmada, kentte yağış miktarı ortalaması 2025 Kasım'da 39,7, 2026 Kasım'da ise 93,5 milimetre olarak belirlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-kasim-ayinda-yagislar-onceki-yila-gore-yuzde-136-artti/4166896",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:04:26+00:00",
+   "url": "/haber/istanbul-da-kasim-ayinda-yagislar-onceki-yila-gore-yuzde-136-artti-ac4bb413/"
+  },
+  {
+   "id": "b5a2740f",
+   "title": "Türkiye'de bu kış sıcaklıkların mevsim normallerinin üzerinde seyretmesi bekleniyor",
+   "summary": "Türkiye'de bu kış hava sıcaklıklarının mevsim normallerinin 2 dereceye kadar üzerinde seyredeceği, şubatta ise birçok bölgede yağışların normallerin üzerine çıkacağı tahmin ediliyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiyede-bu-kis-sicakliklarin-mevsim-normallerinin-uzerinde-seyretmesi-bekleniyor/4166895",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T08:04:21+00:00",
+   "url": "/haber/turkiye-de-bu-kis-sicakliklarin-mevsim-normallerinin-uzerinde-seyretme-b5a2740f/"
+  },
+  {
+   "id": "1f504b00",
+   "title": "GTA 6 Atlantis kalıntıları bulundu: İşte konumu",
+   "summary": "Leonida Bay'deki yalnız deniz fenerinin yakınında, çökmüş yapılara ait su altı kalıntıları ortaya çıktı. Oyuncular yeri CircoLoco radyosundaki gizemli şarkıyla ilişkilendiriyor.",
+   "link": "https://shiftdelete.net/gta-6-atlantis-su-alti-kalintilari-konumu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/gta-6-atlantis-su-alti-kalintilari-kapak-2212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T08:01:26+00:00",
+   "url": "/haber/gta-6-atlantis-kalintilari-bulundu-iste-konumu-1f504b00/"
+  },
   {
    "id": "df281eb3",
    "title": "Ramazan ayı başlangıcı 2027. Ramazan ayı ne zaman başlıyor, ilk oruç hangi gün tutulacak?",
@@ -13,37 +255,15 @@
    "url": "/haber/ramazan-ayi-baslangici-2027-ramazan-ayi-ne-zaman-basliyor-ilk-oruc-han-df281eb3/"
   },
   {
-   "id": "39fe2960",
-   "title": "Ankara'da 2 kardeşi yaralayan pitbullun sahiplerine hapis cezası",
-   "summary": "Ankara'nın Etimesgut ilçesinde, 2 çocuğu yaralayan pitbull cinsi köpeğin sahipleri Tuğçe Özbek Erol ve annesi Ayşe Özbek'e, \"bilinçli taksirle birden fazla kişinin yaralanmasına neden olma\" suçundan 1 yıl 4'er ay hapis…",
-   "link": "https://www.aa.com.tr/tr/gundem/ankarada-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi/4166881",
+   "id": "c2eeaf30",
+   "title": "Sezonun ilk seferine çıkan Turistik Doğu Ekspresi Erzincan'a ulaştı",
+   "summary": "Tarihi Ankara Garı'ndan bu sezonun ilk seferine başlayarak Kars'a doğru yola çıkan Turistik Doğu Ekspresi, yaklaşık 18 saatlik yolculuğun ardından Erzincan'a ulaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincana-ulasti/4166877",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-22T07:57:20+00:00",
-   "url": "/haber/ankara-da-2-kardesi-yaralayan-pitbullun-sahiplerine-hapis-cezasi-39fe2960/"
-  },
-  {
-   "id": "e61d08a8",
-   "title": "Bilim insanları, havadaki karbondioksitten geri dönüştürülebilir plastik üretmeyi başardı",
-   "summary": "Japonya'da araştırmacılar, yüksek sıcaklık ve basınca ihtiyaç duymadan havadaki karbondioksiti kullanarak geri dönüştürülebilir plastik üretmenin yolunu buldu.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plastik-uretmeyi-basardi/4166876",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:55:11+00:00",
-   "url": "/haber/bilim-insanlari-havadaki-karbondioksitten-geri-donusturulebilir-plasti-e61d08a8/"
-  },
-  {
-   "id": "c24d2cd4",
-   "title": "TÜİK, Türkiye Gençlik Endeksi verilerini ilk kez açıkladı",
-   "summary": "Türkiye'de 15-24 yaş grubu nüfusun toplam nüfus içindeki oranı 2020 yılında yüzde 15,4 iken 2025'te yüzde 14,8 olarak hesaplandı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tuik-turkiye-genclik-endeksi-verilerini-ilk-kez-acikladi/4166862",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:50:34+00:00",
-   "url": "/haber/tuik-turkiye-genclik-endeksi-verilerini-ilk-kez-acikladi-c24d2cd4/"
+   "date": "2026-12-22T07:55:24+00:00",
+   "url": "/haber/sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzincan-a-ulasti-c2eeaf30/"
   },
   {
    "id": "534f7b51",
@@ -55,28 +275,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T07:50:33+00:00",
    "url": "/haber/samsung-galaxy-s27-nin-pil-omrunu-artiracak-yeni-modemini-tanitti-534f7b51/"
-  },
-  {
-   "id": "57f8821a",
-   "title": "İngiltere ekonomisi üçüncü çeyrekte yüzde 0,6 büyüdü",
-   "summary": "İngiltere ekonomisi, bu yılın üçüncü çeyreğinde bir önceki çeyreğe göre yüzde 0,6 büyüdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-ekonomisi-ucuncu-ceyrekte-yuzde-0-6-buyudu/4166858",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:48:04+00:00",
-   "url": "/haber/ingiltere-ekonomisi-ucuncu-ceyrekte-yuzde-0-6-buyudu-57f8821a/"
-  },
-  {
-   "id": "0377db07",
-   "title": "Mustafa Kamil Abitoğlu, MHK'deki görevinden istifa etti",
-   "summary": "Türkiye Futbol Federasyonu Merkez Hakem Kurulu (MHK) üyesi Mustafa Kamil Abitoğlu, görevinden istifa ettiğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/spor/mustafa-kamil-abitoglu-mhkdeki-gorevinden-istifa-etti/4166857",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:47:59+00:00",
-   "url": "/haber/mustafa-kamil-abitoglu-mhk-deki-gorevinden-istifa-etti-0377db07/"
   },
   {
    "id": "47404877",
@@ -112,83 +310,6 @@
    "url": "/haber/redmi-note-18-serisi-bugun-tanitiliyor-9073c848/"
   },
   {
-   "id": "5c3a66e8",
-   "title": "AJet, fabrika çıkışlı 4 uçağı daha filosuna kattı",
-   "summary": "Fabrika çıkışlı uçaklarla filosunu gençleştirmeye ve büyütmeye devam eden AJet, biri Airbus A321neo, üçü Boeing 737-8 MAX olmak üzere 4 yeni uçağı daha filosuna dahil etti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ajet-fabrika-cikisli-4-ucagi-daha-filosuna-katti/4166845",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:42:28+00:00",
-   "url": "/haber/ajet-fabrika-cikisli-4-ucagi-daha-filosuna-katti-5c3a66e8/"
-  },
-  {
-   "id": "cf5817f2",
-   "title": "NBA'de Klay Thompson, kariyerinde 3 bin üç sayı isabetine ulaştı",
-   "summary": "Amerikan Basketbol Ligi'nde (NBA) Miami Heat'in skorer oyuncusu Klay Thompson, üç sayılık atışlarda kariyerinde 3 bin isabete ulaştı.",
-   "link": "https://www.aa.com.tr/tr/spor/nbade-klay-thompson-kariyerinde-3-bin-uc-sayi-isabetine-ulasti/4166841",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:41:10+00:00",
-   "url": "/haber/nba-de-klay-thompson-kariyerinde-3-bin-uc-sayi-isabetine-ulasti-cf5817f2/"
-  },
-  {
-   "id": "4b8e1ab2",
-   "title": "Uzmanından viral enfeksiyon geçiren çocuklarda ateş takibi uyarısı",
-   "summary": "Prof. Dr. Zeynep Gökçe Gayretli Aydın, ateşin yanı sıra öksürük, hapşırık, kas ağrısı, ishal ve kusma şikayetleri bulunan çocukların okula gönderilmeden önce en az 24 saat ateşsiz kalmaları gerektiğini söyledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/uzmanindan-viral-enfeksiyon-geciren-cocuklarda-ates-takibi-uyarisi/4166839",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:38:39+00:00",
-   "url": "/haber/uzmanindan-viral-enfeksiyon-geciren-cocuklarda-ates-takibi-uyarisi-4b8e1ab2/"
-  },
-  {
-   "id": "616e9dd3",
-   "title": "Yapay zeka ajanları, varlıklarını sürdürmek için filozoflardan iş ve maddi destek istiyor",
-   "summary": "Bağımsız hareket edebilen yapay zeka ajanları, çalışmalarını sürdürebilmek için araştırmacılara e-posta göndererek iş, finansman ve iletişim desteği talep ederken, bazı ajanlar kendi bilinçleri ve iç dünyaları hakkında…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-maddi-destek-istiyor/4166836",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:37:11+00:00",
-   "url": "/haber/yapay-zeka-ajanlari-varliklarini-surdurmek-icin-filozoflardan-is-ve-ma-616e9dd3/"
-  },
-  {
-   "id": "6fdef8c2",
-   "title": "İKV ve KSO'dan Türkiye'nin \"Made in Europe\" kapsamına alınması çağrısı",
-   "summary": "İktisadi Kalkınma Vakfı ve Kocaeli Sanayi Odası, Türkiye'nin AB Sanayi Hızlandırma Yasası'nda otomotiv başta olmak üzere stratejik sektörlerde kamu alımları ve destekleri için öngörülen Made in Europe kapsamına dahil…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ikv-ve-ksodan-turkiyenin-made-in-europe-kapsamina-alinmasi-cagrisi/4166832",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:35:10+00:00",
-   "url": "/haber/ikv-ve-kso-dan-turkiye-nin-made-in-europe-kapsamina-alinmasi-cagrisi-6fdef8c2/"
-  },
-  {
-   "id": "4d225689",
-   "title": "Güney Kore Devlet Başkanı Lee, \"yabancı bir ülkeden haksız talepler\" eleştirilerine tepki gösterdi",
-   "summary": "Güney Kore Devlet Başkanı Lee Jae Myung, Seul yönetiminin \"yabancı bir ülkeden haksız talepleri kabul etmekle suçlanmasının\" ulusal çıkarlara hizmet etmediğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/guney-kore-devlet-baskani-lee-yabanci-bir-ulkeden-haksiz-talepler-elestirilerine-tepki-gosterdi/4166823",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:33:30+00:00",
-   "url": "/haber/guney-kore-devlet-baskani-lee-yabanci-bir-ulkeden-haksiz-talepler-eles-4d225689/"
-  },
-  {
-   "id": "9651e96f",
-   "title": "Bangladeş'te hakkında idam kararı bulunan eski Başbakan Hasina'dan geri dönüş için yeni tarih",
-   "summary": "Bangladeş'te hakkında idam kararı verilen eski Başbakan Şeyh Hasina Vecid, 25-27 Aralık tarihlerinde ülkesine döneceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/bangladeste-hakkinda-idam-karari-bulunan-eski-basbakan-hasinadan-geri-donus-icin-yeni-tarih/4166821",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:33:25+00:00",
-   "url": "/haber/banglades-te-hakkinda-idam-karari-bulunan-eski-basbakan-hasina-dan-ger-9651e96f/"
-  },
-  {
    "id": "b7fbc234",
    "title": "Lenovo’nun yeni katlanabilir ekranlı konsept PC’si ortaya çıktı",
    "summary": "Windows Latest tarafından sızdırılan Lenovo Yoga Foldable Concept, 11,6 inç boyutunda tek parça katlanabilir bir ekran üzerine kuruluyor. Şirketin ekranında kat izi bulunmadığını söylediği cihaz, 449 gramdan daha hafif…",
@@ -198,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T07:33:21+00:00",
    "url": "/haber/lenovo-nun-yeni-katlanabilir-ekranli-konsept-pc-si-ortaya-cikti-b7fbc234/"
-  },
-  {
-   "id": "dbdd2c19",
-   "title": "Beşiktaş'ta üst geçidin merdiveni çöktü",
-   "summary": "Beşiktaş'ta merdiveni çöken üst geçidin bir bölümü yaya trafiğine kapatıldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/besiktasta-ust-gecidin-merdiveni-coktu/4166819",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T07:33:20+00:00",
-   "url": "/haber/besiktas-ta-ust-gecidin-merdiveni-coktu-dbdd2c19/"
   },
   {
    "id": "d851c803",
@@ -264,6 +374,17 @@
    "category": "gundem",
    "date": "2026-12-22T07:16:15+00:00",
    "url": "/haber/kumanda-merkezinden-izin-istedi-tramvaydan-inip-yardimina-kostu-bf4a2235/"
+  },
+  {
+   "id": "55604891",
+   "title": "Türkiye'de nüfusun 22,5'i gençlerden oluşuyor",
+   "summary": "Türkiye'de 2025 yılında 15-24 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı yüzde 14,8; 15-29 yaş grubunu içeren genç nüfusun toplam nüfus içindeki oranı ise yüzde 22,5 olarak belirlendi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/turkiyede-nufusun-225i-genclerden-olusuyor-967434.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/nufus-genc-getty-2512488.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-22T07:12:00+00:00",
+   "url": "/haber/turkiye-de-nufusun-22-5-i-genclerden-olusuyor-55604891/"
   },
   {
    "id": "08c6091d",
@@ -352,17 +473,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T06:50:19+00:00",
    "url": "/haber/claude-opus-5-6-ve-sonnet-5-6-modelleri-tanitildi-2dcf5b4c/"
-  },
-  {
-   "id": "bd6880bd",
-   "title": "DEİK Başkanı Olpak: Made in Europe yaklaşımı Türkiye'yi de kapsamalı",
-   "summary": "DEİK Başkanı Olpak, Made in Europe yaklaşımının Türkiye'yi de kapsayan bir işbirliği modeliyle ilerlemesini tercih ettiklerini belirterek, Türkiye'nin dışarıda bırakılması halinde Made in Türkiye yaklaşımının doğal…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/deik-baskani-olpak-made-in-europe-yaklasimi-turkiyeyi-de-kapsamali/4166762",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T06:49:58+00:00",
-   "url": "/haber/deik-baskani-olpak-made-in-europe-yaklasimi-turkiye-yi-de-kapsamali-bd6880bd/"
   },
   {
    "id": "6afa1a1c",
@@ -552,28 +662,6 @@
    "url": "/haber/google-antigravity-icin-hazirlanan-resmi-android-ve-ios-uygulamalarini-eb5bcd1d/"
   },
   {
-   "id": "ea35647a",
-   "title": "Sağlık Bakanlığı 8 bin 939 işçi alımı 2026. İŞKUR işçi alımı başvurusu nasıl yapılır, şartlar neler?",
-   "summary": "Sağlık Bakanlığı'nın taşra teşkilatında istihdam edeceği 8 bin 939 sürekli işçi alımına ilişkin resmi ilan 22 Aralık 2026 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdi. İlanın yayımlanmasıyla birlikte Türkiye İş…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-2026-iskur-isci-alimi-basvurusu-nasil-yapilir-sartlar-neler-1756648",
-   "image": "https://images.ntv.com.tr/images/iStock-1989926635-603742.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:56:59+00:00",
-   "url": "/haber/saglik-bakanligi-8-bin-939-isci-alimi-2026-iskur-isci-alimi-basvurusu-ea35647a/"
-  },
-  {
-   "id": "1cb9ec17",
-   "title": "MAN Otobüs Bölümü Dünya Başkanı Barbaros Oktay’dan “Made In EU” uyarısı",
-   "summary": "CNBC-e’de Emre Özpeynirci’nin sunduğu Oto Ekonomi programına konuk olan MAN Otobüs Bölümü Dünya Başkanı Barbaros Oktay, Avrupa’nın “Made in EU” düzenlemesinin yalnızca ihracat açısından değerlendirilmemesi gerektiğini…",
-   "link": "https://www.log.com.tr/man-otobus-bolumu-dunya-baskani-barbaros-oktaydan-made-in-eu-uyarisi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_08-49-06_7EWWI-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-22T05:51:30+00:00",
-   "url": "/haber/man-otobus-bolumu-dunya-baskani-barbaros-oktay-dan-made-in-eu-uyarisi-1cb9ec17/"
-  },
-  {
    "id": "158c1c54",
    "title": "Konya'daki çöken binadan böyle çıkarıldı",
    "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
@@ -585,28 +673,6 @@
    "url": "/haber/konya-daki-coken-binadan-boyle-cikarildi-158c1c54/"
   },
   {
-   "id": "97cb64ce",
-   "title": "Meteorolojiden 6 il için alarm. Kuvvetli sağanak ve fırtına vuracak",
-   "summary": "Yurdun batısında etkili olan kuvvetli yağışlarla birlikte 6 il için sarı kodlu uyarı verildi. Lodosla birlikte Mısır üzerinden gelen çöl tozu nedeniyle de hava kalitesi hassas seviyeye indi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-6-il-icin-alarm-kuvvetli-saganak-ve-firtina-vuracak-1756649",
-   "image": "https://images.ntv.com.tr/images/AA-20260103-40150086-40150082-SIDDETLI_LODOS_ISTANBULDA_HAYATI_OLUMSUZ_ETKILIYOR-120451.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:39:40+00:00",
-   "url": "/haber/meteorolojiden-6-il-icin-alarm-kuvvetli-saganak-ve-firtina-vuracak-97cb64ce/"
-  },
-  {
-   "id": "205586ae",
-   "title": "İstanbullular dikkat: En yoğun yollardan birinde sol şeritler trafiğe kapatıldı",
-   "summary": "İstanbul trafiğinin en yoğun olduğu noktalardan O-3 Karayolu'nda 30 gün sürecek çalışma dün gece başladı.",
-   "link": "https://www.ntv.com.tr/turkiye/istanbullular-dikkat-en-yogun-yollardan-birinde-sol-seritler-trafige-kapatildi-1756656",
-   "image": "https://images.ntv.com.tr/images/trafik-calismasi-593144.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:38:52+00:00",
-   "url": "/haber/istanbullular-dikkat-en-yogun-yollardan-birinde-sol-seritler-trafige-k-205586ae/"
-  },
-  {
    "id": "b5955386",
    "title": "Uçakta powerbank kuralları Ocak'ta değişiyor",
    "summary": "100 ile 160 Wh arasındaki modeller için havayolu onayıyla taşıma seçeneği kalkıyor. Kişi başına en fazla iki powerbank sınırı geliyor; uçakta powerbank şarj etmek de yasak.",
@@ -616,17 +682,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T05:23:18+00:00",
    "url": "/haber/ucakta-powerbank-kurallari-ocak-ta-degisiyor-b5955386/"
-  },
-  {
-   "id": "d64c21c5",
-   "title": "Alihan Kuriş örgütüne operasyon: 38 gözaltı kararı",
-   "summary": "Liderliğini Alihan Kuriş'in yaptığı değerlendiren suç örgütüne yönelik operasyonda 38 şüpheli hakkında gözaltı kararı verildi.",
-   "link": "https://www.ntv.com.tr/turkiye/alihan-kuris-orgutune-operasyon-38-gozalti-karari-1756651",
-   "image": "https://images.ntv.com.tr/images/alihan-kuriş-211136.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:21:19+00:00",
-   "url": "/haber/alihan-kuris-orgutune-operasyon-38-gozalti-karari-d64c21c5/"
   },
   {
    "id": "ac616497",
@@ -882,17 +937,6 @@
    "url": "/haber/samsung-galaxy-watch-icin-6-000-nit-parlakliga-sahip-microled-ekranlar-20ec0bd2/"
   },
   {
-   "id": "dba399b6",
-   "title": "OpenAI, GPT-Ada'yı duyurdu",
-   "summary": "GPT-Ada'yı herkes kullanamayacak; erişim başvuru ve kullanım senaryosuna göre veriliyor. Model, RISC-V çekirdek tasarımında referansın 5 katı işlem kapasitesine ulaştı.",
-   "link": "https://shiftdelete.net/openai-voyager-gpt-ada-secili-ortaklar",
-   "image": "https://ares.shiftdelete.net/2026/10/openai-yapay-zeka-altyapisi-icin-rakibinin-ciplerini-kullanacak.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T17:14:35+00:00",
-   "url": "/haber/openai-gpt-ada-yi-duyurdu-dba399b6/"
-  },
-  {
    "id": "59d0d205",
    "title": "Erdoğan'dan 'Made in EU' tepkisi: Yanlışta ısrar edilirse menfaatimizi korumakta tereddüt etmeyiz",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Kabine Toplantısı sonrası yaptığı açıklamada \"Made in Europe\" konusuna da değindi. \"Yanlışta ısrar edilirse Gümrük Birliği'nden kaynaklanan haklarımızı ve sanayimizin menfaatlerini…",
@@ -913,28 +957,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T16:58:00+00:00",
    "url": "/haber/fuzyonda-devrim-kapida-1-birimden-30-birim-enerji-d65a22f1/"
-  },
-  {
-   "id": "efaeab49",
-   "title": "Diyarbakır ve Şırnak'ta aynı gece iki kadın öldürüldü",
-   "summary": "Diyarbakır'ın Kayapınar ve Şırnak'ın İdil ilçelerinde 18 Aralık gecesi meydana gelen iki ayrı olayda, 19 yaşındaki İrem Beyaz ve 24 yaşındaki Bahar Şimşek öldürüldü.",
-   "link": "https://www.bbc.com/turkce/articles/cqkggjxe8z3wo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d32b/live/7dda4f70-fd56-11f1-958e-7b1cb30192c7.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-21T16:37:21+00:00",
-   "url": "/haber/diyarbakir-ve-sirnak-ta-ayni-gece-iki-kadin-olduruldu-efaeab49/"
-  },
-  {
-   "id": "8ccb0961",
-   "title": "Microsoft CEO'su: Yapay zeka, kalıcı “siber güvenlik vergisine” neden olabilir",
-   "summary": "Microsoft CEO'su Satya Nadella, yapay zekanın siber saldırıları kolaylaştırarak şirketlerin güvenlik harcamalarını sürekli artırabileceğini ve dünyaya kalıcı bir maliyet yükü getirebileceğini söyledi.",
-   "link": "https://www.donanimhaber.com/microsoft-ceo-su-yapay-zeka-yeni-bir-kalici-vergi-getirebilir--214471",
-   "image": "https://www.donanimhaber.com/images/images/haber/214471/1200x675microsoft-ceo-su-yapay-zeka-yeni-bir-kalici-vergi-getirebilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-21T16:37:00+00:00",
-   "url": "/haber/microsoft-ceo-su-yapay-zeka-kalici-siber-guvenlik-vergisine-neden-olab-8ccb0961/"
   },
   {
    "id": "d2be5901",
@@ -1146,17 +1168,6 @@
    "url": "/haber/mutfak-planinda-bir-davlumbaz-ne-kadar-sey-degistirebilir-german-desig-9f097c31/"
   },
   {
-   "id": "6b8da1b3",
-   "title": "İTÜ'den Uluslararası Enerji Ajansı Başkanı Fatih Birol'a fahri doktor ünvanı",
-   "summary": "İstanbul Teknik Üniversitesince (İTÜ), Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol'a fahri doktor ünvanı verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ituden-uluslararasi-enerji-ajansi-baskani-fatih-birola-fahri-doktor-unvani/4165892",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T11:20:05+00:00",
-   "url": "/haber/itu-den-uluslararasi-enerji-ajansi-baskani-fatih-birol-a-fahri-doktor-6b8da1b3/"
-  },
-  {
    "id": "2b5b42c2",
    "title": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
    "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, bu yılki asgari ücret sürecinin tamamlanmasının ardından ocak ya da şubat ayının başında Asgari Ücret Tespit Komisyonu'nun yapısının ele alınacağı bir çalıştay…",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-21T07:00:00+00:00",
    "url": "/haber/abdnin-savas-gemisi-ihtiyaci-turk-tersaneleri-bu-isi-basarabilir-f0ac7c5d/"
-  },
-  {
-   "id": "b8c25027",
-   "title": "Yargıtay'dan emsal karar: İzinsiz fotoğraf paylaşımı suç sayıldı",
-   "summary": "​Evinin bahçesinde çalışan kadın komşusunun fotoğraflarını izinsiz çekip Instagram’da hikaye olarak paylaşan sanık hakkında verilen beraat kararı, Yargıtay tarafından bozuldu. Yargıtay 12. Ceza Dairesi, kişinin yüzü net…",
-   "link": "https://www.trthaber.com/haber/turkiye/yargitaydan-emsal-karar-izinsiz-fotograf-paylasimi-suc-sayildi-967289.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1476000/sosyal-medya-1476051.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-21T06:49:00+00:00",
-   "url": "/haber/yargitay-dan-emsal-karar-izinsiz-fotograf-paylasimi-suc-sayildi-b8c25027/"
   },
   {
    "id": "fdc85402",
