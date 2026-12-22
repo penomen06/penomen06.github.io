@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-22T16:31:04.648288+00:00",
+ "updated": "2026-12-22T16:39:49.311725+00:00",
  "items": [
+  {
+   "id": "5caa5a8e",
+   "title": "GTA 6 Steam Deck'te çalıştırıldı",
+   "summary": "Sızdırılan konsol dosyalarına dayanan PengVIn projesi, oyunu Valve'ın el konsolunda düşük ayarlarla açmayı başardı. Take-Two ise bu tür projelere karşı telif bildirimleri gönderiyor.",
+   "link": "https://shiftdelete.net/gta-6-steam-deck-te-calistirildi-pengvin",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/gta-6-steam-deck-kapak-2212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T16:38:57+00:00",
+   "url": "/haber/gta-6-steam-deck-te-calistirildi-5caa5a8e/"
+  },
+  {
+   "id": "dbaf227e",
+   "title": "Dungeon Clawler Epic Games'te ücretsiz oldu",
+   "summary": "Pençe makinesini roguelike deste kurmayla birleştiren Dungeon Clawler, Epic Games Store'un yıl sonu gizemli oyun kampanyasında 24 saatliğine ücretsiz. Oyun Türkçe dil desteği de sunuyor.",
+   "link": "https://shiftdelete.net/dungeon-clawler-epic-games-ucretsiz",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/dungeon-clawler-epic-games-ucretsiz-2212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T16:38:37+00:00",
+   "url": "/haber/dungeon-clawler-epic-games-te-ucretsiz-oldu-dbaf227e/"
+  },
+  {
+   "id": "f602c174",
+   "title": "Bakan Çiftçi'den Van'daki depremlerin ardından yapılan çalışmalara ilişkin açıklama",
+   "summary": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin ardından bölgede müdahale ve iyileştirme çalışmalarının aralıksız sürdüğünü bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftciden-vandaki-depremlerin-ardindan-yapilan-calismalara-iliskin-aciklama/4167628",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T16:31:19+00:00",
+   "url": "/haber/bakan-ciftci-den-van-daki-depremlerin-ardindan-yapilan-calismalara-ili-f602c174/"
+  },
   {
    "id": "7d6e6ff3",
    "title": "Nvidia sayesinde Intel’e gün doğdu: Çin’den rekor yapay zeka çipi siparişi",
@@ -475,17 +508,6 @@
    "url": "/haber/60-saniyede-bugun-22-aralik-2026-04a55d3f/"
   },
   {
-   "id": "dced3416",
-   "title": "60 saniyede ekonomide bugün (22 Aralık 2026)",
-   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank’ın katkılarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-22-aralik-2026/4167451",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T13:48:52+00:00",
-   "url": "/haber/60-saniyede-ekonomide-bugun-22-aralik-2026-dced3416/"
-  },
-  {
    "id": "68be4f3b",
    "title": "Türkiye'de Üretilen Bazı Araçlar 'Made in Europe' Sayılabilecek",
    "summary": "'Made in Europe' taslağındaki filo esnekliği, belirli şartlarla Türkiye'de üretilen bazı araçların Avrupalı sayılmasını sağlayabilir.",
@@ -904,17 +926,6 @@
    "url": "/haber/hepsi-500-tl-alti-amazon-da-bu-haftanin-en-avantajli-urunleri-e044bdee/"
   },
   {
-   "id": "8c14c971",
-   "title": "İnternet hızında Türkiye ortalamayı aştı",
-   "summary": "SpeedGeo 5G analizi 80 ülkede beşinci nesil mobil ağların hızını karşılaştırdı. Türkiye 239 Mbps ortalama indirme hızıyla küresel 5G ortalamasının üzerinde yer aldı.",
-   "link": "https://shiftdelete.net/speedgeo-5g-hiz-analizi-2026-turkiye",
-   "image": "https://ares.shiftdelete.net/2026/03/speedtest-ve-downdetector-satiliyor-dev-anlasma-2.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T10:38:01+00:00",
-   "url": "/haber/internet-hizinda-turkiye-ortalamayi-asti-8c14c971/"
-  },
-  {
    "id": "c572d62c",
    "title": "'Bir nesle travma yaşatmak istiyorlar': İranlılar artan işkence ve idamları anlatıyor",
    "summary": "İnsan hakları örgütleri, İran'da siyasi tutukluların onlarca yıldır görülmemiş bir hızla idam edildiğini söylüyor.",
@@ -924,17 +935,6 @@
    "category": "gundem",
    "date": "2026-12-22T10:37:16+00:00",
    "url": "/haber/bir-nesle-travma-yasatmak-istiyorlar-iranlilar-artan-iskence-ve-idamla-c572d62c/"
-  },
-  {
-   "id": "37962488",
-   "title": "Uçakta Bluetooth kulaklık Android ile bağlanacak",
-   "summary": "Google Play hizmetleri v26.50 ile gelen Transitive Pairing, kişisel kulaklıkları koltuk ekranına bağlıyor. Kodlara göre ekrandaki QR kodu okutup tek dokunuşla bağlanabileceksiniz.",
-   "link": "https://shiftdelete.net/ucakta-bluetooth-kulaklik-android-ile-baglanacak",
-   "image": "https://ares.shiftdelete.net/2026/09/boyner-kulakici-kulaklik.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T10:37:05+00:00",
-   "url": "/haber/ucakta-bluetooth-kulaklik-android-ile-baglanacak-37962488/"
   },
   {
    "id": "cef3a0e1",
