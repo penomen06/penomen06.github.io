@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:01:19.865815+00:00",
+ "updated": "2026-12-22T23:31:05.832124+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T23:00:00+00:00",
+   "date": "2026-12-22T23:30:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "a309f09c",
+   "title": "2027 yılı tanıklık ücret tarifeleri yenilendi",
+   "summary": "Adalet Bakanlığı, 2027 yılında uygulanacak tanıklık ücret tarifelerini belirledi.",
+   "link": "https://www.ntv.com.tr/turkiye/2027-yili-taniklik-ucret-tarifeleri-yenilendi-1756804",
+   "image": "https://images.ntv.com.tr/images/mahkeme-693670.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T23:26:02+00:00",
+   "url": "/haber/2027-yili-taniklik-ucret-tarifeleri-yenilendi-a309f09c/"
   },
   {
    "id": "50ff9f0b",
@@ -825,17 +836,6 @@
    "category": "gundem",
    "date": "2026-12-22T12:59:07+00:00",
    "url": "/haber/100-liradan-satildi-uygun-fiyatiyla-tezgahin-gozdesi-oldu-df0085f4/"
-  },
-  {
-   "id": "0a95f8fe",
-   "title": "Gaziantep'te fizyoterapi merkezinde yangın. Biri bebek, 3 ölü",
-   "summary": "Gaziantep'in Şahinbey ilçesindeki bir fizyoterapi merkezinde çıkan yangında biri bebek 3 kişi yaşamını yitirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/gaziantepte-fizyoterapi-merkezinde-yangin-biri-cocuk-3-olu-1756765",
-   "image": "https://images.ntv.com.tr/images/GAZIANTEPTE-FIZYOTERAPI-MERKEZINDE-YANG_1672019_497274-986083.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T12:51:47+00:00",
-   "url": "/haber/gaziantep-te-fizyoterapi-merkezinde-yangin-biri-bebek-3-olu-0a95f8fe/"
   },
   {
    "id": "73109c4c",
