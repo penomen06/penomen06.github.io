@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-22T16:01:15.501840+00:00",
+ "updated": "2026-12-22T16:31:04.648288+00:00",
  "items": [
+  {
+   "id": "7d6e6ff3",
+   "title": "Nvidia sayesinde Intel’e gün doğdu: Çin’den rekor yapay zeka çipi siparişi",
+   "summary": "Intel, Çinli teknoloji şirketlerinden Crescent Island yapay zeka hızlandırıcısı için dev bir sipariş aldığı bildirildi. Nvidia'nın pazardaki yokluğu Intel'e 20 milyar dolarlık gelir oluşturabilir.",
+   "link": "https://www.donanimhaber.com/intel-cin-den-rekor-miktarda-yapay-zeka-cipi-siparisi-aldi--214529",
+   "image": "https://www.donanimhaber.com/images/images/haber/214529/1200x675intel-cin-den-rekor-miktarda-yapay-zeka-cipi-siparisi-aldi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-22T16:21:00+00:00",
+   "url": "/haber/nvidia-sayesinde-intel-e-gun-dogdu-cin-den-rekor-yapay-zeka-cipi-sipar-7d6e6ff3/"
+  },
+  {
+   "id": "93ea444a",
+   "title": "Maradona'nın ölümüne ilişkin davada sağlık ekibinden altı kişi suçlu bulundu",
+   "summary": "Mahkeme, Maradona'nın 2020'deki ölümünden dolayı sağlık ekibinin altı üyesini cezai olarak sorumlu buldu.",
+   "link": "https://www.bbc.com/turkce/articles/cq7881mx3z17o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-22T16:18:03+00:00",
+   "url": "/haber/maradona-nin-olumune-iliskin-davada-saglik-ekibinden-alti-kisi-suclu-b-93ea444a/"
+  },
+  {
+   "id": "f8e4c7ae",
+   "title": "ABD Federal Ticaret Komisyonu \"çocuk güvenliği ve gizlilik ihlali\" iddiasıyla Roblox'a dava açtı",
+   "summary": "ABD Federal Ticaret Komisyonu (FTC), \"çocukların güvenliğini tehlikeye attığı ve gizliliklerini ihlal ettiği\" iddiasıyla oyun platformu Roblox ve şirketin üst yöneticisi (CEO) David Baszucki'ye dava açtı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddiasiyla-robloxa-dava-acti/4167614",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T16:14:55+00:00",
+   "url": "/haber/abd-federal-ticaret-komisyonu-cocuk-guvenligi-ve-gizlilik-ihlali-iddia-f8e4c7ae/"
+  },
+  {
+   "id": "4607804c",
+   "title": "TikTok Türkiye ekonomisine nasıl katkı sağladı?",
+   "summary": "Politika Analiz Laboratuvarı'nın TikTok sponsorluğunda hazırladığı rapor, platformun 2025'te 33.090 tam zamanlı işe eşdeğer istihdamı desteklediğini ve 4,6 milyon turistin Türkiye kararını etkilediğini öne sürüyor.",
+   "link": "https://shiftdelete.net/tiktok-turkiye-ekonomik-etki-raporu",
+   "image": "https://ares.shiftdelete.net/2023/10/tiktok-maksimum-video-suresi-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T16:12:01+00:00",
+   "url": "/haber/tiktok-turkiye-ekonomisine-nasil-katki-sagladi-4607804c/"
+  },
   {
    "id": "4020ba00",
    "title": "Türkiye ve İngiltere elektrikli araçlarda anlaştı: Neler değişecek?",
@@ -409,17 +453,6 @@
    "url": "/haber/istanbul-da-dhkp-c-operasyonu-lav-silahlari-ve-el-bombalari-ele-geciri-a06134f3/"
   },
   {
-   "id": "56f4f648",
-   "title": "Yeni sezonun ilk seferine çıkan Turistik Doğu Ekspresi Erzurum'a ulaştı",
-   "summary": "Tarihi Ankara Garı'ndan bu sezonun ilk seferine başlayarak Kars'a doğru yola çıkan Turistik Doğu Ekspresi, yaklaşık 24 saatlik yolculuğun ardından Erzurum'da törenle karşılandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzuruma-ulasti/4167474",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T14:02:23+00:00",
-   "url": "/haber/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-erzurum-a-ulast-56f4f648/"
-  },
-  {
    "id": "06d433ff",
    "title": "Vatandaşın kişisel verilerini sızdıran Discord sunucusuna operasyon",
    "summary": "Yasa dışı kişisel veri sorgulama panellerine yönelik operasyonlara yenisi eklendi. Discord'daki “Jesucum” sunucusu üzerinden vatandaşların kişisel verilerini sızdıranlara operasyon düzenlendi.",
@@ -706,17 +739,6 @@
    "url": "/haber/iphone-fotograflar-a-yeni-tasarim-gelebilir-d08aa4b6/"
   },
   {
-   "id": "8771fb27",
-   "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
-   "summary": "Meta'nın yapay zeka modellerini eğitmek için 82 TB'tan fazla korsan kitap indirdiği iddia edildi. Mahkeme belgeleri, Mark Zuckerberg'in de söz konusu faaliyetlerden haberdar olduğunu öne sürüyor.",
-   "link": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511",
-   "image": "https://www.donanimhaber.com/images/images/haber/214511/1200x675meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-22T12:28:00+00:00",
-   "url": "/haber/meta-nin-korsan-kitap-arsivi-ortaya-cikti-yapay-zekayi-egitmek-icin-ku-8771fb27/"
-  },
-  {
    "id": "36692cd0",
    "title": "Xbox çöktü mü? Oturum açma sorunu yaşanıyor",
    "summary": "Microsoft'un durum sayfası, Xbox oturum açma hizmetinde büyük kesinti olduğunu gösteriyor. Sorun Series X/S, One, PC, bulut oyun ve mobil cihazlardaki kullanıcıları etkiliyor.",
@@ -915,17 +937,6 @@
    "url": "/haber/ucakta-bluetooth-kulaklik-android-ile-baglanacak-37962488/"
   },
   {
-   "id": "29df6c32",
-   "title": "Spotify Actions çalma listelerini yenileyebilir",
-   "summary": "Spotify'ın yeni Actions özelliği, \"her pazartesi 5 yeni şarkı ekle\" gibi komutlarla mevcut listelerinizi düzenli olarak yeniliyor. Premium'a özel özellik şimdilik bazı kullanıcılarda beta olarak açık.",
-   "link": "https://shiftdelete.net/spotify-actions-calma-listesi-otomatik-guncelleme",
-   "image": "https://ares.shiftdelete.net/2026/08/spotify-premium-kullanicilari-icin-yeni-kosu-ozelligi-iste-guncellemenin-detaylari.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T10:09:55+00:00",
-   "url": "/haber/spotify-actions-calma-listelerini-yenileyebilir-29df6c32/"
-  },
-  {
    "id": "cef3a0e1",
    "title": "2027’nin En Çok Beklenen 10 Oyunu",
    "summary": "2027 yılında çıkacak en çok beklenen 10 oyunu sizler için listeledik.",
@@ -1100,17 +1111,6 @@
    "category": "gundem",
    "date": "2026-12-22T06:57:59+00:00",
    "url": "/haber/kanada-neden-vatandaslarindan-nakit-para-bulundurmalarini-istiyor-e4daa25f/"
-  },
-  {
-   "id": "a359a6fb",
-   "title": "İran'dan enerji tasarrufu için Aralık ayında üçüncü kez kapanma kararı",
-   "summary": "İran yönetimi, Aralık ayında üçüncü kez enerji tasarrufu amacıyla ulusal ölçekte kapanmaya gitti. Tahran yönetimi 9 ve 12 Aralık tarihlerinde de ülke genelinde kamu kurumlarının kapatılması kararı almıştı.",
-   "link": "https://www.bbc.com/turkce/articles/cq39g23wmkejo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-22T06:40:25+00:00",
-   "url": "/haber/iran-dan-enerji-tasarrufu-icin-aralik-ayinda-ucuncu-kez-kapanma-karari-a359a6fb/"
   },
   {
    "id": "4f06ac37",
