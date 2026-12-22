@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:31:20.001648+00:00",
+ "updated": "2026-12-22T03:01:14.874039+00:00",
  "items": [
   {
    "id": "a4cedca0",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T02:30:02+00:00",
+   "date": "2026-12-22T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
+  },
+  {
+   "id": "b71a185d",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
+   "summary": "Konya'da 6 katlı bir bina çöktü. Bir kişinin cansız bedenine ulaşılırken, 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
+   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T02:50:59+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-b71a185d/"
   },
   {
    "id": "aa53d554",
@@ -24,15 +35,15 @@
    "url": "/haber/konya-daki-bina-neden-coktu-uzman-isim-ntv-ye-degerlendirdi-aa53d554/"
   },
   {
-   "id": "b71a185d",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina çöktü. Bir kişinin cansız bedenine ulaşılırken, 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
-   "source": "ntv.com.tr",
+   "id": "ad44e8cc",
+   "title": "Nvidia CEO'su Huang, çalışanlarının güvenini yeniden kazanmak için çalışacağını belirtti",
+   "summary": "Nvidia Üst Yöneticisi (CEO) Jensen Huang, çalışanlarına gönderdiği yıl sonu mesajında, çalışanlarının güvenini yeniden kazanmak ve şirketi daha da güçlendirmek için \"yorulmadan\" çalışacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/nvidia-ceosu-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-calisacagini-belirtti-/4166675",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-22T02:27:33+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-b71a185d/"
+   "date": "2026-12-22T01:12:57+00:00",
+   "url": "/haber/nvidia-ceo-su-huang-calisanlarinin-guvenini-yeniden-kazanmak-icin-cali-ad44e8cc/"
   },
   {
    "id": "eff8edb1",
@@ -297,17 +308,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T20:03:18+00:00",
    "url": "/haber/uygun-fiyatli-akilli-telefon-arayanlara-en-iyi-fiyat-performans-telefo-0388cfb1/"
-  },
-  {
-   "id": "0e324459",
-   "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" davasında mütalaa hazırlandı",
-   "summary": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne ilişkin 37'si tutuklu 436 sanığın yargılandığı davada, Cumhuriyet savcısı esas hakkındaki mütalaasını dava dosyasına sundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi/4166511",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T20:02:01+00:00",
-   "url": "/haber/imamoglu-cikar-amacli-suc-orgutu-davasinda-mutalaa-hazirlandi-0e324459/"
   },
   {
    "id": "ad7535c0",
