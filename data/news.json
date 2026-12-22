@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-22T05:31:05.388663+00:00",
+ "updated": "2026-12-22T06:01:25.388501+00:00",
  "items": [
-  {
-   "id": "4eb151ad",
-   "title": "Sağlık Bakanlığı 8 bin 939 işçi alımı. Başvuru nasıl yapılır? Alımı yapılacak kadrolar belli oldu",
-   "summary": "Sağlık Bakanlığı'nın taşra teşkilatında istihdam edeceği 8 bin 939 sürekli işçi alımına ilişkin resmi ilan 22 Aralık 2026 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdi. İlanın yayımlanmasıyla birlikte Türkiye İş…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-basvuru-nasil-yapilir-alimi-yapilacak-kadrolar-belli-oldu-1756648",
-   "image": "https://images.ntv.com.tr/images/iStock-1989926635-603742.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:30:04+00:00",
-   "url": "/haber/saglik-bakanligi-8-bin-939-isci-alimi-basvuru-nasil-yapilir-alimi-yapi-4eb151ad/"
-  },
   {
    "id": "a4cedca0",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 22 Aralık 2026",
@@ -20,8 +9,129 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T05:30:00+00:00",
+   "date": "2026-12-22T06:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
+  },
+  {
+   "id": "4605b92a",
+   "title": "İBB'ye kripto para soruşturmasında ikinci dalga operasyon",
+   "summary": "İstanbul Büyükşehir Belediyesi'ne yönelik kripto para soruşturmasında ikinci dalga operasyon yapıldı. Başsavcılık 34 şüpheli hakkında gözaltı kararı verdi.",
+   "link": "https://www.ntv.com.tr/turkiye/ibbye-kripto-para-sorusturmasinda-ikinci-dalga-operasyon-1756658",
+   "image": "https://images.ntv.com.tr/images/Saraçhanebel-347173",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:59:17+00:00",
+   "url": "/haber/ibb-ye-kripto-para-sorusturmasinda-ikinci-dalga-operasyon-4605b92a/"
+  },
+  {
+   "id": "eb5bcd1d",
+   "title": "Google, Antigravity için hazırlanan resmi Android ve iOS uygulamalarını yayınladı",
+   "summary": "Google bugün ajan öncelikli yazılım geliştirme ve iş platformu “Antigravity” için hazırlanan resmi Android ve iOS uygulamalarını yayınladı. Uygulamalar, geliştiricilerin yapay zeka ajanlarını mobil cihazdan canlı olarak…",
+   "link": "https://www.log.com.tr/google-antigravity-icin-hazirlanan-resmi-android-ve-ios-uygulamalarini-yayinladi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_08-51-58_3detA-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-22T05:58:38+00:00",
+   "url": "/haber/google-antigravity-icin-hazirlanan-resmi-android-ve-ios-uygulamalarini-eb5bcd1d/"
+  },
+  {
+   "id": "ea35647a",
+   "title": "Sağlık Bakanlığı 8 bin 939 işçi alımı 2026. İŞKUR işçi alımı başvurusu nasıl yapılır, şartlar neler?",
+   "summary": "Sağlık Bakanlığı'nın taşra teşkilatında istihdam edeceği 8 bin 939 sürekli işçi alımına ilişkin resmi ilan 22 Aralık 2026 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdi. İlanın yayımlanmasıyla birlikte Türkiye İş…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-saglik-bakanligi-8-bin-939-isci-alimi-2026-iskur-isci-alimi-basvurusu-nasil-yapilir-sartlar-neler-1756648",
+   "image": "https://images.ntv.com.tr/images/iStock-1989926635-603742.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:56:59+00:00",
+   "url": "/haber/saglik-bakanligi-8-bin-939-isci-alimi-2026-iskur-isci-alimi-basvurusu-ea35647a/"
+  },
+  {
+   "id": "f0100bc5",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 11 kişi kurtarıldı, 1 kişi enkaz altında",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 11 kişi sağ kurtarıldı. Enkaz altındaki 1 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-11-kisi-kurtarildi-1-kisi-enkaz-altinda-1756632",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:52:33+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-11-kisi-kurtari-f0100bc5/"
+  },
+  {
+   "id": "1cb9ec17",
+   "title": "MAN Otobüs Bölümü Dünya Başkanı Barbaros Oktay’dan “Made In EU” uyarısı",
+   "summary": "CNBC-e’de Emre Özpeynirci’nin sunduğu Oto Ekonomi programına konuk olan MAN Otobüs Bölümü Dünya Başkanı Barbaros Oktay, Avrupa’nın “Made in EU” düzenlemesinin yalnızca ihracat açısından değerlendirilmemesi gerektiğini…",
+   "link": "https://www.log.com.tr/man-otobus-bolumu-dunya-baskani-barbaros-oktaydan-made-in-eu-uyarisi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-22_08-49-06_7EWWI-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-22T05:51:30+00:00",
+   "url": "/haber/man-otobus-bolumu-dunya-baskani-barbaros-oktay-dan-made-in-eu-uyarisi-1cb9ec17/"
+  },
+  {
+   "id": "2ba856a9",
+   "title": "Epic Games Store, yeni oyun hediyesini duyurdu [21 Aralık]",
+   "summary": "Epic Games Store, oyun hediyelerine hız kesmeden devam ediyor. Şirketin ücretsiz olarak verdiği son oyun “Demonic Mahjong” oldu. Yapım için resmi olarak şu açıklama yapıldı: “Demonic Mahjong, Mahjong’un zamana meydan…",
+   "link": "https://www.log.com.tr/epic-games-store-yeni-oyun-hediyesini-duyurdu-21-aralik/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/epic-games-store-yeni-oyun-hediyelerini-duyurdu-17-eylul-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-22T05:47:41+00:00",
+   "url": "/haber/epic-games-store-yeni-oyun-hediyesini-duyurdu-21-aralik-2ba856a9/"
+  },
+  {
+   "id": "1de63d4b",
+   "title": "GÖKSUR gece dikey atış testini başarıyla tamamladı",
+   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, GÖKSUR'un gece karanlığında yapılan dik atış testinin başarıyla gerçekleştirildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/goksur-gece-dikey-atis-testini-basariyla-tamamladi/4166706",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T05:46:30+00:00",
+   "url": "/haber/goksur-gece-dikey-atis-testini-basariyla-tamamladi-1de63d4b/"
+  },
+  {
+   "id": "158c1c54",
+   "title": "Konya'daki çöken binadan böyle çıkarıldı",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/video-konyadaki-coken-binadan-boyle-cikarildi-1756657",
+   "image": "https://images.ntv.com.tr/images/dsdsdsd-625442.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:44:11+00:00",
+   "url": "/haber/konya-daki-coken-binadan-boyle-cikarildi-158c1c54/"
+  },
+  {
+   "id": "97cb64ce",
+   "title": "Meteorolojiden 6 il için alarm. Kuvvetli sağanak ve fırtına vuracak",
+   "summary": "Yurdun batısında etkili olan kuvvetli yağışlarla birlikte 6 il için sarı kodlu uyarı verildi. Lodosla birlikte Mısır üzerinden gelen çöl tozu nedeniyle de hava kalitesi hassas seviyeye indi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-meteorolojiden-6-il-icin-alarm-kuvvetli-saganak-ve-firtina-vuracak-1756649",
+   "image": "https://images.ntv.com.tr/images/AA-20260103-40150086-40150082-SIDDETLI_LODOS_ISTANBULDA_HAYATI_OLUMSUZ_ETKILIYOR-120451.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:39:40+00:00",
+   "url": "/haber/meteorolojiden-6-il-icin-alarm-kuvvetli-saganak-ve-firtina-vuracak-97cb64ce/"
+  },
+  {
+   "id": "205586ae",
+   "title": "İstanbullular dikkat: En yoğun yollardan birinde sol şeritler trafiğe kapatıldı",
+   "summary": "İstanbul trafiğinin en yoğun olduğu noktalardan O-3 Karayolu'nda 30 gün sürecek çalışma dün gece başladı.",
+   "link": "https://www.ntv.com.tr/turkiye/istanbullular-dikkat-en-yogun-yollardan-birinde-sol-seritler-trafige-kapatildi-1756656",
+   "image": "https://images.ntv.com.tr/images/trafik-calismasi-593144.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T05:38:52+00:00",
+   "url": "/haber/istanbullular-dikkat-en-yogun-yollardan-birinde-sol-seritler-trafige-k-205586ae/"
+  },
+  {
+   "id": "b4d38a4b",
+   "title": "\"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturmasında 38 şüpheli hakkında gözaltı kararı",
+   "summary": "Ankara Cumhuriyet Başsavcılığınca yürütülen \"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturması kapsamında 38 şüpheli hakkında gözaltı kararı verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-38-supheli-hakkinda-gozalti-karari/4166699",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T05:36:58+00:00",
+   "url": "/haber/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-38-supheli-hakkin-b4d38a4b/"
   },
   {
    "id": "b5955386",
@@ -44,28 +154,6 @@
    "category": "gundem",
    "date": "2026-12-22T05:21:19+00:00",
    "url": "/haber/alihan-kuris-orgutune-operasyon-38-gozalti-karari-d64c21c5/"
-  },
-  {
-   "id": "b899ea54",
-   "title": "İBB'ye yönelik yolsuzluk davasında İmamoğlu için 377 yıl hapis cezası istendi",
-   "summary": "İBB'ye yönelik yolsuzluk davasında Ekrem İmamoğlu için 377 yıla kadar hapis cezası istendi.",
-   "link": "https://www.ntv.com.tr/turkiye/ibbye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-istendi-1756616",
-   "image": "https://images.ntv.com.tr/images/imamoglumansetcopy-346538(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:06:14+00:00",
-   "url": "/haber/ibb-ye-yonelik-yolsuzluk-davasinda-imamoglu-icin-377-yil-hapis-cezasi-b899ea54/"
-  },
-  {
-   "id": "8a1261a3",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 9 kişi kurtarıldı, 3 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-9-kisi-kurtarildi-3-kisi-enkaz-altinda-1756632",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T05:05:15+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-9-kisi-kurtaril-8a1261a3/"
   },
   {
    "id": "b71a185d",
@@ -92,7 +180,7 @@
   {
    "id": "8e2146f6",
    "title": "Konya'da altı katlı binada çökme: Bir kişi hayatını kaybetti",
-   "summary": "Konya'da altı katlı binadaki çökme sonucu bir kişi hayatını kaybetti. En az üç kişinin daha halen enkaz altında olduğu değerlendiriliyor.",
+   "summary": "Konya'da altı katlı binadaki çökme sonucu bir kişi hayatını kaybetti. Toplam 10 kişi enkazdan çıkarılırken, iki kişinin daha göçük altında olduğu değerlendiriliyor.",
    "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0875/live/d71c99c0-fdc0-11f1-83aa-1be806eb3ef7.png",
    "source": "BBC Turkish",
@@ -367,7 +455,7 @@
   {
    "id": "e2419023",
    "title": "Konya'da bina çöktü: 1 kişi hayatını kaybetti",
-   "summary": "Konya Karatay'da Kalenderhane Mahallesi'ndeki 6 katlı bir bina çöktü. 9 kişiye sağ şekilde ulaşılırken 3 kişiyi kurtarma çalışmaları devam ediyor. 1 kişi hayatını kaybetti. Konya Cumhuriyet Başsavcılığınca yürütülen…",
+   "summary": "Konya Karatay'da Kalenderhane Mahallesi'ndeki 6 katlı bir bina çöktü. 10 kişiye sağ şekilde ulaşılırken 2 kişiyi kurtarma çalışmaları devam ediyor. 1 kişi hayatını kaybetti. Konya Cumhuriyet Başsavcılığınca yürütülen…",
    "link": "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/konya-coken-bina-aa-2512396.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -385,39 +473,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T20:55:00+00:00",
    "url": "/haber/lenovo-dan-yapay-zeka-bilgisayarlarina-ilginc-yaklasim-5ad2d9bb/"
-  },
-  {
-   "id": "222206a4",
-   "title": "İspanyol aktör Javier Bardem, \"Netanyahu'nun insanlığa karşı suçlardan yargılanması\" çağrısında bulundu",
-   "summary": "Oscar ödüllü İspanyol aktör Javier Bardem, eski İsrail Başbakanı Binyamin Netanyahu'nun yolsuzluk ve insanlığa karşı işlediği suçlar nedeniyle yargılanması gerektiğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/ispanyol-aktor-javier-bardem-netanyahunun-insanliga-karsi-suclardan-yargilanmasi-cagrisinda-bulundu/4166576",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T20:49:08+00:00",
-   "url": "/haber/ispanyol-aktor-javier-bardem-netanyahu-nun-insanliga-karsi-suclardan-y-222206a4/"
-  },
-  {
-   "id": "b3000272",
-   "title": "Milli füze SUNGUR'a Avrupa yolu göründü",
-   "summary": "Türk savunma sanayisinin lider füze, roket ve mühimmat üreticisi ROKETSAN, ihracat başarılarına Slovakya ile yeni bir halka eklemeye hazırlanıyor.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-fuze-sungura-avrupa-yolu-gorundu-/4166570",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-21T20:47:34+00:00",
-   "url": "/haber/milli-fuze-sungur-a-avrupa-yolu-gorundu-b3000272/"
-  },
-  {
-   "id": "4d248a10",
-   "title": "Sayısal Loto sonuçları açıklandı: Dev ikramiye sahibini buldu mu? 21 Aralık 2026 MPİ Çılgın Sayısal Loto bilet sorgulama ekranı",
-   "summary": "Milyonların hayalini süsleyen Çılgın Sayısal Loto çekilişi tamamlandı. Büyük ikramiye miktarının katlanarak büyüdüğü çekilişte şanslı rakamlar belli oldu. Biletinizi sorgulamak ve kazanan numaraları görmek için Milli…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-mpi-cilgin-sayisal-loto-sorgulama-1756621",
-   "image": "https://images.ntv.com.tr/images/sayisal-loto-cekilis-362132.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T20:32:48+00:00",
-   "url": "/haber/sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-21-ara-4d248a10/"
   },
   {
    "id": "0388cfb1",
@@ -462,17 +517,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T19:48:16+00:00",
    "url": "/haber/anthropic-claude-opus-5-6-ve-sonnet-5-6-modellerini-yayinladi-d24135aa/"
-  },
-  {
-   "id": "e31093ad",
-   "title": "Yabancı sevgilisinin 1,5 yıldır gümrükte takılıp kaldığını sanıyor, 2 milyon lira gönderdi",
-   "summary": "58 yaşındaki bir adam yabancı sevgilisinin 1,5 yıldır gümrükte takılı kaldığını sanıyor. Eşref amca sevgilisini kurtarmak için televizyon programlarına çıktı.",
-   "link": "https://www.ntv.com.tr/turkiye/yabanci-sevgilisinin-15-yildir-gumrukte-takilip-kaldigini-saniyor-2-milyon-lira-gonderdi-1756614",
-   "image": "https://images.ntv.com.tr/images/yapayzekasevgilimansetcopys-699797.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T19:47:44+00:00",
-   "url": "/haber/yabanci-sevgilisinin-1-5-yildir-gumrukte-takilip-kaldigini-saniyor-2-m-e31093ad/"
   },
   {
    "id": "4b48af82",
@@ -583,17 +627,6 @@
    "category": "gundem",
    "date": "2026-12-21T17:54:10+00:00",
    "url": "/haber/ingiltere-de-yillarca-esini-uyusturup-tecavuz-eden-philip-young-a-mueb-e8d41c4a/"
-  },
-  {
-   "id": "4fa53b2d",
-   "title": "On Numara sonuçları sorgulama 2026: Büyük ikramiye çıktı mı? 21 Aralık 2026 MPİ On Numara bilet sorgulama ekranı ve kazanan numaralar",
-   "summary": "Şans oyunları tutkunlarının heyecanla beklediği On Numara çekiliş sonuçları belli oldu. Kazandıran şanslı numaralar ve ikramiye dağılımı açıklanırken, Milli Piyango İdaresi (MPİ) bilet sorgulama ekranı üzerinden hızlıca…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-mpi-on-numara-bilet-sorgulama-ekrani-1756612",
-   "image": "https://images.ntv.com.tr/images/on-numara-cekilis-174764.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T17:43:06+00:00",
-   "url": "/haber/on-numara-sonuclari-sorgulama-2026-buyuk-ikramiye-cikti-mi-21-aralik-2-4fa53b2d/"
   },
   {
    "id": "e8c7a19c",
@@ -1069,17 +1102,6 @@
    "url": "/haber/vitrin-sikligi-mi-gunluk-kullanim-kolayligi-mi-uluslararasi-tasarim-ju-8d7d5b9f/"
   },
   {
-   "id": "fd55d41d",
-   "title": "inZOI’ye Spotlight ek paketi ve Aralık güncellemesi",
-   "summary": "Krafton’un yaşam simülasyonu oyunu inZOI, yeni DLC’si “Spotlight”ı ve Aralık güncellemesini yayınladı. Güncelleme, yeni bir şehir ile oyunculuk ve müzik kariyerlerine yönelik içerikler eklerken, Mac platformuna oyun içi…",
-   "link": "https://www.log.com.tr/inzoiye-spotlight-ek-paketi-ve-aralik-guncellemesi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/inzoi-35-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-21T11:30:27+00:00",
-   "url": "/haber/inzoi-ye-spotlight-ek-paketi-ve-aralik-guncellemesi-fd55d41d/"
-  },
-  {
    "id": "2b5b42c2",
    "title": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
    "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, bu yılki asgari ücret sürecinin tamamlanmasının ardından ocak ya da şubat ayının başında Asgari Ücret Tespit Komisyonu'nun yapısının ele alınacağı bir çalıştay…",
@@ -1100,17 +1122,6 @@
    "category": "gundem",
    "date": "2026-12-21T10:02:00+00:00",
    "url": "/haber/ab-made-in-eu-icin-yine-uzlasamadi-adf6a033/"
-  },
-  {
-   "id": "7529d5c4",
-   "title": "Samsung Galaxy S27 FE, resmi kayıtlarda şimdiden görünmüş olabilir",
-   "summary": "SammyGuru’nun resmi kayıtlarda tespit ettiği “SM-S751U” kodlu yeni telefonun Samsung Galaxy S27 FE olduğu düşünülüyor. Yakında Galaxy S27, Galaxy S27 Plus, Galaxy S27 Pro ve Galaxy S27 Ultra modellerini tanıtacak…",
-   "link": "https://www.log.com.tr/samsung-galaxy-s27-fe-resmi-kayitlarda-simdiden-gorunmus-olabilir/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-08-27_15-15-48_dBVNO_FHD-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-21T09:16:15+00:00",
-   "url": "/haber/samsung-galaxy-s27-fe-resmi-kayitlarda-simdiden-gorunmus-olabilir-7529d5c4/"
   },
   {
    "id": "9ead7c45",
@@ -1144,17 +1155,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T09:03:29+00:00",
    "url": "/haber/basin-ilan-kurumu-ndan-yapay-zeka-karari-haber-sitelerine-yeni-yasak-bf543029/"
-  },
-  {
-   "id": "8cbbe70f",
-   "title": "Opera, Android kullanıcıları için sekme sabitleme özelliğini kullanıma sundu",
-   "summary": "Opera, mobil tarayıcılarda sekme yönetimini kolaylaştırmak amacıyla Opera One’ın Android sürümüne sekme sabitleme özelliğini ekledi. Bu konuda şirketten yapılan paylaşımda, “Yeni özellik sayesinde kullanıcılar, sık…",
-   "link": "https://www.log.com.tr/opera-android-kullanicilari-icin-sekme-sabitleme-ozelligini-kullanima-sundu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-21_11-49-42_urtOL-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-21T08:56:47+00:00",
-   "url": "/haber/opera-android-kullanicilari-icin-sekme-sabitleme-ozelligini-kullanima-8cbbe70f/"
   },
   {
    "id": "2adb239e",
