@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:30:59.395996+00:00",
+ "updated": "2026-12-22T00:01:13.260763+00:00",
  "items": [
   {
    "id": "a4cedca0",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-21T23:30:00+00:00",
+   "date": "2026-12-22T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
+  },
+  {
+   "id": "73f28a61",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi sağ kurtarıldı",
+   "summary": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, 6 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurtarildi-1756622",
+   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-21T23:55:48+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurt-73f28a61/"
   },
   {
    "id": "b66bc496",
@@ -22,17 +33,6 @@
    "category": "gundem",
    "date": "2026-12-21T23:27:16+00:00",
    "url": "/haber/tufek-sacmalari-okul-servisine-isabet-etti-8-yasindaki-sumeyye-hayatin-b66bc496/"
-  },
-  {
-   "id": "73f28a61",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 6 kişi sağ kurtarıldı",
-   "summary": "Konya'da 6 katlı bir bina çöktü. Olayda bir kişi hayatını kaybetti. Enkazdan 6 kişi sağ kurtarıldı, temas halinde olunan 2 kişi için çalışmalar devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurtarildi-1756622",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T23:00:44+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-6-kisi-sag-kurt-73f28a61/"
   },
   {
    "id": "d67523f5",
@@ -114,7 +114,7 @@
   {
    "id": "e2419023",
    "title": "Konya'da bina çöktü: 1 kişi hayatını kaybetti",
-   "summary": "Konya Karatay'da Kalenderhane Mahallesi'ndeki 6 katlı bir bina çöktü. 6 kişiye sağ şekilde ulaşılırken 2 kişiyi kurtarma çalışmaları devam ediyor. 1 kişi hayatını kaybetti. Güçlendirme çalışması için belediyeden ruhsat…",
+   "summary": "Konya Karatay'da Kalenderhane Mahallesi'ndeki 6 katlı bir bina çöktü. 6 kişiye sağ şekilde ulaşılırken 6 kişiyi kurtarma çalışmaları devam ediyor. 1 kişi hayatını kaybetti. Konya Cumhuriyet Başsavcılığınca yürütülen…",
    "link": "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/konya-coken-bina-aa-2512396.jpg",
    "source": "TRT Haber Manşet Haberleri",
