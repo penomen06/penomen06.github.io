@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:01:14.719934+00:00",
+ "updated": "2026-12-22T04:31:11.215162+00:00",
  "items": [
   {
    "id": "a4cedca0",
@@ -9,19 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T04:00:00+00:00",
+   "date": "2026-12-22T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
   },
   {
-   "id": "1b211b52",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756632",
+   "id": "8dfff440",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 10 kişi kurtarıldı, 2 kişi enkaz altında",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 10 kişi sağ kurtarıldı. Enkaz altındaki 2 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-10-kisi-kurtarildi-2-kisi-enkaz-altinda-1756632",
    "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T03:59:18+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-1b211b52/"
+   "date": "2026-12-22T04:29:53+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-10-kisi-kurtari-8dfff440/"
+  },
+  {
+   "id": "be2ba88a",
+   "title": "X'in iPhone uygulamasına Liquid Glass geldi",
+   "summary": "Yüzen cam sekme çubuğu, yeni yanıt paneli ve Grok için yenilenen yazı alanı tüm iOS kullanıcılarına açılıyor. Türkiye'deki iPhone kullanıcıları da yeni görünümü alabiliyor.",
+   "link": "https://shiftdelete.net/x-iphone-liquid-glass-tasarimi",
+   "image": "https://shiftdelete.net/static/img/content/26-12/22/img_1968.jpeg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T04:23:17+00:00",
+   "url": "/haber/x-in-iphone-uygulamasina-liquid-glass-geldi-be2ba88a/"
+  },
+  {
+   "id": "43a83892",
+   "title": "ABD çip ihracat yasası Trump'ın onayına gitti",
+   "summary": "Temsilciler Meclisi'nden 331'e karşı 0 oyla geçen yasa, Nvidia Blackwell gibi gelişmiş çiplerin Çin'e satışını yasaklıyor. Türkiye dahil yurt dışına giden veri merkezi çiplerine de takip şartı geliyor.",
+   "link": "https://shiftdelete.net/abd-cip-ihracat-yasasi-export-controls-modernization-act",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/abd-kongre-capitol-cip-ihracat-yasasi-2212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T04:02:29+00:00",
+   "url": "/haber/abd-cip-ihracat-yasasi-trump-in-onayina-gitti-43a83892/"
   },
   {
    "id": "8cd39eea",
@@ -178,15 +200,15 @@
    "url": "/haber/elon-musk-tan-abd-deki-cocuklara-yonelik-9-milyondan-fazla-trump-hesap-7cd69530/"
   },
   {
-   "id": "dfcce7ad",
+   "id": "bd699531",
    "title": "ABD Temsilciler Meclisinden çiplerle ilgili yasa tasarılarına onay",
    "summary": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka çiplerine erişimini kısıtlamayı amaçlayan bir dizi ihracat kontrolü düzenlemesine onay verdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay/4166661",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-22T00:13:46+00:00",
-   "url": "/haber/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay-dfcce7ad/"
+   "url": "/haber/abd-temsilciler-meclisinden-ciplerle-ilgili-yasa-tasarilarina-onay-bd699531/"
   },
   {
    "id": "7f18d739",
@@ -277,15 +299,15 @@
    "url": "/haber/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi-4f06ac37/"
   },
   {
-   "id": "7b2bb575",
-   "title": "Konya'da kısmen çöken binanın enkazından 1 kişi daha sağ çıkarıldı",
+   "id": "cd720e0d",
+   "title": "Konya'da 6 katlı bir bina kısmen çöktü",
    "summary": "Konya Valisi İbrahim Akın, Konya'da kısmen çöken 6 katlı binanın enkazından 1 kişinin daha sağ çıkarıldığını belirtti.",
-   "link": "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi/4166588",
+   "link": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-21T21:10:13+00:00",
-   "url": "/haber/konya-da-kismen-coken-binanin-enkazindan-1-kisi-daha-sag-cikarildi-7b2bb575/"
+   "url": "/haber/konya-da-6-katli-bir-bina-kismen-coktu-cd720e0d/"
   },
   {
    "id": "e2419023",
@@ -794,17 +816,6 @@
    "url": "/haber/nothing-ve-cmf-2027-de-7-telefon-cikarabilir-a0b71b29/"
   },
   {
-   "id": "d71d7ccf",
-   "title": "Made in Europe Türk otomotivini nasıl etkiler?",
-   "summary": "2PLAN'ın konferansında sektör temsilcileri, sıfır araç pazarının 2027'de finansman ve ÖTV koşulları değişmezse 900–950 bin adet bandında kalabileceğini söyledi.",
-   "link": "https://shiftdelete.net/made-in-europe-turk-otomotiv-2027-sifir-arac-satislari",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/2plan-otomotivde-yeni-donem-konferansi-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T14:52:32+00:00",
-   "url": "/haber/made-in-europe-turk-otomotivini-nasil-etkiler-d71d7ccf/"
-  },
-  {
    "id": "56f95f7a",
    "title": "The Witcher 4’te Ciri’nin Kararları Görevleri Değiştirecek",
    "summary": "The Witcher 4’te Ciri’nin soruşturmaları ve oyuncuların ipuçlarından çıkardığı sonuçlar görevlerin sonunu etkileyecek.",
@@ -836,17 +847,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T14:37:58+00:00",
    "url": "/haber/chery-rely-hi800-tanitildi-476-beygirlik-dizel-hibrit-pikap-b3e3e058/"
-  },
-  {
-   "id": "c68fb610",
-   "title": "Apple, Japonya'da bildirimleri açmayı planlıyor",
-   "summary": "Rakip markaların saatleri 2027'de Japonya'da iPhone mesajlarına yanıt verebilir. Yakınlıkla eşleştirme ve Wi-Fi paylaşımının da diğer üreticilere açılması planlanıyor.",
-   "link": "https://shiftdelete.net/apple-japonya-iphone-bildirim-ucuncu-taraf-saat",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/apple-watch-bilekte-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T14:37:56+00:00",
-   "url": "/haber/apple-japonya-da-bildirimleri-acmayi-planliyor-c68fb610/"
   },
   {
    "id": "c354d7c0",
