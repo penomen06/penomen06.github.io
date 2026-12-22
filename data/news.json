@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:01:14.874039+00:00",
+ "updated": "2026-12-22T03:31:02.917485+00:00",
  "items": [
   {
    "id": "a4cedca0",
@@ -9,30 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T03:00:00+00:00",
+   "date": "2026-12-22T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
   },
   {
-   "id": "b71a185d",
+   "id": "1b211b52",
    "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina çöktü. Bir kişinin cansız bedenine ulaşılırken, 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756632",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T02:50:59+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-b71a185d/"
+   "date": "2026-12-22T03:21:28+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-1b211b52/"
   },
   {
    "id": "aa53d554",
    "title": "Konya'daki bina neden çöktü? Uzman isim NTV'ye değerlendirdi",
    "summary": "Konya'daki bina neden çöktü? Çökme riskli bina için nasıl güçlendirme izni alındı? Bu soruların cevabını Gazi Üniversitesi Öğr. Üyesi, İnşaat Mühendisi Prof. Dr. Samet Arslan, NTV yayınında anlattı.",
    "link": "https://www.ntv.com.tr/turkiye/video-konyadaki-bina-neden-coktu-uzman-isim-ntvye-degerlendirdi-1756631",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
+   "image": "https://images.ntv.com.tr/images/AW859364_04-316434.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T02:29:47+00:00",
+   "date": "2026-12-22T03:09:26+00:00",
    "url": "/haber/konya-daki-bina-neden-coktu-uzman-isim-ntv-ye-degerlendirdi-aa53d554/"
+  },
+  {
+   "id": "b71a185d",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
+   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T03:08:24+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-b71a185d/"
+  },
+  {
+   "id": "188b78b7",
+   "title": "Starship Flight 16'da Super Heavy yakalandı",
+   "summary": "Booster 23, kuleye dönen ilk V3 kademe oldu. Yörüngedeki gemi 24 Starlink V3 uydusunu bıraktı; geminin kuleyle yakalanması bu akşam Türkiye saatiyle 22:30 sonrasında deneniyor.",
+   "link": "https://shiftdelete.net/starship-flight-16-super-heavy-yakalandi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/starship-flight-16-super-heavy-yakalama-kapak-2212.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T03:06:22+00:00",
+   "url": "/haber/starship-flight-16-da-super-heavy-yakalandi-188b78b7/"
   },
   {
    "id": "ad44e8cc",
@@ -508,17 +530,6 @@
    "url": "/haber/abd-insansi-robot-yarisinda-cin-i-geride-birakabilir-f455f6a8/"
   },
   {
-   "id": "099130a1",
-   "title": "DEM Parti heyeti, Meclis Başkanı Kurtulmuş ve AK Parti Grubu ile görüştü",
-   "summary": "TBMM Başkanı Numan Kurtulmuş, DEM Parti İmralı Heyeti Üyeleri Pervin Buldan ve Mithat Sancar ile görüştü.",
-   "link": "https://www.ntv.com.tr/turkiye/imrali-heyeti-uyeleri-meclis-baskani-kurtulmus-ile-gorustu-1756605",
-   "image": "https://images.ntv.com.tr/images/mithatsancarpervinbuldan-346414-499680.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-21T17:39:23+00:00",
-   "url": "/haber/dem-parti-heyeti-meclis-baskani-kurtulmus-ve-ak-parti-grubu-ile-gorust-099130a1/"
-  },
-  {
    "id": "20ec0bd2",
    "title": "Samsung, Galaxy Watch için 6.000 nit parlaklığa sahip MicroLED ekranları test ediyor",
    "summary": "Samsung Display'in geliştirdiği MicroLED paneller, 6.000 nit tepe parlaklığı ve ekran yanmasına karşı dayanıklı yapısıyla gelecekteki Galaxy Watch modellerinde kullanılabilir.",
@@ -880,17 +891,6 @@
    "category": "gundem",
    "date": "2026-12-21T13:55:32+00:00",
    "url": "/haber/avrupa-kraliyet-ailelerinin-bu-yilki-noel-kartlarinda-hangi-fotografla-5ed11c47/"
-  },
-  {
-   "id": "6c9258f2",
-   "title": "AI Native Turkcell Masters mezunlarını verdi",
-   "summary": "Google ve MEXT Teknoloji iş birlikleriyle yürütülen AI Native Turkcell Masters programında çalışanlar kendi yapay zeka ajanlarını geliştirdi. Son etapta 45 çalışan yapay zeka elçisi olarak yetiştirilecek.",
-   "link": "https://shiftdelete.net/turkcell-ai-native-turkcell-masters-mezunlarini-verdi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/turkcell-ai-native-masters-kapak-1812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T13:38:27+00:00",
-   "url": "/haber/ai-native-turkcell-masters-mezunlarini-verdi-6c9258f2/"
   },
   {
    "id": "4f0e065f",
