@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:31:11.215162+00:00",
+ "updated": "2026-12-22T05:01:11.473017+00:00",
  "items": [
   {
    "id": "a4cedca0",
@@ -9,19 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T04:30:00+00:00",
+   "date": "2026-12-22T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a4cedca0/"
   },
   {
-   "id": "8dfff440",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 10 kişi kurtarıldı, 2 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 10 kişi sağ kurtarıldı. Enkaz altındaki 2 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-10-kisi-kurtarildi-2-kisi-enkaz-altinda-1756632",
+   "id": "8a1261a3",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 9 kişi kurtarıldı, 3 kişi enkaz altında",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, ikisi çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-9-kisi-kurtarildi-3-kisi-enkaz-altinda-1756632",
    "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-22015823-470202.png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-22T04:29:53+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-10-kisi-kurtari-8dfff440/"
+   "date": "2026-12-22T04:53:15+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-9-kisi-kurtaril-8a1261a3/"
+  },
+  {
+   "id": "b71a185d",
+   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti",
+   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 9 kişi sağ kurtarıldı. Enkaz altındaki 3 kişi için kurtarma çalışmaları devam ediyor.",
+   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
+   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-22T04:52:07+00:00",
+   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-b71a185d/"
+  },
+  {
+   "id": "ac616497",
+   "title": "Kalori uygulaması Yazio'da veri ihlali yaşandı",
+   "summary": "Saldırgan, kalori uygulamasının iç veri analiz ortamına girerek e-posta, doğum tarihi, kilo ve diyet hedefi gibi bilgilere ulaştı. Türkiye'de de kullanılan uygulamada şifre değiştirmeniz gerekmiyor.",
+   "link": "https://shiftdelete.net/yazio-veri-ihlali-26-milyon-kullanici",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/yazio-veri-ihlali-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-22T04:41:44+00:00",
+   "url": "/haber/kalori-uygulamasi-yazio-da-veri-ihlali-yasandi-ac616497/"
+  },
+  {
+   "id": "8e2146f6",
+   "title": "Konya'da altı katlı binada çökme: Bir kişi hayatını kaybetti",
+   "summary": "Konya'da altı katlı binadaki çökme sonucu bir kişi hayatını kaybetti. En az üç kişinin daha halen enkaz altında olduğu değerlendiriliyor.",
+   "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0875/live/d71c99c0-fdc0-11f1-83aa-1be806eb3ef7.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-22T04:36:08+00:00",
+   "url": "/haber/konya-da-alti-katli-binada-cokme-bir-kisi-hayatini-kaybetti-8e2146f6/"
   },
   {
    "id": "be2ba88a",
@@ -77,17 +110,6 @@
    "category": "gundem",
    "date": "2026-12-22T03:09:26+00:00",
    "url": "/haber/konya-daki-bina-neden-coktu-uzman-isim-ntv-ye-degerlendirdi-aa53d554/"
-  },
-  {
-   "id": "b71a185d",
-   "title": "Konya'da 6 katlı bina çöktü. Bir kişi hayatını kaybetti, 8 kişi kurtarıldı, 4 kişi enkaz altında",
-   "summary": "Konya'da 6 katlı bir bina kısmen çöktü. Bir kişinin cansız bedenine ulaşılırken, biri çocuk 8 kişi sağ kurtarıldı. Enkaz altındaki 4 kişi için kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622",
-   "image": "https://images.ntv.com.tr/images/AA-20261221-43420798-43420797-KONYADA_6_KATLI_BIR_BINA_KISMEN_COKTU-944587.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T03:08:24+00:00",
-   "url": "/haber/konya-da-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtaril-b71a185d/"
   },
   {
    "id": "188b78b7",
@@ -301,7 +323,7 @@
   {
    "id": "cd720e0d",
    "title": "Konya'da 6 katlı bir bina kısmen çöktü",
-   "summary": "Konya Valisi İbrahim Akın, Konya'da kısmen çöken 6 katlı binanın enkazından 1 kişinin daha sağ çıkarıldığını belirtti.",
+   "summary": "Konya'da kısmen çöken binada 1 kişi hayatını kaybederken 1'i çocuk 9 kişi sağ olarak kurtarıldı.",
    "link": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu/4166588",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
@@ -312,7 +334,7 @@
   {
    "id": "e2419023",
    "title": "Konya'da bina çöktü: 1 kişi hayatını kaybetti",
-   "summary": "Konya Karatay'da Kalenderhane Mahallesi'ndeki 6 katlı bir bina çöktü. 8 kişiye sağ şekilde ulaşılırken 4 kişiyi kurtarma çalışmaları devam ediyor. 1 kişi hayatını kaybetti. Konya Cumhuriyet Başsavcılığınca yürütülen…",
+   "summary": "Konya Karatay'da Kalenderhane Mahallesi'ndeki 6 katlı bir bina çöktü. 9 kişiye sağ şekilde ulaşılırken 3 kişiyi kurtarma çalışmaları devam ediyor. 1 kişi hayatını kaybetti. Konya Cumhuriyet Başsavcılığınca yürütülen…",
    "link": "https://www.trthaber.com/haber/turkiye/konyada-bina-coktu-1-kisi-hayatini-kaybetti-967381.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/konya-coken-bina-aa-2512396.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -772,17 +794,6 @@
    "url": "/haber/bu-koyde-gunes-13-00-da-doguyor-yalnizca-uc-saat-gorebiliyorlar-62499b84/"
   },
   {
-   "id": "3e26f8ff",
-   "title": "Tekirdağ'da karton fabrikasındaki patlamada biri ağır 12 kişi yaralandı",
-   "summary": "Tekirdağ'ın Ergene ilçesindeki bir karton fabrikasında meydana gelen patlamada biri ağır 12 işçi yaralandı. Tekirdağ Valiliği, BBC Türkçe'ye yaptığı açıklamada, İl Sağlık Müdürlüğü'nden alınan son bilgilere göre…",
-   "link": "https://www.bbc.com/turkce/articles/cx244p20dnn5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4c0/live/8fdcfe10-fd4d-11f1-846a-eb263a05727a.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-21T15:50:30+00:00",
-   "url": "/haber/tekirdag-da-karton-fabrikasindaki-patlamada-biri-agir-12-kisi-yaraland-3e26f8ff/"
-  },
-  {
    "id": "724d3643",
    "title": "Yeni Snapdragon 32 GB RAM desteğiyle gelebilir",
    "summary": "Snapdragon 8 Elite Extreme Gen 7 olması beklenen SM8A75, 64 bit LPDDR5X arayüzünü koruyabilir. Bu durumda bellek bant genişliği 84,8 GB/sn ile önceki nesilde kalacak.",
@@ -803,17 +814,6 @@
    "category": "teknoloji",
    "date": "2026-12-21T15:29:07+00:00",
    "url": "/haber/openai-voyager-programini-ve-yeni-gpt-ada-yapay-zeka-modelini-duyurdu-af3a1f6a/"
-  },
-  {
-   "id": "a0b71b29",
-   "title": "Nothing ve CMF 2027'de 7 telefon çıkarabilir",
-   "summary": "Sızan model numaralarına göre telefonların beşi Nothing, ikisi CMF adıyla gelecek. Listedeki A036 kodlu model ise 4 GB RAM ve 5.200 mAh batarya ile görüldü.",
-   "link": "https://shiftdelete.net/nothing-cmf-2027-yedi-telefon-sizinti",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/nothing-phone-4a-renkler-kapak-2112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-21T15:06:09+00:00",
-   "url": "/haber/nothing-ve-cmf-2027-de-7-telefon-cikarabilir-a0b71b29/"
   },
   {
    "id": "56f95f7a",
