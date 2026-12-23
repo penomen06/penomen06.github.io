@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:01:51.567067+00:00",
+ "updated": "2026-12-23T22:31:03.639144+00:00",
  "items": [
   {
    "id": "a9dc3b51",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-23T22:00:00+00:00",
+   "date": "2026-12-23T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a9dc3b51/"
+  },
+  {
+   "id": "14803ed7",
+   "title": "'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı",
+   "summary": "Ekrem İmamoğlu dahil dört kişinin \"siyasal casusluk\" suçlamasıyla yargılandığı davanın dördüncü duruşmasında Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi. Necati Özkan, Ekrem İmamoğlu ve iş insanı Hüseyin Gün'ün…",
+   "link": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de5b/live/e11b13c0-ff0a-11f1-af64-9301bfc96556.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-23T22:24:53+00:00",
+   "url": "/haber/casusluk-davasinda-merdan-yanardag-a-ev-hapsi-ozkan-gun-ve-imamoglu-nu-14803ed7/"
+  },
+  {
+   "id": "294f5e26",
+   "title": "Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı",
+   "summary": "Rusya Savunma Bakanlığı, Perşembe günü erken saatlerde yaptığı açıklamada, Ukrayna ile savaşta Noel ve yılbaşı dönemi için kararlaştırılan üç ateşkesin ilkinin yürürlüğe girdiğini ve Rus güçlerinin ateşkese uyduğunu…",
+   "link": "https://www.bbc.com/turkce/articles/crq88vvlj2eeo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-23T22:14:58+00:00",
+   "url": "/haber/ukrayna-ile-rusya-arasinda-iki-gunluk-noel-ateskesi-basladi-294f5e26/"
+  },
+  {
+   "id": "9ca56b0c",
+   "title": "ABD ve Çin, Busan mutabakatını 10 Temmuz 2027'ye kadar uzatma konusunda anlaştı",
+   "summary": "ABD Hazine Bakanı Scott Bessent, ABD ile Çin'in Busan mutabakatını 6 ay uzatarak 10 Temmuz 2027'ye kadar yürürlükte tutma konusunda anlaştığını duyurdu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-ve-cin-busan-mutabakatini-10-temmuz-2027ye-kadar-uzatma-konusunda-anlasti/4169249",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T21:54:36+00:00",
+   "url": "/haber/abd-ve-cin-busan-mutabakatini-10-temmuz-2027-ye-kadar-uzatma-konusunda-9ca56b0c/"
+  },
+  {
+   "id": "77b7e5f5",
+   "title": "Paraguay'da El Nino nedeniyle 120 gün süreyle \"iklim felaketi\" ilan edildi",
+   "summary": "Paraguay Devlet Başkanı Pedro Alliana, El Nino hava olayının yol açtığı yıkım nedeniyle ülkede 120 gün süreyle \"iklim felaketi\" ilan edildiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/paraguayda-el-nino-nedeniyle-120-gun-sureyle-iklim-felaketi-ilan-edildi/4169248",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T21:54:21+00:00",
+   "url": "/haber/paraguay-da-el-nino-nedeniyle-120-gun-sureyle-iklim-felaketi-ilan-edil-77b7e5f5/"
   },
   {
    "id": "6246c7cc",
@@ -222,17 +266,6 @@
    "url": "/haber/cift-miknatis-halkali-android-telefon-gelebilir-4079de30/"
   },
   {
-   "id": "14803ed7",
-   "title": "'Casusluk' davasında Merdan Yanardağ'a ev hapsi: Özkan, Gün ve İmamoğlu'nun tutukluğuna devam kararı",
-   "summary": "Ekrem İmamoğlu dahil dört kişinin \"siyasal casusluk\" suçlamasıyla yargılandığı davanın dördüncü duruşmasında Merdan Yanardağ'a ev hapsiyle tahliye kararı verildi. Necati Özkan, Ekrem İmamoğlu ve iş insanı Hüseyin Gün'ün…",
-   "link": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/de5b/live/e11b13c0-ff0a-11f1-af64-9301bfc96556.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-23T19:56:06+00:00",
-   "url": "/haber/casusluk-davasinda-merdan-yanardag-a-ev-hapsi-ozkan-gun-ve-imamoglu-nu-14803ed7/"
-  },
-  {
    "id": "66edf82a",
    "title": "Filistin topraklarını gasbeden İsrailliler El Halil'de çiftçilere ve evlere saldırdı",
    "summary": "Filistin topraklarını gasbeden silahlı İsraillilerin, işgal altındaki Batı Şeria'nın El Halil kentine bağlı Es-Semu beldesinde Filistinli çiftçilere ve evlere saldırdığı, bir aracı ateşe verdiği bildirildi.",
@@ -288,17 +321,6 @@
    "url": "/haber/bakan-gurlek-yargida-birlik-dernegini-ziyaret-etti-a8c54c40/"
   },
   {
-   "id": "0ccba2bd",
-   "title": "Irak Başbakanı: Topraklarımızın komşu ülkelere yönelik saldırılar için kullanılmasına izin vermeyeceğiz",
-   "summary": "Irak Başbakanı Ali ez-Zeydi, ülkesinin topraklarının, hava sahasının ve kara sularının komşu ülkelere yönelik tehdit ve saldırılar için kullanılmasına izin vermeyeceklerini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-kullanilmasina-izin-vermeyecegiz/4169144",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T19:33:44+00:00",
-   "url": "/haber/irak-basbakani-topraklarimizin-komsu-ulkelere-yonelik-saldirilar-icin-0ccba2bd/"
-  },
-  {
    "id": "fcf01702",
    "title": "7 inç Redmi telefon dev bataryayla gelebilir",
    "summary": "Sızıntıya göre Dimensity 9 serisi işlemcili telefon, 200 megapiksel çift kamera ve ultrasonik parmak izi okuyucuyla da gelebilir. Model adının Redmi Turbo 6 Pro Max olabileceği konuşuluyor.",
@@ -341,17 +363,6 @@
    "category": "gundem",
    "date": "2026-12-23T19:17:12+00:00",
    "url": "/haber/sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-23-ara-185a8aed/"
-  },
-  {
-   "id": "421b910a",
-   "title": "Sakarya'da düzenlenen seminerde \"dijital diplomasi\" ele alındı",
-   "summary": "Sakarya'da \"Dışişleri Bakanlığının Dijital Diplomasi Yönetimi (2015-2025)\" başlıklı seminer düzenlendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/sakaryada-duzenlenen-seminerde-dijital-diplomasi-ele-alindi/4169125",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T19:08:23+00:00",
-   "url": "/haber/sakarya-da-duzenlenen-seminerde-dijital-diplomasi-ele-alindi-421b910a/"
   },
   {
    "id": "2d4a2372",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-21T18:58:00+00:00",
    "url": "/haber/imamoglu-cikar-amacli-suc-orgutu-davasinda-1234-sayfalik-mutalaa-5896898d/"
-  },
-  {
-   "id": "1c21cffb",
-   "title": "ABD Kongresi'nin onayladığı Doğu Akdeniz Yasası'nda Türkiye'ye yer verilmedi",
-   "summary": "ABD Kongresi, Washington'un Doğu Akdeniz'de enerji ve savunma alanındaki işbirliğini güçlendirmesini öngören Doğu Akdeniz Geçidi Yasası'nı onayladı. Başkan Trump'ın onaylayacağı ya da veto edeceği yasada Türkiye'ye yer…",
-   "link": "https://www.bbc.com/turkce/articles/ckzddp70m5vgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c33f/live/a352f980-fd49-11f1-846a-eb263a05727a.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-21T14:21:34+00:00",
-   "url": "/haber/abd-kongresi-nin-onayladigi-dogu-akdeniz-yasasi-nda-turkiye-ye-yer-ver-1c21cffb/"
   },
   {
    "id": "74c88904",
