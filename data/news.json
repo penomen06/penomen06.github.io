@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:31:02.242820+00:00",
+ "updated": "2026-12-23T05:01:32.141565+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-23T04:30:00+00:00",
+   "date": "2026-12-23T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "9f520ba0",
+   "title": "Ege Denizi'nde 4 büyüklüğünde deprem. İzmir'de de hissedildi",
+   "summary": "Ege Denizi'nde Yunanistan'ın Midilli Adası'nda saat 06.49'da 4 büyüklüğünde deprem meydana geldi. Sarsıntı İzmir'de de hissedildi.",
+   "link": "https://www.ntv.com.tr/turkiye/ege-denizinde-4-buyuklugunde-deprem-izmirde-de-hissedildi-1756818",
+   "image": "https://images.ntv.com.tr/images/IZMIR---EGE-DENIZINDE-4-BUYUKLUGUNDE-DE_1673161_497519-318204.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-23T04:51:39+00:00",
+   "url": "/haber/ege-denizi-nde-4-buyuklugunde-deprem-izmir-de-de-hissedildi-9f520ba0/"
+  },
+  {
+   "id": "59112ce3",
+   "title": "Samsung CES 2027'de yeni AI yoldaşını tanıtacak",
+   "summary": "Samsung CEO'su TM Roh, Las Vegas'taki The First Look sahnesinde yeni bir yoldaşın tanıtılacağını doğruladı. Samsung televizyonları da gelecek yıl ajan tabanlı yapay zeka ile gelecek.",
+   "link": "https://shiftdelete.net/samsung-ces-2027-yapay-zeka-yoldasi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/samsung-ces-2027-bespoke-ai-mutfak-kapak-2312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T04:42:14+00:00",
+   "url": "/haber/samsung-ces-2027-de-yeni-ai-yoldasini-tanitacak-59112ce3/"
   },
   {
    "id": "618e879b",
@@ -24,6 +46,17 @@
    "url": "/haber/2027-yediemin-otopark-ucretleri-belli-oldu-hangi-arac-sahibi-ne-kadar-618e879b/"
   },
   {
+   "id": "04aba002",
+   "title": "Avengers: Doomsday gişede 1 milyar doları aştı",
+   "summary": "Marvel Studios'un yeni filmi, Spider-Man: Brand New Day ile birlikte bu eşiğe en hızlı ulaşan ikinci yapım oldu. Film Türkiye'de de ilk hafta sonunda gişenin zirvesine yerleşti.",
+   "link": "https://shiftdelete.net/avengers-doomsday-gise-1-milyar-dolar",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/avengers-doomsday-1-milyar-dolar-kapak-2312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T04:12:00+00:00",
+   "url": "/haber/avengers-doomsday-gisede-1-milyar-dolari-asti-04aba002/"
+  },
+  {
    "id": "4bb2f480",
    "title": "Son dakika İzmir'de deprem mi oldu? Az önce deprem İzmir'de nerede oldu? İzmir deprem Kandilli ve AFAD son depremler listesi 23 Aralık 2026",
    "summary": "Son dakika İzmir deprem haberleri.. İzmir'de deprem mi oldu? Az önce deprem İzmir'de nerede oldu? İzmir Kandilli ve AFAD son depremler.. 23 Aralık 2026 İzmir deprem son dakika haberleri haberin detayında... Artçı deprem…",
@@ -33,6 +66,28 @@
    "category": "gundem",
    "date": "2026-12-23T04:10:00+00:00",
    "url": "/haber/son-dakika-izmir-de-deprem-mi-oldu-az-once-deprem-izmir-de-nerede-oldu-4bb2f480/"
+  },
+  {
+   "id": "111394f4",
+   "title": "Paribu'da yatırma açıldı, para çekme hala kapalı",
+   "summary": "Saldırı sonrası durdurulan işlemlerde ilk adım atıldı. CEO Yasin Oral, çekme işlemlerinin kademeli olarak devreye alınacağını açıkladı, ancak kesin bir saat ve etkilenen tutar henüz paylaşılmadı.",
+   "link": "https://shiftdelete.net/paribu-para-cekme-acildi-mi-yatirma-acildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/paribu-para-cekme-kripto-islem-ekrani-2312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T03:38:52+00:00",
+   "url": "/haber/paribu-da-yatirma-acildi-para-cekme-hala-kapali-111394f4/"
+  },
+  {
+   "id": "137f5871",
+   "title": "Starship Flight 16'da gemi de kuleye yakalandı",
+   "summary": "Super Heavy'nin ardından üst kademe de yaklaşık 22 saat sonra Starbase'e döndü. SpaceX'e göre yörünge sınıfı bir roket ilk kez bütünüyle geri kazanıldı ve iki kademe de yeniden uçacak.",
+   "link": "https://shiftdelete.net/starship-flight-16-gemi-yakalandi-tam-geri-kazanim",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/starship-flight-16-gemi-yakalandi-kapak-2312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T03:07:02+00:00",
+   "url": "/haber/starship-flight-16-da-gemi-de-kuleye-yakalandi-137f5871/"
   },
   {
    "id": "85a3c6aa",
@@ -717,17 +772,6 @@
    "url": "/haber/cumhurbaskani-erdogan-turk-ismi-dar-bir-alana-sikistirilamaz-34b98bc5/"
   },
   {
-   "id": "64b83818",
-   "title": "2026'nın en kötü oyunları belli oldu",
-   "summary": "Metacritic'in yıl sonu listesinde PS5'e özel Code Violet 29 puanla ilk sırada. Listede Switch 2, PS5, Switch ve PC'den toplam 10 oyun bulunuyor.",
-   "link": "https://shiftdelete.net/2026-nin-en-kotu-oyunlari-metacritic",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/2026nin-en-kotu-oyunlari-code-violet-kapak-2212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T15:31:39+00:00",
-   "url": "/haber/2026-nin-en-kotu-oyunlari-belli-oldu-64b83818/"
-  },
-  {
    "id": "830c1e67",
    "title": "Özgür Özel ve 3 milletvekilinin dokunulmazlık dosyaları Meclis'te",
    "summary": "Yeni Parti Genel Başkanı Özgür Özel dahil 4 milletvekilinin dokunulmazlıklarının kaldırılmasına ilişkin fezleke TBMM Başkanlığı'na sunuldu.",
@@ -739,17 +783,6 @@
    "url": "/haber/ozgur-ozel-ve-3-milletvekilinin-dokunulmazlik-dosyalari-meclis-te-830c1e67/"
   },
   {
-   "id": "b4c3f7ea",
-   "title": "Jesucum Discord sunucusuna operasyon düzenlendi",
-   "summary": "Kişisel verilerin ücretli sorgulatıldığı iddia edilen sunucuya yönelik soruşturmada 20 şüpheli gözaltında. Verilerinizin kötüye kullanılıp kullanılmadığını e-Devlet ve KVKK üzerinden kontrol edebilirsiniz.",
-   "link": "https://shiftdelete.net/jesucum-discord-sunucusu-operasyon",
-   "image": "https://ares.shiftdelete.net/2026/09/discorda-oyun-modu-geliyor-performans-artacak.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T15:11:26+00:00",
-   "url": "/haber/jesucum-discord-sunucusuna-operasyon-duzenlendi-b4c3f7ea/"
-  },
-  {
    "id": "dcd32916",
    "title": "Kendi Uygulamalarınızı Kendiniz Kodladığınız Sudan Ucuz Bir Telefon Tanıtıldı: İşte Yeni Violet Phone!",
    "summary": "99 dolarlık Violet Phone, Android yerine açık kaynaklı VioletOS kullanıyor ve uygulamalarınızı yapay zekâyla kodlamanızı sağlıyor.",
@@ -759,17 +792,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T15:10:07+00:00",
    "url": "/haber/kendi-uygulamalarinizi-kendiniz-kodladiginiz-sudan-ucuz-bir-telefon-ta-dcd32916/"
-  },
-  {
-   "id": "c4b210fe",
-   "title": "PS5'te Windows 11 çalıştırdılar",
-   "summary": "PSWloader adlı açık kaynak araç, jailbreak yapılmış PS5'lerde Windows 11'i emülasyon olmadan konsol donanımında başlatıyor. Wi-Fi, Bluetooth ve DirectX 12 çalışsa da oyun desteği henüz geliştirme aşamasında.",
-   "link": "https://shiftdelete.net/ps5-windows-11-pswloader",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/ps5-windows-11-pswloader-kapak-2212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T15:07:44+00:00",
-   "url": "/haber/ps5-te-windows-11-calistirdilar-c4b210fe/"
   },
   {
    "id": "1019793b",
@@ -794,17 +816,6 @@
    "url": "/haber/ozgur-ozel-dahil-dort-milletvekilinin-dokunulmazlik-dosyasi-meclis-te-8e813459/"
   },
   {
-   "id": "865d3975",
-   "title": "Vivo X500s 8.000 mAh bataryayla gelebilir",
-   "summary": "Yeni sızıntı, telefonun bataryasıyla X500 Pro Max'i bile geride bırakabileceğini gösteriyor.",
-   "link": "https://shiftdelete.net/vivo-x500s-8000-mah-batarya-ozellikler",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/vivo-x500s-kapak-2212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T14:33:34+00:00",
-   "url": "/haber/vivo-x500s-8-000-mah-bataryayla-gelebilir-865d3975/"
-  },
-  {
    "id": "cfb40099",
    "title": "Pilotların Yorulduğunu Seslerinden Anlamak İçin Yapay Zekâ Geliştiriliyor",
    "summary": "Brno Teknoloji Üniversitesi araştırmacıları, bir pilotun yorgunluğunu ve zihinsel olarak ne kadar zorlandığını konuşmasından anlamaya çalışan bir yapay zekâ geliştiriyor.",
@@ -825,17 +836,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T14:25:24+00:00",
    "url": "/haber/bmw-bir-modelin-daha-fisini-cekti-artik-uretilmeyecek-8e3503e4/"
-  },
-  {
-   "id": "f4b11d4d",
-   "title": "Ömer Çelik'ten Özgür Özel'e tepki. \"Seviyesiz sözleri kınıyoruz\"",
-   "summary": "AK Parti Sözcüsü Ömer Çelik, Yeni Parti Genel Başkanı Özgür Özel'in Cumhurbaşkanı Erdoğan'a yönelik sözlerini kınadı.",
-   "link": "https://www.ntv.com.tr/turkiye/omer-celikten-ozgur-ozele-tepki-seviyesiz-sozleri-kiniyoruz-1756780",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_bba893fea4f02a5bdd4d410a7a78d42b-187902.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T14:20:20+00:00",
-   "url": "/haber/omer-celik-ten-ozgur-ozel-e-tepki-seviyesiz-sozleri-kiniyoruz-f4b11d4d/"
   },
   {
    "id": "39bd4824",
