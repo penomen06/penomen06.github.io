@@ -1,16 +1,93 @@
 {
- "updated": "2026-12-23T13:01:18.051047+00:00",
+ "updated": "2026-12-23T13:31:19.349013+00:00",
  "items": [
   {
-   "id": "3a1bec6f",
-   "title": "Sonos Ace",
-   "summary": "Sonos’un ilk kulak üstü kablosuz kulaklık modeli Sonos Ace, şık tasarımı ve gelişmiş ses özellikleriyle teknoloji tutkunlarının radarında olmaya devam ediyor. Üst segment kulaklık arayışındaki kullanıcıları sevindirecek…",
-   "link": "https://www.log.com.tr/sonos-ace/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2016/04/default-image.jpg",
-   "source": "LOG Teknoloji Haberleri",
+   "id": "917dd544",
+   "title": "Isparta'da yılkı atları kış aylarında sürüler halinde görüntülendi",
+   "summary": "Isparta'nın Aksu ilçesinde doğal yaşamlarını sürdüren yılkı atları, kış aylarında sürüler halinde dronla görüntülendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ispartada-yilki-atlari-kis-aylarinda-suruler-halinde-goruntulendi/4168736",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T13:26:22+00:00",
+   "url": "/haber/isparta-da-yilki-atlari-kis-aylarinda-suruler-halinde-goruntulendi-917dd544/"
+  },
+  {
+   "id": "d861b917",
+   "title": "Red Dead Redemption 3 yapımına başlanmış olabilir",
+   "summary": "Max Payne 3 ve GTA 5'te çalışan Joe Rubino, Rockstar'ın yeni Red Dead oyununu teknolojiyle hızlandıracağını düşünüyor. Ancak stüdyo böyle bir oyun duyurmadı.",
+   "link": "https://shiftdelete.net/red-dead-redemption-3-yapimda-joe-rubino",
+   "image": "https://ares.shiftdelete.net/2023/12/red-dead-redemption-3-gelecek-mi-1.jpg",
+   "source": "ShiftDelete.Net",
    "category": "teknoloji",
-   "date": "2026-12-23T13:00:07+00:00",
-   "url": "/haber/sonos-ace-3a1bec6f/"
+   "date": "2026-12-23T13:25:38+00:00",
+   "url": "/haber/red-dead-redemption-3-yapimina-baslanmis-olabilir-d861b917/"
+  },
+  {
+   "id": "9439aab8",
+   "title": "Adalet Bakanı Gürlek: 13. Yargı Paketi'ni Adalet Komisyonu'na göndereceğiz",
+   "summary": "Adalet Bakanı Akın Gürlek, hazırlıkları devam eden 13. Yargı Paketi'nde bir kısım önemli düzenlemeler olduğunu söyledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/adalet-bakani-gurlek-13-yargi-paketini-adalet-komisyonuna-gonderecegiz/4168722",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T13:17:01+00:00",
+   "url": "/haber/adalet-bakani-gurlek-13-yargi-paketi-ni-adalet-komisyonu-na-gondereceg-9439aab8/"
+  },
+  {
+   "id": "ce8e4647",
+   "title": "Konya'da yıkılan binadaki acı ayrıntı: Evine bakmak için bir günlüğüne gelmişti",
+   "summary": "Konya'da kısmen çöken binada yaşamını yitiren Serpil Şener'in, güçlendirme çalışması yapılan evine bakmak için bir günlüğüne geldiği ortaya çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-yikilan-binadaki-aci-ayrinti-evine-bakmak-icin-bir-gunlugune-gelmisti-1756917",
+   "image": "https://images.ntv.com.tr/images/konya-göçük-178668.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-23T13:12:36+00:00",
+   "url": "/haber/konya-da-yikilan-binadaki-aci-ayrinti-evine-bakmak-icin-bir-gunlugune-ce8e4647/"
+  },
+  {
+   "id": "45d272c4",
+   "title": "Apple'ın 2027 takvimi: İşte iPhone 20 Pro ve beklenen modeller",
+   "summary": "Apple'ın 2027 yılında en az 18 yeni ürün tanıtması bekleniyor. Listede iPhone 20 Pro, Apple Glasses, kameralı AirPods Pro ve yeni MacBook modelleri bulunuyor. İşte detaylar...",
+   "link": "https://www.donanimhaber.com/apple-in-2027-takvimi-iste-iphone-20-pro-ve-beklenen-modeller--214558",
+   "image": "https://www.donanimhaber.com/images/images/haber/214558/1200x675apple-in-2027-takvimi-iste-iphone-20-pro-ve-beklenen-modeller.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-23T13:12:00+00:00",
+   "url": "/haber/apple-in-2027-takvimi-iste-iphone-20-pro-ve-beklenen-modeller-45d272c4/"
+  },
+  {
+   "id": "39237d8a",
+   "title": "Hacker grubu Apple'dan fidye istiyor",
+   "summary": "SafePay, çıkmamış ürünlere ait çizimleri, parça listelerini ve 5 binden fazla Radar kaydını aldığını öne sürüyor. İddialar doğrulanmış değil; grubun saydığı veriler arasında kullanıcı hesapları yok.",
+   "link": "https://shiftdelete.net/hacker-grubu-appledan-fidye-istiyor-safepay",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/apple-safepay-fidye-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T13:10:24+00:00",
+   "url": "/haber/hacker-grubu-apple-dan-fidye-istiyor-39237d8a/"
+  },
+  {
+   "id": "115bda74",
+   "title": "AK Parti'nin acı kaybı | Cumhurbaşkanı Erdoğan: Dava arkadaşımın vefatından teessür duydum",
+   "summary": "AK Parti'nin kurucularından Reşat Sözen yaşamını yitirdi. Taziye mesajı yayımlayan Cumhurbaşkanı Recep Tayyip Erdoğan, \"Yol ve dava arkadaşım Reşat Sözen'in vefatından derin bir teessür duydum.\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/ak-partinin-aci-kaybi-cumhurbaskani-erdogan-dava-arkadasimin-vefatindan-teessur-duydum-1756824",
+   "image": "https://images.ntv.com.tr/images/ReşatSözen-865589(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-23T13:03:28+00:00",
+   "url": "/haber/ak-parti-nin-aci-kaybi-cumhurbaskani-erdogan-dava-arkadasimin-vefatind-115bda74/"
+  },
+  {
+   "id": "3dd40716",
+   "title": "Aksa Jeneratör, Suudi Arabistanlı Gulf Power'ın hisselerinin yüzde 51'ini almak için anlaşma imzaladı",
+   "summary": "Aksa Jeneratör, Suudi Arabistan merkezli Alkhorayef Grubu şirketlerinden Alkhorayef Energy Systems'in hisselerinin (Gulf Power) yüzde 51'lik kısmını satın almak üzere Alkhorayef Industries ile anlaşma imzaladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/aksa-jenerator-suudi-arabistanli-gulf-powerin-hisselerinin-yuzde-51ini-almak-icin-anlasma-imzaladi/4168703",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T13:03:19+00:00",
+   "url": "/haber/aksa-jenerator-suudi-arabistanli-gulf-power-in-hisselerinin-yuzde-51-i-3dd40716/"
   },
   {
    "id": "51bd3188",
@@ -44,6 +121,17 @@
    "category": "teknoloji",
    "date": "2026-12-23T12:52:12+00:00",
    "url": "/haber/vivo-v80-serisi-turkiye-de-satisa-cikti-be576efe/"
+  },
+  {
+   "id": "f3d3a9ce",
+   "title": "Trump, Küba'nın silah ürettiğinin tespiti halinde askeri müdahale olabileceğini söyledi",
+   "summary": "ABD Başkanı Donald Trump, Küba'da askeri adım gerektiren \"acil bir durum\" olmadığını ancak ülkenin silah ürettiğinin tespit edilmesi halinde bu ülkeye karşı askeri adım atılabileceğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-kubanin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabilecegini-soyledi/4168678",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T12:49:57+00:00",
+   "url": "/haber/trump-kuba-nin-silah-urettiginin-tespiti-halinde-askeri-mudahale-olabi-f3d3a9ce/"
   },
   {
    "id": "2d5a9fbb",
@@ -167,39 +255,6 @@
    "url": "/haber/x-te-begeni-sayilari-ana-akistan-kalkiyor-d19c222c/"
   },
   {
-   "id": "52303611",
-   "title": "Axios: Yapay zeka alanındaki yeni gelişmeler, kriptografi sistemlerinin ömrünü kısaltıyor",
-   "summary": "Yapay zeka alanındaki gelişmelerin, güvenlik sektöründe modern kriptografi sistemlerinin ömrünü kısalttığı ve güvenlik şirketlerinin bu sistemleri yenilemek için 6 aydan kısa süreleri olduğu öne sürüldü.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-omrunu-kisaltiyor/4168624",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T12:18:44+00:00",
-   "url": "/haber/axios-yapay-zeka-alanindaki-yeni-gelismeler-kriptografi-sistemlerinin-52303611/"
-  },
-  {
-   "id": "b0ae0125",
-   "title": "Ticaret Bakanı Bolat, \"Made in EU\" düzenlemesine ilişkin AK Parti milletvekillerini bilgilendirdi",
-   "summary": "Ticaret Bakanı Ömer Bolat, Avrupa Parlamentosu'nun (AP) \"Made in EU\" düzenlemesine ilişkin AK Parti milletvekillerini bilgilendirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ticaret-bakani-bolat-made-in-eu-duzenlemesine-iliskin-ak-parti-milletvekillerini-bilgilendirdi/4168609",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T12:14:21+00:00",
-   "url": "/haber/ticaret-bakani-bolat-made-in-eu-duzenlemesine-iliskin-ak-parti-milletv-b0ae0125/"
-  },
-  {
-   "id": "7ba133cd",
-   "title": "İsrail'in İran stratejisi: Ilımlılık değil, eş güdüm",
-   "summary": "Yeni stratejinin şifresi ılımlılık değil, ABD ile eş güdüm. 22 Aralık'ta Mar-a-Lago'da Trump'la yapılan ilk yüz yüze görüşme de buna işaret etti, masadan bir saldırı takvimi değil ortak bir strateji ekibi kurma kararı…",
-   "link": "https://www.aa.com.tr/tr/analiz/israilin-iran-stratejisi-ilimlilik-degil-es-gudum/4168597",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T12:10:54+00:00",
-   "url": "/haber/israil-in-iran-stratejisi-ilimlilik-degil-es-gudum-7ba133cd/"
-  },
-  {
    "id": "4d29d339",
    "title": "Casper Excalibur G870 İncelemesi: Bütçe Dostu Oyun Laptopu",
    "summary": "Casper Excalibur G870; Core 7 230H, RTX 3050 ve 165 Hz ekranlı giriş sürümüyle 58.554 TL'den başlıyor. Hangi sürüm kime uygun, fiyatlarıyla anlattık.",
@@ -231,17 +286,6 @@
    "category": "teknoloji",
    "date": "2026-12-23T12:10:23+00:00",
    "url": "/haber/casper-excalibur-23-8-flat-inceleme-200-hz-oyun-monitoru-286399c1/"
-  },
-  {
-   "id": "a2f29b54",
-   "title": "Dışişleri Bakanı Fidan, eski KKTC Başbakanı Üstel ile Ankara'da bir araya geldi",
-   "summary": "Dışişleri Bakanı Hakan Fidan, eski Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) Başbakanı Ünal Üstel ile Ankara'da görüştü.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi/4168591",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T12:07:51+00:00",
-   "url": "/haber/disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankara-da-bir-ara-a2f29b54/"
   },
   {
    "id": "e13aad79",
@@ -805,17 +849,6 @@
    "url": "/haber/hamilelik-test-cubugunda-gta-6-calistirildi-d82a0782/"
   },
   {
-   "id": "d194ee0d",
-   "title": "Türkiye ile İngiltere elektrikli araç kuralını esnetti",
-   "summary": "Elektrikli araç ve batarya üreticileri, 2027'de başlayan menşe kurallarına uyumu 2029 sonuna kadar muhasebesel ayrımla gösterebilecek. Türkiye'de iç hukuka aktarım için yönetmelik çalışması sürüyor.",
-   "link": "https://shiftdelete.net/turkiye-ingiltere-sta-elektrikli-arac-mense-kurali",
-   "image": "https://ares.shiftdelete.net/2023/12/odmd-aciklama-elektrikli-araclar-tebligi-sasirtti.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-23T08:49:17+00:00",
-   "url": "/haber/turkiye-ile-ingiltere-elektrikli-arac-kuralini-esnetti-d194ee0d/"
-  },
-  {
    "id": "ff8f6338",
    "title": "Motorola’nın kolye gibi takılan kameralı yapay zeka cihazı “Moto AI Pin” sızdırıldı",
    "summary": "MIXED, Motorola’nın Moto AI Pin adını verdiği kolye gibi takılabilen ya da kıyafetlere tutturulabilen kameralı yapay zeka cihazını tanıtım öncesinde sızdırdı. Siyah ve gümüş olmak üzere iki farklı renk seçeneği bulunan…",
@@ -825,17 +858,6 @@
    "category": "teknoloji",
    "date": "2026-12-23T08:45:07+00:00",
    "url": "/haber/motorola-nin-kolye-gibi-takilan-kamerali-yapay-zeka-cihazi-moto-ai-pin-ff8f6338/"
-  },
-  {
-   "id": "0ba55feb",
-   "title": "Huawei MatePad Air Z Türkiye fiyatı belli oldu",
-   "summary": "12 inç ekranlı, 10.100 mAh pilli tablet iki depolama seçeneğiyle satışta. Ön satışta klavye kutudan çıkıyor, 1 yıllık WPS AI aboneliği de hediye ediliyor.",
-   "link": "https://shiftdelete.net/huawei-matepad-air-z-turkiye-fiyati",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/huawei-matepad-air-z-kapak-2312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-23T08:37:32+00:00",
-   "url": "/haber/huawei-matepad-air-z-turkiye-fiyati-belli-oldu-0ba55feb/"
   },
   {
    "id": "785f9b8a",
@@ -891,17 +913,6 @@
    "category": "gundem",
    "date": "2026-12-23T08:13:02+00:00",
    "url": "/haber/kuresel-veri-merkezi-sogutma-pazarinda-2033-buyume-ongorusu-37-62-mily-76852000/"
-  },
-  {
-   "id": "66af6b44",
-   "title": "WWW'nin arkasındaki kuruluş W3C hacklendi",
-   "summary": "W3C, HTML doğrulama aracındaki kritik güvenlik açığı üzerinden siber saldırıya uğradı. Saldırganlar kullanıcıların bilgilerini ele geçirdi, kuruluş tüm kullanıcı parolalarını sıfırladı.",
-   "link": "https://www.donanimhaber.com/www-nin-arkasindaki-kurulus-w3c-hacklendi--214545",
-   "image": "https://www.donanimhaber.com/images/images/haber/214545/1200x675www-nin-arkasindaki-kurulus-w3c-hacklendi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-23T08:12:00+00:00",
-   "url": "/haber/www-nin-arkasindaki-kurulus-w3c-hacklendi-66af6b44/"
   },
   {
    "id": "6a44e3a2",
@@ -1058,6 +1069,17 @@
    "url": "/haber/alkollu-scooter-surucusu-alkolmetreyi-uflelememek-icin-direndi-astimim-42ce02dd/"
   },
   {
+   "id": "aa88a1d3",
+   "title": "Yapay zeka destekli kodlama asistanı Devin, iPhone ve iPad’e geldi",
+   "summary": "Cognition, yapay zeka destekli kodlama asistanı Devin’i iPhone ve iPad’e getirdi. Geliştiriciler artık bir kodlama oturumu telefonlarından ya da tabletlerinden başlatabiliyor, Devin’in müdahalelerine ihtiyaç duyduğu…",
+   "link": "https://www.log.com.tr/yapay-zeka-destekli-kodlama-asistani-devin-iphone-ve-ipade-geldi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-23_09-22-02_jwpSO-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-23T06:30:51+00:00",
+   "url": "/haber/yapay-zeka-destekli-kodlama-asistani-devin-iphone-ve-ipad-e-geldi-aa88a1d3/"
+  },
+  {
    "id": "4b40a03b",
    "title": "Meteoroloji tarih verdi. Yalancı bahar sona eriyor, yağış ve soğuk hava geri geliyor",
    "summary": "Bir haftadır etkili olan yalancı bahar yurdu terk ediyor. Cuma gününden itibaren sıcaklık yaklaşık 7-9 derece düşecek ve kuvvetli sağanak yağışlar etkili olacak.",
@@ -1078,28 +1100,6 @@
    "category": "gundem",
    "date": "2026-12-23T06:08:00+00:00",
    "url": "/haber/turk-diplomasi-tarihi-sergisi-millet-kutuphenesi-nde-acildi-5eeb052a/"
-  },
-  {
-   "id": "115bda74",
-   "title": "AK Parti'nin acı kaybı | Cumhurbaşkanı Erdoğan: Dava arkadaşımın vefatından teessür duydum",
-   "summary": "AK Parti'nin kurucularından Reşat Sözen yaşamını yitirdi. Taziye mesajı yayımlayan Cumhurbaşkanı Recep Tayyip Erdoğan, \"Yol ve dava arkadaşım Reşat Sözen'in vefatından derin bir teessür duydum.\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/ak-partinin-aci-kaybi-cumhurbaskani-erdogan-dava-arkadasimin-vefatindan-teessur-duydum-1756824",
-   "image": "https://images.ntv.com.tr/images/ReşatSözen-865589(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-23T05:34:13+00:00",
-   "url": "/haber/ak-parti-nin-aci-kaybi-cumhurbaskani-erdogan-dava-arkadasimin-vefatind-115bda74/"
-  },
-  {
-   "id": "9f520ba0",
-   "title": "Ege Denizi'nde 4 büyüklüğünde deprem. İzmir'de de hissedildi",
-   "summary": "Ege Denizi'nde Yunanistan'ın Midilli Adası'nda saat 06.49'da 4 büyüklüğünde deprem meydana geldi. Sarsıntı İzmir'de de hissedildi.",
-   "link": "https://www.ntv.com.tr/turkiye/ege-denizinde-4-buyuklugunde-deprem-izmirde-de-hissedildi-1756818",
-   "image": "https://images.ntv.com.tr/images/IZMIR---EGE-DENIZINDE-4-BUYUKLUGUNDE-DE_1673161_497519-318204.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-23T04:51:39+00:00",
-   "url": "/haber/ege-denizi-nde-4-buyuklugunde-deprem-izmir-de-de-hissedildi-9f520ba0/"
   },
   {
    "id": "a1ad0ab8",
