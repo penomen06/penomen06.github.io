@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:31:10.886193+00:00",
+ "updated": "2026-12-23T03:01:18.704046+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-23T02:30:00+00:00",
+   "date": "2026-12-23T03:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "85a3c6aa",
+   "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
+   "summary": "Paribu siber saldırıya uğradı. Sıcak cüzdanlardan yaklaşık 12,89 milyon dolar değerinde kripto para çıkışı gerçekleşti. Paribu CEO'su Yasin Oral, kullanıcı varlıkları hakkında açıklama paylaştı.",
+   "link": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541",
+   "image": "https://www.donanimhaber.com/images/images/haber/214541/1200x675paribu-hacklendi-kullanici-varliklari-guvende-mi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-23T02:42:28+00:00",
+   "url": "/haber/paribu-hacklendi-kullanici-varliklari-guvende-mi-85a3c6aa/"
   },
   {
    "id": "35a8fa8f",
@@ -66,17 +77,6 @@
    "category": "gundem",
    "date": "2026-12-23T00:46:22+00:00",
    "url": "/haber/netanyahu-sonrasi-ilk-bulusma-trump-ve-eisenkot-un-gundeminde-neler-va-ac4e9b0c/"
-  },
-  {
-   "id": "85a3c6aa",
-   "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
-   "summary": "Paribu siber saldırıya uğradı. Sıcak cüzdanlardan yaklaşık 12,89 milyon dolar değerinde kripto para çıkışı gerçekleşti. Paribu CEO'su Yasin Oral, kullanıcı varlıkları hakkında açıklama paylaştı.",
-   "link": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541",
-   "image": "https://www.donanimhaber.com/images/images/haber/214541/1200x675paribu-hacklendi-kullanici-varliklari-guvende-mi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-23T00:44:17+00:00",
-   "url": "/haber/paribu-hacklendi-kullanici-varliklari-guvende-mi-85a3c6aa/"
   },
   {
    "id": "3e6a6f9d",
