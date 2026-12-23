@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:01:28.078868+00:00",
+ "updated": "2026-12-23T00:31:00.334010+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-23T00:00:00+00:00",
+   "date": "2026-12-23T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "14803ed7",
+   "title": "'Casusluk' davasında dördüncü duruşma bugün",
+   "summary": "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun \"siyasal casusluk\" suçlamasıyla yargılandığı davada dördüncü duruşma bugün görülecek",
+   "link": "https://www.bbc.com/turkce/articles/c8r44xdk09eqo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4413/live/992d6b20-fe52-11f1-912d-07df3ec805f9.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-23T00:24:08+00:00",
+   "url": "/haber/casusluk-davasinda-dorduncu-durusma-bugun-14803ed7/"
+  },
+  {
+   "id": "a9ead57f",
+   "title": "Yemen'deki Taiz Valiliği: Husiler, Kızılhaç'a ait ilaç yüklü tırların kente girişini engelledi",
+   "summary": "Yemen'in güneybatısındaki Taiz vilayeti yerel yönetimi, Husilerin Uluslararası Kızılhaç Komitesi (ICRC) tarafından gönderilen tıbbi malzeme yüklü 6 tırın kentteki hastanelere ulaşmasını engellediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T00:15:04+00:00",
+   "url": "/haber/yemen-deki-taiz-valiligi-husiler-kizilhac-a-ait-ilac-yuklu-tirlarin-ke-a9ead57f/"
+  },
+  {
+   "id": "2b83f229",
+   "title": "Kaza mı, Rusya'nın saldırısı mı? Sırbistan'daki patlayıcı fabrikasında yaşanan faciaya ilişkin teoriler",
+   "summary": "Sırbistan'da en az 16 kişinin hayatını kaybettiği patlayıcı fabrikasındaki patlamanın nedeni araştırılırken, Batı'da bazı çevreler olayın arkasında Rusya'nın olabileceğini düşünüyor.",
+   "link": "https://www.bbc.com/turkce/articles/cwj0041gm7g3o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58c6/live/3fd9f0f0-f891-11f1-8c6e-a14b8e065084.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-23T00:12:51+00:00",
+   "url": "/haber/kaza-mi-rusya-nin-saldirisi-mi-sirbistan-daki-patlayici-fabrikasinda-y-2b83f229/"
+  },
+  {
+   "id": "2286216b",
+   "title": "Canavarlar, tabutlar ve iç çamaşırları: Sizi şaşırtabilecek Noel ve yılbaşı gelenekleri",
+   "summary": "Tayland'da tabuta girmekten Türkiye'de nar kırmaya, İspanya'da un savaşlarından Meksika'da renkli iç çamaşırları giymeye, dünyanın dört bir yanındaki sıra dışı Noel ve yılbaşı geleneklerini derledik",
+   "link": "https://www.bbc.com/turkce/articles/cwvgg3rl7ng5o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/08bb/live/bc9afb60-fe23-11f1-8a12-ff4890b186c7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-23T00:06:49+00:00",
+   "url": "/haber/canavarlar-tabutlar-ve-ic-camasirlari-sizi-sasirtabilecek-noel-ve-yilb-2286216b/"
   },
   {
    "id": "d426f52a",
@@ -22,6 +66,17 @@
    "category": "gundem",
    "date": "2026-12-22T23:52:10+00:00",
    "url": "/haber/yeni-asgari-ucret-36-bin-521-lira-oldu-d426f52a/"
+  },
+  {
+   "id": "ec05725f",
+   "title": "Irak Başbakanı Zeydi: Ülkenin egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyecek",
+   "summary": "Irak Başbakanı Ali ez-Zeydi, Irak’ın egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyeceğini ve ülke topraklarının hesaplaşma sahası olarak kullanılmasına izin verilmeyeceğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek/4167943",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-22T23:49:07+00:00",
+   "url": "/haber/irak-basbakani-zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-ec05725f/"
   },
   {
    "id": "c5c3e663",
@@ -165,28 +220,6 @@
    "category": "gundem",
    "date": "2026-12-22T21:44:12+00:00",
    "url": "/haber/yuksekogretim-kurulu-uyeliklerine-4-yeni-isim-secildi-971b39c5/"
-  },
-  {
-   "id": "17a1214c",
-   "title": "İsrail, Lübnan'ın güneyinde Bint Cübeyl'i bombaladı, Nebatiye'de 2 evi İHA'larla hedef aldı",
-   "summary": "İsrail ordusu, Lübnan'ın güneyindeki ihlallerini sürdürerek Bint Cübeyl kentine bağlı Beraşit beldesinin çevresini bombaladı, Nebatiye kentinde ise 2 evi 4 insansız hava aracıyla (İHA) hedef aldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-nebatiyede-2-evi-ihalarla-hedef-aldi/4167882",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T21:32:40+00:00",
-   "url": "/haber/israil-lubnan-in-guneyinde-bint-cubeyl-i-bombaladi-nebatiye-de-2-evi-i-17a1214c/"
-  },
-  {
-   "id": "3915f557",
-   "title": "YÖK Üyeliklerine Seçme Kararı Resmi Gazete'de",
-   "summary": "Yükseköğretim Kurulu (YÖK) Üyeliklerine Seçme Kararı, Resmi Gazete'de yayımlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/yok-uyeliklerine-secme-karari-resmi-gazetede/4167881",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T21:32:35+00:00",
-   "url": "/haber/yok-uyeliklerine-secme-karari-resmi-gazete-de-3915f557/"
   },
   {
    "id": "67f43fbb",
@@ -561,17 +594,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T16:38:37+00:00",
    "url": "/haber/dungeon-clawler-epic-games-te-ucretsiz-oldu-dbaf227e/"
-  },
-  {
-   "id": "93ea444a",
-   "title": "Maradona'nın ölümüne ilişkin davada sağlık ekibinden altı kişi suçlu bulundu",
-   "summary": "Mahkeme, Maradona'nın 2020'deki ölümünden dolayı sağlık ekibinin altı üyesini cezai olarak sorumlu buldu.",
-   "link": "https://www.bbc.com/turkce/articles/cq7881mx3z17o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-22T16:18:03+00:00",
-   "url": "/haber/maradona-nin-olumune-iliskin-davada-saglik-ekibinden-alti-kisi-suclu-b-93ea444a/"
   },
   {
    "id": "4607804c",
@@ -1190,17 +1212,6 @@
    "url": "/haber/abd-kongresi-nin-onayladigi-dogu-akdeniz-yasasi-nda-turkiye-ye-yer-ver-1c21cffb/"
   },
   {
-   "id": "5ed11c47",
-   "title": "Avrupa kraliyet ailelerinin bu yılki noel kartlarında hangi fotoğraflar kullanıldı?",
-   "summary": "Bu yılki kraliyet Noel kartları arasında arkadaşlık bileklikleri, evcil hayvanlar ve İskandinav kara polisiyelerini andıran görüntüler var.",
-   "link": "https://www.bbc.com/turkce/articles/cmewwlppelvzo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4331/live/31cb07d0-fd26-11f1-83aa-1be806eb3ef7.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-21T13:55:32+00:00",
-   "url": "/haber/avrupa-kraliyet-ailelerinin-bu-yilki-noel-kartlarinda-hangi-fotografla-5ed11c47/"
-  },
-  {
    "id": "2adc8586",
    "title": "Ermenistan Başbakanı Paşinyan sosyal medyada nasıl fenomen oldu?",
    "summary": "Nikol Paşinyan, ABD'nin Miami kentinde düzenlenen G20 Zirvesi'nde sosyal medya hesabında kaldığı otel odasının videosundan dünya liderleriyle sohbet anlarına, paylaştığı çok sayıda içerikle gündem oldu.",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-20T15:58:20+00:00",
    "url": "/haber/davet-ten-la-bola-negra-ya-2026-nin-en-iyi-26-filmi-74c88904/"
-  },
-  {
-   "id": "54698041",
-   "title": "Vücudunuzda başka insanların hücrelerini taşıyor olabilirsiniz",
-   "summary": "Pek çoğumuz vücudumuzda annemizin, büyükannemizin, kardeşlerimizin ve \"kayıp ikizlerimizin\" hücrelerini taşıyoruz, ve bu hücreler sağlığımıza ciddi bir biçimde etki ediyor.",
-   "link": "https://www.bbc.com/turkce/articles/ck9q8r5z21w5o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/78e5/live/0aca2f30-f7e5-11f1-8195-9b194497d3ab.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-20T07:38:39+00:00",
-   "url": "/haber/vucudunuzda-baska-insanlarin-hucrelerini-tasiyor-olabilirsiniz-54698041/"
   }
  ]
 }
