@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:01:14.589703+00:00",
+ "updated": "2026-12-23T09:02:57.154561+00:00",
  "items": [
   {
    "id": "784b3838",
@@ -145,17 +145,6 @@
    "url": "/haber/buzdolabini-her-gun-aciyoruz-ama-bu-gozle-bakmiyoruz-if-tasarim-odullu-fd46c246/"
   },
   {
-   "id": "46fb8766",
-   "title": "Konya'da kısmen çöken binada can kaybı 3'e yükseldi",
-   "summary": "Sağlık Bakanı Kemal Memişoğlu, Konya'da kısmen çöken binada hayatını kaybeden kişi sayısının 3'e yükseldiğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/konyada-kismen-coken-binada-can-kaybi-3e-yukseldi/4168182",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T08:33:06+00:00",
-   "url": "/haber/konya-da-kismen-coken-binada-can-kaybi-3-e-yukseldi-46fb8766/"
-  },
-  {
    "id": "ae2277f5",
    "title": "Toyota katı hal bataryalarda seri üretime hazırlanıyor: 1.200 km menzil hedefi",
    "summary": "Toyota, tamamen katı hal batarya teknolojisinde önemli bir aşamayı geride bıraktı. Şirket, 1.200 kilometreye kadar menzil hedefleyen yeni bataryalarını 2027-2028 döneminde piyasaya sunmayı planlıyor.",
@@ -222,17 +211,6 @@
    "url": "/haber/guney-kore-de-insan-katkisinin-agirlikli-oldugu-yapay-zeka-destekli-sa-17308461/"
   },
   {
-   "id": "3d25e064",
-   "title": "Türkiye ile Gürcistan ekonomik işbirliğini bölgesel fırsatlarla güçlendiriyor",
-   "summary": "Türkiye ile Gürcistan arasındaki ekonomik ilişkiler, ticaretin yanı sıra çeşitli alanlardaki işbirlikleriyle derinleşirken küresel tedarik zincirlerinin yeniden şekillenmesi iki ülkenin bölgesel ticaretteki stratejik…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclendiriyor/4168162",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T08:19:58+00:00",
-   "url": "/haber/turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclen-3d25e064/"
-  },
-  {
    "id": "a734f8a5",
    "title": "Tesla Powershare Türkiye'de kullanıma sunuldu",
    "summary": "Yeni Model Y artık aracın bataryasındaki enerjiyle ısıtıcı, elektrikli bisiklet ve el aletlerini çalıştırabiliyor. Gerekli adaptör Tesla Service Center'dan sipariş ediliyor.",
@@ -253,6 +231,17 @@
    "category": "gundem",
    "date": "2026-12-23T08:15:41+00:00",
    "url": "/haber/super-lig-de-altin-yedeklerden-79-gol-7d52d94f/"
+  },
+  {
+   "id": "4ea2ddb0",
+   "title": "Türkiye'nin Los Angeles 2028 Olimpiyatları hedefi \"ilk 20\"",
+   "summary": "Paris 2024 Olimpiyat Oyunları'nı 8 madalya ile 64. sırada bitiren Türkiye, Los Angeles 2028 Olimpiyat Oyunları'nda madalya sıralamasında \"ilk 20'yi\" hedefliyor.",
+   "link": "https://www.aa.com.tr/tr/spor/turkiyenin-los-angeles-2028-olimpiyatlari-hedefi-ilk-20/4168152",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T08:15:36+00:00",
+   "url": "/haber/turkiye-nin-los-angeles-2028-olimpiyatlari-hedefi-ilk-20-4ea2ddb0/"
   },
   {
    "id": "78caf29e",
@@ -277,17 +266,6 @@
    "url": "/haber/www-nin-arkasindaki-kurulus-w3c-hacklendi-66af6b44/"
   },
   {
-   "id": "e30e035d",
-   "title": "Türk savunma sanayisinin teknoloji birikimi \"hayat kurtaran\" ürünlere dönüşüyor",
-   "summary": "Türkiye'nin savunma sanayisinde kazandığı teknolojik kabiliyetler, hastanelerin ameliyathanelerinden kent meydanlarına, acil sağlık hizmetlerinden nörolojik hastalıkların teşhisine yönelik araştırmalara kadar geniş bir…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turk-savunma-sanayisinin-teknoloji-birikimi-hayat-kurtaran-urunlere-donusuyor/4168138",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T08:11:35+00:00",
-   "url": "/haber/turk-savunma-sanayisinin-teknoloji-birikimi-hayat-kurtaran-urunlere-do-e30e035d/"
-  },
-  {
    "id": "fadb6f58",
    "title": "Fiberport, Yapay Zekayı İşletmelerin Günlük İşlerine Taşıyor",
    "summary": "1999’a uzanan teknoloji deneyimini yazılım ürünleri ve kuruma özel projelerle sürdüren Fiberport; teknik servis, işletme yönetimi, e-ticaret, mali müşavirlik ve müşteri iletişiminde kullanılan çözümler geliştiriyor.…",
@@ -297,6 +275,17 @@
    "category": "teknoloji",
    "date": "2026-12-23T08:10:56+00:00",
    "url": "/haber/fiberport-yapay-zekayi-isletmelerin-gunluk-islerine-tasiyor-fadb6f58/"
+  },
+  {
+   "id": "d36db92c",
+   "title": "Yapımcı Selman Ecirli yapay zekanın sinema sektöründeki dönüşümünü değerlendirdi:",
+   "summary": "UNITY Production kurucu ortağı, yapımcı ve yönetmen Selman Ecirli, yapay zekanın sinema sektöründeki üretim süreçlerini dönüştürdüğünü belirterek bu dönemi \"mümkün çağı\" olarak tanımladığını söyledi.",
+   "link": "https://www.aa.com.tr/tr/kultur/yapimci-selman-ecirli-yapay-zekanin-sinema-sektorundeki-donusumunu-degerlendirdi/4168137",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T08:10:47+00:00",
+   "url": "/haber/yapimci-selman-ecirli-yapay-zekanin-sinema-sektorundeki-donusumunu-deg-d36db92c/"
   },
   {
    "id": "f5c92f48",
@@ -319,6 +308,17 @@
    "category": "gundem",
    "date": "2026-12-23T08:07:07+00:00",
    "url": "/haber/milyonlarca-turisti-agirlayan-antalya-yilbasina-hazir-55f82b3a/"
+  },
+  {
+   "id": "583c094f",
+   "title": "Mardin merkezli yasa dışı bahis operasyonunda yakalanan 83 şüpheli tutuklandı",
+   "summary": "Mardin merkezli 3 ilde düzenlenen yasa dışı bahis operasyonunda gözaltına alınan 98 şüpheliden 83'ü tutuklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/mardin-merkezli-yasa-disi-bahis-operasyonunda-yakalanan-83-supheli-tutuklandi/4168117",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T08:04:27+00:00",
+   "url": "/haber/mardin-merkezli-yasa-disi-bahis-operasyonunda-yakalanan-83-supheli-tut-583c094f/"
   },
   {
    "id": "a627923b",
