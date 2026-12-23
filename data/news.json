@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:12:14.762773+00:00",
+ "updated": "2026-12-23T02:31:10.886193+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-23T02:00:00+00:00",
+   "date": "2026-12-23T02:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "35a8fa8f",
+   "title": "Clint Eastwood 96 yaşında hayatını kaybetti",
+   "summary": "Oscar ödüllü yönetmen ve oyuncu Clint Eastwood 96 yaşında hayatını kaybetti",
+   "link": "https://www.bbc.com/turkce/articles/cr3wwplgvz11o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/25b8/live/31afd900-fe76-11f1-b47d-9fa1cadb0892.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-23T02:19:51+00:00",
+   "url": "/haber/clint-eastwood-96-yasinda-hayatini-kaybetti-35a8fa8f/"
   },
   {
    "id": "88c87f90",
@@ -979,17 +990,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T12:05:16+00:00",
    "url": "/haber/ferrari-80-yil-donumune-ozel-yeni-logosunu-tanitti-4352d07d/"
-  },
-  {
-   "id": "8e2146f6",
-   "title": "Konya'da güçlendirme çalışması yapılan binadaki çökmede can kaybı 2'ye çıktı",
-   "summary": "Konya'da altı katlı binadaki çökme sonucu toplam 11 kişi enkazdan çıkarılırken, aranan bir kişinin daha cenazesine ulaşılmasıyla can kaybı ikiye çıktı.",
-   "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a650/live/05d1a4d0-fdd6-11f1-be90-457fe4aa6050.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-22T11:54:54+00:00",
-   "url": "/haber/konya-da-guclendirme-calismasi-yapilan-binadaki-cokmede-can-kaybi-2-ye-8e2146f6/"
   },
   {
    "id": "653352d1",
