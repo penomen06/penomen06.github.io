@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:01:32.141565+00:00",
+ "updated": "2026-12-23T05:31:05.582195+00:00",
  "items": [
   {
    "id": "9b9fba92",
@@ -9,8 +9,63 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-23T05:00:00+00:00",
+   "date": "2026-12-23T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-9b9fba92/"
+  },
+  {
+   "id": "28aebbb1",
+   "title": "Envanterdeki KIZILELMA sayısı 5'e yükseldi: 2 yeni uçak daha teslim edildi",
+   "summary": "",
+   "link": "https://shiftdelete.net/envanterdeki-kizilelma-sayisi-5-e-yukseldi-2-yeni-ucak-daha-teslim-edildi",
+   "image": "https://shiftdelete.net/static/img/content/26-12/23/5_kizilelma_envanterde_2026_12_22-1.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T05:29:35+00:00",
+   "url": "/haber/envanterdeki-kizilelma-sayisi-5-e-yukseldi-2-yeni-ucak-daha-teslim-edi-28aebbb1/"
+  },
+  {
+   "id": "38da935d",
+   "title": "LG Google otomotiv iş birliğini büyütüyor",
+   "summary": "LG Electronics, Google ile otomotiv yazılımları alanındaki ortaklığını genişletiyor. Gemini ve 3D görüntü özellikleri test edilen teknolojiler CES 2027'de otomobil üreticilerine tanıtılacak.",
+   "link": "https://shiftdelete.net/lg-google-otomotiv-yazilim-is-birligi-ces-2027",
+   "image": "https://shiftdelete.net/static/img/content/26-12/23/vs-common-2026-banner-lg-google-automotive-software-collaboration-kv-desktoppng.jpeg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T05:25:01+00:00",
+   "url": "/haber/lg-google-otomotiv-is-birligini-buyutuyor-38da935d/"
+  },
+  {
+   "id": "c043d659",
+   "title": "Cumhurbaşkanı Erdoğan'dan vefat eden Reşat Sözen için başsağlığı mesajı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti'nin Yalova teşkilatı kurucularından Reşat Sözen için başsağlığı mesajı yayımladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-vefat-eden-resat-sozen-icin-bassagligi-mesaji/4167969",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T05:23:04+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-dan-vefat-eden-resat-sozen-icin-bassagligi-mesaj-c043d659/"
+  },
+  {
+   "id": "76b415be",
+   "title": "Vodafone, Türkiye'de 20 yılı geride bıraktı, yatırımı 630 milyar lirayı aştı",
+   "summary": "Türkiye’deki 20. yılını kutlayan Vodafone, Cumhuriyet tarihinin en büyük uluslararası doğrudan yatırımcılarından biri olarak ekonomiye katkısını artırarak sürdürüyor.",
+   "link": "https://www.ntv.com.tr/turkiye/vodafone-turkiyede-20-yili-geride-birakti-yatirimi-630-milyar-lirayi-asti-1756820",
+   "image": "https://images.ntv.com.tr/images/WhatsAppImage2026-12-23at08.00.34-303841(2).jpeg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-23T05:12:10+00:00",
+   "url": "/haber/vodafone-turkiye-de-20-yili-geride-birakti-yatirimi-630-milyar-lirayi-76b415be/"
+  },
+  {
+   "id": "3699744f",
+   "title": "Take-Two GTA 6 PC portu Vodka'yı kaldırttı",
+   "summary": "Take-Two'nun telif bildirimi yalnızca GTA 6 PC portu Vodka'yı değil, sızdırılan oyun için hazırlanan çok oyunculu altyapıları da kapsıyor. Oyunun resmi bir PC sürümü ise hala yok.",
+   "link": "https://shiftdelete.net/take-two-gta-6-pc-portu-vodka-github-dmca",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/gta-6-take-two-vodka-pc-portu-kapak-2312.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-23T05:09:07+00:00",
+   "url": "/haber/take-two-gta-6-pc-portu-vodka-yi-kaldirtti-3699744f/"
   },
   {
    "id": "9f520ba0",
@@ -409,17 +464,6 @@
    "url": "/haber/trump-a-gore-netanyahu-eisenkot-hukumetini-sabote-etmeye-calisiyor-c4cd41d2/"
   },
   {
-   "id": "6d1150e3",
-   "title": "İsrail askerleri, işgal altındaki Batı Şeria'ya düzenlediği baskında bir çocuğu öldürdü",
-   "summary": "İsrail askerlerinin, işgal altındaki Batı Şeria'nın Tubas kentine düzenlediği baskında 1 çocuğu öldürüp naaşını alıkoyduğu, 6 kişiyi yaraladığı belirtildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-askerleri-isgal-altindaki-bati-seriaya-duzenledigi-baskinda-bir-cocugu-oldurdu/4167874",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-22T21:13:05+00:00",
-   "url": "/haber/israil-askerleri-isgal-altindaki-bati-seria-ya-duzenledigi-baskinda-bi-6d1150e3/"
-  },
-  {
    "id": "dee15fbf",
    "title": "Lübnan'da Hükümet Sarayı çevresinde Hizbullah destekçileri ile güvenlik güçleri arasında olaylar çıktı",
    "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararına karşı başlatılan gösterilerin 22. gününde, Beyrut'taki Hükümet Sarayı çevresinde bir kez daha gerginlik yaşandı.",
@@ -717,39 +761,6 @@
    "url": "/haber/yapay-zeka-gundemini-konustuk-chatgpt-skydive-ve-siri-ai-21d642d8/"
   },
   {
-   "id": "5caa5a8e",
-   "title": "GTA 6 Steam Deck'te çalıştırıldı",
-   "summary": "Sızdırılan konsol dosyalarına dayanan PengVIn projesi, oyunu Valve'ın el konsolunda düşük ayarlarla açmayı başardı. Take-Two ise bu tür projelere karşı telif bildirimleri gönderiyor.",
-   "link": "https://shiftdelete.net/gta-6-steam-deck-te-calistirildi-pengvin",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/gta-6-steam-deck-kapak-2212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T16:38:57+00:00",
-   "url": "/haber/gta-6-steam-deck-te-calistirildi-5caa5a8e/"
-  },
-  {
-   "id": "dbaf227e",
-   "title": "Dungeon Clawler Epic Games'te ücretsiz oldu",
-   "summary": "Pençe makinesini roguelike deste kurmayla birleştiren Dungeon Clawler, Epic Games Store'un yıl sonu gizemli oyun kampanyasında 24 saatliğine ücretsiz. Oyun Türkçe dil desteği de sunuyor.",
-   "link": "https://shiftdelete.net/dungeon-clawler-epic-games-ucretsiz",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/22/dungeon-clawler-epic-games-ucretsiz-2212.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T16:38:37+00:00",
-   "url": "/haber/dungeon-clawler-epic-games-te-ucretsiz-oldu-dbaf227e/"
-  },
-  {
-   "id": "4607804c",
-   "title": "TikTok Türkiye ekonomisine nasıl katkı sağladı?",
-   "summary": "Politika Analiz Laboratuvarı'nın TikTok sponsorluğunda hazırladığı rapor, platformun 2025'te 33.090 tam zamanlı işe eşdeğer istihdamı desteklediğini ve 4,6 milyon turistin Türkiye kararını etkilediğini öne sürüyor.",
-   "link": "https://shiftdelete.net/tiktok-turkiye-ekonomik-etki-raporu",
-   "image": "https://ares.shiftdelete.net/2023/10/tiktok-maksimum-video-suresi-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-22T16:12:01+00:00",
-   "url": "/haber/tiktok-turkiye-ekonomisine-nasil-katki-sagladi-4607804c/"
-  },
-  {
    "id": "63c419b4",
    "title": "BM genel sekreterliği seçiminde çıkmaz: Türkiye'nin adayına destek ne düzeyde?",
    "summary": "Birleşmiş Milletler (BM), görev süresi 31 Aralık 2026'da sona erecek Antonio Guterres'in yerine geçecek adaylar konusunda yaşanan anlaşmazlıklar nedeniyle yeni yıla genel sekretersiz girme ihtimaliyle karşı karşıya.",
@@ -792,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-22T15:10:07+00:00",
    "url": "/haber/kendi-uygulamalarinizi-kendiniz-kodladiginiz-sudan-ucuz-bir-telefon-ta-dcd32916/"
-  },
-  {
-   "id": "1019793b",
-   "title": "SelçukSports hakkında 3 yıla kadar hapis talebi",
-   "summary": "Süper Lig maçlarını kaçak olarak yayınladığı belirlenen ve \"Selçuksports\" olarak bilinen Selçuk Yılmaz hakkında 3 yıla kadar hapis talep edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/selcuksports-hakkinda-3-yila-kadar-hapis-talebi-1756781",
-   "image": "https://images.ntv.com.tr/images/selcuk-210821.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-22T15:06:33+00:00",
-   "url": "/haber/selcuksports-hakkinda-3-yila-kadar-hapis-talebi-1019793b/"
   },
   {
    "id": "8e813459",
