@@ -1,16 +1,181 @@
 {
- "updated": "2026-12-24T14:31:04.907788+00:00",
+ "updated": "2026-12-24T15:01:15.594812+00:00",
  "items": [
   {
    "id": "5cb218ba",
    "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
-   "summary": "Milli Muharip Uçak KAAN'ın P1 prototiği, bugün ilk uçuşunu başarıyla gerçekleştirdi.",
+   "summary": "Milli Muharip Uçak KAAN'ın P1 prototipi, bugün ilk uçuşunu başarıyla gerçekleştirdi.",
    "link": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
-   "image": "https://images.ntv.com.tr/images/mainart-son-dakika-haber-520714.jpg",
+   "image": "https://images.ntv.com.tr/images/kaan1-3-518045.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T14:29:29+00:00",
+   "date": "2026-12-24T14:54:53+00:00",
    "url": "/haber/kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-5cb218ba/"
+  },
+  {
+   "id": "abeb9389",
+   "title": "Dışişleri Bakanı Fidan, Ankara'da Irak ile su alanındaki işbirliğine ilişkin toplantıya başkanlık yaptı",
+   "summary": "Bakan Fidan, \"Su Alanında İşbirliğine İlişkin Çerçeve Anlaşma Kapsamındaki Projelerin Finansmanı için Mekanizma\"nın hayata geçirilmesine yönelik toplantıya, Irak Enerji İşlerinden Sorumlu Başbakan Yardımcısı Mendelavi…",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-ankarada-irak-ile-su-alanindaki-isbirligine-iliskin-toplantiya-baskanlik-yapti/4170169",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:50:21+00:00",
+   "url": "/haber/disisleri-bakani-fidan-ankara-da-irak-ile-su-alanindaki-isbirligine-il-abeb9389/"
+  },
+  {
+   "id": "e55af589",
+   "title": "Kameralı AirPods Pro, amiral gemisi olacak",
+   "summary": "Düşük çözünürlüklü kameralar fotoğraf ya da video çekmeyecek. Siri bu kameralarla nesneleri tanıyıp yol tarifinde çevredeki işaretleri kullanabilecek.",
+   "link": "https://shiftdelete.net/kamerali-airpods-pro-apple-amiral-gemisi-yapay-zeka-cihazi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/kamerali-airpods-pro-kapak-2412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:49:22+00:00",
+   "url": "/haber/kamerali-airpods-pro-amiral-gemisi-olacak-e55af589/"
+  },
+  {
+   "id": "b5eaeb50",
+   "title": "Bakan Fidan, Ukrayna Dış İstihbarat Servisi Başkanı Umerov ile Ankara'da bir araya geldi",
+   "summary": "Dışişleri Bakanı Hakan Fidan, Ukrayna Dış İstihbarat Servisi Başkanı Rüstem Umerov ile Ankara'da görüştü.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-ankarada-bir-araya-geldi/4170166",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:47:56+00:00",
+   "url": "/haber/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-ankara-d-b5eaeb50/"
+  },
+  {
+   "id": "a2f5832d",
+   "title": "Akkuyu NGS'de fiziksel başlatma aşamasına geçiliyor: İlk elektrik 2027’de",
+   "summary": "Akkuyu NGS'nin ilk reaktöründe birkaç gün içinde fiziksel başlatma aşamasına geçilecek. Açıklamaya göre santralde ilk elektrik üretimi de 2027’de gerçekleşecek.",
+   "link": "https://www.donanimhaber.com/akkuyu-ngs-de-kritik-asamaya-geciliyor-ilk-elektrik-2027-de--214625",
+   "image": "https://www.donanimhaber.com/images/images/haber/214625/1200x675akkuyu-ngs-de-kritik-asamaya-geciliyor-ilk-elektrik-2027-de.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:45:00+00:00",
+   "url": "/haber/akkuyu-ngs-de-fiziksel-baslatma-asamasina-geciliyor-ilk-elektrik-2027-a2f5832d/"
+  },
+  {
+   "id": "c3480a0a",
+   "title": "Bakan Memişoğlu: Kızılcahamam'da 65 milyon metrekarelik alan \"Türkiye Sağlık Vadisi Endüstri Bölgesi\" ilan edildi",
+   "summary": "Sağlık Bakanı Kemal Memişoğlu, Ankara'nın Kızılcahamam ilçesinde 65 milyon metrekarelik alanın \"Türkiye Sağlık Vadisi Endüstri Bölgesi\" ilan edilerek, sağlık araştırmacılarına ve bilim insanlarına tahsis edildiğini…",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-memisoglu-kizilcahamamda-65-milyon-metrekarelik-alan-turkiye-saglik-vadisi-endustri-bolgesi-ilan-edildi/4170162",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:44:21+00:00",
+   "url": "/haber/bakan-memisoglu-kizilcahamam-da-65-milyon-metrekarelik-alan-turkiye-sa-c3480a0a/"
+  },
+  {
+   "id": "ae583df5",
+   "title": "Çin’de Radyasyonu %90 Azaltan Tomografi Cihazı Geliştirildi",
+   "summary": "Çinli Neusoft'un yeni BT tarayıcısı NeuViz P10, radyasyonu %90'a kadar azaltarak daha net tıbbi görüntüler sunuyor.",
+   "link": "https://www.webtekno.com/cin-radyasyonu-azaltan-tomografi-cihazi-h231203.html",
+   "image": "https://imgrosetta.webtekno.com/file/704533/704533-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:43:30+00:00",
+   "url": "/haber/cin-de-radyasyonu-90-azaltan-tomografi-cihazi-gelistirildi-ae583df5/"
+  },
+  {
+   "id": "abdb33be",
+   "title": "KAAN ilk test uçuşunu başarıyla gerçekleştirdi",
+   "summary": "",
+   "link": "https://shiftdelete.net/kaan-ilk-test-ucusunu-basariyla-gerceklestirdi",
+   "image": "https://shiftdelete.net/static/img/content/26-12/24/img-tai-tfx.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:42:51+00:00",
+   "url": "/haber/kaan-ilk-test-ucusunu-basariyla-gerceklestirdi-abdb33be/"
+  },
+  {
+   "id": "bb5df134",
+   "title": "Amazon, Tam 12 Tane Nükleer Reaktör Kuracak: İşte Sebebi",
+   "summary": "Amazon, yapay zekâ veri merkezlerinin büyüyen enerji krizini aşmak için 12 yeni nükleer reaktör kurmaya hazırlanıyor.",
+   "link": "https://www.webtekno.com/amazon-tam-12-tane-nukleer-reaktor-kuracak-h231193.html",
+   "image": "https://imgrosetta.webtekno.com/file/704410/704410-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:42:36+00:00",
+   "url": "/haber/amazon-tam-12-tane-nukleer-reaktor-kuracak-iste-sebebi-bb5df134/"
+  },
+  {
+   "id": "21050d7b",
+   "title": "iPhone Duo 2'nin Kamera Tasarımı Değişiyor: iPhone 18 Pro’ya Benzeyebilir!",
+   "summary": "Apple’ın 2027’de çıkması beklenen iPhone Duo 2 modelinde iPhone 18 Pro benzeri yeni bir kamera adası ve menteşe tasarımı test ediliyor.",
+   "link": "https://www.webtekno.com/iphone-duo-2-kamera-tasarimi-degisiyor-h231196.html",
+   "image": "https://imgrosetta.webtekno.com/file/704516/704516-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:42:22+00:00",
+   "url": "/haber/iphone-duo-2-nin-kamera-tasarimi-degisiyor-iphone-18-pro-ya-benzeyebil-21050d7b/"
+  },
+  {
+   "id": "a62801ca",
+   "title": "Tamiri Kolay 5 Otomatik Şanzıman",
+   "summary": "Tamiri kolay otomatik şanzımanlar hangileri? Otomatik şanzımanları tamir maliyeti ve dayanıklılık açısından inceliyoruz.",
+   "link": "https://www.webtekno.com/tamiri-kolay-otomatik-sanzimanlar-h231025.html",
+   "image": "https://imgrosetta.webtekno.com/file/704170/704170-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:41:25+00:00",
+   "url": "/haber/tamiri-kolay-5-otomatik-sanziman-a62801ca/"
+  },
+  {
+   "id": "69086457",
+   "title": "OpenAI, Kendi Fiziksel Mağazalarını Açmaya Hazırlanıyor: Maaşlar Dudak Uçuklattı…",
+   "summary": "OpenAI’ın kariyer sayfasındaki iki ilan, şirketin ilk yapay zekâ cihazını kullanıcılarla nasıl buluşturabileceğine dair ipuçları veriyor.",
+   "link": "https://www.webtekno.com/openai-fiziksel-magaza-maas-h231211.html",
+   "image": "https://imgrosetta.webtekno.com/file/704551/704551-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:40:43+00:00",
+   "url": "/haber/openai-kendi-fiziksel-magazalarini-acmaya-hazirlaniyor-maaslar-dudak-u-69086457/"
+  },
+  {
+   "id": "e61ad7ae",
+   "title": "iPhone Kullanıcılarının Siri’ye Tepkileri Çoğalıyor: Sebebine Eminiz Hak Vereceksiniz",
+   "summary": "Apple, günlük kota dolsa bile rutin Siri komutlarının çalışması gerektiğini belirtiyor. Buna rağmen bazı iPhone kullanıcıları, günlük işlerini aksatan uyarılardan kaçınmak için Klasik Siri’ye döndüklerini söylüyor.",
+   "link": "https://www.webtekno.com/iphone-siri-ai-gunluk-kullanim-siniri-tepkisi-h231206.html",
+   "image": "https://imgrosetta.webtekno.com/file/704542/704542-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-24T14:40:27+00:00",
+   "url": "/haber/iphone-kullanicilarinin-siri-ye-tepkileri-cogaliyor-sebebine-eminiz-ha-e61ad7ae/"
+  },
+  {
+   "id": "3d2d9128",
+   "title": "Türkiye'de üniversite öğrencisi sayısı 6 milyon 823 bin 773'e ulaştı",
+   "summary": "Türkiye'deki yükseköğretim öğrencilerinin sayısı 6 milyon 823 bin 773'e çıktı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiyede-universite-ogrencisi-sayisi-6-milyon-823-bin-773e-ulasti/4170155",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:37:24+00:00",
+   "url": "/haber/turkiye-de-universite-ogrencisi-sayisi-6-milyon-823-bin-773-e-ulasti-3d2d9128/"
+  },
+  {
+   "id": "86ff6127",
+   "title": "Gazeteci Tuğba Tekerek ve Kaos GL yöneticilerine ilk duruşmada tahliye",
+   "summary": "Gazeteci Tuğba Tekerek ve LGBTİ+ hakları alanında faaliyet gösteren Kaos GL derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşmasında tüm tutuklu sanıklar için tahliye kararı…",
+   "link": "https://www.bbc.com/turkce/articles/c6n00dq5ppxyo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae67/live/a44314c0-ff8c-11f1-b462-6bbda1ac84cb.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-24T14:34:04+00:00",
+   "url": "/haber/gazeteci-tugba-tekerek-ve-kaos-gl-yoneticilerine-ilk-durusmada-tahliye-86ff6127/"
+  },
+  {
+   "id": "f3f1a292",
+   "title": "Yunanistan'da bankalar arası ödeme sistemine siber saldırı düzenlendi",
+   "summary": "Yunanistan'da bankalar arası ödeme sistemini işleten DIAS şirketine, yapay zeka araçları kullanılarak düzenlenen siber saldırıda kişisel veriler çalındı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/yunanistanda-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi/4170146",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:31:56+00:00",
+   "url": "/haber/yunanistan-da-bankalar-arasi-odeme-sistemine-siber-saldiri-duzenlendi-f3f1a292/"
   },
   {
    "id": "6a49bd64",
@@ -28,7 +193,7 @@
    "title": "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi Açıldı! İşte Merkezin Sunduğu İmkanlar",
    "summary": "Halkbank, girişimcilik ekosistemini desteklemek amacıyla HUBrica Girişimcilik ve İnovasyon Merkezi'ni hizmete açtı. Merkez, girişimcileri yatırımcılar, mentorlar ve sektör temsilcileriyle bir araya getirmeyi hedefliyor.",
    "link": "https://shiftdelete.net/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi",
-   "image": "https://shiftdelete.net/static/img/content/26-12/24/whatsapp-image-2026-12-24-at-165836.jpeg",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/halkbank-hubrica-girisim-ussu-kapak.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-24T14:18:53+00:00",
@@ -321,17 +486,6 @@
    "url": "/haber/kutahya-porselen-musterilerinin-kisisel-bilgileri-ele-gecirildi-8ab92f76/"
   },
   {
-   "id": "10d73d0b",
-   "title": "Yunanistan'da bir haftada Kovid-19 ve grip nedeniyle 33 kişi hayatını kaybetti",
-   "summary": "Yunanistan'da bir haftada Kovid-19 ve grip nedeniyle 33 kişinin hayatını kaybettiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-bir-haftada-kovid-19-ve-grip-nedeniyle-33-kisi-hayatini-kaybetti/4170071",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:31:13+00:00",
-   "url": "/haber/yunanistan-da-bir-haftada-kovid-19-ve-grip-nedeniyle-33-kisi-hayatini-10d73d0b/"
-  },
-  {
    "id": "fed0ba00",
    "title": "İstanbul Beykent Üniversitesi öğrencilerinin ve hastalarının kişisel verileri ele geçirildi",
    "summary": "Kişisel Verileri Koruma Kurumu (KVKK) resmi sitesi üzerinden “İstanbul Beykent Üniversitesi” için veri ihlali bildirimi geçti. Bu konuda yapılan resmi açıklamada, “Veri sorumlusu sıfatını haiz İstanbul Beykent…",
@@ -343,17 +497,6 @@
    "url": "/haber/istanbul-beykent-universitesi-ogrencilerinin-ve-hastalarinin-kisisel-v-fed0ba00/"
   },
   {
-   "id": "468689db",
-   "title": "Fenerbahçeli futbolcu Aktürkoğlu, Mısır'da Gazzeli çocuklarla futbol oynadı",
-   "summary": "Fenerbahçeli futbolcu Kerem Aktürkoğlu, Mısır'ın başkenti Kahire'de Gazze Şeridi'nden gelen yaklaşık 100 Filistinli çocukla bir araya gelerek futbol oynadı.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahceli-futbolcu-akturkoglu-misirda-gazzeli-cocuklarla-futbol-oynadi/4170066",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:24:23+00:00",
-   "url": "/haber/fenerbahceli-futbolcu-akturkoglu-misir-da-gazzeli-cocuklarla-futbol-oy-468689db/"
-  },
-  {
    "id": "9a677079",
    "title": "LG webOS 27'nin yeni ana ekranı tanıtıldı: Arayüz değişiyor!",
    "summary": "LG, 2027 model akıllı televizyonlarında kullanacağı webOS 27 işletim sisteminin yeni ana ekranını duyurdu. Yenilenen arayüz, uygulamalar yerine içerikleri ve önerileri öne çıkarıyor.",
@@ -363,17 +506,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T13:22:00+00:00",
    "url": "/haber/lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor-9a677079/"
-  },
-  {
-   "id": "90cd5eca",
-   "title": "Singapur'da sağlık kuruluşunun sistemine siber saldırıda 1,1 milyon kişinin verileri ele geçirildi",
-   "summary": "Singapur'da sağlık hizmetleri sunan NHG Health'in sistemine yönelik siber saldırıda yaklaşık 1,1 milyon kişinin kişisel verilerine erişildiği, saldırının yapay zeka araçları kullanılarak yapılmış olabileceğinin…",
-   "link": "https://www.aa.com.tr/tr/dunya/singapurda-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-kisinin-verileri-ele-gecirildi/4170060",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:16:45+00:00",
-   "url": "/haber/singapur-da-saglik-kurulusunun-sistemine-siber-saldirida-1-1-milyon-ki-90cd5eca/"
   },
   {
    "id": "35f4a369",
@@ -409,17 +541,6 @@
    "url": "/haber/microsoft-windows-11-deki-fotograflar-uygulamasinin-galeri-bolumunu-bu-ba934459/"
   },
   {
-   "id": "97f1af03",
-   "title": "ABD Savunma Bakanı Hegseth, eşinin İsrailli milyarder Adelson ile ilişkilendirilmesine tepkili",
-   "summary": "ABD Savunma Bakanı Pete Hegseth, eşi Jennifer Hegseth'in, İsrailli milyarder Miriam Adelson ile ilişkilendirilmesine tepki göstererek, bu durumu \"utanmaz bir karalama\" olarak niteledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-esinin-israilli-milyarder-adelson-ile-iliskilendirilmesine-tepkili/4170043",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:07:03+00:00",
-   "url": "/haber/abd-savunma-bakani-hegseth-esinin-israilli-milyarder-adelson-ile-ilisk-97f1af03/"
-  },
-  {
    "id": "491e0dad",
    "title": "Meta artık Hollanda’da akıllı gözlük satışı gerçekleştiremeyecek",
    "summary": "Hollanda mahkemesi bugün Meta’nın ülkedeki akıllı gözlük satışlarını durdurmasına karar verdi. Mahkeme, şirketin çevredeki insanların gizliliğini koruyacak önlemleri almadığına ve akıllı gözlük kameralarının çektiği…",
@@ -451,17 +572,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T13:00:00+00:00",
    "url": "/haber/claude-artik-bazi-matematik-sorularini-yanitlamayi-reddediyor-7a8fc7ad/"
-  },
-  {
-   "id": "0532f21c",
-   "title": "Türk yapımı filmler 56. Uluslararası Rotterdam Film Festivali'ne seçildi",
-   "summary": "\"Festivaller İstanbul'da\" projesinde yer alan Türkiye yapımı \"Veha\" ve \"Zero\" filmleri, 56. Uluslararası Rotterdam Film Festivali'ne seçildi.",
-   "link": "https://www.aa.com.tr/tr/kultur/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivaline-secildi/4170030",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T12:54:51+00:00",
-   "url": "/haber/turk-yapimi-filmler-56-uluslararasi-rotterdam-film-festivali-ne-secild-0532f21c/"
   },
   {
    "id": "896d47fc",
@@ -506,17 +616,6 @@
    "category": "gundem",
    "date": "2026-12-24T12:46:42+00:00",
    "url": "/haber/60-saniyede-bugun-24-aralik-2026-8cffba97/"
-  },
-  {
-   "id": "fe0681d5",
-   "title": "2026'nın En Çok Satan 10 Oyunu (Zirve Tabii ki Şaşırtıcı Değil)",
-   "summary": "2026’da çıkan oyunlar arasında dünya genelinde en çok satanları sıraladık.",
-   "link": "https://www.webtekno.com/2026-en-cok-satan-10-oyunu-h231178.html",
-   "image": "https://imgrosetta.webtekno.com/file/704485/704485-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-24T12:46:41+00:00",
-   "url": "/haber/2026-nin-en-cok-satan-10-oyunu-zirve-tabii-ki-sasirtici-degil-fe0681d5/"
   },
   {
    "id": "27020487",
@@ -649,17 +748,6 @@
    "category": "gundem",
    "date": "2026-12-24T11:29:21+00:00",
    "url": "/haber/kalkinma-yolu-projesi-nde-imzalar-atildi-cb6b7a74/"
-  },
-  {
-   "id": "86ff6127",
-   "title": "Gazeteci Tuğba Tekerek ve Kaos GL yöneticileri ilk duruşmada savunma yapıyor",
-   "summary": "Gazeteci Tuğba Tekerek ve LGBTİ+ hakları alanında faaliyet gösteren Kaos GL derneğinin yöneticilerinin de aralarında bulunduğu 17 kişinin yargılandığı davanın ilk duruşması bugün Ankara'da görülecek.",
-   "link": "https://www.bbc.com/turkce/articles/c6n00dq5ppxyo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae67/live/a44314c0-ff8c-11f1-b462-6bbda1ac84cb.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-24T11:26:19+00:00",
-   "url": "/haber/gazeteci-tugba-tekerek-ve-kaos-gl-yoneticileri-ilk-durusmada-savunma-y-86ff6127/"
   },
   {
    "id": "a2e02a47",
@@ -816,17 +904,6 @@
    "url": "/haber/msb-s-400-lerin-sahipliginden-cikma-surecini-baslattik-51eec460/"
   },
   {
-   "id": "e363b53e",
-   "title": "MSB: S-400'den çıkış sürecini başlattık",
-   "summary": "MSB, S-400'lerin sahipliğinden çıkma sürecinin başlatıldığını açıkladı. Ayrıca ABD için Türk tersanelerinde savaş gemisi inşası ve AB'nin Made in EU politikalarına ilişkin değerlendirmelerde bulundu.",
-   "link": "https://www.donanimhaber.com/msb-s-400-den-cikis-surecini-baslattik--214609",
-   "image": "https://www.donanimhaber.com/images/images/haber/214609/1200x675msb-s-400-den-cikis-surecini-baslattik.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T09:53:14+00:00",
-   "url": "/haber/msb-s-400-den-cikis-surecini-baslattik-e363b53e/"
-  },
-  {
    "id": "304a041e",
    "title": "Türkiye'de 'Made in EU' tasarısına alternatif arayışı: 7 maddelik yol haritası, 'Türk Devletleri' önerisi",
    "summary": "\"AB'de üretilmiştir\" yaklaşımıyla Avrupa menşeli ürünlere öncelik vererek üretim kapasitesini Avrupa Birliği (AB) sınırları içinde tutmayı amaçlayan 'Made in EU' düzenlemesine karşı Türkiye içinde alternatif arayışları…",
@@ -836,50 +913,6 @@
    "category": "gundem",
    "date": "2026-12-24T09:48:22+00:00",
    "url": "/haber/turkiye-de-made-in-eu-tasarisina-alternatif-arayisi-7-maddelik-yol-har-304a041e/"
-  },
-  {
-   "id": "55286dbc",
-   "title": "Benzin, Dizel, Elektrik: Geçtiğimiz Ay En Çok Satan ve Gerileyenler Belli Oldu",
-   "summary": "Avrupa'da elektrikli araçlar zirveye çıkarken dizel geriledi.",
-   "link": "https://www.webtekno.com/gectigimiz-ay-en-cok-satan-ve-gerileyenler-belli-oldu-h231163.html",
-   "image": "https://imgrosetta.webtekno.com/file/704407/704407-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-24T09:47:53+00:00",
-   "url": "/haber/benzin-dizel-elektrik-gectigimiz-ay-en-cok-satan-ve-gerileyenler-belli-55286dbc/"
-  },
-  {
-   "id": "a52e76f3",
-   "title": "Microsoft, Office Kullanıcılarını Sürekli Hesaptan Atan Hatayı Düzeltti",
-   "summary": "Microsoft, uygulamaların çakışması nedeniyle hesaplardan çıkış yapan Office oturum hatasını giderdi.",
-   "link": "https://www.webtekno.com/microsoft-office-kullanicilarini-surekli-hesaptan-atan-hatayi-duzeltti-h231154.html",
-   "image": "https://imgrosetta.webtekno.com/file/704401/704401-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-24T09:47:35+00:00",
-   "url": "/haber/microsoft-office-kullanicilarini-surekli-hesaptan-atan-hatayi-duzeltti-a52e76f3/"
-  },
-  {
-   "id": "b3992a1b",
-   "title": "Sam Altman’dan ABD’ye Yapay Zekâ İçin Yeni Bir Kurum Kurma Çağrısı",
-   "summary": "OpenAI CEO’su Sam Altman, ABD’nin en güçlü yapay zekâ modellerini denetleyecek bir federal kurum kurmasını istiyor.",
-   "link": "https://www.webtekno.com/sam-altman-abd-yapay-zeka-kurumu-cagrisi-h231152.html",
-   "image": "https://imgrosetta.webtekno.com/file/704405/704405-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-24T09:47:02+00:00",
-   "url": "/haber/sam-altman-dan-abd-ye-yapay-zeka-icin-yeni-bir-kurum-kurma-cagrisi-b3992a1b/"
-  },
-  {
-   "id": "e0b0c3ed",
-   "title": "Apple, iPhone Duo’nun Bakım Rehberini Yayımladı: Nelere Dikkat Etmeli?",
-   "summary": "iPhone Duo’nun menteşesine kaçan kum, telefonun açılıp kapanmasını zorlaştırabiliyor. İç ekrana sonradan takılan bir koruyucu ise cihaz katlanırken panele zarar verebiliyor.",
-   "link": "https://www.webtekno.com/iphone-duo-bakim-kilavuzu-uyarilari-h231172.html",
-   "image": "https://imgrosetta.webtekno.com/file/704446/704446-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-24T09:46:30+00:00",
-   "url": "/haber/apple-iphone-duo-nun-bakim-rehberini-yayimladi-nelere-dikkat-etmeli-e0b0c3ed/"
   },
   {
    "id": "ea452978",
@@ -968,39 +1001,6 @@
    "category": "gundem",
    "date": "2026-12-24T08:56:57+00:00",
    "url": "/haber/imamoglu-na-yeni-dava-yok-uyelerinin-kisisel-bilgilerini-yaymakla-sucl-f24fa2c4/"
-  },
-  {
-   "id": "3db175f9",
-   "title": "Yeni Hat Fiyatları 2026: Hangi Operatör Kaç TL?",
-   "summary": "Yeni hat alırken tarife ücretine ek olarak ilk yıl yeni hat vergileri de ödüyorsunuz. Üç operatörün faturalı ve faturasız tarifelerini, vergi tutarlarını ve numara taşımayla farkı anlattık.",
-   "link": "https://shiftdelete.net/yeni-hat-fiyatlari",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/yeni-hat-fiyatlari-kapak-2412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-24T08:43:50+00:00",
-   "url": "/haber/yeni-hat-fiyatlari-2026-hangi-operator-kac-tl-3db175f9/"
-  },
-  {
-   "id": "14cb6b88",
-   "title": "Made in EU'ya karşı yerli üretime teşvik geliyor",
-   "summary": "Otomotiv Sanayi Yatırım ve Dönüşüm Programı çok yakında ilan edilecek. Elektrikli araç desteklerinde yerli üretim ve güvenilir ortaklar öne çıkacak, otonom araçlar için de ulusal program başlıyor.",
-   "link": "https://shiftdelete.net/made-in-eu-otomotiv-sanayi-yatirim-donusum-programi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/togg-t10x-t10f-yerli-elektrikli-arac-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-24T08:43:13+00:00",
-   "url": "/haber/made-in-eu-ya-karsi-yerli-uretime-tesvik-geliyor-14cb6b88/"
-  },
-  {
-   "id": "5cde1368",
-   "title": "Ford’a Araçlarındaki Ölümcül Bir Hata Yüzünden Dava Açıldı: Tam 700 Bin Araç Geri Çağrılmıştı!",
-   "summary": "Ford, yüz binlerce SUV'de karbonmonoksit sızıntısına yol açan kusurlu katalitik konvertörler ve iki ölüm iddiası nedeniyle dava edildi.",
-   "link": "https://www.webtekno.com/ford-araclarindaki-olumcul-bir-hata-yuzunden-dava-acildi-h231151.html",
-   "image": "https://imgrosetta.webtekno.com/file/704390/704390-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-24T08:30:47+00:00",
-   "url": "/haber/ford-a-araclarindaki-olumcul-bir-hata-yuzunden-dava-acildi-tam-700-bin-5cde1368/"
   },
   {
    "id": "fcc08374",
