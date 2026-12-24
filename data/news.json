@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:01:14.742960+00:00",
+ "updated": "2026-12-24T03:31:14.398239+00:00",
  "items": [
   {
    "id": "a9dc3b51",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T03:00:00+00:00",
+   "date": "2026-12-24T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a9dc3b51/"
+  },
+  {
+   "id": "46bb5ae8",
+   "title": "ChatGPT ve Codex, Intel Mac desteğini bitiriyor",
+   "summary": "OpenAI, Apple Silicon geçişine uyarak Intel işlemcili Mac'lerde resmi desteği sonlandırıyor. Mevcut kurulumlar kapanmayacak ancak yeni sürümler için uyumluluk ve hata düzeltmesi garanti edilmiyor.",
+   "link": "https://shiftdelete.net/chatgpt-codex-intel-mac-destegi-bitiyor",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/chatgpt-codex-intel-mac-destegi-kapak-2412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-24T03:18:41+00:00",
+   "url": "/haber/chatgpt-ve-codex-intel-mac-destegini-bitiriyor-46bb5ae8/"
+  },
+  {
+   "id": "706db6bd",
+   "title": "Tesla Cybercab ilk müşterisine teslim edildi",
+   "summary": "Direksiyonsuz iki kişilik otonom araç, Austin'de alıcısının evine sürücüsüz gitti. Ancak sahipleri Cybercab'i ticari amaçla kullanamıyor ve aylık abonelik ödemek zorunda.",
+   "link": "https://shiftdelete.net/tesla-cybercab-ilk-musteri-teslimati",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/tesla-cybercab-ilk-teslimat-kapak-2412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-24T03:01:14+00:00",
+   "url": "/haber/tesla-cybercab-ilk-musterisine-teslim-edildi-706db6bd/"
   },
   {
    "id": "7740893b",
@@ -629,17 +651,6 @@
    "url": "/haber/coloros-17-aralik-guncellemesi-yayinlandi-91d44afc/"
   },
   {
-   "id": "d84bd06e",
-   "title": "Redmi Note 18 Türkiye'ye hangi adla gelebilir?",
-   "summary": "Sızan kodlara göre Note 18 Pro'nun global sürümü 9.140 mAh bataryayla gelebilir. 10.080 mAh bataryalı Pro Max ise Çin'de kalabilir.",
-   "link": "https://shiftdelete.net/redmi-note-18-turkiye-global-adi-poco-m9-pro",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/redmi-note-18-pro-mavi-kapak-2312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-23T16:00:42+00:00",
-   "url": "/haber/redmi-note-18-turkiye-ye-hangi-adla-gelebilir-d84bd06e/"
-  },
-  {
    "id": "9f691e10",
    "title": "Asgari ücret: Alım gücü, enflasyon ve gelir dağılımı açısından ne anlama geliyor?",
    "summary": "2027 yılı için asgari ücret %30 artışla 36 bin 521 TL olarak belirlendi. Peki bu artış çalışanların enflasyon karşısındaki alım gücü kaybını telafi edebilecek mi? BBC Türkçe, asgari ücret artışının ekonomiye ve…",
@@ -660,17 +671,6 @@
    "category": "teknoloji",
    "date": "2026-12-23T15:31:53+00:00",
    "url": "/haber/faturayi-dusurecek-5-dogalgaz-kombi-ayari-7d90172c/"
-  },
-  {
-   "id": "bec3dc05",
-   "title": "Samsung katlanabilir tableti iptal edebilir",
-   "summary": "Katlandığında 8 inç, açıldığında 17 inç olan cihazın Galaxy Tab satışlarındaki durgunluk yüzünden rafa kalktığı öne sürülüyor. Samsung'un ikinci nesil Galaxy Z TriFold çalışması ise sürüyor.",
-   "link": "https://shiftdelete.net/samsung-17-inc-katlanabilir-tablet-iptal",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/23/galaxy-z-trifold-acik-ekran-2312.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-23T15:30:52+00:00",
-   "url": "/haber/samsung-katlanabilir-tableti-iptal-edebilir-bec3dc05/"
   },
   {
    "id": "5f661afa",
