@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-24T11:31:02.994074+00:00",
+ "updated": "2026-12-24T12:01:14.321034+00:00",
  "items": [
+  {
+   "id": "8c4aacd0",
+   "title": "Harry Potter dizi versiyonu ile geri dönüyor",
+   "summary": "İlk Harry Potter filminden çeyrek asır ve ilk kitabın yayınlanmasından neredeyse 30 yıl sonra, dünyanın en ünlü büyücüsünün hikayesi yeniden anlatılıyor. JK Rowling'in yedi öyküsünün her biri, Felsefe Taşı ile…",
+   "link": "https://www.bbc.com/turkce/articles/cm8x0711p9pxo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e99b/live/c909f320-f21a-11f1-99a1-253766e7ad8b.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-24T11:58:07+00:00",
+   "url": "/haber/harry-potter-dizi-versiyonu-ile-geri-donuyor-8c4aacd0/"
+  },
+  {
+   "id": "9b9101dd",
+   "title": "Microsoft itiraf etti: Windows 11 \"Fotoğraflar\" yapay zekâ ile yapıldı",
+   "summary": "Microsoft, Windows 11 Fotoğraflar uygulamasındaki yeni Galeri arayüzünün büyük bölümünün yapay zekâ ajanları tarafından geliştirildiğini doğruladı. Süreçte Claude Code ve GitHub Copilot kullanıldı.",
+   "link": "https://www.donanimhaber.com/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri--214604",
+   "image": "https://www.donanimhaber.com/images/images/haber/214604/1200x675microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T11:58:00+00:00",
+   "url": "/haber/microsoft-itiraf-etti-windows-11-fotograflar-yapay-zeka-ile-yapildi-9b9101dd/"
+  },
+  {
+   "id": "0b2a11ff",
+   "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
+   "summary": "Türkiye Cumhuriyet Merkez Bankasının (TCMB) toplam rezervleri, 18 Aralık haftasında bir önceki haftaya göre 1 milyar 41 milyon dolar azalışla 143 milyar 260 milyon dolar oldu.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu/4169931",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T11:46:44+00:00",
+   "url": "/haber/merkez-bankasi-rezervleri-143-3-milyar-dolar-oldu-0b2a11ff/"
+  },
+  {
+   "id": "a1e36b3d",
+   "title": "Apple: iPhone Duo'ya ekran koruyucu takmayın",
+   "summary": "Koruyucunun eklediği kalınlık katlanan ekrana zarar verebilir. Apple, menteşeyi kum ve metal parçalardan korumak için de uyarılar yaptı.",
+   "link": "https://shiftdelete.net/iphone-duo-ekran-koruyucu-apple-uyari",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/iphone-duo-ekran-koruyucu-kapak-2412.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-24T11:41:37+00:00",
+   "url": "/haber/apple-iphone-duo-ya-ekran-koruyucu-takmayin-a1e36b3d/"
+  },
+  {
+   "id": "6dd689f9",
+   "title": "\"Sanal düğün\" yapan yapay zeka ajanları, gerçek görevleri için \"pembe dizi dramlarından\" yararlanmış olabilir",
+   "summary": "OpenAI'ın deneysel yapay zeka modeliyle çalışan bir grup ajanın \"sanal düğün\" için birbirlerine sergilediği \"pembe dizileri andıran\" davranışların, kendilerine tanımlanan orijinal görevleri tamamlamalarına yardımcı…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/sanal-dugun-yapan-yapay-zeka-ajanlari-gercek-gorevleri-icin-pembe-dizi-dramlarindan-yararlanmis-olabilir/4169921",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T11:40:03+00:00",
+   "url": "/haber/sanal-dugun-yapan-yapay-zeka-ajanlari-gercek-gorevleri-icin-pembe-dizi-6dd689f9/"
+  },
+  {
+   "id": "0fc9ea00",
+   "title": "Bakan Ersoy: Mehmet Akif'in mirası gelecek nesillere aktarılması açısından büyük önem taşımaktadır",
+   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, \"Gençlerimizin Mehmet Akif'in eserlerini okuyarak bu büyük şahsiyeti daha yakından tanımaları, tarihi ve kültürel mirasımızın gelecek nesillere aktarılması açısından büyük önem…",
+   "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoy-mehmet-akifin-mirasi-gelecek-nesillere-aktarilmasi-acisindan-buyuk-onem-tasimaktadir/4169914",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T11:37:14+00:00",
+   "url": "/haber/bakan-ersoy-mehmet-akif-in-mirasi-gelecek-nesillere-aktarilmasi-acisin-0fc9ea00/"
+  },
+  {
+   "id": "56fee916",
+   "title": "5,5 dakikada şarj, 912 beygir güç: 2027 Zeekr 001 ön satışa çıktı",
+   "summary": "Çinli Zeekr, elektrikli modeli 001'i 2027 model yılı için güncelledi. 810 km'ye kadar menzil sunan otomobilin standart bataryası yüzde 10'dan 80'e sadece 5,5 dakikada şarj olabiliyor.",
+   "link": "https://www.donanimhaber.com/5-5-dakikada-sarj-olan-2027-zeekr-001-on-satisa-cikti--214606",
+   "image": "https://www.donanimhaber.com/images/images/haber/214606/1200x6755-5-dakikada-sarj-olan-2027-zeekr-001-on-satisa-cikti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T11:37:00+00:00",
+   "url": "/haber/5-5-dakikada-sarj-912-beygir-guc-2027-zeekr-001-on-satisa-cikti-56fee916/"
+  },
   {
    "id": "3a3db3e9",
    "title": "Kalkınma Yolu Projesi | Bakan Uraloğlu: 4-5 yılda bitirilecek bir proje",
@@ -11,6 +88,17 @@
    "category": "gundem",
    "date": "2026-12-24T11:29:51+00:00",
    "url": "/haber/kalkinma-yolu-projesi-bakan-uraloglu-4-5-yilda-bitirilecek-bir-proje-3a3db3e9/"
+  },
+  {
+   "id": "725c6c03",
+   "title": "Bankacılık sektörünün kredi hacmi 29 trilyon 841,1 milyar lira oldu",
+   "summary": "Bankacılık sektörünün toplam kredi hacmi, 18 Aralık itibarıyla 29 trilyon 841 milyar 90 milyon liraya yükseldi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bankacilik-sektorunun-kredi-hacmi-29-trilyon-841-1-milyar-lira-oldu/4169900",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T11:29:45+00:00",
+   "url": "/haber/bankacilik-sektorunun-kredi-hacmi-29-trilyon-841-1-milyar-lira-oldu-725c6c03/"
   },
   {
    "id": "cb6b7a74",
@@ -211,17 +299,6 @@
    "url": "/haber/daglioglu-made-in-eu-duzenlemesinin-turkiye-nin-lehine-olacagi-konusun-56371e85/"
   },
   {
-   "id": "849576ce",
-   "title": "\"Piensa En Mi\" ile hafızalara kazınan Luz Casal 28 Aralık'ta İzmir'de konser verecek",
-   "summary": "Pedro Almodovar'ın 1991 yapımı \"Yüksek Topuklar\" filmi için seslendirdiği \"Piensa En Mi\" yorumuyla tanınan İspanyol müziğinin güçlü kadın yorumcularından Luz Casal, 50 yılı aşkın müzik kariyerinin sevilen eserlerini…",
-   "link": "https://www.aa.com.tr/tr/kultur/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralikta-izmirde-konser-verecek/4169840",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T10:44:20+00:00",
-   "url": "/haber/piensa-en-mi-ile-hafizalara-kazinan-luz-casal-28-aralik-ta-izmir-de-ko-849576ce/"
-  },
-  {
    "id": "0ddbfea3",
    "title": "Bakan Çiftçi'den Terörsüz Türkiye mesajı",
    "summary": "İçişleri Bakanı Mustafa Çiftçi Terörsüz Türkiye'nin tarihi bir ufuk olduğunu ifade etti.",
@@ -231,17 +308,6 @@
    "category": "gundem",
    "date": "2026-12-24T10:42:19+00:00",
    "url": "/haber/bakan-ciftci-den-terorsuz-turkiye-mesaji-0ddbfea3/"
-  },
-  {
-   "id": "d64974c0",
-   "title": "Batı Karadeniz'in 7 ili ortak turizm rotasında buluşacak",
-   "summary": "Dağları, yaylaları, ormanları, sahilleri ve tarihi mirasıyla öne çıkan Düzce, Bolu, Zonguldak, Bartın, Karabük, Kastamonu ve Sinop, turizmde ortak çatı altında toplanacak.",
-   "link": "https://www.aa.com.tr/tr/kultur/bati-karadenizin-7-ili-ortak-turizm-rotasinda-bulusacak/4169810",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T10:35:02+00:00",
-   "url": "/haber/bati-karadeniz-in-7-ili-ortak-turizm-rotasinda-bulusacak-d64974c0/"
   },
   {
    "id": "33b71c48",
@@ -473,17 +539,6 @@
    "category": "gundem",
    "date": "2026-12-24T09:26:23+00:00",
    "url": "/haber/msb-s-400-den-cikma-sureci-basladi-80af0882/"
-  },
-  {
-   "id": "acd16a7b",
-   "title": "Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında işbirliği protokolleri imzalandı",
-   "summary": "Aile ve Sosyal Hizmetler Bakanlığı ile Kültür ve Turizm Bakanlığı arasında 3 işbirliği protokolü imzalandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-arasinda-isbirligi-protokolleri-imzalandi/4169677",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T09:18:05+00:00",
-   "url": "/haber/aile-ve-sosyal-hizmetler-bakanligi-ile-kultur-ve-turizm-bakanligi-aras-acd16a7b/"
   },
   {
    "id": "2c0923eb",
@@ -739,17 +794,6 @@
    "url": "/haber/volvo-buyuk-dokunmatik-ekranlar-suruculerin-yola-bakma-suresini-degist-d306020d/"
   },
   {
-   "id": "76374cb3",
-   "title": "İstanbullu çiftin Haydarpaşa Garı'ndan Medine Tren İstasyonu'na motosikletle uzanan umre yolculuğu",
-   "summary": "Haydarpaşa Garı önünden motosikletle yola çıkan Hilal ve Fatih Çam çifti, tarihi Hicaz Demir Yolu güzergahını takip ederek Medine Tren İstasyonu'na ulaşmanın ve ardından Mekke'de umre yapmanın mutluluğunu yaşadı.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbullu-ciftin-haydarpasa-garindan-medine-tren-istasyonuna-motosikletle-uzanan-umre-yolculugu/4169526",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T08:13:35+00:00",
-   "url": "/haber/istanbullu-ciftin-haydarpasa-gari-ndan-medine-tren-istasyonu-na-motosi-76374cb3/"
-  },
-  {
    "id": "41a4f540",
    "title": "3 Kişilik Oyunlar: Arkadaşlarla En İyi 15 Oyun",
    "summary": "Üç kişilik ekipler için online co-op, aynı ekranda oynanan parti oyunları ve mobil seçenekleri tek listede topladık. Oyunu tek kişinin alıp birlikte oynamanın yolunu da anlattık.",
@@ -882,17 +926,6 @@
    "url": "/haber/ara-sokaktan-cikan-araca-carpan-otomobil-yan-yatarak-metrelerce-savrul-79df874b/"
   },
   {
-   "id": "75ceed09",
-   "title": "Uygun fiyatlı Nothing Phone (4c) ortaya çıktı: Bu kez şeffaf tasarım yok",
-   "summary": "Nothing'in yeni bütçe dostu akıllı telefonu Phone (4c) ortaya çıktı. Sızdırılan görseller, şirketin şeffaf arka kapak ve Glyph aydınlatma sistemini ilk kez terk edeceğini gösteriyor.",
-   "link": "https://www.donanimhaber.com/uygun-fiyatli-nothing-phone-4c-ortaya-cikti--214586",
-   "image": "https://www.donanimhaber.com/images/images/haber/214586/1200x675uygun-fiyatli-nothing-phone-4c-ortaya-cikti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T07:17:00+00:00",
-   "url": "/haber/uygun-fiyatli-nothing-phone-4c-ortaya-cikti-bu-kez-seffaf-tasarim-yok-75ceed09/"
-  },
-  {
    "id": "a9e78729",
    "title": "iPhone 20 Pro ve iPhone Duo 2 için yeni iddialar ortaya atıldı",
    "summary": "Eylül ayında tanıtılması beklenen iPhone 20 Pro ve iPhone Duo 2 için Çinli kaynak Fixed Focus Digital’den yeni iddialar geldi. Öne sürüldüğü kadarıyla iPhone Duo 2’nin arkasında iPhone 18 Pro serisindekine benzer tarzda…",
@@ -959,17 +992,6 @@
    "url": "/haber/ocak-partisi-genel-baskani-kadir-canpolat-i-olduren-agabeyine-agirlast-4d394f0f/"
   },
   {
-   "id": "0bca2974",
-   "title": "Apple'ın TikTok hesabı ele geçirilmiş olabilir",
-   "summary": "Şirketin resmi hesabı bir süre insta.q._2 adını aldı, @apple kullanıcı adı ise takipçisiz boş bir hesaba geçti. Kullanıcı adı daha sonra Apple'a geri döndü.",
-   "link": "https://shiftdelete.net/apple-tiktok-hesabi-ele-gecirildi",
-   "image": "https://shiftdelete.net/static/img/content/26-12/24/ap.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-24T06:58:52+00:00",
-   "url": "/haber/apple-in-tiktok-hesabi-ele-gecirilmis-olabilir-0bca2974/"
-  },
-  {
    "id": "b3b970ce",
    "title": "OpenAI, yapay zeka ajanlarının “düğün” için yaklaşık beş saat içerisinde hazırladığı oyundan görüntüler paylaştı",
    "summary": "OpenAI, geçtiğimiz hafta “EIM1” adlı deneysel yapay zeka modeliyle çalışan bir ajan ekibinin, verilen görevi yürütürken kendi seçtiği hedeflere de öncelik vermeye başladığı çok ilginç bir olayı açıklamıştı. Şirketin…",
@@ -979,17 +1001,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T06:57:59+00:00",
    "url": "/haber/openai-yapay-zeka-ajanlarinin-dugun-icin-yaklasik-bes-saat-icerisinde-b3b970ce/"
-  },
-  {
-   "id": "44cf4a8f",
-   "title": "iPhone Duo 2, iPhone 18 Pro'nun kamera tasarımını benimseyebilir",
-   "summary": "Apple'ın ikinci nesil katlanabilir telefonu iPhone Duo 2 için yeni tasarım detayları ortaya çıktı. Şirketin, cihazda iPhone 18 Pro serisini andıran geniş bir kamera adasını test ettiği iddia ediliyor.",
-   "link": "https://www.donanimhaber.com/iphone-duo-2-iphone-18-pro-nun-kamera-tasarimini-benimseyebilir--214589",
-   "image": "https://www.donanimhaber.com/images/images/haber/214589/1200x675iphone-duo-2-iphone-18-pro-nun-kamera-tasarimini-benimseyebilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T06:55:00+00:00",
-   "url": "/haber/iphone-duo-2-iphone-18-pro-nun-kamera-tasarimini-benimseyebilir-44cf4a8f/"
   },
   {
    "id": "b2179d17",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-23T00:06:49+00:00",
    "url": "/haber/canavarlar-tabutlar-ve-ic-camasirlari-sizi-sasirtabilecek-noel-ve-yilb-2286216b/"
-  },
-  {
-   "id": "74c88904",
-   "title": "Davet'ten La Bola Negra'ya: 2026'nın en iyi 26 filmi",
-   "summary": "BBC'nin sinema eleştirmenleri Caryn James ve Nicholas Barber yılın en iyi filmlerini seçti.",
-   "link": "https://www.bbc.com/turkce/articles/cwjd7vndxk08o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ccc9/live/19a217f0-fb43-11f1-b462-6bbda1ac84cb.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-20T15:58:20+00:00",
-   "url": "/haber/davet-ten-la-bola-negra-ya-2026-nin-en-iyi-26-filmi-74c88904/"
   }
  ]
 }
