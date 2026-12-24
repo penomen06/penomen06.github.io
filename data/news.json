@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:01:22.896180+00:00",
+ "updated": "2026-12-24T00:31:21.654431+00:00",
  "items": [
   {
    "id": "a9dc3b51",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T00:00:00+00:00",
+   "date": "2026-12-24T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a9dc3b51/"
+  },
+  {
+   "id": "5de91462",
+   "title": "Kendine özgü sesiyle dikkat çeken penguenden 'Taylor Swift'e benzeyen' böceğe: Bilim dünyasının 2026'ya kadar tanımadığı hayvanlar",
+   "summary": "Bolivya'da bir ailenin evcil hayvan olarak beslediği yaban kedisinden Taylor Swift'e benzetilen böceklere, bilim insanları 2026'da çok sayıda yeni hayvan türü tanımladı",
+   "link": "https://www.bbc.com/turkce/articles/c617700pwlldo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-24T00:18:34+00:00",
+   "url": "/haber/kendine-ozgu-sesiyle-dikkat-ceken-penguenden-taylor-swift-e-benzeyen-b-5de91462/"
+  },
+  {
+   "id": "8a016b37",
+   "title": "Futbolda lakaplar neden kayboluyor, Brezilyalı oyuncular neden kendi isimlerini tercih ediyor?",
+   "summary": "Pele'den Cafu'ya birçok futbol efsanesinin lakaplarıyla tanındığı Brezilya'da, futbolun ticarileşmesi ve kültürel değişimle birlikte bu gelenek giderek kayboluyor",
+   "link": "https://www.bbc.com/turkce/articles/cj2006krvp2yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-24T00:16:49+00:00",
+   "url": "/haber/futbolda-lakaplar-neden-kayboluyor-brezilyali-oyuncular-neden-kendi-is-8a016b37/"
+  },
+  {
+   "id": "d93b45f6",
+   "title": "ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı",
+   "summary": "ABD Başkanı Donald Trump, tarım ve beslenme programlarını kapsayan 5 yıllık tarım yasasını imzaladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T22:41:02+00:00",
+   "url": "/haber/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi-d93b45f6/"
+  },
+  {
+   "id": "aa8bcb38",
+   "title": "Milli judocu Emir'in \"olimpiyat şampiyonluğu\" hedefi",
+   "summary": "Milli judocu Emir Selim Arı, 2028 Los Angeles Olimpiyatları'nda altın madalya kazanarak 28 yıl sonra bir ilki gerçekleştirmek istiyor.",
+   "link": "https://www.aa.com.tr/tr/spor/milli-judocu-emirin-olimpiyat-sampiyonlugu-hedefi/4169256",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-23T22:29:08+00:00",
+   "url": "/haber/milli-judocu-emir-in-olimpiyat-sampiyonlugu-hedefi-aa8bcb38/"
   },
   {
    "id": "14803ed7",
@@ -288,17 +332,6 @@
    "url": "/haber/galatasaray-ziraat-turkiye-kupasi-nda-son-16-turuna-kaldi-b6d44bc3/"
   },
   {
-   "id": "ee2c189d",
-   "title": "A Milli Satranç Takımı'nda antrenörlüğe GM Ramesh getirildi",
-   "summary": "A Milli Satranç Takımı'nda antrenörlüğe Hint GM Ramachandran Balagurunadan Ramesh getirildi.",
-   "link": "https://www.aa.com.tr/tr/spor/a-milli-satranc-takiminda-antrenorluge-gm-ramesh-getirildi/4169151",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T19:40:41+00:00",
-   "url": "/haber/a-milli-satranc-takimi-nda-antrenorluge-gm-ramesh-getirildi-ee2c189d/"
-  },
-  {
    "id": "3971c926",
    "title": "Redmi Note 18 serisi küresel pazara farklı isimlerle gelebilir",
    "summary": "Xiaomi'nin Çin'de tanıttığı Redmi Note 18 serisinin küresel sürümleri farklı isimler taşıyabilir. Sızıntıya göre standart model Poco M9 Pro, Pro modeli ise Redmi Note 17S Pro 5G adıyla satışa çıkacak.",
@@ -440,17 +473,6 @@
    "category": "teknoloji",
    "date": "2026-12-23T18:12:00+00:00",
    "url": "/haber/stoklar-sisti-peugeot-ve-citroen-modellerinin-uretimine-ara-veriliyor-e9859ac2/"
-  },
-  {
-   "id": "db42554d",
-   "title": "Al Nassr, Suudi Arabistan Süper Kupa'nın sahibi oldu",
-   "summary": "Al Nassr, finalde Al Ahli'yi 3-1 yenerek Suudi Arabistan Süper Kupa'nın sahibi oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/al-nassr-suudi-arabistan-super-kupanin-sahibi-oldu/4169078",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T18:11:44+00:00",
-   "url": "/haber/al-nassr-suudi-arabistan-super-kupa-nin-sahibi-oldu-db42554d/"
   },
   {
    "id": "becca9c0",
@@ -1135,17 +1157,6 @@
    "url": "/haber/el-nino-ocakta-zirve-yapacak-ve-aylarca-cok-guclu-kalacak-a1ad0ab8/"
   },
   {
-   "id": "2f4255b8",
-   "title": "CHP ile Yeni Parti arasında imza çuvalları tartışması",
-   "summary": "CHP'nin teslim alınmasını istediği Ekrem İmamoğlu'nun cumhurbaşkanı adaylığı için toplanan imzaların bulunduğu çuvalları önce almaya karar veren Yeni Parti, iki parti arasında yapılan temasların ardından bu kararından…",
-   "link": "https://www.bbc.com/turkce/articles/cwn77ye1mk7lo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cdd1/live/03ec2a40-fe4a-11f1-a920-f130f17cd0c3.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-23T00:52:02+00:00",
-   "url": "/haber/chp-ile-yeni-parti-arasinda-imza-cuvallari-tartismasi-2f4255b8/"
-  },
-  {
    "id": "2b83f229",
    "title": "Kaza mı, Rusya'nın saldırısı mı? Sırbistan'daki patlayıcı fabrikasında yaşanan faciaya ilişkin teoriler",
    "summary": "Sırbistan'da en az 16 kişinin hayatını kaybettiği patlayıcı fabrikasındaki patlamanın nedeni araştırılırken, Batı'da bazı çevreler olayın arkasında Rusya'nın olabileceğini düşünüyor.",
@@ -1232,17 +1243,6 @@
    "category": "gundem",
    "date": "2026-12-22T09:04:00+00:00",
    "url": "/haber/konya-da-bina-coktu-hayatini-kaybedenlerin-sayisi-2-ye-yukseldi-0efef5e5/"
-  },
-  {
-   "id": "e4daa25f",
-   "title": "Kanada neden vatandaşlarından nakit para bulundurmalarını istiyor?",
-   "summary": "Kanada'da devlet yetkilileri, finans kuruluşlarına yönelik yapay zeka destekli siber saldırı endişesinin artması üzerine sisteme güveni artırıcı açıklamalar yapmaya devam ediyor.",
-   "link": "https://www.bbc.com/turkce/articles/cm4ggd2vd4d9o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-22T06:57:59+00:00",
-   "url": "/haber/kanada-neden-vatandaslarindan-nakit-para-bulundurmalarini-istiyor-e4daa25f/"
   },
   {
    "id": "5896898d",
