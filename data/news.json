@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-24T15:01:15.594812+00:00",
+ "updated": "2026-12-24T15:31:09.183410+00:00",
  "items": [
+  {
+   "id": "83ecfaf1",
+   "title": "Epic Games'te yıl sonu sürprizi: 9. ücretsiz oyun belli oldu!",
+   "summary": "Epic Games Store, yılbaşına özel düzenlediği ücretsiz oyun fırsatlarına başladı. Son olarak etkinliğin 9. gizemli oyunu belli oldu. İşte Epic Games'in 24-25 Aralık ücretsiz oyunu...",
+   "link": "https://www.donanimhaber.com/epic-games-te-yil-sonu-surprizi-iste-9-ucretsiz-oyun--214630",
+   "image": "https://www.donanimhaber.com/images/images/haber/214630/1200x675epic-games-te-yil-sonu-surprizi-iste-9-ucretsiz-oyun.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T15:30:09+00:00",
+   "url": "/haber/epic-games-te-yil-sonu-surprizi-9-ucretsiz-oyun-belli-oldu-83ecfaf1/"
+  },
+  {
+   "id": "0d93d25a",
+   "title": "SpaceX, Ukrayna'da Starlink’in hızını kasten düşürdüğünü açıkladı",
+   "summary": "SpaceX, Ukrayna'da Starlink bağlantılarını izinsiz askeri İHA kullanımını engellemek amacıyla yavaşlattığını açıkladı. Şirket, anlaşmanın hava araçlarını kapsamadığını belirtti.",
+   "link": "https://www.donanimhaber.com/spacex-ukrayna-da-starlink-in-hizini-kasten-dusurdugunu-acikladi--214620",
+   "image": "https://www.donanimhaber.com/images/images/haber/214620/1200x675spacex-ukrayna-da-starlink-in-hizini-kasten-dusurdugunu-acikladi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T15:30:00+00:00",
+   "url": "/haber/spacex-ukrayna-da-starlink-in-hizini-kasten-dusurdugunu-acikladi-0d93d25a/"
+  },
+  {
+   "id": "9a677079",
+   "title": "LG webOS 27'nin yeni ana ekranı tanıtıldı: Arayüz değişiyor!",
+   "summary": "LG, 2027 model akıllı televizyonlarında kullanacağı webOS 27 işletim sisteminin yeni ana ekranını duyurdu. Yenilenen arayüz, uygulamalar yerine içerikleri ve önerileri öne çıkarıyor.",
+   "link": "https://www.donanimhaber.com/lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor--214602",
+   "image": "https://www.donanimhaber.com/images/images/haber/214602/1200x675lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T15:29:31+00:00",
+   "url": "/haber/lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor-9a677079/"
+  },
+  {
+   "id": "553a95e9",
+   "title": "Ömer Çelik'ten Kılıçdaroğlu'na tepki. \"İftira atması kabul edilemez\"",
+   "summary": "AK Parti Sözcüsü Ömer Çelik, CHP Genel Başkanı Kemal Kılıçdaroğlu'nun AK Parti il ve ilçe başkanlarına ilişkin sözlerini iftira olarak nitelendirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/omer-celikten-kilicdarogluna-tepki-iftira-atmasi-kabul-edilemez-1757107",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_fc1da8da8b34ba1712711e3fec55fdf7-728721.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-24T15:29:03+00:00",
+   "url": "/haber/omer-celik-ten-kilicdaroglu-na-tepki-iftira-atmasi-kabul-edilemez-553a95e9/"
+  },
+  {
+   "id": "9c219c83",
+   "title": "İsrail'in Gazze'ye yönelik saldırılarında 3 Filistinli hayatını kaybetti",
+   "summary": "İsrail ordusunun Gazze Şeridi'nin çeşitli bölgelerine düzenlediği saldırılarda aralarında bir çiftin de bulunduğu 3 Filistinli hayatını kaybetti, çiftin 2 çocuğunun da aralarında olduğu 12 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybetti/4170213",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T15:25:13+00:00",
+   "url": "/haber/israil-in-gazze-ye-yonelik-saldirilarinda-3-filistinli-hayatini-kaybet-9c219c83/"
+  },
+  {
+   "id": "c78d8fbc",
+   "title": "Borsa günü yükselişle tamamladı",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 1,32 değer kazanarak 11.094,44 puandan tamamladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T15:23:31+00:00",
+   "url": "/haber/borsa-gunu-yukselisle-tamamladi-c78d8fbc/"
+  },
   {
    "id": "5cb218ba",
    "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
@@ -9,8 +75,85 @@
    "image": "https://images.ntv.com.tr/images/kaan1-3-518045.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T14:54:53+00:00",
+   "date": "2026-12-24T15:23:24+00:00",
    "url": "/haber/kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-5cb218ba/"
+  },
+  {
+   "id": "8335945d",
+   "title": "Emily in Paris 6. sezon yayınlandı",
+   "summary": "Dizinin final sezonu Türkiye dahil dünya genelinde izlenebiliyor. Netflix, sezonla birlikte yarım saatlik bir retrospektif özel bölüm de yayınladı.",
+   "link": "https://shiftdelete.net/emily-in-paris-6-sezon-kac-bolum-nereden-izlenir",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/emily-in-paris-6-sezon-monako-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-24T15:23:16+00:00",
+   "url": "/haber/emily-in-paris-6-sezon-yayinlandi-8335945d/"
+  },
+  {
+   "id": "ad691443",
+   "title": "Milli Muharip Uçak KAAN'da yeni dönem: P1 prototipi ilk kez uçtu",
+   "summary": "Türkiye'nin 5. nesil savaş uçağı KAAN'da yeni bir aşamaya geçildi. P0 prototipinin ilk uçuşundan yaklaşık 2 yıl 10 ay sonra havalanan P1, yeni tasarımı ve sistemleriyle dikkat çekiyor.",
+   "link": "https://www.donanimhaber.com/milli-muharip-ucak-kaan-in-p1-prototipi-ilk-kez-uctu--214629",
+   "image": "https://www.donanimhaber.com/images/images/haber/214629/1200x675milli-muharip-ucak-kaan-in-p1-prototipi-ilk-kez-uctu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T15:19:11+00:00",
+   "url": "/haber/milli-muharip-ucak-kaan-da-yeni-donem-p1-prototipi-ilk-kez-uctu-ad691443/"
+  },
+  {
+   "id": "8ed4b5ab",
+   "title": "Şam'da bir araçta meydana gelen patlama sonucu 2 kişi öldü",
+   "summary": "Suriye'nin başkenti Şam'da, Mezze 86 bölgesi yakınlarında bir araçta meydana gelen patlama sonucu 2 kişi hayatını kaybetti, 6 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/samda-bir-aracta-meydana-gelen-patlama-sonucu-2-kisi-oldu/4170201",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T15:15:36+00:00",
+   "url": "/haber/sam-da-bir-aracta-meydana-gelen-patlama-sonucu-2-kisi-oldu-8ed4b5ab/"
+  },
+  {
+   "id": "36649e16",
+   "title": "Euro NCAP testlerinde Çin damgası: 19 otomobilin tamamı 5 yıldız aldı!",
+   "summary": "Bir dönem kalite ve güvenlik konusunda eleştirilen Çinli otomobil üreticileri Avrupa'nın zorlu güvenlik testlerinde önemli bir başarıya imza attı. Test edilen 19 Çinli modelin tamamı 5 yıldız kazandı.",
+   "link": "https://www.donanimhaber.com/euro-ncap-te-cin-damgasi-19-otomobilin-tamami-5-yildiz-aldi--214623",
+   "image": "https://www.donanimhaber.com/images/images/haber/214623/1200x675euro-ncap-te-cin-damgasi-19-otomobilin-tamami-5-yildiz-aldi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T15:08:00+00:00",
+   "url": "/haber/euro-ncap-testlerinde-cin-damgasi-19-otomobilin-tamami-5-yildiz-aldi-36649e16/"
+  },
+  {
+   "id": "932c9d02",
+   "title": "Bakan Güler: Kuvvet komutanlıklarımızın ulaştığı üstün seviye, müşterek harekat kabiliyetimize de başarıyla yansımakta",
+   "summary": "Milli Savunma Bakanı Güler, \"Gururla ifade etmeliyim ki kuvvet komutanlıklarımızın kendi alanlarında ulaştığı üstün seviye, müşterek harekat kabiliyetimize de başarıyla yansımakta, ordumuzun bir bütün olarak etkinliğini…",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-guler-kuvvet-komutanliklarimizin-ulastigi-ustun-seviye-musterek-harekat-kabiliyetimize-de-basariyla-yansimakta/4170185",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T15:02:03+00:00",
+   "url": "/haber/bakan-guler-kuvvet-komutanliklarimizin-ulastigi-ustun-seviye-musterek-932c9d02/"
+  },
+  {
+   "id": "b936fcbe",
+   "title": "Yunanistan'da şiddetli yağış sele neden oldu",
+   "summary": "Yunanistan'ın başkenti Atina'nın batısında etkili olan şiddetli yağış nedeniyle sel meydana gelirken, bazı yollarda çökmeler yaşandı, araçlarında mahsur kalanlar kurtarıldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistanda-siddetli-yagis-sele-neden-oldu/4170181",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:57:25+00:00",
+   "url": "/haber/yunanistan-da-siddetli-yagis-sele-neden-oldu-b936fcbe/"
+  },
+  {
+   "id": "41bd4903",
+   "title": "Bakan Bolat: Kimya sektörümüzün ihracatı, 2026'nın ocak-kasım döneminde 31,7 milyar dolara ulaştı",
+   "summary": "Ticaret Bakanı Ömer Bolat, kimya sektörünün ihracatının bu yılın ocak-kasım döneminde 31,7 milyar dolara ulaştığını, sektörün ihracatının yıl sonunda 34 milyar dolara ulaşmasını beklediklerini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bolat-kimya-sektorumuzun-ihracati-2026nin-ocak-kasim-doneminde-31-7-milyar-dolara-ulasti/4170180",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T14:57:05+00:00",
+   "url": "/haber/bakan-bolat-kimya-sektorumuzun-ihracati-2026-nin-ocak-kasim-doneminde-41bd4903/"
   },
   {
    "id": "abeb9389",
@@ -332,17 +475,6 @@
    "url": "/haber/guney-kore-den-2-tonluk-dev-insansi-robot-600-kilogram-kaldirabiliyor-c162796e/"
   },
   {
-   "id": "e70bcbb5",
-   "title": "Rusya, AB yaptırımlarına karşı 146 kişiye giriş yasağı getirdi",
-   "summary": "Rusya Dışişleri Bakanlığı Sözcüsü Mariya Zaharova, Avrupa Birliği'nin (AB) 22. yaptırım paketine karşılık 146 kişiye Rusya'ya giriş yasağı getirildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi/4170104",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:57:45+00:00",
-   "url": "/haber/rusya-ab-yaptirimlarina-karsi-146-kisiye-giris-yasagi-getirdi-e70bcbb5/"
-  },
-  {
    "id": "55c1c50f",
    "title": "Antalya'da dereye düşen 10 yaşındaki Murat'tan acı haber",
    "summary": "Antalya'nın Serik ilçesinde dereye düşen iki kardeşten 10 yaşındaki Murat Çakar'ın 12 gün sonra cansız bedenine ulaşıldı.",
@@ -363,17 +495,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T13:57:17+00:00",
    "url": "/haber/ipad-air-yeni-yilda-oled-ekranla-guncellenecek-14533301/"
-  },
-  {
-   "id": "32c1ce4b",
-   "title": "Gazprom, Çin'e doğal gaz sevkiyatında bu yıl rekor bekliyor",
-   "summary": "Gazprom'un Başkanı Miller, şirketin Çin'e doğal gaz sevkiyatının bu yıl 39,5 milyar metreküple rekor seviyeye ulaşacağını, ülkeye yönelik ikinci doğal gaz sevkiyat güzergahının ise yaklaşık bir ay içinde devreye…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-cine-dogal-gaz-sevkiyatinda-bu-yil-rekor-bekliyor/4170101",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:53:54+00:00",
-   "url": "/haber/gazprom-cin-e-dogal-gaz-sevkiyatinda-bu-yil-rekor-bekliyor-32c1ce4b/"
   },
   {
    "id": "6c6f0523",
@@ -409,17 +530,6 @@
    "url": "/haber/casper-nirvana-c100-x100-s100-ve-nevopro-p40-farklari-90a40fe4/"
   },
   {
-   "id": "ccf6d832",
-   "title": "TBMM Başkanı Kurtulmuş: Bazı dijital platformların Türkiye için milli güvenlik sorunu olduğunun farkındayız",
-   "summary": "TBMM Başkanı Kurtulmuş, \"Bazı dijital platformların hem de Türkiye'ye hiç aidiyet hissetmeden Türkiye'deki reklam pastasının ana omurgasını alarak ceplerine attığını, bunun da Türkiye için milli güvenlik sorunu…",
-   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmus-bazi-dijital-platformlarin-turkiye-icin-milli-guvenlik-sorunu-oldugunun-farkindayiz/4170087",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:44:11+00:00",
-   "url": "/haber/tbmm-baskani-kurtulmus-bazi-dijital-platformlarin-turkiye-icin-milli-g-ccf6d832/"
-  },
-  {
    "id": "23890fec",
    "title": "15 dakikada şarj, 800 bin km garanti: Yeni BYD T5 tanıtıldı",
    "summary": "BYD, ultra hızlı şarj teknolojisini ticari araçlarına da taşımaya başladı. Yeni elektrikli kamyon BYD T5, bataryasını yüzde 10'dan yüzde 97 doluluğa sadece 15 dakikada ulaştırabiliyor.",
@@ -429,17 +539,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T13:44:00+00:00",
    "url": "/haber/15-dakikada-sarj-800-bin-km-garanti-yeni-byd-t5-tanitildi-23890fec/"
-  },
-  {
-   "id": "5d3ac61c",
-   "title": "ABD'de seçmenlerin yüzde 40'ı yapay zeka kullanmadığını belirten başkan adayını tercih ediyor",
-   "summary": "ABD'de yapılan yeni bir ankete göre, yapay zekayı hiç kullanmadığını belirten bir başkan adayını tercih edenlerin oranı, bu teknolojiyi düzenli kullanan bir adayı tercih edenlerden daha yüksek çıktı.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdde-secmenlerin-yuzde-40i-yapay-zeka-kullanmadigini-belirten-baskan-adayini-tercih-ediyor/4170085",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T13:42:51+00:00",
-   "url": "/haber/abd-de-secmenlerin-yuzde-40-i-yapay-zeka-kullanmadigini-belirten-baska-5d3ac61c/"
   },
   {
    "id": "68ce2267",
@@ -495,17 +594,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T13:27:48+00:00",
    "url": "/haber/istanbul-beykent-universitesi-ogrencilerinin-ve-hastalarinin-kisisel-v-fed0ba00/"
-  },
-  {
-   "id": "9a677079",
-   "title": "LG webOS 27'nin yeni ana ekranı tanıtıldı: Arayüz değişiyor!",
-   "summary": "LG, 2027 model akıllı televizyonlarında kullanacağı webOS 27 işletim sisteminin yeni ana ekranını duyurdu. Yenilenen arayüz, uygulamalar yerine içerikleri ve önerileri öne çıkarıyor.",
-   "link": "https://www.donanimhaber.com/lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor--214602",
-   "image": "https://www.donanimhaber.com/images/images/haber/214602/1200x675lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T13:22:00+00:00",
-   "url": "/haber/lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor-9a677079/"
   },
   {
    "id": "35f4a369",
@@ -605,28 +693,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T12:47:05+00:00",
    "url": "/haber/google-android-auto-uzerinden-youtube-acabilen-otomobilleri-acikladi-i-2265d09f/"
-  },
-  {
-   "id": "8cffba97",
-   "title": "60 saniyede bugün (24 Aralık 2026)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-24-aralik-2026/4170018",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T12:46:42+00:00",
-   "url": "/haber/60-saniyede-bugun-24-aralik-2026-8cffba97/"
-  },
-  {
-   "id": "27020487",
-   "title": "60 saniyede ekonomide bugün (24 Aralık 2026)",
-   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-24-aralik-2026/4170016",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T12:45:25+00:00",
-   "url": "/haber/60-saniyede-ekonomide-bugun-24-aralik-2026-27020487/"
   },
   {
    "id": "737441dd",
@@ -761,17 +827,6 @@
    "url": "/haber/diyarbakir-daki-ozel-kreste-siddet-skandali-a2e02a47/"
   },
   {
-   "id": "ae781024",
-   "title": "Toyota'nın ardından Honda da devrede: Nissan'a yeni ortaklık teklifi",
-   "summary": "Toyota'nın Nissan ile iş birliği için görüşmeler yürüttüğü haberlerinin ardından Honda'nın da sermaye ortaklığını içeren bir teklifle Nissan'ın kapısını çaldığı öne sürüldü.",
-   "link": "https://www.donanimhaber.com/toyota-nin-ardindan-honda-da-yeniden-nissan-icin-devrede--214599",
-   "image": "https://www.donanimhaber.com/images/images/haber/214599/1200x675toyota-nin-ardindan-honda-da-yeniden-nissan-icin-devrede.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T11:16:00+00:00",
-   "url": "/haber/toyota-nin-ardindan-honda-da-devrede-nissan-a-yeni-ortaklik-teklifi-ae781024/"
-  },
-  {
    "id": "163747d6",
    "title": "GPT-6.3 Astra el yazısını kalem sesinden çözdü",
    "summary": "Telefonla kaydedilen kalem sesinden rastgele 20 kelimenin 11'i doğru çıktı. Model, daha önce hiç duymadığı bir yazarın cümlesini de kelimesi kelimesine buldu.",
@@ -803,17 +858,6 @@
    "category": "gundem",
    "date": "2026-12-24T10:54:09+00:00",
    "url": "/haber/yavuz-agiralioglu-nun-secim-stratejisi-hangi-secmene-ulasmak-kimlerle-c93eebaf/"
-  },
-  {
-   "id": "8127912b",
-   "title": "Apple'dan iPhone Duo uyarısı: Bu hatayı yapmayın!",
-   "summary": "Yeni bir akıllı telefon alındığında ilk iş ekran koruyucu takmak oluyor. Ancak Apple, yeni katlanır telefonu iPhone Duo'da bu alışkanlıktan kaçınılması gerektiği konusunda kullanıcıları uyarıyor.",
-   "link": "https://www.donanimhaber.com/apple-dan-iphone-duo-uyarisi-bu-hatayi-yapmayin--214597",
-   "image": "https://www.donanimhaber.com/images/images/haber/214597/1200x675apple-dan-iphone-duo-uyarisi-bu-hatayi-yapmayin.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T10:54:00+00:00",
-   "url": "/haber/apple-dan-iphone-duo-uyarisi-bu-hatayi-yapmayin-8127912b/"
   },
   {
    "id": "d861d0b2",
@@ -849,17 +893,6 @@
    "url": "/haber/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-33b71c48/"
   },
   {
-   "id": "554e6147",
-   "title": "OpenAI'ın yapay zekaları kontrolden çıktı: Aşık olup evlendiler",
-   "summary": "OpenAI’ın 17 yapay zeka ajanı, deney sırasında birbirlerine aşık oldu, sanal düğün düzenledi ve şiirleriyle yeni bir model eğitti. Şirket, beklenmedik davranışların ayrıntılarını paylaştı.",
-   "link": "https://www.donanimhaber.com/openai-in-yapay-zekalari-kontrolden-cikti-asik-olup-evlendiler--214598",
-   "image": "https://www.donanimhaber.com/images/images/haber/214598/1200x675openai-in-yapay-zekalari-kontrolden-cikti-asik-olup-evlendiler.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T10:32:00+00:00",
-   "url": "/haber/openai-in-yapay-zekalari-kontrolden-cikti-asik-olup-evlendiler-554e6147/"
-  },
-  {
    "id": "f29ba216",
    "title": "İstanbul Boğazı'nda dikkat çeken görüntü: Deniz yüzeyini kapladı",
    "summary": "İstanbul Boğazı'nda sabahın erken saatlerinde kaynağı belli olmayan bir yağ sızıntısı meydana geldi.",
@@ -869,17 +902,6 @@
    "category": "gundem",
    "date": "2026-12-24T10:26:26+00:00",
    "url": "/haber/istanbul-bogazi-nda-dikkat-ceken-goruntu-deniz-yuzeyini-kapladi-f29ba216/"
-  },
-  {
-   "id": "831ad215",
-   "title": "Samsung’un yeni akıllı ocağı kaynayan suyun taşmasını önleyecek",
-   "summary": "Samsung, suyun kaynamaya yaklaştığını titreşimlerden algılayan yeni indüksiyonlu ocağını tanıttı. Sistem, ısıyı otomatik düşürerek tencerenin taşmasını önlemeyi amaçlıyor.",
-   "link": "https://www.donanimhaber.com/samsung-un-yeni-akilli-ocagi-suyun-tasmasini-onleyecek--214600",
-   "image": "https://www.donanimhaber.com/images/images/haber/214600/1200x675samsung-un-yeni-akilli-ocagi-suyun-tasmasini-onleyecek.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T10:10:00+00:00",
-   "url": "/haber/samsung-un-yeni-akilli-ocagi-kaynayan-suyun-tasmasini-onleyecek-831ad215/"
   },
   {
    "id": "f4e3c147",
@@ -968,17 +990,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T09:14:18+00:00",
    "url": "/haber/covid-19-ve-grip-dunya-genelinde-yukseliste-2c0923eb/"
-  },
-  {
-   "id": "5be3b10d",
-   "title": "iPhone Duo 2 kamerası 18 Pro'ya benzeyebilir",
-   "summary": "Sızıntıya göre P2 aşamasındaki prototipte menteşe de değişti. Telefoto kameranın gelip gelmeyeceği belli değil; telefonun 2027 sonbaharında çıkması bekleniyor.",
-   "link": "https://shiftdelete.net/iphone-duo-2-kamera-tasarimi-iphone-18-pro",
-   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/b49c460df3cf361af27770e0cd5e7eb37fe06a10.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-24T09:03:09+00:00",
-   "url": "/haber/iphone-duo-2-kamerasi-18-pro-ya-benzeyebilir-5be3b10d/"
   },
   {
    "id": "e06488b1",
@@ -1089,17 +1100,6 @@
    "category": "gundem",
    "date": "2026-12-24T07:05:00+00:00",
    "url": "/haber/kalkinma-yolu-nda-tarihi-imza-01d72807/"
-  },
-  {
-   "id": "4d394f0f",
-   "title": "Ocak Partisi Genel Başkanı Kadir Canpolat'ı öldüren ağabeyine ağırlaştırılmış müebbet hapis istemi",
-   "summary": "Erzurum'da geçen yıl miras paylaşımı nedeniyle çıkan tartışmada Ocak Partisi Genel Başkanı Kadir Canpolat'ı silahla vurarak öldüren ağabeyi için istenen ceza belli oldu.",
-   "link": "https://www.ntv.com.tr/turkiye/ocak-partisi-genel-baskani-kadir-canpolati-olduren-agabeyine-agirlastirilmis-muebbet-hapis-istemi-1757004",
-   "image": "https://images.ntv.com.tr/images/erzurumcinayet-789143.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-24T06:59:39+00:00",
-   "url": "/haber/ocak-partisi-genel-baskani-kadir-canpolat-i-olduren-agabeyine-agirlast-4d394f0f/"
   },
   {
    "id": "b2179d17",
