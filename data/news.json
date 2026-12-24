@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:31:21.654431+00:00",
+ "updated": "2026-12-24T01:01:15.201032+00:00",
  "items": [
   {
    "id": "a9dc3b51",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T00:30:00+00:00",
+   "date": "2026-12-24T01:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-a9dc3b51/"
+  },
+  {
+   "id": "7740893b",
+   "title": "Bahreyn İçişleri Bakanlığından vatandaşlara \"en yakın güvenli yere gidin\" çağrısı",
+   "summary": "Bahreyn İçişleri Bakanlığı, mevcut bir tehlike uyarısı kapsamında vatandaşlara sakin olmaları ve en yakın güvenli yere gitmeleri çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidin-cagrisi/4169278",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T00:49:00+00:00",
+   "url": "/haber/bahreyn-icisleri-bakanligindan-vatandaslara-en-yakin-guvenli-yere-gidi-7740893b/"
   },
   {
    "id": "5de91462",
@@ -319,17 +330,6 @@
    "category": "gundem",
    "date": "2026-12-23T19:53:02+00:00",
    "url": "/haber/filistin-topraklarini-gasbeden-israilliler-el-halil-de-ciftcilere-ve-e-66edf82a/"
-  },
-  {
-   "id": "b6d44bc3",
-   "title": "Galatasaray, Ziraat Türkiye Kupası'nda son 16 turuna kaldı",
-   "summary": "Galatasaray, Ziraat Türkiye Kupası 5. eleme turunda konuk ettiği Muşspor'u 7-0 yenerek son 16 turuna yükseldi.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasaray-ziraat-turkiye-kupasinda-son-16-turuna-kaldi/4169158",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-23T19:47:37+00:00",
-   "url": "/haber/galatasaray-ziraat-turkiye-kupasi-nda-son-16-turuna-kaldi-b6d44bc3/"
   },
   {
    "id": "3971c926",
