@@ -1,16 +1,71 @@
 {
- "updated": "2026-12-24T19:31:02.878415+00:00",
+ "updated": "2026-12-24T20:01:14.720787+00:00",
  "items": [
   {
-   "id": "0f070a8f",
-   "title": "Beşiktaş, Ziraat Türkiye Kupası'nda son 16 turuna yükseldi",
-   "summary": "Beşiktaş, Ziraat Türkiye Kupası 5. eleme turunda konuk ettiği Eskişehirspor'u 5-0 yenerek son 16 turuna yükseldi.",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170404",
+   "id": "5cb218ba",
+   "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
+   "summary": "Milli Muharip Uçak KAAN'ın P1 prototipi, bugün ilk uçuşunu başarıyla gerçekleştirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-24202017-523508.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-24T19:54:59+00:00",
+   "url": "/haber/kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-5cb218ba/"
+  },
+  {
+   "id": "0bf9d419",
+   "title": "İsrail güvenlik kabinesi, Başbakan Eisenkot liderliğinde toplandı",
+   "summary": "İsrail Başbakanı Gadi Eisenkot, ABD Başkanı Donald Trump ile yaptığı görüşmenin ardından İsrail güvenlik kabinesini topladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-guvenlik-kabinesi-basbakan-eisenkot-liderliginde-toplandi/4170426",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T19:54:38+00:00",
+   "url": "/haber/israil-guvenlik-kabinesi-basbakan-eisenkot-liderliginde-toplandi-0bf9d419/"
+  },
+  {
+   "id": "b1869362",
+   "title": "Anthropic pazar değerinde SpaceX’i geçti",
+   "summary": "Geçen ay halka arz edilen yapay zekâ sektörünün yükselen yıldızı Anthropic, kısa süre içerisinde iki kat yükseliş göstererek SpaceX pazar değerini geride bıraktı.",
+   "link": "https://www.donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632",
+   "image": "https://www.donanimhaber.com/images/images/haber/214632/1200x675anthropic-rekor-seviyelere-ulasti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-24T19:45:00+00:00",
+   "url": "/haber/anthropic-pazar-degerinde-spacex-i-gecti-b1869362/"
+  },
+  {
+   "id": "64143f6f",
+   "title": "İki önemli istifanın yaşandığı Yeniden Refah Partisi'nde neler oluyor?",
+   "summary": "Yeniden Refah Partisi'nde Ali Yüksel ve ve Suat Kılıç partiden ve görevlerinden istifa etti. Anlaşmazlığın merkezinde Kılıç ile Doğan Bekin arasındaki tartışmalar var",
+   "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a03f/live/02d70610-ffd1-11f1-b890-8f9aba6f14c9.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-24T19:42:17+00:00",
+   "url": "/haber/iki-onemli-istifanin-yasandigi-yeniden-refah-partisi-nde-neler-oluyor-64143f6f/"
+  },
+  {
+   "id": "1648712d",
+   "title": "ABD'li Kongre Üyesi Green'den \"sınırları müzakere edilecek şekilde\" Filistin Devleti'nin tanınması çağrısı",
+   "summary": "ABD'de Temsilciler Meclisi'nin Demokrat Üyesi Al Green, Başkan Donald Trump'a gönderdiği bildiride, Filistin Devleti'nin \"sınırları müzakere edilecek şekilde\" egemenliğinin tanınması çağrısı yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyesi-greenden-sinirlari-muzakere-edilecek-sekilde-filistin-devletinin-taninmasi-cagrisi/4170406",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T19:30:29+00:00",
+   "url": "/haber/abd-li-kongre-uyesi-green-den-sinirlari-muzakere-edilecek-sekilde-fili-1648712d/"
+  },
+  {
+   "id": "ce46775a",
+   "title": "Beşiktaş, Eskişehirspor'u 5 golle geçerek kupada son 16 turuna yükseldi",
+   "summary": "Ziraat Türkiye Kupası 5. turunda Nesine 3. Lig takımlarından Eskişehirspor'u konuk eden Beşiktaş, rakibini 5-0 yenerek son 16 turuna yükseldi.",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-24T19:27:28+00:00",
-   "url": "/haber/besiktas-ziraat-turkiye-kupasi-nda-son-16-turuna-yukseldi-0f070a8f/"
+   "url": "/haber/besiktas-eskisehirspor-u-5-golle-gecerek-kupada-son-16-turuna-yukseldi-ce46775a/"
   },
   {
    "id": "b0c22661",
@@ -220,39 +275,6 @@
    "category": "gundem",
    "date": "2026-12-24T18:01:23+00:00",
    "url": "/haber/iran-ordusu-hurmuz-bogazi-nda-mayina-carpan-petrol-tankerinde-patlama-c2350c96/"
-  },
-  {
-   "id": "5cb218ba",
-   "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
-   "summary": "Milli Muharip Uçak KAAN'ın P1 prototipi, bugün ilk uçuşunu başarıyla gerçekleştirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-24202017-523508.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-24T17:58:46+00:00",
-   "url": "/haber/kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-5cb218ba/"
-  },
-  {
-   "id": "028e3f4f",
-   "title": "Türkiye, Pakistan'da cenaze namazı sırasında yapılan terör saldırısını \"en güçlü\" biçimde kınadı",
-   "summary": "Dışişleri Bakanlığı, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında gerçekleştirilen \"menfur terör saldırısını\" en güçlü biçimde kınadı.",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiye-pakistanda-cenaze-namazi-sirasinda-yapilan-teror-saldirisini-en-guclu-bicimde-kinadi/4170330",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T17:50:09+00:00",
-   "url": "/haber/turkiye-pakistan-da-cenaze-namazi-sirasinda-yapilan-teror-saldirisini-028e3f4f/"
-  },
-  {
-   "id": "fd4da58c",
-   "title": "İletişim Başkanı Duran'dan KAAN'ın seri üretime esas ilk prototipinin uçuşuna ilişkin paylaşım",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"Beşinci nesil savaş uçağımız KAAN, gök vatanımızın güvenliğini tahkim edecek, ülkemizin savunma gücünü daha da ileriye taşıyacaktır.\" ifadesini kullandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-kaanin-seri-uretime-esas-ilk-prototipinin-ucusuna-iliskin-paylasim/4170326",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T17:46:32+00:00",
-   "url": "/haber/iletisim-baskani-duran-dan-kaan-in-seri-uretime-esas-ilk-prototipinin-fd4da58c/"
   },
   {
    "id": "05f1b89f",
@@ -473,17 +495,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T15:19:11+00:00",
    "url": "/haber/milli-muharip-ucak-kaan-da-yeni-donem-p1-prototipi-ilk-kez-uctu-ad691443/"
-  },
-  {
-   "id": "36649e16",
-   "title": "Euro NCAP testlerinde Çin damgası: 19 otomobilin tamamı 5 yıldız aldı!",
-   "summary": "Bir dönem kalite ve güvenlik konusunda eleştirilen Çinli otomobil üreticileri Avrupa'nın zorlu güvenlik testlerinde önemli bir başarıya imza attı. Test edilen 19 Çinli modelin tamamı 5 yıldız kazandı.",
-   "link": "https://www.donanimhaber.com/euro-ncap-te-cin-damgasi-19-otomobilin-tamami-5-yildiz-aldi--214623",
-   "image": "https://www.donanimhaber.com/images/images/haber/214623/1200x675euro-ncap-te-cin-damgasi-19-otomobilin-tamami-5-yildiz-aldi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-24T15:08:00+00:00",
-   "url": "/haber/euro-ncap-testlerinde-cin-damgasi-19-otomobilin-tamami-5-yildiz-aldi-36649e16/"
   },
   {
    "id": "e55af589",
@@ -869,17 +880,6 @@
    "category": "gundem",
    "date": "2026-12-24T11:58:07+00:00",
    "url": "/haber/harry-potter-dizi-versiyonu-ile-geri-donuyor-8c4aacd0/"
-  },
-  {
-   "id": "64143f6f",
-   "title": "İki önemli istifanın gündeme geldiği Yeniden Refah Partisi'nde neler oluyor?",
-   "summary": "Yeniden Refah Partisi'nde Ali Yüksel'in istifa kararı ve Suat Kılıç'ın da görevinden ayrılabileceği iddiaları parti yönetiminde krize yol açtı. Anlaşmazlığın merkezinde Kılıç ile Doğan Bekin arasındaki tartışmalar…",
-   "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2e8c/live/7d0b0fd0-ff8b-11f1-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-24T11:31:38+00:00",
-   "url": "/haber/iki-onemli-istifanin-gundeme-geldigi-yeniden-refah-partisi-nde-neler-o-64143f6f/"
   },
   {
    "id": "3a3db3e9",
