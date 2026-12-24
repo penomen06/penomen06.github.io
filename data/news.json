@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:31:03.624582+00:00",
+ "updated": "2026-12-24T22:01:09.728147+00:00",
  "items": [
   {
    "id": "ca24c67c",
@@ -9,19 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T21:30:00+00:00",
+   "date": "2026-12-24T22:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ca24c67c/"
   },
   {
+   "id": "5cb218ba",
+   "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
+   "summary": "Milli Muharip Uçak KAAN'ın P1 prototipi, ilk uçuşunu başarıyla gerçekleştirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-24202017-523508.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-24T21:57:49+00:00",
+   "url": "/haber/kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-5cb218ba/"
+  },
+  {
+   "id": "51eec460",
+   "title": "Reuters: Türkiye'nin S-400'leri önümüzdeki saatlerde Endonezya'ya sevk etmeye başlaması bekleniyor",
+   "summary": "Biri ABD'li yetkili olmak üzere konuya yakın iki kaynak, Perşembe günü Reuters haber ajansına yaptığı açıklamada, Türkiye'nin Rus yapımı S-400 hava savunma sistemlerini önümüzdeki saatlerde Endonezya'ya sevk etmeye…",
+   "link": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/123d/live/c16f9350-ffe3-11f1-8a70-b959a419f7b4.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-24T21:57:19+00:00",
+   "url": "/haber/reuters-turkiye-nin-s-400-leri-onumuzdeki-saatlerde-endonezya-ya-sevk-51eec460/"
+  },
+  {
    "id": "2a8c774c",
-   "title": "Atamalar Resmi Gazete'de",
-   "summary": "Atama kararları, Resmi Gazete'de yayımlandı. Çok sayıda ilde mülki idare kadrolarında değişikliğe gidildi.",
+   "title": "Atamalar Resmi Gazete'de. Mülki idare kadroları ve AFAD yönetiminde değişiklik",
+   "summary": "Atama kararları, Resmi Gazete'de yayımlandı. Çok sayıda ilde mülki idare kadrolarında değişikliğe gidildi. AFAD'da da önemli görevden almalar ve atamalar gerçekleşti.",
    "link": "https://www.ntv.com.tr/turkiye/atamalar-resmi-gazetede-1757126",
    "image": "https://images.ntv.com.tr/images/thumbs_b_c_8eaf3b53cdc388f46913609968d0424a-875655.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T21:25:50+00:00",
-   "url": "/haber/atamalar-resmi-gazete-de-2a8c774c/"
+   "date": "2026-12-24T21:49:20+00:00",
+   "url": "/haber/atamalar-resmi-gazete-de-mulki-idare-kadrolari-ve-afad-yonetiminde-deg-2a8c774c/"
+  },
+  {
+   "id": "23ab7075",
+   "title": "İkinci el araç satışında düzenleme. 6 ay 6 bin kilometre şartı değişti",
+   "summary": "İkinci el araç satışında satış için bekleme süresi 6 aydan 4 aya indirildi. 6 bin kilometre şartı da kaldırıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/ikinci-el-arac-satisinda-duzenleme-6-ay-6-bin-kilometre-sarti-degisti-1757127",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_7edf2aa4aa5ca78718b30196c272951a-275429.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-24T21:36:42+00:00",
+   "url": "/haber/ikinci-el-arac-satisinda-duzenleme-6-ay-6-bin-kilometre-sarti-degisti-23ab7075/"
   },
   {
    "id": "489b5674",
@@ -165,17 +198,6 @@
    "category": "gundem",
    "date": "2026-12-24T19:59:30+00:00",
    "url": "/haber/msb-kaan-1-in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-25320042/"
-  },
-  {
-   "id": "5cb218ba",
-   "title": "KAAN'ın P1 prototipi ilk uçuşunu gerçekleştirdi",
-   "summary": "Milli Muharip Uçak KAAN'ın P1 prototipi, bugün ilk uçuşunu başarıyla gerçekleştirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-24202017-523508.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-24T19:54:59+00:00",
-   "url": "/haber/kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-5cb218ba/"
   },
   {
    "id": "0bf9d419",
@@ -1001,28 +1023,6 @@
    "category": "gundem",
    "date": "2026-12-24T10:34:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyev-ile-gorustu-33b71c48/"
-  },
-  {
-   "id": "f29ba216",
-   "title": "İstanbul Boğazı'nda dikkat çeken görüntü: Deniz yüzeyini kapladı",
-   "summary": "İstanbul Boğazı'nda sabahın erken saatlerinde kaynağı belli olmayan bir yağ sızıntısı meydana geldi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbul-bogazinda-dikkat-ceken-goruntu-deniz-yuzeyini-kapladi-1757075",
-   "image": "https://images.ntv.com.tr/images/bogaz-669839.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-24T10:26:26+00:00",
-   "url": "/haber/istanbul-bogazi-nda-dikkat-ceken-goruntu-deniz-yuzeyini-kapladi-f29ba216/"
-  },
-  {
-   "id": "51eec460",
-   "title": "MSB: S-400'lerin sahipliğinden çıkma sürecini başlattık",
-   "summary": "Milli Savunma Bakanlığı'nda (MSB) düzenlenen haftalık basın bilgilendirme toplantısında S-400'lerin sahipliğinden çıkma sürecinin başlatıldığı açıklandı.",
-   "link": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa44/live/8aa40310-ff7f-11f1-8061-f1fe7bbd3e63.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-24T09:59:21+00:00",
-   "url": "/haber/msb-s-400-lerin-sahipliginden-cikma-surecini-baslattik-51eec460/"
   },
   {
    "id": "304a041e",
