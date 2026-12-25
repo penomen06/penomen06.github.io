@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:01:18.008420+00:00",
+ "updated": "2026-12-25T23:31:22.060847+00:00",
  "items": [
   {
    "id": "873a1503",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-25T23:00:00+00:00",
+   "date": "2026-12-25T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
   },
   {
@@ -110,6 +110,39 @@
    "category": "gundem",
    "date": "2026-12-25T21:16:11+00:00",
    "url": "/haber/yeni-nesil-suc-orgutlerine-yonelik-ankara-merkezli-operasyonda-24-suph-e7d3bb97/"
+  },
+  {
+   "id": "21427783",
+   "title": "Piyanonun çocuk yetenekleri ilk kez katıldıkları uluslararası yarışmada başarıya ulaştı",
+   "summary": "Sakarya'dan 5 çocuk, \"Golden Time Talent Uluslararası Piyano Yarışması\"ndaki başarılarıyla Londra'da düzenlenecek gala konserinde sahne alarak dünyaya seslerini duyuracak.",
+   "link": "https://www.aa.com.tr/tr/kultur/piyanonun-cocuk-yetenekleri-ilk-kez-katildiklari-uluslararasi-yarismada-basariya-ulasti/4171436",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T21:08:39+00:00",
+   "url": "/haber/piyanonun-cocuk-yetenekleri-ilk-kez-katildiklari-uluslararasi-yarismad-21427783/"
+  },
+  {
+   "id": "18c13c9f",
+   "title": "Minik kayakla atlamacılar şampiyonluk yolunda yükseklik korkularını aşıyor",
+   "summary": "Türkiye'de yalnızca Erzurum'da yapılan kayakla atlama branşında yetişen minik sporcular, geleceğin şampiyonları olma hedefiyle yükseklik korkularını aşarak rampalardan atlıyor.",
+   "link": "https://www.aa.com.tr/tr/spor/minik-kayakla-atlamacilar-sampiyonluk-yolunda-yukseklik-korkularini-asiyor/4171434",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T21:07:57+00:00",
+   "url": "/haber/minik-kayakla-atlamacilar-sampiyonluk-yolunda-yukseklik-korkularini-as-18c13c9f/"
+  },
+  {
+   "id": "1dc4b597",
+   "title": "Samsunlu para milli sporcu, kendisine ait Avrupa rekorunu kırmak istiyor",
+   "summary": "Türkiye Özel Sporcular Spor Federasyonu (TÖSSFED) bünyesinde mücadele eden Samsunlu milli para atletizm sporcusu Edanur Akın, 2024 VIRTUS Avrupa Atletizm Şampiyonası'nda 3000 metre su engelli yarışında kırdığı Avrupa…",
+   "link": "https://www.aa.com.tr/tr/spor/samsunlu-para-milli-sporcu-kendisine-ait-avrupa-rekorunu-kirmak-istiyor/4171433",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T21:07:35+00:00",
+   "url": "/haber/samsunlu-para-milli-sporcu-kendisine-ait-avrupa-rekorunu-kirmak-istiyo-1dc4b597/"
   },
   {
    "id": "a4cf54ae",
@@ -266,17 +299,6 @@
    "url": "/haber/meksika-dan-bafa-golu-ne-yilan-baliklari-icin-440-milyon-tl-lik-ozel-g-be1b8f3e/"
   },
   {
-   "id": "929e8de3",
-   "title": "Mersin'de 4 kişilik aile evde ölü bulundu",
-   "summary": "Mersin'in Çamlıyayla ilçesinde sobadan sızan karbonmonoksit gazından zehirlendikleri değerlendirilen çift ve 2 çocuğu hayatını kaybetti.",
-   "link": "https://www.aa.com.tr/tr/gundem/mersinde-4-kisilik-aile-evde-olu-bulundu-/4171351",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T19:15:27+00:00",
-   "url": "/haber/mersin-de-4-kisilik-aile-evde-olu-bulundu-929e8de3/"
-  },
-  {
    "id": "6bee05bb",
    "title": "Üç farklı hormonu hedef alan yeni zayıflama ilacı yüzde 28 kilo kaybı sağlıyor",
    "summary": "Ozempic ile başlayan zayıflama ilacı yarışında yeni bir aşamaya geçiliyor. Üç farklı hormonu hedefleyen retatrutide yüzde 28,3 kilo kaybı sağlarken, orforglipron günlük hap formuyla öne çıkıyor.",
@@ -308,17 +330,6 @@
    "category": "gundem",
    "date": "2026-12-25T18:59:58+00:00",
    "url": "/haber/cumhurbaskanligi-senfoni-orkestrasi-cso-ada-ankara-da-yeni-yil-ozel-ko-e289e808/"
-  },
-  {
-   "id": "8b2158a3",
-   "title": "Yazar Ümit Meriç, AA Akademi'de babası Cemil Meriç'in düşünce mirasını anlattı",
-   "summary": "Anadolu Ajansı (AA) Akademi tarafından düzenlenen Kitap Kulübü etkinliğinde, yazar, mütercim ve düşünür Cemil Meriç'in \"Bu Ülke\" adlı eseri, kızı yazar ve sosyolog Prof. Dr. Ümit Meriç'in katılımıyla ele alındı.",
-   "link": "https://www.aa.com.tr/tr/kultur/yazar-umit-meric-aa-akademide-babasi-cemil-mericin-dusunce-mirasini-anlatti/4171343",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T18:54:31+00:00",
-   "url": "/haber/yazar-umit-meric-aa-akademi-de-babasi-cemil-meric-in-dusunce-mirasini-8b2158a3/"
   },
   {
    "id": "a442ccfd",
@@ -649,17 +660,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T15:29:57+00:00",
    "url": "/haber/iphone-air-2-nin-satis-beklentisi-dusuk-olabilir-81ac6e77/"
-  },
-  {
-   "id": "51e8cbb6",
-   "title": "Galata Köprüsü'ndeki yürüyüş için hazırlanan \"Gazze'de Bir Çiçek\" şarkısı yayımlandı",
-   "summary": "Şarkıcı Semicenk'in 1 Ocak 2027'de Galata Köprüsü'nde düzenlenecek Gazze yürüyüşü kapsamında bölgede yaşanan insanlık dramına dikkati çekmek amacıyla hazırladığı \"Gazze'de Bir Çiçek\" adlı eseri yayımlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi/4171171",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T15:12:02+00:00",
-   "url": "/haber/galata-koprusu-ndeki-yuruyus-icin-hazirlanan-gazze-de-bir-cicek-sarkis-51e8cbb6/"
   },
   {
    "id": "ed9e0418",
