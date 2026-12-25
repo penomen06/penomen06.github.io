@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:01:18.063326+00:00",
+ "updated": "2026-12-25T22:31:02.823400+00:00",
  "items": [
   {
    "id": "873a1503",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-25T22:00:00+00:00",
+   "date": "2026-12-25T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
+  },
+  {
+   "id": "e2975be0",
+   "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+   "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanlığı atama kararıyla Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi.",
+   "link": "https://www.ntv.com.tr/turkiye/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-1757263",
+   "image": "https://images.ntv.com.tr/images/resmigazete'debugün-214086.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-25T22:08:58+00:00",
+   "url": "/haber/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi-e2975be0/"
   },
   {
    "id": "12842a3f",
@@ -792,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T13:32:25+00:00",
    "url": "/haber/iste-tesla-nin-2027-de-tanitacagi-yeni-modeller-87401971/"
-  },
-  {
-   "id": "5edfe291",
-   "title": "Özge'nin sır ölümünde son telefon ortaya çıktı: \"Abla beni kurtar\"",
-   "summary": "Aksaray'da beşinci kattan düşerek yaşamını yitiren Özge Koca'nın olaydan kısa bir süre önce ablasını arayarak yardım istediği ortaya çıktı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-ozgenin-sir-olumunde-son-telefon-ortaya-cikti-abla-beni-kurtar-1757232",
-   "image": "https://images.ntv.com.tr/images/özge-telefon-5-880999.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-25T13:04:43+00:00",
-   "url": "/haber/ozge-nin-sir-olumunde-son-telefon-ortaya-cikti-abla-beni-kurtar-5edfe291/"
   },
   {
    "id": "b3d7d6a3",
