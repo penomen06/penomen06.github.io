@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:01:14.735738+00:00",
+ "updated": "2026-12-25T04:31:05.393953+00:00",
  "items": [
   {
    "id": "ca24c67c",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-25T04:00:00+00:00",
+   "date": "2026-12-25T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ca24c67c/"
+  },
+  {
+   "id": "589a263e",
+   "title": "İçişleri Bakanlığından bazı iller için \"sarı\" kodlu meteorolojik uyarı",
+   "summary": "İçişleri Bakanlığı, bazı illerde beklenen kuvvetli yağış ve fırtına dolayısıyla \"sarı\" kodlu meteorolojik uyarıda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari/4170537",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T04:13:33+00:00",
+   "url": "/haber/icisleri-bakanligindan-bazi-iller-icin-sari-kodlu-meteorolojik-uyari-589a263e/"
+  },
+  {
+   "id": "c5d32722",
+   "title": "Windows 11 Native NVMe desteği alacak",
+   "summary": "Microsoft, Windows Server 2025'teki Native NVMe sürücüsünü Windows 11'e getiriyor. Sunucu testlerinde rastgele okumalar yüzde 34 hızlandı.",
+   "link": "https://shiftdelete.net/windows-11-native-nvme-ssd-hizlanma",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/25/windows-11-native-nvme-ssd-kapak-2512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-25T04:13:27+00:00",
+   "url": "/haber/windows-11-native-nvme-destegi-alacak-c5d32722/"
   },
   {
    "id": "a649ad3e",
@@ -264,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-24T20:47:57+00:00",
    "url": "/haber/iletisim-baskani-duran-dan-pakistan-daki-teror-saldirisinda-hayatini-k-b73ec47a/"
-  },
-  {
-   "id": "08e3efac",
-   "title": "İran: İran-ABD Tahkim Divanı ABD'yi, 200 milyon dolardan fazla tazminat ödemeye mahkum etti",
-   "summary": "İran Cumhurbaşkanı Yardımcısı Mecid Ensari, Lahey merkezli İran-ABD Tahkim Divanının, Washington yönetiminin Tahran'a 228 milyon 518 bin 967 dolar ödemesine hükmettiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-iran-abd-tahkim-divani-abdyi-200-milyon-dolardan-fazla-tazminat-odemeye-mahkum-etti/4170452",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T20:33:18+00:00",
-   "url": "/haber/iran-iran-abd-tahkim-divani-abd-yi-200-milyon-dolardan-fazla-tazminat-08e3efac/"
   },
   {
    "id": "d996fbc2",
@@ -814,17 +825,6 @@
    "category": "teknoloji",
    "date": "2026-12-24T13:50:08+00:00",
    "url": "/haber/eve-online-in-gelistiricisi-fenris-creations-in-veri-ihlalinden-turkiy-6c6f0523/"
-  },
-  {
-   "id": "025e5037",
-   "title": "Yeni DualSense CFI-ZCT3 FCC'de göründü",
-   "summary": "Sony'nin yeni kablosuz kontrolcüsü, DualSense modellerinin isim düzenini sürdürüyor. Oyuncular, yeni revizyonun analog kayma sorununu çözmesini umuyor.",
-   "link": "https://shiftdelete.net/yeni-dualsense-cfi-zct3-fcc",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/24/dualsense-cfi-zct3-kapak-2412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-24T13:47:40+00:00",
-   "url": "/haber/yeni-dualsense-cfi-zct3-fcc-de-gorundu-025e5037/"
   },
   {
    "id": "90a40fe4",
