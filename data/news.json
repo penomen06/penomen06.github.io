@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:31:16.353190+00:00",
+ "updated": "2026-12-25T00:01:18.581616+00:00",
  "items": [
   {
    "id": "ca24c67c",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-24T23:30:00+00:00",
+   "date": "2026-12-25T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ca24c67c/"
+  },
+  {
+   "id": "e10eaa15",
+   "title": "S-400'lerin Endonezya'ya transferi başladı",
+   "summary": "Rus yapımı S-400 hava savunma sistemlerinin Endonezya'ya transferinin başladığı açıklandı.",
+   "link": "https://www.ntv.com.tr/turkiye/reuters-s-400lerin-endonezyaya-transferi-basladi-1757121",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_4d52a3c68028960fa0bbc21311e9563e-337639-661765.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-24T23:42:15+00:00",
+   "url": "/haber/s-400-lerin-endonezya-ya-transferi-basladi-e10eaa15/"
+  },
+  {
+   "id": "17097b04",
+   "title": "ABD Başkanı Trump: İlerleyen zamanda Küba'ya ne olacağını göreceğiz",
+   "summary": "ABD Başkanı Donald Trump, Küba'nın kendilerine tehdit oluşturacak bir orduya veya silahlara sahip olmasını istemediklerini söyleyerek, \"Bu yüzden ilerleyen zamanda Küba'ya ne olacağını göreceğiz.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-ilerleyen-zamanda-kubaya-ne-olacagini-gorecegiz/4170520",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-24T23:41:39+00:00",
+   "url": "/haber/abd-baskani-trump-ilerleyen-zamanda-kuba-ya-ne-olacagini-gorecegiz-17097b04/"
   },
   {
    "id": "66f55b31",
@@ -189,17 +211,6 @@
    "url": "/haber/belcika-nin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-8cf5045b/"
   },
   {
-   "id": "e10eaa15",
-   "title": "S-400'lerin Endonezya'ya transferi başladı",
-   "summary": "Rus yapımı S-400 hava savunma sistemlerinin Endonezya'ya transferinin başladığı açıklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/reuters-s-400lerin-endonezyaya-transferi-basladi-1757121",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_4d52a3c68028960fa0bbc21311e9563e-337639-661765.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-24T20:48:19+00:00",
-   "url": "/haber/s-400-lerin-endonezya-ya-transferi-basladi-e10eaa15/"
-  },
-  {
    "id": "b73ec47a",
    "title": "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye mesajı",
    "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Pakistan'ın Hayber Pahtunhva eyaletinde bir cenaze namazı sırasında gerçekleştirilen terör saldırısında hayatını kaybedenler için taziye mesajı yayımladı.",
@@ -264,17 +275,6 @@
    "category": "gundem",
    "date": "2026-12-24T20:02:52+00:00",
    "url": "/haber/iki-onemli-istifanin-yasandigi-yeniden-refah-partisi-nde-neler-oluyor-64143f6f/"
-  },
-  {
-   "id": "25320042",
-   "title": "MSB: KAAN-1'in ilk uçuşu, milli havacılık ve savunma sanayimiz açısından tarihi bir dönüm noktasıdır",
-   "summary": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığının tecrübe ve katkılarıyla TUSAŞ tarafından geliştirilen KAAN-1'in ilk uçuşunun milli havacılık ve savunma sanayisi açısından tarihi bir dönüm noktası olduğunu…",
-   "link": "https://www.aa.com.tr/tr/gundem/msb-kaan-1in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-tarihi-bir-donum-noktasidir/4170428",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T19:59:30+00:00",
-   "url": "/haber/msb-kaan-1-in-ilk-ucusu-milli-havacilik-ve-savunma-sanayimiz-acisindan-25320042/"
   },
   {
    "id": "b1869362",
