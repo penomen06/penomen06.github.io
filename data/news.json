@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:01:14.709850+00:00",
+ "updated": "2026-12-25T01:31:00.739607+00:00",
  "items": [
   {
    "id": "ca24c67c",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-25T01:00:00+00:00",
+   "date": "2026-12-25T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-ca24c67c/"
+  },
+  {
+   "id": "6d4ac937",
+   "title": "Asgari ücret kararına ilişkin tebliğ Resmi Gazete'de",
+   "summary": "Asgari Ücret Tespit Komisyonu Kararına ilişkin tebliğ Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/asgari-ucret-kararina-iliskin-teblig-resmi-gazetede/4170524",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T01:21:48+00:00",
+   "url": "/haber/asgari-ucret-kararina-iliskin-teblig-resmi-gazete-de-6d4ac937/"
   },
   {
    "id": "bb3c5c4e",
@@ -242,17 +253,6 @@
    "category": "gundem",
    "date": "2026-12-24T20:33:18+00:00",
    "url": "/haber/iran-iran-abd-tahkim-divani-abd-yi-200-milyon-dolardan-fazla-tazminat-08e3efac/"
-  },
-  {
-   "id": "dde2262c",
-   "title": "Trump, ABD'nin Küba'ya olası askeri müdahalesine ilişkin kararın birkaç hafta içinde netleşeceğini söyledi",
-   "summary": "ABD Başkanı Donald Trump, ülkesinin Küba'ya yönelik olası askeri müdahalesi konusunda kararın gelecek birkaç hafta içinde verileceğini belirterek, Küba'da silah üretimi yapılıp yapılmadığına ilişkin bilgi sahibi…",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-abdnin-kubaya-olasi-askeri-mudahalesine-iliskin-kararin-birkac-hafta-icinde-netlesecegini-soyledi/4170447",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-24T20:29:44+00:00",
-   "url": "/haber/trump-abd-nin-kuba-ya-olasi-askeri-mudahalesine-iliskin-kararin-birkac-dde2262c/"
   },
   {
    "id": "d996fbc2",
