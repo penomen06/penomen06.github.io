@@ -1,16 +1,71 @@
 {
- "updated": "2026-12-25T15:01:09.244744+00:00",
+ "updated": "2026-12-25T15:31:00.345867+00:00",
  "items": [
   {
-   "id": "abc11ba6",
-   "title": "Mobil RTX 5060 vs RTX 5070 | Casper Excalibur G915 Oyun Performansı",
-   "summary": "Oyuncu dizüstü bilgisayarları dünyasının en popüler ekran kartları Nvidia GeForce RTX 5060 ve RTX 5070 modellerini aynı şartlarda oyun performanslarını karşılaştırdık.",
-   "link": "https://www.donanimhaber.com/casper-excalibur-g915-oyun-performansi--214639",
-   "image": "https://www.donanimhaber.com/images/images/haber/214639/1200x675casper-excalibur-g915-oyun-performansi.jpg",
+   "id": "9b4a83a3",
+   "title": "Intel® Core™ 7 240H ve RTX 5070 İkilisi | Casper Excalibur G915 İnceleme",
+   "summary": "Oyuncu dizüstü bilgisayarları dünyasının en popüler ekran kartı olan Nvidia GeForce RTX 5070 115W modelini kullanan Casper Excalibur G915 dizüstü bilgisayarı inceledik.",
+   "link": "https://www.donanimhaber.com/casper-excalibur-g915-inceleme--214671",
+   "image": "https://www.donanimhaber.com/images/images/haber/214671/1200x675casper-excalibur-g915-inceleme.jpg",
    "source": "DonanımHaber - Türkiye'nin Lider…",
    "category": "teknoloji",
-   "date": "2026-12-25T15:01:02+00:00",
-   "url": "/haber/mobil-rtx-5060-vs-rtx-5070-casper-excalibur-g915-oyun-performansi-abc11ba6/"
+   "date": "2026-12-25T15:30:52+00:00",
+   "url": "/haber/intel-coretm-7-240h-ve-rtx-5070-ikilisi-casper-excalibur-g915-inceleme-9b4a83a3/"
+  },
+  {
+   "id": "81ac6e77",
+   "title": "iPhone Air 2'nin satış beklentisi düşük olabilir",
+   "summary": "Tedarik zinciri iddiasına göre aynı dönemde iPhone 18 için 45 milyon adetlik sevkiyat planlanıyor. Air 2 hedefi ise 2025'teki toplam iPhone sevkiyatının yüzde 4'ünden bile az.",
+   "link": "https://shiftdelete.net/iphone-air-2-satis-beklentisi-dusuk",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/25/iphone-air-2-satis-beklentisi-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-25T15:29:57+00:00",
+   "url": "/haber/iphone-air-2-nin-satis-beklentisi-dusuk-olabilir-81ac6e77/"
+  },
+  {
+   "id": "997f913e",
+   "title": "Google, ilk masaüstü Googlebook bilgisayarını geliştiriyor",
+   "summary": "Google, Googlebook OS'u dizüstü bilgisayarların dışına taşımaya hazırlanıyor olabilir. Chromium kodlarında ortaya çıkan yeni cihaz, şirketin masaüstü planlarına dair ilk ipuçlarını verdi.",
+   "link": "https://www.donanimhaber.com/google-ilk-masaustu-googlebook-bilgisayarini-gelistiriyor--214647",
+   "image": "https://www.donanimhaber.com/images/images/haber/214647/1200x675google-ilk-masaustu-googlebook-bilgisayarini-gelistiriyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-25T15:23:00+00:00",
+   "url": "/haber/google-ilk-masaustu-googlebook-bilgisayarini-gelistiriyor-997f913e/"
+  },
+  {
+   "id": "fb320a01",
+   "title": "Bakan Yumaklı, çiftçilere 909,9 milyon lira tarımsal destek ödemesi yapılacağını bildirdi",
+   "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 909,9 milyon lira tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4171177",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T15:16:45+00:00",
+   "url": "/haber/bakan-yumakli-ciftcilere-909-9-milyon-lira-tarimsal-destek-odemesi-yap-fb320a01/"
+  },
+  {
+   "id": "ed9e0418",
+   "title": "EntryNav2 ile CarPlay BMW otomobillere geliyor",
+   "summary": "Türk geliştirici Oğuz Karcan'ın açık kaynak yazılımı, BMW ve MINI EntryNav2 ekranlarına ek kutu gerektirmeden USB ve kablosuz CarPlay getiriyor.",
+   "link": "https://shiftdelete.net/entrynav2-carplay-bmw-acik-kaynak",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/25/entrynav2-carplay-kapak-2512.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-25T15:08:37+00:00",
+   "url": "/haber/entrynav2-ile-carplay-bmw-otomobillere-geliyor-ed9e0418/"
+  },
+  {
+   "id": "df17c86b",
+   "title": "Microsoft Doğruladı: Windows 11'de SSD Performansı Artacak",
+   "summary": "İşlemci yükünü hafifleten yerel NVMe sürücüsü, Windows 11'lerdeki SSD performansını artıracak.",
+   "link": "https://www.webtekno.com/windows-11-ssd-performansi-artacak-h231250.html",
+   "image": "https://imgrosetta.webtekno.com/file/704677/704677-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-25T15:01:41+00:00",
+   "url": "/haber/microsoft-dogruladi-windows-11-de-ssd-performansi-artacak-df17c86b/"
   },
   {
    "id": "268df010",
@@ -519,17 +574,6 @@
    "url": "/haber/pankreas-kanserinde-senelerdir-asilamayan-engel-bu-yil-nihayet-asildi-30d11f50/"
   },
   {
-   "id": "d18bf57c",
-   "title": "Bakan Kacır: Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız",
-   "summary": "Sanayi ve Teknoloji Bakanı Kacır, \"Türkiye Yüzyılı'nı bilimde, teknolojide ve sanayide tam bağımsızlığın yüzyılı yapacağız. Bu yüzyılın en büyük keşiflerinin, en ileri teknolojilerinin, sizlerin, TEKNOFEST kuşağının…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-turkiye-yuzyilini-bilimde-teknolojide-ve-sanayide-tam-bagimsizligin-yuzyili-yapacagiz/4170992",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T12:43:09+00:00",
-   "url": "/haber/bakan-kacir-turkiye-yuzyili-ni-bilimde-teknolojide-ve-sanayide-tam-bag-d18bf57c/"
-  },
-  {
    "id": "1a3569fe",
    "title": "Paribu’dan hacker’lara ilginç teklif: “%80’ini iade edin, %20’si sizde kalsın”",
    "summary": "Kripto para borsası Paribu, 22 Aralık akşamı uğradığı saldırının ardından ilginç bir adım atarak hacker’lara bir teklifte bulundu. Sıcak cüzdanlarından 12 dakikada 39 işlemle yaklaşık 13,6 milyon dolarlık varlık çalınan…",
@@ -662,17 +706,6 @@
    "url": "/haber/nothing-phone-4c-tanitim-tarihi-aciklandi-tasarimi-degisiyor-6e4500c8/"
   },
   {
-   "id": "50ab4d96",
-   "title": "En çok izlenen oyun fragmanları belli oldu",
-   "summary": "Listenin zirvesinde 98,9 milyon izlenmeyle Call of Duty: Modern Warfare 4 var. GTA 6 fragmanları ilk dokuzda yer almazken oyun TikTok'ta dördüncü sırada.",
-   "link": "https://shiftdelete.net/en-cok-izlenen-oyun-fragmanlari-2026",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/25/en-cok-izlenen-oyun-fragmanlari-2026-kapak-2512.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-25T11:34:52+00:00",
-   "url": "/haber/en-cok-izlenen-oyun-fragmanlari-belli-oldu-50ab4d96/"
-  },
-  {
    "id": "d27bede1",
    "title": "46 ilde sahte içki operasyonu. 350 milyon liralık kaçak alkol ele geçirildi",
    "summary": "Jandarmanın 46 ilde düzenlediği operasyonlarda 279 bin 195 litre sahte ve kaçak içki ile etil alkol ele geçirildi. Yasa dışı içki üretilen 10 imalathane ortaya çıkarıldı.",
@@ -706,17 +739,6 @@
    "url": "/haber/fantastik-edebiyattan-gerilime-farkli-kategorilerden-kitap-tavsiyeleri-64283801/"
   },
   {
-   "id": "bb8124fb",
-   "title": "2026'nın en çok satan oyunları belli oldu",
-   "summary": "GTA 6, PC ve konsolda 55,4 milyon adetle yılın en çok satan oyunu oldu. Pazarın tamamında ise mobil oyunlar yüzde 56 payla PC ve konsolu geride bıraktı.",
-   "link": "https://shiftdelete.net/2026-en-cok-satan-oyunlar",
-   "image": "https://shiftdelete.net/static/img/content/26-12/02/gta-6-money.jpeg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-25T11:01:55+00:00",
-   "url": "/haber/2026-nin-en-cok-satan-oyunlari-belli-oldu-bb8124fb/"
-  },
-  {
    "id": "dda7e197",
    "title": "OpenAI'dan sürpriz karar: ChatGPT ve Codex için Intel dönemi sona eriyor",
    "summary": "Intel işlemcili Mac'ler yakında ChatGPT ve Codex masaüstü uygulaması için resmi desteği kaybedecek. OpenAI, kullanıcıların gelecekte uyumluluk sorunu yaşayabileceklerini belirtti.",
@@ -737,17 +759,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T10:50:04+00:00",
    "url": "/haber/freedos-nedir-freedos-bilgisayara-windows-10-11-kurma-3ce3446e/"
-  },
-  {
-   "id": "a8a46460",
-   "title": "GTA 6 için laptop önerileri: GTA 6 PC versiyonu için hangi laptop alınmalı?",
-   "summary": "GTA 6 PC sürümü için laptop arayanlara RTX 5080 ve RTX 5090 ekran kartlı modelleri seçtik. İşte Grand Theft Auto 6 (GTA 6) için laptop önerisi ve öne çıkan seçenekler.",
-   "link": "https://www.donanimhaber.com/gta-6-laptop-onerisi-hangi-laptop-alinmali--214574",
-   "image": "https://www.donanimhaber.com/images/images/haber/214574/1200x675gta-6-laptop-onerisi-hangi-laptop-alinmali.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-25T10:40:00+00:00",
-   "url": "/haber/gta-6-icin-laptop-onerileri-gta-6-pc-versiyonu-icin-hangi-laptop-alinm-a8a46460/"
   },
   {
    "id": "801eb554",
@@ -891,17 +902,6 @@
    "category": "gundem",
    "date": "2026-12-25T08:18:00+00:00",
    "url": "/haber/bilge-den-yeni-yapay-zeka-modelleri-dogacak-7ec3f195/"
-  },
-  {
-   "id": "7a77a12d",
-   "title": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
-   "summary": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
-   "link": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
-   "image": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-25T08:07:45+00:00",
-   "url": "/haber/eksi-sozluk-te-yeni-veri-sizintisi-yasandi-hangi-veriler-etkilendi-7a77a12d/"
   },
   {
    "id": "922aea9f",
