@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:01:12.619074+00:00",
+ "updated": "2026-12-26T05:30:58.583831+00:00",
  "items": [
   {
    "id": "873a1503",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T05:00:00+00:00",
+   "date": "2026-12-26T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
+  },
+  {
+   "id": "4cceae23",
+   "title": "İstanbul'da Mahmutbey yolu gece yarısı kapanacak",
+   "summary": "İstanbul'da O-3 Karayolu'nda devam eden çalışmalar nedeniyle karayolunun Mahmutbey yönü gece yarısı 00.00'da trafiğe kapatılacak.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulda-mahmutbey-yolu-gece-yarisi-kapanacak-1757281",
+   "image": "https://images.ntv.com.tr/images/o3-çalışma-ye-239987.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T05:23:34+00:00",
+   "url": "/haber/istanbul-da-mahmutbey-yolu-gece-yarisi-kapanacak-4cceae23/"
+  },
+  {
+   "id": "2865faf3",
+   "title": "BEDAŞ ilçe ilçe duyurdu: İstanbul'un 18 ilçesinde onlarca sokakta elektrik kesintisi",
+   "summary": "İstanbul'un Avrupa Yakası'ndaki 18 ilçesinde birçok sokakta bugün elektrik kesintisi yapılacak. BEDAŞ'ın açıklamasına göre bazı noktalarda elektrik kesintisi süresi 8 saati bulacak.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bedas-ilce-ilce-duyurdu-istanbulun-18-ilcesinde-onlarca-sokakta-elektrik-kesintisi-1757277",
+   "image": "https://images.ntv.com.tr/images/istanbul-karanlık-sokak-elektrik-kesintisi-284961.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T05:09:44+00:00",
+   "url": "/haber/bedas-ilce-ilce-duyurdu-istanbul-un-18-ilcesinde-onlarca-sokakta-elekt-2865faf3/"
+  },
+  {
+   "id": "030b502f",
+   "title": "Başkentte \"sanal tetik\" operasyonlarında 11 şüpheli gözaltına alındı",
+   "summary": "Ankara Emniyet Müdürlüğü Çocuk Şube Müdürlüğü ekiplerince sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk gözaltına alındı.",
+   "link": "https://www.aa.com.tr/tr/gundem/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi/4171467",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T05:04:48+00:00",
+   "url": "/haber/baskentte-sanal-tetik-operasyonlarinda-11-supheli-gozaltina-alindi-030b502f/"
   },
   {
    "id": "a635e124",
@@ -354,17 +387,6 @@
    "url": "/haber/komur-santralinde-ilginc-donusum-calisiyor-ama-sebekeye-elektrik-vermi-f56cbfc6/"
   },
   {
-   "id": "64cf4a0f",
-   "title": "İran: Hürmüz Boğazı’nın batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
-   "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T20:05:34+00:00",
-   "url": "/haber/iran-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-dah-64cf4a0f/"
-  },
-  {
    "id": "167181db",
    "title": "Güneş panelleri üzüm bağlarında verimi artırdı, elektrik maliyetini düşürdü",
    "summary": "İspanya'daki bir üzüm bağında kurulan küçük ölçekli güneş enerjisi sistemi, hem hasat verimini artırdı hem de işletmenin şebekeden elektrik ihtiyacını önemli ölçüde azalttı.",
@@ -638,28 +660,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T16:29:22+00:00",
    "url": "/haber/findeks-ucretsiz-kredi-notunda-son-gun-29-aralik-47c78c2e/"
-  },
-  {
-   "id": "ccd0a5cc",
-   "title": "Son dakika Kırklareli'de deprem mi oldu? Az önce deprem Kırklareli'de nerede oldu? Kırklareli deprem Kandilli ve AFAD son depremler listesi 25 Aralık 2026",
-   "summary": "Son dakika Kırklareli deprem haberleri.. Kırklareli'de deprem mi oldu? Az önce deprem Kırklareli'de nerede oldu? Kırklareli Kandilli ve AFAD son depremler.. 25 Aralık 2026 Kırklareli deprem son dakika haberleri haberin…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-kirklarelide-deprem-mi-oldu-az-once-deprem-kirklarelide-nerede-oldu-kirklareli-deprem-kandilli-ve-afad-son-depremler-listesi-25-aralik-2026-1757245",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-25T16:20:00+00:00",
-   "url": "/haber/son-dakika-kirklareli-de-deprem-mi-oldu-az-once-deprem-kirklareli-de-n-ccd0a5cc/"
-  },
-  {
-   "id": "5ab6eebd",
-   "title": "Kargo üzerinden kaçak sevkiyatta 12 kişi tutuklandı. 727 milyon lira işlem hacmi tespit edildi",
-   "summary": "İstanbul merkezli 4 ilde kargo şirketleri üzerinden kaçak ürün sevkiyatı yapıldığı iddiasıyla başlatılan operasyonda 12 şüpheli tutuklandı.",
-   "link": "https://www.ntv.com.tr/turkiye/kargo-uzerinden-kacak-sevkiyatta-12-kisi-tutuklandi-vefat-edenlerin-bilgileri-kullanilmis-1757243",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-25191121-900333.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-25T16:19:51+00:00",
-   "url": "/haber/kargo-uzerinden-kacak-sevkiyatta-12-kisi-tutuklandi-727-milyon-lira-is-5ab6eebd/"
   },
   {
    "id": "33e3337e",
