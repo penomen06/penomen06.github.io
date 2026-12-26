@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:01:27.395924+00:00",
+ "updated": "2026-12-26T02:31:03.647279+00:00",
  "items": [
   {
    "id": "873a1503",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T02:00:00+00:00",
+   "date": "2026-12-26T02:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
+  },
+  {
+   "id": "8a05d899",
+   "title": "ABD ile Küba arasında gerilim neden yüksek?",
+   "summary": "ABD Başkanı Donald Trump'ın Küba'ya yönelik askeri müdahale tehditleri ve Amerikan ordusunun ada yakınlarında düzenlediği tatbikatlar, iki ülke arasındaki gerilimi tırmandırıyor",
+   "link": "https://www.bbc.com/turkce/articles/cklyy480g38qo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-26T02:00:13+00:00",
+   "url": "/haber/abd-ile-kuba-arasinda-gerilim-neden-yuksek-8a05d899/"
   },
   {
    "id": "1a148c94",
@@ -1111,17 +1122,6 @@
    "category": "gundem",
    "date": "2026-12-25T06:49:00+00:00",
    "url": "/haber/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-e08be244/"
-  },
-  {
-   "id": "af1c51ee",
-   "title": "Brezilya futbol takımının 71 ölümle sonuçlanan uçak kazasından 6 kişi nasıl sağ çıktı?",
-   "summary": "Arjantinli bir gazeteci, Chapecoense takımını taşıyan uçağın düşüşünü ve altı kişinin hayatta kalmasını mümkün kılan koşulları 10 yıl boyunca araştırdı.",
-   "link": "https://www.bbc.com/turkce/articles/c9n77mem24m1o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3a0/live/e1979ef0-fc66-11f1-857b-116d6e26972c.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-25T06:39:54+00:00",
-   "url": "/haber/brezilya-futbol-takiminin-71-olumle-sonuclanan-ucak-kazasindan-6-kisi-af1c51ee/"
   },
   {
    "id": "51eec460",
