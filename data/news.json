@@ -1,16 +1,71 @@
 {
- "updated": "2026-12-26T15:14:54.067443+00:00",
+ "updated": "2026-12-26T15:31:05.575899+00:00",
  "items": [
   {
+   "id": "c843fbff",
+   "title": "Elektrikli otomobillerin en büyük sorununu çözen motor",
+   "summary": "Elektrikli otomobillerin en büyük sorunlarından birine ABD'den çözüm geldi. Mıknatıs kullanmayan yeni motor, nadir toprak elementlerine bağımlılığı azaltırken yüzde 20 daha kompakt tasarlanabiliyor.",
+   "link": "https://www.donanimhaber.com/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor--214688",
+   "image": "https://www.donanimhaber.com/images/images/haber/214688/1200x675elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-26T15:30:00+00:00",
+   "url": "/haber/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor-c843fbff/"
+  },
+  {
    "id": "ca15a374",
-   "title": "Cumhurbaşkanı Erdoğan: Suni gündemlerle sanal krizlerle vakit kaybedemeyiz",
+   "title": "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
    "summary": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi.",
    "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
    "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26180125-336394.png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T15:08:17+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedeme-ca15a374/"
+   "date": "2026-12-26T15:27:39+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-2027-ulkemiz-icin-cok-daha-iyi-olacak-ca15a374/"
+  },
+  {
+   "id": "f9ce87b2",
+   "title": "AKINCI TİHA’dan ŞAHİN-SOM-B1 Seyir Füzesi ile İlk Atışta Tam İsabet",
+   "summary": "",
+   "link": "https://shiftdelete.net/akinci-tiha-dan-sahin-som-b1-seyir-fuzesi-ile-ilk-atista-tam-isabet",
+   "image": "https://shiftdelete.net/static/img/content/26-12/26/baykar_som_169_2026_12_25.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-26T15:27:11+00:00",
+   "url": "/haber/akinci-tiha-dan-sahin-som-b1-seyir-fuzesi-ile-ilk-atista-tam-isabet-f9ce87b2/"
+  },
+  {
+   "id": "84bcab0a",
+   "title": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+   "summary": "Kuzey Koreli hackerların, düzenledikleri siber saldırılarda ABD merkezli şirketlerin yapay zeka modellerinden yararlandığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T15:20:31+00:00",
+   "url": "/haber/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-mode-84bcab0a/"
+  },
+  {
+   "id": "8a506ab4",
+   "title": "Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı",
+   "summary": "Dışişleri Bakanlığı, Çad’da gerçekleştirilen ve çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-cadda-duzenlenen-teror-saldirisini-siddetle-kinadi/4171949",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T15:18:02+00:00",
+   "url": "/haber/turkiye-cad-da-duzenlenen-teror-saldirisini-siddetle-kinadi-8a506ab4/"
+  },
+  {
+   "id": "e8352860",
+   "title": "Almanya'nın Düsseldorf Havalimanı'nda bagaj sistemi arızası nedeniyle çok sayıda uçuş aksadı",
+   "summary": "Almanya’daki Düsseldorf Havalimanı'nda sabah saatlerinde bagaj sisteminde meydana gelen teknik arıza nedeniyle çok sayıda uçuş aksadı ve terminalde uzun kuyruklar oluştu.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyanin-dusseldorf-havalimaninda-bagaj-sistemi-arizasi-nedeniyle-cok-sayida-ucus-aksadi/4171934",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T15:09:34+00:00",
+   "url": "/haber/almanya-nin-dusseldorf-havalimani-nda-bagaj-sistemi-arizasi-nedeniyle-e8352860/"
   },
   {
    "id": "7322faed",
@@ -244,28 +299,6 @@
    "url": "/haber/whatsapp-grup-durumuna-yonetici-izni-getiriyor-f3eccbca/"
   },
   {
-   "id": "99fcb427",
-   "title": "DEİK küresel enerji dönüşümünde Türkiye'nin rolüne odaklandı",
-   "summary": "DEİK Enerji İş Konseyince düzenlenen \"Enerjide Yıl Sonu Buluşması: Küresel Gelişmeler ve Türkiye Toplantısı\"nda enerji piyasalarındaki gelişmeler, COP31 sonrası elektrifikasyon gündemi, Türkiye'nin küresel enerji…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/deik-kuresel-enerji-donusumunde-turkiyenin-rolune-odaklandi/4171840",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T13:42:35+00:00",
-   "url": "/haber/deik-kuresel-enerji-donusumunde-turkiye-nin-rolune-odaklandi-99fcb427/"
-  },
-  {
-   "id": "bf9295ff",
-   "title": "İranlı yetkiliden Irak'a \"ABD'ye güvenmek kağıttan bir duvara yaslanmak gibidir\" mesajı",
-   "summary": "İran Meclisi Ulusal Güvenlik ve Dış Politika Komisyonu Başkanı İbrahim Azizi, ABD'ye güvenmenin bölgenin güvenliğine katkı sağlamayacağını belirterek, \"ABD'ye güvenmek, kritik anlarda yıkılan kağıttan bir duvara…",
-   "link": "https://www.aa.com.tr/tr/dunya/iranli-yetkiliden-iraka-abdye-guvenmek-kagittan-bir-duvara-yaslanmak-gibidir-mesaji/4171838",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T13:41:01+00:00",
-   "url": "/haber/iranli-yetkiliden-irak-a-abd-ye-guvenmek-kagittan-bir-duvara-yaslanmak-bf9295ff/"
-  },
-  {
    "id": "d5ba3291",
    "title": "Cumhurbaşkanı Erdoğan: 2027, ülkemiz için inşallah çok daha iyi bir yıl olacak",
    "summary": "Cumhurbaşkanı Erdoğan, \"2026 şoklar karşısında direncimizi ispat ettiğimiz bir seneydi. 2027'nin ise ülkemiz için inşallah çok daha iyi bir yıl olacağına inanıyoruz\" dedi.",
@@ -341,17 +374,6 @@
    "category": "gundem",
    "date": "2026-12-26T12:59:20+00:00",
    "url": "/haber/sahte-icki-operasyonlarinda-bilanco-68-bin-810-litre-alkol-ele-geciril-8f543864/"
-  },
-  {
-   "id": "4293683d",
-   "title": "AA Genel Müdürü Karagöz: Kanıt kitabı soykırıma şahit olan bir insanın kendisini sorumlu hissedip yapmış olduğu bir iş",
-   "summary": "Anadolu Ajansı (AA) Yönetim Kurulu Başkanı ve Genel Müdürü Serdar Karagöz, \"(Kanıt kitabı) Bir gazetecilik faaliyeti değil bu, bu bir soykırıma şahit olan bir insanın kendisini sorumlu hissedip yapmış olduğu bir iş.\"…",
-   "link": "https://www.aa.com.tr/tr/gundem/aa-genel-muduru-karagoz-kanit-kitabi-soykirima-sahit-olan-bir-insanin-kendisini-sorumlu-hissedip-yapmis-oldugu-bir-is/4171787",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T12:55:29+00:00",
-   "url": "/haber/aa-genel-muduru-karagoz-kanit-kitabi-soykirima-sahit-olan-bir-insanin-4293683d/"
   },
   {
    "id": "06b75434",
@@ -737,28 +759,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T08:42:46+00:00",
    "url": "/haber/yeni-telefon-alinca-ilk-ayarlar-nasil-yapilir-5dfed8bf/"
-  },
-  {
-   "id": "00101f1b",
-   "title": "Sahte SSD dolandırıcılığı büyüyor: İşte 3 önemli kontrol",
-   "summary": "Küresel pazarda yaşanan SSD tedarik sorunlarının ardından sahtecilik olayları da artışa geçti. Son olarak Çin'de 221 dolara alınan 4 TB WD_BLACK SN850X SSD'nin sahte olduğu ortaya çıktı.",
-   "link": "https://www.donanimhaber.com/sahte-ssd-dolandiriciligi-buyuyor-iste-3-onemli-kontrol--214676",
-   "image": "https://www.donanimhaber.com/images/images/haber/214676/1200x675sahte-ssd-dolandiriciligi-buyuyor-iste-3-onemli-kontrol.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-26T08:30:00+00:00",
-   "url": "/haber/sahte-ssd-dolandiriciligi-buyuyor-iste-3-onemli-kontrol-00101f1b/"
-  },
-  {
-   "id": "cc3d5ef8",
-   "title": "Samsung Aralık güncellemesi alan modeller",
-   "summary": "Galaxy S26, S25 ve S24 serisinin yanı sıra katlanabilirler ve Galaxy A serisi de yeni güvenlik yamasını aldı. Galaxy S23 serisi ise hala Kasım yamasında bekliyor.",
-   "link": "https://shiftdelete.net/samsung-aralik-guncellemesi-alan-modeller-turkiye",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/samsung-aralik-guncellemesi-galaxy-kapak-2612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-26T08:29:49+00:00",
-   "url": "/haber/samsung-aralik-guncellemesi-alan-modeller-cc3d5ef8/"
   },
   {
    "id": "9182cc19",
