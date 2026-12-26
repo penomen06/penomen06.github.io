@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:31:22.060847+00:00",
+ "updated": "2026-12-26T00:01:16.152729+00:00",
  "items": [
   {
    "id": "873a1503",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-25T23:30:00+00:00",
+   "date": "2026-12-26T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
+  },
+  {
+   "id": "0764daad",
+   "title": "Lübnan'da Noel arasının ardından Hükümet Sarayı çevresinde yeniden olaylar çıktı",
+   "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararına karşı başlatılan gösterilerde, 2 günlük Noel arasının ardından başkent Beyrut'taki Hükümet Sarayı çevresinde yeniden…",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-olaylar-cikti/4171460",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T23:34:19+00:00",
+   "url": "/haber/lubnan-da-noel-arasinin-ardindan-hukumet-sarayi-cevresinde-yeniden-ola-0764daad/"
   },
   {
    "id": "0a308769",
@@ -264,17 +275,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T19:46:49+00:00",
    "url": "/haber/yazili-pusulasi-denemeyi-yapay-zekayla-puanliyor-4420c6cd/"
-  },
-  {
-   "id": "cab09385",
-   "title": "Fenerbahçe Tarfin, Halkbank Kadınlar Türkiye Kupası'nda finale yükseldi",
-   "summary": "Halkbank Kadınlar Basketbol Türkiye Kupası yarı finalinde Fenerbahçe Tarfin, Nesibe Aydın Okulları'nı 88-55 yenerek finalde Galatasaray Çağdaş Faktoring'in rakibi oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasinda-finale-yukseldi/4171356",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T19:39:03+00:00",
-   "url": "/haber/fenerbahce-tarfin-halkbank-kadinlar-turkiye-kupasi-nda-finale-yukseldi-cab09385/"
   },
   {
    "id": "f8b193ed",
