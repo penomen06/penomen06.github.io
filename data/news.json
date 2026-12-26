@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:01:10.666120+00:00",
+ "updated": "2026-12-26T22:31:23.302834+00:00",
  "items": [
   {
    "id": "26cced85",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T22:00:00+00:00",
+   "date": "2026-12-26T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-26cced85/"
+  },
+  {
+   "id": "2b61b857",
+   "title": "Pendik'te doğalgaz patlaması. Camlar kırıldı, araçlar zarar gördü",
+   "summary": "Pendik'te bir binada doğalgaz patlaması meydana geldi. Patlamanın etkisiyle camlar kırılırken, çevrede bulunan araçlar zarar gördü. Yaralanan bir kişi hastanede tedavi altına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/pendikte-dogalgaz-patlamasi-camlar-kirildi-araclar-zarar-gordu-1757407",
+   "image": "https://images.ntv.com.tr/images/AW863099_01-202522.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T22:04:10+00:00",
+   "url": "/haber/pendik-te-dogalgaz-patlamasi-camlar-kirildi-araclar-zarar-gordu-2b61b857/"
   },
   {
    "id": "759e7b66",
@@ -737,17 +748,6 @@
    "category": "gundem",
    "date": "2026-12-26T12:27:25+00:00",
    "url": "/haber/eminevim-in-kurucusu-a-emin-ustun-dualarla-anildi-ab7cdb0b/"
-  },
-  {
-   "id": "0cbea97b",
-   "title": "Bayraktar AKINCI, ŞAHİN-SOM-B1 seyir füzesiyle ilk atış testinde hedefi tam isabetle vurdu",
-   "summary": "Bayraktar AKINCI, TÜBİTAK SAGE ve ROKETSAN iş birliğiyle geliştirilen ŞAHİN-SOM-B1 seyir füzesiyle Konya'da gerçekleştirilen ilk atış testini başarıyla tamamladı.",
-   "link": "https://www.ntv.com.tr/turkiye/bayraktar-akinci-sahin-som-b1-seyir-fuzesiyle-ilk-atis-testinde-hedefi-tam-isabetle-vurdu-1757366",
-   "image": "https://images.ntv.com.tr/images/ISTANBUL-AKINCI-SAHIN-SOM-B1-SEYIR-FUZE_1679011_499290-401729.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-26T11:57:08+00:00",
-   "url": "/haber/bayraktar-akinci-sahin-som-b1-seyir-fuzesiyle-ilk-atis-testinde-hedefi-0cbea97b/"
   },
   {
    "id": "044c1e3d",
