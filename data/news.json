@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T21:01:11.371895+00:00",
+ "updated": "2026-12-26T21:31:02.650066+00:00",
  "items": [
+  {
+   "id": "ca15a374",
+   "title": "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
+   "summary": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26180125-336394.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T21:25:22+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-2027-ulkemiz-icin-cok-daha-iyi-olacak-ca15a374/"
+  },
+  {
+   "id": "917ac8cf",
+   "title": "Lübnan'da Hizbullah destekçilerinin protestosu nedeniyle Beyrut'ta öğleden önceki uçuşlar askıya alındı",
+   "summary": "Lübnan Sivil Havacılık Genel İdaresi ile Beyrut Uluslararası Havalimanı İşletmesi, Hizbullah destekçileri tarafından düzenlenen protestolarda yolların trafiğe kapatılması nedeniyle 06.00-12.00 arasındaki uçuşların…",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrutta-ogleden-onceki-ucuslar-askiya-alindi/4172115",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T21:15:45+00:00",
+   "url": "/haber/lubnan-da-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrut-ta-ogl-917ac8cf/"
+  },
   {
    "id": "26cced85",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
@@ -90,15 +112,15 @@
    "url": "/haber/cumhurbaskani-erdogan-dan-bulgaristan-turklerinin-direnisinin-sembolu-e018d27d/"
   },
   {
-   "id": "f65138d8",
-   "title": "İsrail ordusu Lübnan'da üst düzey Hizbullah mensubunu hava saldırısıyla hedef aldığını öne sürdü",
-   "summary": "İsrail ordusu, ateşkes ve çerçeve anlaşmasına rağmen Lübnan'ın orta kesimine hava saldırısı düzenleyerek üst düzey bir Hizbullah yetkilisini hedef aldığını iddia etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-lubnanda-ust-duzey-hizbullah-mensubunu-hava-saldirisiyla-hedef-aldigini-one-surdu/4172072",
+   "id": "9af24799",
+   "title": "İsrail ordusu, Hizbullah’ın askeri kanadının liderini hedef aldığını ileri sürdü",
+   "summary": "İsrail ordusu, Lübnan'ın orta kesimine düzenlediği hava saldırısında Hizbullah'ın askeri kanadının lideri olduğu belirtilen Bilal Ebu İsa'yı hedef aldığını iddia etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-ileri-surdu/4172072",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-26T20:02:50+00:00",
-   "url": "/haber/israil-ordusu-lubnan-da-ust-duzey-hizbullah-mensubunu-hava-saldirisiyl-f65138d8/"
+   "url": "/haber/israil-ordusu-hizbullah-in-askeri-kanadinin-liderini-hedef-aldigini-il-9af24799/"
   },
   {
    "id": "de62de30",
@@ -297,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T18:00:00+00:00",
    "url": "/haber/sadece-5-mm-kalinligindaki-bu-levha-1-000-derece-sicakliga-dayanabiliy-5746a3d1/"
-  },
-  {
-   "id": "40713fde",
-   "title": "Fransa'da \"Geleceğe Miras: Kültür ve Sanatla Büyüyen Nesiller\" projesi düzenlendi",
-   "summary": "Fransa'nın Valenton kentinde düzenlenen \"Geleceğe Miras: Kültür ve Sanatla Büyüyen Nesiller\" projesi kapsamında Türk çocukları, Türk müziğinin tarihini, geleneksel enstrümanlarını ve Türkçe eserleri öğrendi.",
-   "link": "https://www.aa.com.tr/tr/kultur/fransada-gelecege-miras-kultur-ve-sanatla-buyuyen-nesiller-projesi-duzenlendi/4172014",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T17:54:26+00:00",
-   "url": "/haber/fransa-da-gelecege-miras-kultur-ve-sanatla-buyuyen-nesiller-projesi-du-40713fde/"
   },
   {
    "id": "53a8c12b",
@@ -528,17 +539,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T15:30:00+00:00",
    "url": "/haber/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor-c843fbff/"
-  },
-  {
-   "id": "ca15a374",
-   "title": "Cumhurbaşkanı Erdoğan: 2027 ülkemiz için çok daha iyi olacak",
-   "summary": "İzmir İş Dünyası Toplantısı'nda konuşan Cumhurbaşkanı Recep Tayyip Erdoğan, 2027 yılının çok daha iyi olacağını söylerken, \"Suni gündemlerle sanal krizlerle vakit kaybedemeyiz\" dedi.",
-   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-suni-gundemlerle-sanal-krizlerle-vakit-kaybedemeyiz-1757387",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26180125-336394.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-26T15:27:39+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-2027-ulkemiz-icin-cok-daha-iyi-olacak-ca15a374/"
   },
   {
    "id": "f9ce87b2",
