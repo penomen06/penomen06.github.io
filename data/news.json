@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:01:16.152729+00:00",
+ "updated": "2026-12-26T00:31:05.292856+00:00",
  "items": [
   {
    "id": "873a1503",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T00:00:00+00:00",
+   "date": "2026-12-26T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
+  },
+  {
+   "id": "f7e45108",
+   "title": "Endonezya'da 5,5 büyüklüğünde deprem",
+   "summary": "Endonezya'da Sulawesi Adası'nın Minahasa bölgesinde 5,5 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/dunya/endonezyada-5-5-buyuklugunde-deprem/4171461",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T00:10:55+00:00",
+   "url": "/haber/endonezya-da-5-5-buyuklugunde-deprem-f7e45108/"
+  },
+  {
+   "id": "6f1f854a",
+   "title": "Harry Potter'daki Felsefe Taşı'nın gerçek hikayesini anlatan altı şaşırtıcı bilgi",
+   "summary": "Harry Potter'la geniş kitlelerin tanıdığı Felsefe Taşı'nı bulmak için 2 bin yıldır süren arayış, modern kimyanın temellerinin atılmasına ve fosforun keşfine öncülük etti",
+   "link": "https://www.bbc.com/turkce/articles/cmedd8njp755o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d881/live/f554ad30-008e-11f2-8fc0-0dbd85f98efb.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-26T00:05:11+00:00",
+   "url": "/haber/harry-potter-daki-felsefe-tasi-nin-gercek-hikayesini-anlatan-alti-sasi-6f1f854a/"
+  },
+  {
+   "id": "87661d92",
+   "title": "2026'nın en iyi doğa fotoğrafları",
+   "summary": "BBC editörleri, Namibya çöllerinde yas tutan bir filden İskoçya'nın karanlık sularında ışıldayan köpekbalıklarına uzanan 2026'nın en çarpıcı 12 doğa fotoğrafını seçti",
+   "link": "https://www.bbc.com/turkce/articles/cq988l5zegkdo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7823/live/e3303930-00ac-11f2-8d76-212df9f5ffd8.png",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-26T00:04:34+00:00",
+   "url": "/haber/2026-nin-en-iyi-doga-fotograflari-87661d92/"
   },
   {
    "id": "0764daad",
@@ -374,17 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T18:18:34+00:00",
    "url": "/haber/claude-sifre-kaydetme-ozelligi-beta-olarak-geldi-749bf5a5/"
-  },
-  {
-   "id": "8b307f35",
-   "title": "İstanbul Emniyet Müdürü Yıldız, yılbaşı öncesi güvenlik uygulamalarını denetledi",
-   "summary": "İstanbul Emniyet Müdürü Selami Yıldız, yeni yıla sayılı günler kala Beyoğlu'nda düzenlenen asayiş ve huzur uygulamalarını yerinde denetledi.",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbul-emniyet-muduru-yildiz-yilbasi-oncesi-guvenlik-uygulamalarini-denetledi/4171310",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-25T18:14:29+00:00",
-   "url": "/haber/istanbul-emniyet-muduru-yildiz-yilbasi-oncesi-guvenlik-uygulamalarini-8b307f35/"
   },
   {
    "id": "5444f5cd",
@@ -893,17 +915,6 @@
    "url": "/haber/fantastik-edebiyattan-gerilime-farkli-kategorilerden-kitap-tavsiyeleri-64283801/"
   },
   {
-   "id": "64143f6f",
-   "title": "YRP'de istifaların ardından konuşan Erbakan: 'Şahıslar gelip geçici olabilir ancak davamız bakidir'",
-   "summary": "Yeniden Refah Partisi (YRP) yönetiminde üst düzey istifaların ardından partinin Genel Başkanı Fatih Erdoğan, \"Şahıslar gelip geçici olabilir ancak davamız bakidir\" dedi. Kulislere yansıyan bilgilere göre yaşananların…",
-   "link": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a03f/live/02d70610-ffd1-11f1-b890-8f9aba6f14c9.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-25T10:33:57+00:00",
-   "url": "/haber/yrp-de-istifalarin-ardindan-konusan-erbakan-sahislar-gelip-gecici-olab-64143f6f/"
-  },
-  {
    "id": "bd21fb4a",
    "title": "iPhone 20 Pro Neredeyse Çerçevesiz Olacak: İşte Yeni Tasarımı",
    "summary": "Yeni iPhone 20 Pro sızıntısı, Apple'ın 2027'de sunacağı dört kenardan kavisli cam tasarımını ve büyüyen ekran boyutlarını gözler önüne serdi.",
@@ -1045,17 +1056,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T07:10:01+00:00",
    "url": "/haber/fermion-research-4-8-gb-boyuta-sikistirilan-26-4-milyar-parametreli-ac-c50654dd/"
-  },
-  {
-   "id": "56b92e74",
-   "title": "Okul kahramanından yılan avcısına: Dev pitonları elleriyle yakalayan adam",
-   "summary": "Doğaya tutkuyla bağlı yalnız bir çocuktan sosyal medya fenomeni haline gelen Gongo, istemeden de olsa Porto Riko'nun gayri resmi yılan avcısı oldu.",
-   "link": "https://www.bbc.com/turkce/articles/cv1jjrn0d03go?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e815/live/c481f820-f319-11f1-88b9-059a8c8889e3.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-25T07:03:57+00:00",
-   "url": "/haber/okul-kahramanindan-yilan-avcisina-dev-pitonlari-elleriyle-yakalayan-ad-56b92e74/"
   },
   {
    "id": "66a333ca",
