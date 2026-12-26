@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:01:18.130571+00:00",
+ "updated": "2026-12-26T23:31:07.695895+00:00",
  "items": [
   {
    "id": "26cced85",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T23:00:00+00:00",
+   "date": "2026-12-26T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-26cced85/"
+  },
+  {
+   "id": "f9e6ac38",
+   "title": "İsrail ordusu: Suriye'nin güneyindeki İsrail askeri noktası yakınlarında silah sesleri duyuldu",
+   "summary": "Suriye'nin güneyinde bulunan İsrail ordusuna ait bir askeri noktanın yakınlarında silah seslerinin duyulduğu bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T23:21:06+00:00",
+   "url": "/haber/israil-ordusu-suriye-nin-guneyindeki-israil-askeri-noktasi-yakinlarind-f9e6ac38/"
   },
   {
    "id": "2b61b857",
@@ -275,17 +286,6 @@
    "category": "gundem",
    "date": "2026-12-26T18:42:54+00:00",
    "url": "/haber/sayisal-loto-sonuclari-aciklandi-dev-ikramiye-sahibini-buldu-mu-24-agu-267725d4/"
-  },
-  {
-   "id": "fcc43712",
-   "title": "Ramazan imsakiyeleri erişime açıldı",
-   "summary": "Diyanet İşleri Başkanlığı, 2027 yılı ramazan ayı için hazırlanan yurt içi ve yurt dışı imsakiyelerinin erişime açıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ramazan-imsakiyeleri-erisime-acildi/4172026",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T18:37:51+00:00",
-   "url": "/haber/ramazan-imsakiyeleri-erisime-acildi-fcc43712/"
   },
   {
    "id": "62b2d016",
