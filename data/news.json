@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T06:01:10.883251+00:00",
+ "updated": "2026-12-26T06:30:56.638870+00:00",
  "items": [
+  {
+   "id": "32661b29",
+   "title": "Sonunda büyük oyun: DEATHLOOP, Epic Games'te ücretsiz oldu!",
+   "summary": "Epic Games Store, yılbaşına özel düzenlediği ücretsiz oyun fırsatlarına başladı. Etkinliğin 10. gizemli oyunu Arkane Studios tarafından geliştirilen DEATHLOOP oldu.",
+   "link": "https://www.donanimhaber.com/steam-de-1-800-tl-ye-satilan-oyun-epic-games-te-ucretsiz--214678",
+   "image": "https://www.donanimhaber.com/images/images/haber/214678/1200x675steam-de-1-800-tl-ye-satilan-oyun-epic-games-te-ucretsiz.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-26T06:30:00+00:00",
+   "url": "/haber/sonunda-buyuk-oyun-deathloop-epic-games-te-ucretsiz-oldu-32661b29/"
+  },
   {
    "id": "873a1503",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 26 Aralık 2026",
@@ -9,8 +20,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T06:00:00+00:00",
+   "date": "2026-12-26T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-873a1503/"
+  },
+  {
+   "id": "20a9ae85",
+   "title": "e-Devlet barkodlu belge doğrulama nasıl yapılır",
+   "summary": "Belgedeki barkod numarası ya da karekod, belgenin gerçek olup olmadığını şifresiz gösteriyor. Sonuçta neye bakmanız gerektiğini de anlattık.",
+   "link": "https://shiftdelete.net/e-devlet-barkodlu-belge-dogrulama-nasil-yapilir",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/e-devlet-barkodlu-belge-dogrulama-karekod-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-26T06:27:47+00:00",
+   "url": "/haber/e-devlet-barkodlu-belge-dogrulama-nasil-yapilir-20a9ae85/"
   },
   {
    "id": "facf7d3c",
@@ -684,17 +706,6 @@
    "url": "/haber/iphone-20-ince-tasarimla-air-in-yerini-alabilir-36ecdab4/"
   },
   {
-   "id": "d89fcb60",
-   "title": "Yapay zeka modeli QR koduna sığdırıldı: Sadece 2,8 KB boyutunda",
-   "summary": "Nepal merkezli Ampixa Labs, yalnızca 2.795 bayt boyutundaki metinden sese modelini tek bir QR koduna sığdırdı. Model, herhangi bir indirme işlemine gerek kalmadan tarayıcı üzerinden çalışabiliyor.",
-   "link": "https://www.donanimhaber.com/yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda--214665",
-   "image": "https://www.donanimhaber.com/images/images/haber/214665/1200x675yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-25T16:07:00+00:00",
-   "url": "/haber/yapay-zeka-modeli-qr-koduna-sigdirildi-sadece-2-8-kb-boyutunda-d89fcb60/"
-  },
-  {
    "id": "f24fa2c4",
    "title": "İki duruşmada hakim karşısına çıkan İmamoğlu savunmasında neler söyledi?",
    "summary": "Görevden uzaklaştırılan İstanbul Büyükşehir Belediye (İBB) Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu, bugün Silivri'de iki ayrı davada hakim karşısına çıkıyor. İmamoğlu'nun \"resmi belgede sahtecilik\" suçlamasıyla…",
@@ -759,17 +770,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T15:01:41+00:00",
    "url": "/haber/microsoft-dogruladi-windows-11-de-ssd-performansi-artacak-df17c86b/"
-  },
-  {
-   "id": "f90ba262",
-   "title": "PlayStation Portal Wi-Fi üzerinden kırıldı",
-   "summary": "Açık kaynaklı qLiteOut projesi, Portal'da yalnızca RAM'de kalan root erişimi ve kablosuz ADB açıyor. Cihaz yeniden başlatılınca fabrika yazılımına dönüyor.",
-   "link": "https://shiftdelete.net/playstation-portal-wi-fi-uzerinden-kirildi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/25/playstation-portal-root-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-25T14:52:04+00:00",
-   "url": "/haber/playstation-portal-wi-fi-uzerinden-kirildi-f90ba262/"
   },
   {
    "id": "9e04239a",
