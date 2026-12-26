@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-26T16:01:14.840124+00:00",
+ "updated": "2026-12-26T16:31:02.135160+00:00",
  "items": [
+  {
+   "id": "acadde37",
+   "title": "Avrupa'da siber saldırı alarmı: Enerji, telekomünikasyon ve kamu kurumları hedefte",
+   "summary": "Avrupa'da aralık ayında siber saldırılar peş peşe yaşandı. Enerji şirketlerinden bankalara, kamu kurumlarından telekomünikasyon altyapılarına kadar birçok kritik sistem hedef alındı.",
+   "link": "https://www.donanimhaber.com/avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte--214687",
+   "image": "https://www.donanimhaber.com/images/images/haber/214687/1200x675avrupa-da-siber-saldiri-alarmi-kritik-altyapilar-hedefte.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-26T16:30:00+00:00",
+   "url": "/haber/avrupa-da-siber-saldiri-alarmi-enerji-telekomunikasyon-ve-kamu-kurumla-acadde37/"
+  },
+  {
+   "id": "20eaebca",
+   "title": "Redmi Note 17 Aura Edition 5 Ocak'ta geliyor",
+   "summary": "Xiaomi telefonun tasarımını resmi olarak gösterdi. Yeşil ve kırmızı renkte gelecek model, 4K video kaydı yapabilen OIS destekli bir kamera sunuyor.",
+   "link": "https://shiftdelete.net/redmi-note-17-aura-edition-5-ocak-tanitim",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/b_redmi-note-17-aura-edition-kapak-2612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-26T16:22:26+00:00",
+   "url": "/haber/redmi-note-17-aura-edition-5-ocak-ta-geliyor-20eaebca/"
+  },
+  {
+   "id": "db9b9381",
+   "title": "Isparta merkezli 6 ilde kaçak medikal ürün operasyonu: 11'i uzman doktor 21 gözaltı",
+   "summary": "Kaçak emtia soruşturması kapsamında başlatılan incelemeler sonucunda Isparta merkezli 6 ilde eş zamanlı operasyon düzenlendi. Aralarında 11 uzman doktorun bulunduğu 21 şüpheli gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11i-uzman-doktor-21-gozalti-1757389",
+   "image": "https://images.ntv.com.tr/images/gözaltı-385676-240563.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T16:19:36+00:00",
+   "url": "/haber/isparta-merkezli-6-ilde-kacak-medikal-urun-operasyonu-11-i-uzman-dokto-db9b9381/"
+  },
+  {
+   "id": "cbbfda71",
+   "title": "İzmir İş Dünyası Toplantısı yapıldı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla, İzmir Ticaret Odası, Ege Bölgesi Sanayi Odası, İzmir Ticaret Borsası ve İzmir Esnaf ve Sanatkarlar Odaları Birliği işbirliğinde, kentteki bir otelde \"İzmir İş Dünyası…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/izmir-is-dunyasi-toplantisi-yapildi/4171977",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T16:16:43+00:00",
+   "url": "/haber/izmir-is-dunyasi-toplantisi-yapildi-cbbfda71/"
+  },
+  {
+   "id": "bbba31dc",
+   "title": "Serbest güreşte Türkiye şampiyonları belli oldu",
+   "summary": "Başkentte düzenlenen Türkiye Güreş Şampiyonası'nda erkekler serbest stil müsabakaları tamamlandı.",
+   "link": "https://www.aa.com.tr/tr/spor/serbest-gureste-turkiye-sampiyonlari-belli-oldu/4171975",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T16:13:21+00:00",
+   "url": "/haber/serbest-gureste-turkiye-sampiyonlari-belli-oldu-bbba31dc/"
+  },
+  {
+   "id": "850eed32",
+   "title": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekayı anlamanın giderek zorlaştığını söyledi",
+   "summary": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka modellerinin karmaşık işlemleri gerçekleştirirken izledikleri adımları açıkça ortaya koymamasının, bu sistemlerin nasıl karar verdiğini anlamayı zorlaştırdığını…",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T16:09:42+00:00",
+   "url": "/haber/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-gider-850eed32/"
+  },
+  {
+   "id": "7ed09b78",
+   "title": "Geçici iCloud alanı nasıl alınır?",
+   "summary": "iCloud alanınız eski telefonu yedeklemeye yetmiyorsa ek paket almadan tam yedek alabilirsiniz. Yedeği yeni iPhone'a yüklemek için 21 gününüz var.",
+   "link": "https://shiftdelete.net/gecici-icloud-alani-nasil-alinir-yeni-iphone",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/h_gecici-icloud-alani-iphone-kapak-2612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-26T16:04:25+00:00",
+   "url": "/haber/gecici-icloud-alani-nasil-alinir-7ed09b78/"
+  },
   {
    "id": "c89c9f7e",
    "title": "81 ilde kaçak ve sahte içki operasyonu. 122 şüpheliye işlem yapıldı",
@@ -277,17 +354,6 @@
    "url": "/haber/hava-kuvvetlerine-ait-ambulans-ucakla-istanbul-dan-ankara-ya-karaciger-2a5261da/"
   },
   {
-   "id": "d43dd166",
-   "title": "MİT, yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı",
-   "summary": "Milli İstihbarat Teşkilatı (MİT), suç gelirlerinin transferinde kullanılan ödeme sistemlerinin yurt dışındaki sunucularına müdahale ederek yasa dışı ödeme hizmeti sunan 18 internet sitesini devre dışı bıraktı.",
-   "link": "https://www.aa.com.tr/tr/gundem/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti/4171875",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T14:21:48+00:00",
-   "url": "/haber/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-bira-d43dd166/"
-  },
-  {
    "id": "ca31a59e",
    "title": "Otomatik vitesli araçta el freni nasıl çekilir",
    "summary": "P konumu tek başına yeterli değil. Toyota ve Hyundai kılavuzlarına göre EPB, Auto Hold, yokuş ve soğuk hava için doğru kullanımı adım adım anlattık.",
@@ -308,17 +374,6 @@
    "category": "gundem",
    "date": "2026-12-26T14:03:37+00:00",
    "url": "/haber/finlandiya-supheli-fuzenin-dusurulmesinden-gunler-sonra-rusya-yi-yeni-230183c4/"
-  },
-  {
-   "id": "8a03476e",
-   "title": "Arap Birliği ve İİT'den İsrail'i savunan Arjantin Devlet Başkanı Milei'ye sözlerini geri alma çağrısı",
-   "summary": "Arap Birliği ve İslam İşbirliği Teşkilatı (İİT), Arjantin Devlet Başkanı Javier Milei'yi, Filistin halkını \"terörle\" ilişkilendiren ve İsrail'in Gazze'deki saldırılarını savunan sözlerini geri almaya çağırdı.",
-   "link": "https://www.aa.com.tr/tr/dunya/arap-birligi-ve-iitden-israili-savunan-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi/4171855",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T14:00:10+00:00",
-   "url": "/haber/arap-birligi-ve-iit-den-israil-i-savunan-arjantin-devlet-baskani-milei-8a03476e/"
   },
   {
    "id": "055e6910",
@@ -385,17 +440,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T13:19:51+00:00",
    "url": "/haber/eski-android-telefon-nasil-hizlandirilir-a8be0143/"
-  },
-  {
-   "id": "eac48b73",
-   "title": "60 saniyede bugün (26 Aralık 2026)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-26-aralik-2026/4171805",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T13:15:19+00:00",
-   "url": "/haber/60-saniyede-bugun-26-aralik-2026-eac48b73/"
   },
   {
    "id": "9c58f097",
@@ -651,6 +695,17 @@
    "url": "/haber/chuwi-yapay-zeka-bilgisayarlari-satmaya-basliyor-ece62213/"
   },
   {
+   "id": "a6e63079",
+   "title": "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
+   "summary": "Rekabet Kurulu, yiyecek ve içecek sektöründe faaliyet gösteren 27 teşebbüs hakkında kapsamlı soruşturma başlatılmasına karar verdi.",
+   "link": "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2256000/rekabet-kurumu-aa-2257496.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-26T10:26:00+00:00",
+   "url": "/haber/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-a6e63079/"
+  },
+  {
    "id": "44bc9378",
    "title": "Dünyanın en tehlikeli yerlerinden birinde muhtaçlara kapısını açan kadın",
    "summary": "UNHCR ödülüne layık görülen toplum lideri Santos, BBC'ye yaptığı açıklamada, \"Korkunun bizi engellemesine izin veremeyiz\" diyor. Santos, şiddet olaylarının yoğun yaşandığı mahallesinde, savunmasız kadınlara ve çocuklara…",
@@ -671,17 +726,6 @@
    "category": "gundem",
    "date": "2026-12-26T10:14:16+00:00",
    "url": "/haber/endonezya-turkiye-den-s-400-hava-savunma-sistemi-satin-alma-haberlerin-8dba018f/"
-  },
-  {
-   "id": "1916f669",
-   "title": "Windows Sandbox nasıl açılır ve kullanılır?",
-   "summary": "Şüpheli bir dosyayı ana sisteminize dokunmadan açmak için Windows'taki geçici masaüstünü kullanabilirsiniz. Home sürümünde bu özellik bulunmuyor.",
-   "link": "https://shiftdelete.net/windows-sandbox-nasil-acilir",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/windows-sandbox-nasil-acilir-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-26T10:12:20+00:00",
-   "url": "/haber/windows-sandbox-nasil-acilir-ve-kullanilir-1916f669/"
   },
   {
    "id": "7bf95292",
@@ -717,17 +761,6 @@
    "url": "/haber/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-7760810b/"
   },
   {
-   "id": "9391db97",
-   "title": "Apple iade süresi yılbaşı için 20 Ocak'a uzadı",
-   "summary": "Türkiye'deki Online Apple Store'dan alınıp 6 Kasım ile 6 Ocak arasında teslim edilen ürünler için 14 günlük süre geçerli değil. İadeyi kargoyla ya da Apple Store mağazasında yapabilirsiniz.",
-   "link": "https://shiftdelete.net/apple-iade-suresi-yilbasi-20-ocak",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/apple-iade-suresi-yilbasi-kapak-2612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-26T09:47:38+00:00",
-   "url": "/haber/apple-iade-suresi-yilbasi-icin-20-ocak-a-uzadi-9391db97/"
-  },
-  {
    "id": "5d627cc6",
    "title": "BİM marketler Insta360 X3 ve DJI Neo satacak",
    "summary": "3 Ocak BİM Aktüel teknoloji ürünleri arasında Insta360 markasına ait X3 aksiyon kamerası modeli ve DJI markasına ait NEO mini drone modeli yer alıyor.",
@@ -748,28 +781,6 @@
    "category": "gundem",
    "date": "2026-12-26T09:28:42+00:00",
    "url": "/haber/turk-teknolojileri-antarktika-da-test-edilecek-0e4881aa/"
-  },
-  {
-   "id": "9dc992fc",
-   "title": "Kar bastırdı, araçlar yolda kaldı",
-   "summary": "Kahramanmaraş'ın Göksun ilçesinde etkili olan kar yağışı nedeniyle ulaşımda aksamalar yaşandı.",
-   "link": "https://www.ntv.com.tr/turkiye/kar-bastirdi-araclar-yolda-kaldi-1757326",
-   "image": "https://images.ntv.com.tr/images/AA-20261226-43460588-43460586-KAHRAMANMARASTA_KAR_YAGISI_ULASIMI_OLUMSUZ_ETKILIYOR-234172.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-26T09:21:22+00:00",
-   "url": "/haber/kar-bastirdi-araclar-yolda-kaldi-9dc992fc/"
-  },
-  {
-   "id": "9f6d6d67",
-   "title": "Chery'den 1350 km menzilli dizel hibrit, Stellantis'te stok krizi | Oto Gündem",
-   "summary": "Oto Gündem’in yılın son bölümünde direksiyon ısıtmasına abonelik isteyen Yuanhang Y6’yı, Stellantis’in stok sorununu ve Renault Boreal’in Latin NCAP’ten aldığı 5 yıldızın ne anlama geldiğini anlattık.",
-   "link": "https://www.donanimhaber.com/chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi--214683",
-   "image": "https://www.donanimhaber.com/images/images/haber/214683/1200x675chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-26T09:00:08+00:00",
-   "url": "/haber/chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi-oto-g-9f6d6d67/"
   },
   {
    "id": "9182cc19",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-25T06:49:00+00:00",
    "url": "/haber/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-e08be244/"
-  },
-  {
-   "id": "e06488b1",
-   "title": "ABD'nin savaş gemileri Türk tersanelerinde inşa edilebilir",
-   "summary": "Milli Savunma Bakanlığı, ABD'nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde inşa edilmesi konusunun Washington'daki temaslarda görüşüldüğünü, iki ülke arasında geliştirilecek iş birliğinin somut projelere…",
-   "link": "https://www.trthaber.com/haber/gundem/abdnin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-967756.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/abd-turkiye-savas-gemisi-tersane-trt-haber-2513015.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-24T09:00:00+00:00",
-   "url": "/haber/abd-nin-savas-gemileri-turk-tersanelerinde-insa-edilebilir-e06488b1/"
   },
   {
    "id": "9fb54f4d",
