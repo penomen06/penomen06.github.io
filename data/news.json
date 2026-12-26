@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-26T16:31:02.135160+00:00",
+ "updated": "2026-12-26T17:01:09.316616+00:00",
  "items": [
+  {
+   "id": "0edf8ded",
+   "title": "Trabzon'da örtü yangını. Bir itfaiyeci yaralandı",
+   "summary": "Trabzon'un Araklı ilçesinde ormanlık alanda çıkan örtü yangını etkili oluyor. Yangına müdahale ettiği sırada dengesini kaybederek düşen itfaiye eri yaralandı.",
+   "link": "https://www.ntv.com.tr/turkiye/trabzonda-ortu-yangini-bir-itfaiyeci-yaralandi-1757395",
+   "image": "https://images.ntv.com.tr/images/AW863035_01-353796.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T17:00:36+00:00",
+   "url": "/haber/trabzon-da-ortu-yangini-bir-itfaiyeci-yaralandi-0edf8ded/"
+  },
+  {
+   "id": "f10669f7",
+   "title": "YouTube Music yeni özellikleriyle arayüzünü iyileştiriyor",
+   "summary": "YouTube Music, tam ekran albüm kapağı ve kitaplık sabitleme özelliklerini kullanıma sunuyor. Android ve iOS için yayımlanan güncelleme, müzik dinleme ve içerik yönetimini yeniden şekillendiriyor.",
+   "link": "https://www.donanimhaber.com/youtube-music-yeni-ozellikleriyle-arayuzunu-iyilestiriyor--214699",
+   "image": "https://www.donanimhaber.com/images/images/haber/214699/1200x675youtube-music-yeni-ozellikleriyle-arayuzunu-iyilestiriyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-26T17:00:00+00:00",
+   "url": "/haber/youtube-music-yeni-ozellikleriyle-arayuzunu-iyilestiriyor-f10669f7/"
+  },
+  {
+   "id": "ea11ea8d",
+   "title": "Galaxy A58 6.000 mAh bataryayla gelebilir",
+   "summary": "Sızıntıya göre telefonda optik sabitlemeli 50 MP Sony IMX906 kamera ve metal çerçeve bulunacak. Galaxy A38 ise 8 GB RAM seçeneği ve plastik çerçeveyle gelebilir.",
+   "link": "https://shiftdelete.net/galaxy-a58-6000-mah-imx906-galaxy-a38-sizinti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/e_galaxy-a58-a38-sizinti-kapak-2612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-26T16:59:49+00:00",
+   "url": "/haber/galaxy-a58-6-000-mah-bataryayla-gelebilir-ea11ea8d/"
+  },
+  {
+   "id": "93ca6566",
+   "title": "Cumhurbaşkanı Erdoğan, İzmir'de taksi esnafıyla görüştü",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İzmir ziyareti kapsamında Adnan Menderes Havalimanı Taksi Durağı'nda taksi esnafıyla bir araya geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-izmirde-taksi-esnafiyla-gorustu-1757391",
+   "image": "https://images.ntv.com.tr/images/taksici-906941(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T16:53:56+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-izmir-de-taksi-esnafiyla-gorustu-93ca6566/"
+  },
+  {
+   "id": "3b99eaea",
+   "title": "UNBEATABLE Epic Games'te ücretsiz oldu",
+   "summary": "Müziğin yasak olduğu bir dünyada geçen ritim macerası UNBEATABLE, Epic Games Store'da 24 saatliğine ücretsiz. Teklif yarın 19:00'da sona eriyor.",
+   "link": "https://shiftdelete.net/unbeatable-epic-games-ucretsiz",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/unbeatable-epic-games-ucretsiz-2612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-26T16:40:30+00:00",
+   "url": "/haber/unbeatable-epic-games-te-ucretsiz-oldu-3b99eaea/"
+  },
+  {
+   "id": "449ee1e2",
+   "title": "Kuzuyayla'dan doğaya salınan kızıl geyikler havadan görüntülendi",
+   "summary": "Kocaeli'nin Kartepe ilçesindeki Kuzuyayla'dan doğaya salınan kızıl geyikler, Gölcük'te Hisareyn bölgesindeki ormanlık alanda havadan görüntülendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/kuzuyayladan-dogaya-salinan-kizil-geyikler-havadan-goruntulendi/4171991",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T16:37:44+00:00",
+   "url": "/haber/kuzuyayla-dan-dogaya-salinan-kizil-geyikler-havadan-goruntulendi-449ee1e2/"
+  },
+  {
+   "id": "c4c35097",
+   "title": "Yavru Akdeniz foku ağlara takıldı",
+   "summary": "Aydın Didim'de denize açılan balıkçıların ağlarına yavru bir Akdeniz foku takıldı. Fok bir süre sonra teknedekilerin de yardımıyla denize atladı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yavru-akdeniz-foku-aglara-takildi-1757390",
+   "image": "https://images.ntv.com.tr/images/BALIKCILARIN-AGINA-TAKILAN-YAVRU-FOK-DEN_1679473_499408-145701(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-26T16:36:49+00:00",
+   "url": "/haber/yavru-akdeniz-foku-aglara-takildi-c4c35097/"
+  },
   {
    "id": "acadde37",
    "title": "Avrupa'da siber saldırı alarmı: Enerji, telekomünikasyon ve kamu kurumları hedefte",
@@ -332,17 +409,6 @@
    "url": "/haber/husilerin-baskent-riyad-a-fuze-saldirisinda-2-kadin-oldu-24-kisi-yaral-3100755e/"
   },
   {
-   "id": "87014163",
-   "title": "Yunan dijital bankasına siber saldırıda 20 binden fazla müşterinin verileri sızdırılmış olabilir",
-   "summary": "Yunanistan'da dijital banka Snappi'nin siber saldırıya uğradığı ve 20 bin 737 müşterinin kişisel verilerinin sızdırılmış olabileceği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-verileri-sizdirilmis-olabilir/4171883",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T14:27:11+00:00",
-   "url": "/haber/yunan-dijital-bankasina-siber-saldirida-20-binden-fazla-musterinin-ver-87014163/"
-  },
-  {
    "id": "2a5261da",
    "title": "Hava Kuvvetlerine ait ambulans uçakla İstanbul'dan Ankara'ya karaciğer grefti ulaştırıldı",
    "summary": "Milli Savunma Bakanlığı (MSB), Hava Kuvvetleri Komutanlığına ait ambulans uçakla organ nakli bekleyen bir hasta için İstanbul'dan Ankara'ya karaciğer grefti ulaştırıldığını bildirdi.",
@@ -563,17 +629,6 @@
    "url": "/haber/kaan-p1-in-ucusundan-yeni-goruntuler-31c2371f/"
   },
   {
-   "id": "974670e9",
-   "title": "Uludağ'da telesiyej arıza. Tahliye çalışması 3 saat sürdü, tatilcilerin tamamı kurtarıldı",
-   "summary": "Uludağ'da bir otele ait telesiyejde arıza meydana geldi. Yaklaşık üç saatlik çalışmaların ardından tatilcilerin tamamı tahliye edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-uludagda-telesiyej-arizasi-cok-sayida-kisi-mahsur-kaldi-1757333",
-   "image": "https://images.ntv.com.tr/images/uludag-mahsur-kalanlar-1-812334.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-26T11:45:25+00:00",
-   "url": "/haber/uludag-da-telesiyej-ariza-tahliye-calismasi-3-saat-surdu-tatilcilerin-974670e9/"
-  },
-  {
    "id": "6ba1d9cb",
    "title": "Lossless Scaling LSFG 4 yayınlandı",
    "summary": "Yeni kare üretme modeli büyük kamera hareketlerini daha iyi tanıyor ve hayalet görüntüyü azaltıyor. Yüksek çarpanlarda ise eski sürüme göre daha az ekran kartı gücü kullanıyor.",
@@ -596,17 +651,6 @@
    "url": "/haber/e-ink-tabletler-cag-atliyor-yuksek-hassasiyetli-kalem-cevrim-disi-yapa-b0e7e5e3/"
   },
   {
-   "id": "826723fa",
-   "title": "Modem nereye konmalı? Wi-Fi 7 ve mesh rehberi",
-   "summary": "Wi-Fi 7 ve mesh sistemleri kötü yerleşimi telafi etmiyor. Google ve TP-Link önerileriyle ana modem ve mesh noktaları için doğru yeri adım adım anlattık.",
-   "link": "https://shiftdelete.net/modem-nereye-konmali-wi-fi-7-mesh",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/mesh-modem-nereye-konmali-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-26T11:22:43+00:00",
-   "url": "/haber/modem-nereye-konmali-wi-fi-7-ve-mesh-rehberi-826723fa/"
-  },
-  {
    "id": "0a2548a3",
    "title": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
    "summary": "Yapay zeka destekli siber saldırıların artmasıyla birlikte şirketler yeniden kağıt belgelere ve fiziksel arşivlemeye dönmeye başladı. Xerox ve HP gibi baskı devlerinin hisseleri hızla yükseliyor.",
@@ -627,17 +671,6 @@
    "category": "gundem",
    "date": "2026-12-26T10:55:44+00:00",
    "url": "/haber/uludag-da-telesiyej-arizasi-fcd83f3d/"
-  },
-  {
-   "id": "ef9bb26c",
-   "title": "Honor Tablet X10 Note fiyatı belli oldu",
-   "summary": "Telefon gibi arama yapabilen 7,5 inçlik tablet, Snapdragon 4 Gen 4 işlemci ve 9.000 mAh bataryayla geliyor. Çin'de ilk satış 30 Aralık'ta başlıyor.",
-   "link": "https://shiftdelete.net/honor-tablet-x10-note-fiyati-belli-oldu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/honor-tablet-x10-note-fiyati-kapak-2612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-26T10:54:41+00:00",
-   "url": "/haber/honor-tablet-x10-note-fiyati-belli-oldu-ef9bb26c/"
   },
   {
    "id": "74497b0b",
@@ -728,17 +761,6 @@
    "url": "/haber/endonezya-turkiye-den-s-400-hava-savunma-sistemi-satin-alma-haberlerin-8dba018f/"
   },
   {
-   "id": "7bf95292",
-   "title": "Gözler 13. Yargı Paketi'nde. Nafaka düzenlemesi değişiyor",
-   "summary": "13. Yargı Paketi'nde süresiz nafaka uygulaması sona erecek. Yeni düzenlemeyle yoksulluk nafakası süresine alt sınır getirilecek.",
-   "link": "https://www.ntv.com.tr/turkiye/gozler-13-yargi-paketinde-nafaka-duzenlemesi-degisiyor-1757337",
-   "image": "https://images.ntv.com.tr/images/nafaka-941609.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-26T10:12:12+00:00",
-   "url": "/haber/gozler-13-yargi-paketi-nde-nafaka-duzenlemesi-degisiyor-7bf95292/"
-  },
-  {
    "id": "70895ac9",
    "title": "Samsung Galaxy A38, Geekbench'te 8 GB RAM ile ortaya çıktı",
    "summary": "Samsung'un henüz resmi olarak tanıtmadığı Galaxy A38, Geekbench veri tabanında 8 GB RAM ve MediaTek Dimensity 7500 işlemciyle görüntülendi. Model en az iki farklı bellek seçeneğiyle sunulabilir.",
@@ -759,28 +781,6 @@
    "category": "gundem",
    "date": "2026-12-26T09:53:00+00:00",
    "url": "/haber/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-7760810b/"
-  },
-  {
-   "id": "5d627cc6",
-   "title": "BİM marketler Insta360 X3 ve DJI Neo satacak",
-   "summary": "3 Ocak BİM Aktüel teknoloji ürünleri arasında Insta360 markasına ait X3 aksiyon kamerası modeli ve DJI markasına ait NEO mini drone modeli yer alıyor.",
-   "link": "https://www.donanimhaber.com/3-ocak-bim-aktuel-katalogunda-neler-var--214682",
-   "image": "https://www.donanimhaber.com/images/images/haber/214682/1200x6753-ocak-bim-aktuel-katalogunda-neler-var.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-26T09:30:00+00:00",
-   "url": "/haber/bim-marketler-insta360-x3-ve-dji-neo-satacak-5d627cc6/"
-  },
-  {
-   "id": "0e4881aa",
-   "title": "Türk teknolojileri Antarktika'da test edilecek",
-   "summary": "Sanayi ve Teknoloji Bakanlığı, Halkbank ve TÜBİTAK Kutup Araştırmaları Enstitüsü iş birliğinde düzenlenen HackAntarktika maratonu tamamlandı.",
-   "link": "https://www.ntv.com.tr/turkiye/turk-teknolojileri-antarktikada-test-edilecek-1757285",
-   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-26084352-598877.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-26T09:28:42+00:00",
-   "url": "/haber/turk-teknolojileri-antarktika-da-test-edilecek-0e4881aa/"
   },
   {
    "id": "9182cc19",
