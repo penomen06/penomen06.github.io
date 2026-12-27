@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:36:51.733966+00:00",
+ "updated": "2026-12-27T00:01:15.562882+00:00",
  "items": [
   {
    "id": "26cced85",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-26T23:30:00+00:00",
+   "date": "2026-12-27T00:00:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-26cced85/"
+  },
+  {
+   "id": "fbb33f7d",
+   "title": "Pendik'te bir binanın girişinde meydana gelen patlamada 1'i ağır 4 kişi yaralandı",
+   "summary": "İstanbul'un Pendik ilçesinde 5 katlı binanın girişinde meydana gelen patlamada 1'i ağır 4 kişi yaralandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/pendikte-bir-binanin-girisinde-meydana-gelen-patlamada-1i-agir-4-kisi-yaralandi/4172128",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T23:44:03+00:00",
+   "url": "/haber/pendik-te-bir-binanin-girisinde-meydana-gelen-patlamada-1-i-agir-4-kis-fbb33f7d/"
   },
   {
    "id": "f9e6ac38",
@@ -66,6 +77,28 @@
    "category": "gundem",
    "date": "2026-12-26T21:15:45+00:00",
    "url": "/haber/lubnan-da-hizbullah-destekcilerinin-protestosu-nedeniyle-beyrut-ta-ogl-917ac8cf/"
+  },
+  {
+   "id": "ad24c382",
+   "title": "Üç tüp kan, kök hücre nakli bekleyen hastaların yaşam umudunu artırıyor",
+   "summary": "Türk Kızılay Batı Akdeniz Bölge Kan Merkezi Müdürü Tufan Ertop, kök hücre bağışçısı sayısı arttıkça lösemi ve lenfoma gibi kanser hastalarının tedavi umudunun da yükseldiğini belirterek her bağışın büyük önem taşıdığını…",
+   "link": "https://www.aa.com.tr/tr/gundem/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor/4172109",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T21:13:28+00:00",
+   "url": "/haber/uc-tup-kan-kok-hucre-nakli-bekleyen-hastalarin-yasam-umudunu-artiriyor-ad24c382/"
+  },
+  {
+   "id": "ce999973",
+   "title": "Van'da depremden etkilenenler için psikososyal destek ekipleri sahada",
+   "summary": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından psikososyal destek ekipleri, depremden etkilenen vatandaşların korku ve kaygılarını azaltmak için sahadaki çalışmalarını sürdürüyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/vanda-depremden-etkilenenler-icin-psikososyal-destek-ekipleri-sahada/4172107",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-26T21:12:35+00:00",
+   "url": "/haber/van-da-depremden-etkilenenler-icin-psikososyal-destek-ekipleri-sahada-ce999973/"
   },
   {
    "id": "37034682",
@@ -200,17 +233,6 @@
    "url": "/haber/ak-parti-genel-baskan-yardimcisi-yalcin-misir-da-filistinli-hastalari-68c91466/"
   },
   {
-   "id": "d51d8533",
-   "title": "İran’dan Irak’taki gelişmelere ilişkin itidal çağrısı",
-   "summary": "İran Dışişleri Bakanlığı, Irak’ta son günlerde yaşanan gelişmelerden endişe duyulduğunu belirterek, tüm taraflara itidalli davranma ve ülkenin ulusal birliğini koruma çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-dan-irak-taki-gelismelere-iliskin-itidal-cagrisi/4172054",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T19:17:03+00:00",
-   "url": "/haber/iran-dan-irak-taki-gelismelere-iliskin-itidal-cagrisi-d51d8533/"
-  },
-  {
    "id": "7721d812",
    "title": "PS5'te PS3 oyunları oynatan emülatör çıktı",
    "summary": "RPCS3 tabanlı gayriresmi PS5SX3, PS3 disklerini ve dijital oyunları 4K'ya kadar çalıştırıyor. Emülatör yalnızca kırılmış PS5 konsollarında kullanılabiliyor.",
@@ -231,17 +253,6 @@
    "category": "gundem",
    "date": "2026-12-26T19:09:00+00:00",
    "url": "/haber/ramazan-imsakiyeleri-erisime-acildi-c4dbb966/"
-  },
-  {
-   "id": "96a9aeef",
-   "title": "Voleybol SMS Grup Efeler Ligi'nde ilk devre tamamlandı",
-   "summary": "Ziraat Bankkart, Voleybol SMS Grup Efeler Ligi'nin ilk devresini lider tamamladı.",
-   "link": "https://www.aa.com.tr/tr/spor/voleybol-sms-grup-efeler-liginde-ilk-devre-tamamlandi/4172045",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T19:06:09+00:00",
-   "url": "/haber/voleybol-sms-grup-efeler-ligi-nde-ilk-devre-tamamlandi-96a9aeef/"
   },
   {
    "id": "18677b86",
@@ -638,17 +649,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T14:30:00+00:00",
    "url": "/haber/asus-tan-holografik-fanli-oyuncu-bilgisayari-fiyati-15-bin-euro-f61c28a0/"
-  },
-  {
-   "id": "be8e73b1",
-   "title": "Yurt genelindeki operasyonlarda 13 yasa dışı içki imalathanesi tespit edildi",
-   "summary": "İçişleri Bakanlığı, ülke genelinde kaçak ve sahte alkollü içkiye yönelik operasyonlarda 13 yasa dışı içki imalathanesinin tespit edildiğini ve 122 şüpheli hakkında adli işlem yapıldığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-edildi/4171866",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-26T14:09:07+00:00",
-   "url": "/haber/yurt-genelindeki-operasyonlarda-13-yasa-disi-icki-imalathanesi-tespit-be8e73b1/"
   },
   {
    "id": "230183c4",
