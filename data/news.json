@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T10:05:56.473740+00:00",
+ "updated": "2026-12-27T10:30:57.411517+00:00",
  "items": [
+  {
+   "id": "40ed9baa",
+   "title": "Konya'da çöken binada üç kişi can vermişti. İlk bilirkişi raporu ortaya çıktı",
+   "summary": "Konya'da üç kişinin hayatını kaybettiği, 10 kişinin yaralandığı bina çökmesine ilişkin hazırlanan ilk bilirkişi raporunda, yapının yıkılmasında beton kalitesinin yetersizliği olduğu değerlendirildi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-konyada-coken-binada-uc-kisi-can-vermisti-ilk-bilirkisi-raporu-ortaya-cikti-1757475",
+   "image": "https://images.ntv.com.tr/images/AW863291_03-651580.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T10:22:53+00:00",
+   "url": "/haber/konya-da-coken-binada-uc-kisi-can-vermisti-ilk-bilirkisi-raporu-ortaya-40ed9baa/"
+  },
+  {
+   "id": "95a68bdf",
+   "title": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
+   "summary": "İran Atom Enerjisi Kurumu Başkanı Muhammed İslami, ülkesinin nükleer çalışmalarını eskisinden daha güçlü şekilde sürdüreceğini belirterek, nükleer faaliyetlerin hızında veya ölçeğinde herhangi bir azalmanın olmadığını…",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-/4172377",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T10:13:17+00:00",
+   "url": "/haber/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-95a68bdf/"
+  },
+  {
+   "id": "63b15a76",
+   "title": "PlayStation 6 zararına satılabilir",
+   "summary": "Omdia analistine göre Sony, en çok harcayan oyuncuları erken yakalamak için yeni konsolu maliyetinin altında satabilir. Sony ise ciddi zarardan kaçınacağını açıklamıştı.",
+   "link": "https://shiftdelete.net/playstation-6-fiyati-zararina-satilabilir",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/ps5-slim-ps5-pro-dualsense-kapak-2712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-27T10:11:26+00:00",
+   "url": "/haber/playstation-6-zararina-satilabilir-63b15a76/"
+  },
   {
    "id": "c7bc4adf",
    "title": "Windows 3.1'in kaynak kodu 34 yıl sonra sızdırıldı",
@@ -352,17 +385,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T09:00:33+00:00",
    "url": "/haber/mobil-rtx-5060-vs-rtx-5070-casper-excalibur-g915-oyun-performansi-abc11ba6/"
-  },
-  {
-   "id": "f20c6e63",
-   "title": "2B arazilerinde 5 milyon kişinin tapu engeli kalktı",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman vasfını yitiren ve kamuoyunda \"2B\" olarak bilinen arazilerde bugüne kadar 5 milyon kişinin tapu almasının önündeki engeli kaldırdı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti/4172306",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T09:00:10+00:00",
-   "url": "/haber/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti-f20c6e63/"
   },
   {
    "id": "464aa8e7",
@@ -739,17 +761,6 @@
    "url": "/haber/usb-uykudan-sonra-calismiyorsa-ne-yapmali-46bf5f93/"
   },
   {
-   "id": "202d9127",
-   "title": "PlayStation verileri yapay zekayı eğitebilecek",
-   "summary": "Türkiye sayfasında da yer alan yeni madde, sesli mesajlardan oyun kayıtlarına uzanan geniş bir veri yelpazesini kapsıyor. Ayarlarda yapay zeka eğitimine özel bir kapatma düğmesi bulunmuyor.",
-   "link": "https://shiftdelete.net/playstation-gizlilik-ilkesi-yapay-zeka-egitimi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/playstation-dualsense-edge-pulse-elite-kapak-2712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T04:24:05+00:00",
-   "url": "/haber/playstation-verileri-yapay-zekayi-egitebilecek-202d9127/"
-  },
-  {
    "id": "05f3eaa3",
    "title": "Pastanede dedektörle altın aradı",
    "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde dedektörle yaptığı arama kameraya yansıdı.",
@@ -770,17 +781,6 @@
    "category": "gundem",
    "date": "2026-12-27T02:08:29+00:00",
    "url": "/haber/pastanede-dedektorle-altin-aradi-b6768efc/"
-  },
-  {
-   "id": "0dcd0a79",
-   "title": "Pendik'te binada patlama. Molozların altında kalan 4 kişi yaralandı",
-   "summary": "İstanbul Pendik'te 5 katlı binanın giriş katında henüz belirlenemeyen bir nedenle meydana gelen patlamada kısmi göçük oluştu. Molozların altında kalarak yaralanan 4 kişiden 1'inin durumu ağır.",
-   "link": "https://www.ntv.com.tr/turkiye/pendikte-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-1757407",
-   "image": "https://images.ntv.com.tr/images/AA-20261227-43465468-43465462-PENDIKTE_BIR_BINANIN_GIRISINDE_MEYDANA_GELEN_PATLAMADA_1I_AGIR_4_KISI_YARALANDI-322775.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T01:15:31+00:00",
-   "url": "/haber/pendik-te-binada-patlama-molozlarin-altinda-kalan-4-kisi-yaralandi-0dcd0a79/"
   },
   {
    "id": "54247c58",
