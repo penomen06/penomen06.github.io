@@ -1,16 +1,93 @@
 {
- "updated": "2026-12-27T12:31:11.602624+00:00",
+ "updated": "2026-12-27T13:01:12.199705+00:00",
  "items": [
   {
-   "id": "a2d151d5",
-   "title": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün başladı",
+   "id": "649663c3",
+   "title": "BYD, Çin'de otoyollardaki 3.000'inci ultra hızlı şarj istasyonunu açtı",
+   "summary": "BYD, Çin'de otoyollardaki Flash Charging istasyonu sayısını 3.000'e çıkardı. Şirketin 1.500 kW gücündeki hızlı şarj teknolojisi, hedeflenenden hızlı büyüyor.",
+   "link": "https://www.donanimhaber.com/byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti--214704",
+   "image": "https://www.donanimhaber.com/images/images/haber/214704/1200x675byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-27T13:00:00+00:00",
+   "url": "/haber/byd-cin-de-otoyollardaki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti-649663c3/"
+  },
+  {
+   "id": "d0a31b59",
+   "title": "İletişim Başkanı Duran, milli şair Mehmet Akif Ersoy'u vefatının 90. yılında andı",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90. yılı dolayısıyla mesaj yayımladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoyu-vefatinin-90-yilinda-andi/4172480",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T12:53:33+00:00",
+   "url": "/haber/iletisim-baskani-duran-milli-sair-mehmet-akif-ersoy-u-vefatinin-90-yil-d0a31b59/"
+  },
+  {
+   "id": "e438c382",
+   "title": "Antalya'da sağanak etkili oldu: Araçlar suyun içinde kaldı",
+   "summary": "Antalya'da şiddetli sağanak su baskınlarına neden oldu. Bazı araçlar yolda mahsur kaldı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-antalyada-saganak-etkili-oldu-araclar-suyun-icinde-kaldi-1757504",
+   "image": "https://images.ntv.com.tr/images/dsfdsfdsfdsf-704985.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T12:52:57+00:00",
+   "url": "/haber/antalya-da-saganak-etkili-oldu-araclar-suyun-icinde-kaldi-e438c382/"
+  },
+  {
+   "id": "c072a3bc",
+   "title": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar yağışı etkili oldu",
+   "summary": "Muğla'nın Seydikemer ilçesinin yüksek kesimlerinde kar yağışı etkili oldu. İlçeye bağlı Seki, Dont, Yayla Ceylan Temel, Bekçiler, Doğanlar mahalleleri de kar yağışı dolayısıyla beyaza büründü.",
+   "link": "https://www.aa.com.tr/tr/gundem/muglanin-seydikemer-ilcesinin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu/4172479",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T12:48:06+00:00",
+   "url": "/haber/mugla-nin-seydikemer-ilcesinin-yuksek-kesimlerinde-kar-yagisi-etkili-o-c072a3bc/"
+  },
+  {
+   "id": "cc3fcd9a",
+   "title": "Van Muradiye afet bölgesi ilan edildi",
+   "summary": "5,7 ve 5,4 büyüklüğündeki depremlerle sarsılan Van'ın Muradiye ilçesi, \"genel hayata etkili afet bölgesi\" ilan edildi. Toplam bin 617 bağımsız bölümde ağır hasar tespit edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T12:45:20+00:00",
+   "url": "/haber/van-muradiye-afet-bolgesi-ilan-edildi-cc3fcd9a/"
+  },
+  {
+   "id": "8823cf50",
+   "title": "Kocasını kızgın yağ ile öldürmüştü. Cezası belli oldu",
+   "summary": "İstanbul Üsküdar'da eşinin üzerine kızgın yağ dökerek ölümüne neden olan sanık müebbet hapis cezasına çarptırıldı. Heyet, haksız tahrik indirimi uygulanan kadının cezasını 16 yıl 8 aya düşürdü.",
+   "link": "https://www.ntv.com.tr/turkiye/kocasini-kizgin-yag-ile-oldurmustu-cezasi-belli-oldu-1757502",
+   "image": "https://images.ntv.com.tr/images/kocasınıyaktı-464000.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T12:41:43+00:00",
+   "url": "/haber/kocasini-kizgin-yag-ile-oldurmustu-cezasi-belli-oldu-8823cf50/"
+  },
+  {
+   "id": "58a354f2",
+   "title": "Android 18'de tek numara iki telefona geçebilir",
+   "summary": "Google'ın Fast Switch özelliği, numarayı kilidini açtığınız telefona kendiliğinden taşıyor. Numaranın etkin olmadığı telefonda arama, SMS ve mobil veri kısıtlanabilir.",
+   "link": "https://shiftdelete.net/android-18-fast-switch-tek-numara-iki-telefon",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/android-18-beta-2-kapak-1812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-27T12:38:39+00:00",
+   "url": "/haber/android-18-de-tek-numara-iki-telefona-gecebilir-58a354f2/"
+  },
+  {
+   "id": "9668997b",
+   "title": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda ikinci gün",
    "summary": "Türkiye'nin ilk kez ev sahipliğini yaptığı 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ikinci günü başladı.",
-   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-basladi/4172454",
+   "link": "https://www.aa.com.tr/tr/spor/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasinda-ikinci-gun-/4172454",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-27T12:18:44+00:00",
-   "url": "/haber/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasi-nda-ikinci-gun-baslad-a2d151d5/"
+   "url": "/haber/2026-dunya-hizli-ve-yildirim-satranc-sampiyonasi-nda-ikinci-gun-9668997b/"
   },
   {
    "id": "e319a201",
@@ -200,15 +277,15 @@
    "url": "/haber/turkiye-nin-10-yillik-otomotiv-plani-ocak-ta-geliyor-1b490bd7/"
   },
   {
-   "id": "32986699",
-   "title": "Antalya'da sağanak ve kar yağışı yaşamı olumsuz etkiledi",
-   "summary": "Antalya'da etkili olan sağanak sonrası araçlar yollarda mahsur kaldı, seralar zarar gördü, kar yağışı nedeniyle Korkuteli kara yolu ulaşıma kapandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/antalyada-saganak-ve-kar-yagisi-yasami-olumsuz-etkiledi/4172406",
+   "id": "8c88c812",
+   "title": "Antalya'da yağış yaşamı olumsuz etkiledi",
+   "summary": "Antalya'da etkili olan sağanak sonrası araçlar yollarda mahsur kaldı, seralar zarar gördü, kar nedeniyle kapanan Denizli kara yolu ekiplerin çalışması sonucu ulaşıma açıldı.",
+   "link": "https://www.aa.com.tr/tr/gundem/antalyada-yagis-yasami-olumsuz-etkiledi/4172406",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-27T11:01:07+00:00",
-   "url": "/haber/antalya-da-saganak-ve-kar-yagisi-yasami-olumsuz-etkiledi-32986699/"
+   "url": "/haber/antalya-da-yagis-yasami-olumsuz-etkiledi-8c88c812/"
   },
   {
    "id": "c748bc5c",
@@ -398,17 +475,6 @@
    "url": "/haber/israil-basbakani-eisenkot-tan-gazze-ve-lubnan-da-saldirilarin-surecegi-9764b305/"
   },
   {
-   "id": "cc3fcd9a",
-   "title": "Van Muradiye afet bölgesi ilan edildi",
-   "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesi kırsal ve merkez mahallelerinin tamamının afet bölgesi ilan edildiğini açıkladı.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
-   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T09:48:19+00:00",
-   "url": "/haber/van-muradiye-afet-bolgesi-ilan-edildi-cc3fcd9a/"
-  },
-  {
    "id": "b288b289",
    "title": "Sebzeleri Taze Tutmak İçin Soğuk Tek Başına Yeterli mi? hyperFresh Çekmecesinde Nemin Rolü",
    "summary": "Buzdolabında sakladığınız meyve ve sebzelerin tazeliği yalnızca sıcaklığa bağlı değil. Siemens buzdolaplarındaki hyperFresh tazelik çekmecesi, meyve ve sebzeleri ideal nem koşullarında tutuyor.",
@@ -442,17 +508,6 @@
    "url": "/haber/91-buyuk-ataturk-kosusu-yapildi-f940aefc/"
   },
   {
-   "id": "d916ba2f",
-   "title": "İsrail ordusu, işgal altındaki Batı Şeria'da 14 Filistinliyi gözaltına aldı",
-   "summary": "İsrail ordusu, işgal altındaki Batı Şeria'ya düzenlediği baskınlarda 14 Filistinliyi gözaltına aldı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T09:42:12+00:00",
-   "url": "/haber/israil-ordusu-isgal-altindaki-bati-seria-da-14-filistinliyi-gozaltina-d916ba2f/"
-  },
-  {
    "id": "a41c4e2f",
    "title": "The Witcher Android telefonlarda çalıştı",
    "summary": "Hayran yapımı port, Pixel 6'da 720p çözünürlükte yaklaşık 40 FPS'e ulaşıyor. Oyunu oynamak için Enhanced Edition'ın PC kopyası ve 15 GB boş alan gerekiyor.",
@@ -473,17 +528,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T09:40:48+00:00",
    "url": "/haber/kgm-musso-ev-ve-foton-tunland-avustralya-merkezli-ancap-in-kaza-testle-0368c675/"
-  },
-  {
-   "id": "97f4ae52",
-   "title": "Suriye’nin Kuneytra kırsalında İsrail güçleriyle yaşanan çatışmada 1 kişi öldü",
-   "summary": "İsrail ordusunun Suriye'nin Kuneytra ili kırsalında insansız hava aracıyla (İHA) düzenlediği saldırıda 1 kişi hayatını kaybetti.",
-   "link": "https://www.aa.com.tr/tr/dunya/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-kisi-oldu/4172349",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T09:39:33+00:00",
-   "url": "/haber/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-k-97f4ae52/"
   },
   {
    "id": "9d7c9d02",
@@ -827,17 +871,6 @@
    "url": "/haber/bir-dava-adami-mehmet-akif-ersoy-8a7b50ee/"
   },
   {
-   "id": "d994ab0c",
-   "title": "Honor X90 Pro Max çıkış tarihi belli oldu",
-   "summary": "Honor, X serisinin en güçlü modeli olarak tanıttığı telefonun üç rengini de gösterdi. Sızıntılara göre telefonda 13.500 mAh batarya ve 90 W şarj olacak.",
-   "link": "https://shiftdelete.net/honor-x90-pro-max-cikis-tarihi-belli-oldu",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/honor-x90-pro-max-beyaz-kapak-2712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T07:04:57+00:00",
-   "url": "/haber/honor-x90-pro-max-cikis-tarihi-belli-oldu-d994ab0c/"
-  },
-  {
    "id": "9856a5af",
    "title": "Libya'nın gelecekteki lideri olarak gösterilen komutan: Saddam Hafter kimdir?",
    "summary": "Saddam Hafter'in Doğu Libya güçlerinin başkomutanı olarak atanması beklenmedik bir durum değildi. Adı, son yıllarda hem diplomatik çevrelerde hem de silahlı kuvvetler arasında giderek daha sık geçiyordu.",
@@ -893,28 +926,6 @@
    "url": "/haber/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-6a85b459/"
   },
   {
-   "id": "7190a01a",
-   "title": "Resmi Gazete'de bugün neler, hangi kararlar var? 27 Aralık Resmi Gazete kararları",
-   "summary": "27 Aralık 2026 Pazar tarihli ve 33473 sayılı Resmî Gazete yayımlanarak yürürlüğe girdi. Bugünkü sayıda, özellikle enerji piyasalarını doğrudan ilgilendiren kapsamlı Enerji Piyasası Düzenleme Kurulu (EPDK) kararları öne…",
-   "link": "https://www.ntv.com.tr/turkiye/resmi-gazetede-bugun-neler-hangi-kararlar-var-27-aralik-resmi-gazete-kararlari-1757421",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_d6a254b33abdc49866289-774765.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T05:27:21+00:00",
-   "url": "/haber/resmi-gazete-de-bugun-neler-hangi-kararlar-var-27-aralik-resmi-gazete-7190a01a/"
-  },
-  {
-   "id": "b6768efc",
-   "title": "Pastanede dedektörle altın aradı",
-   "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde metal dedektörüyle yaptığı arama kameraya yansıdı.",
-   "link": "https://www.ntv.com.tr/turkiye/video-pastanede-dedektorle-altin-aradi-1757411",
-   "image": "https://images.ntv.com.tr/images/dedektör-488966.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T02:08:29+00:00",
-   "url": "/haber/pastanede-dedektorle-altin-aradi-b6768efc/"
-  },
-  {
    "id": "55831c11",
    "title": "İstanbul'da denize düşen bebeği suya atlayan genç kurtardı",
    "summary": "İstanbul Fatih'te bebek arabasıyla denize düşen 1 yaşındaki bebek, suya atlayan genç tarafından kurtarıldı. Hastaneye kaldırılan bebeğin hayati tehlikesinin sürdüğü öğrenildi.",
@@ -968,17 +979,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T18:30:00+00:00",
    "url": "/haber/2026-nin-en-iyi-dizileri-yila-damga-vuran-10-yeni-dizi-499e1dc2/"
-  },
-  {
-   "id": "5746a3d1",
-   "title": "Sadece 5 mm kalınlığındaki bu levha, 1.000 derece sıcaklığa dayanabiliyor",
-   "summary": "Çinli araştırmacılar, yalnızca 5 mm kalınlığında olmasına rağmen 1.046 santigrat derecenin üzerindeki sıcaklıklara karşı yalıtım sağlayabilen yeni bir aerojel geliştirdi.",
-   "link": "https://www.donanimhaber.com/sadece-5-mm-kalinligindaki-bu-levha-1-000-dereceye-dayanabiliyor--214693",
-   "image": "https://www.donanimhaber.com/images/images/haber/214693/1200x675sadece-5-mm-kalinligindaki-bu-levha-1-000-dereceye-dayanabiliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-26T18:00:00+00:00",
-   "url": "/haber/sadece-5-mm-kalinligindaki-bu-levha-1-000-derece-sicakliga-dayanabiliy-5746a3d1/"
   },
   {
    "id": "bb480804",
