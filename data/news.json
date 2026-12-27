@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-27T09:31:17.512695+00:00",
+ "updated": "2026-12-27T10:01:11.136555+00:00",
  "items": [
+  {
+   "id": "c7bc4adf",
+   "title": "Windows 3.1'in kaynak kodu 34 yıl sonra sızdırıldı",
+   "summary": "Microsoft'un 1992 yılında kullanıma sunduğu Windows 3.1'in kaynak kodu, çıkışından 34 yıl sonra internette ortaya çıktı. Dosyalar, 25 Aralık'ta Internet Archive dijital kütüphanesinde yayımlandı.",
+   "link": "https://www.donanimhaber.com/windows-3-1-in-kaynak-kodu-34-yil-sonra-sizdirildi--214709",
+   "image": "https://www.donanimhaber.com/images/images/haber/214709/1200x675windows-3-1-in-kaynak-kodu-34-yil-sonra-sizdirildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-27T10:00:00+00:00",
+   "url": "/haber/windows-3-1-in-kaynak-kodu-34-yil-sonra-sizdirildi-c7bc4adf/"
+  },
+  {
+   "id": "4d00848f",
+   "title": "Samsung, tam 1.100 Hz’e çıkabilen QD-OLED monitör panelini tanıttı",
+   "summary": "Samsung Display, CES 2027 fuarı öncesinde yenileme hızıyla OLED tarafında bir ilke imza atan yeni QD-OLED monitör panelini tanıttı. 27 inç boyutundaki panel, son yıllarda üst düzey modellerde standart hale gelen çift…",
+   "link": "https://www.log.com.tr/samsung-tam-1-100-hze-cikabilen-qd-oled-monitor-panelini-tanitti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-27_12-36-07_FToHw-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-27T09:56:06+00:00",
+   "url": "/haber/samsung-tam-1-100-hz-e-cikabilen-qd-oled-monitor-panelini-tanitti-4d00848f/"
+  },
+  {
+   "id": "84ad16d5",
+   "title": "TOKİ, bu sene 199 bin 623 konutu teslim etti",
+   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, bu yıl TOKİ ile 199 bin 623 konutun teslim edildiğini, üretilen toplam konut sayısının ise 1 milyon 770 bine çıktığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/toki-bu-sene-199-bin-623-konutu-teslim-etti/4172365",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T09:54:26+00:00",
+   "url": "/haber/toki-bu-sene-199-bin-623-konutu-teslim-etti-84ad16d5/"
+  },
+  {
+   "id": "cae97e2b",
+   "title": "Ukrayna: Rusya bu hafta 1750'den fazla İHA, yaklaşık 1000 güdümlü bomba ve 87 füzeyle saldırdı",
+   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, Rus ordusunun son bir hafta içerisinde ülkesine düzenlediği saldırılarda 1750'den fazla insansız hava aracı (İHA), 1000'e yakın güdümlü bomba ve 87 füze kullandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-rusya-bu-hafta-1750den-fazla-iha-yaklasik-1000-gudumlu-bomba-ve-87-fuzeyle-saldirdi/4172364",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T09:53:36+00:00",
+   "url": "/haber/ukrayna-rusya-bu-hafta-1750-den-fazla-iha-yaklasik-1000-gudumlu-bomba-cae97e2b/"
+  },
+  {
+   "id": "9764b305",
+   "title": "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan'da saldırıların süreceği mesajı",
+   "summary": "İsrail Başbakanı Gadi Eisenkot, \"hem güney hem kuzeyde\" saldırılar gerçekleştirdiklerini ve önümüzdeki dönemde de aynı şekilde hareket etmeye devam edeceklerini söyleyerek Gazze ve Lübnan'da saldırıların süreceği mesajı…",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkottan-gazze-ve-lubnanda-saldirilarin-surecegi-mesaji/4172361",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T09:50:56+00:00",
+   "url": "/haber/israil-basbakani-eisenkot-tan-gazze-ve-lubnan-da-saldirilarin-surecegi-9764b305/"
+  },
+  {
+   "id": "cc3fcd9a",
+   "title": "Van Muradiye afet bölgesi ilan edildi",
+   "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesi kırsal ve merkez mahallelerinin tamamının afet bölgesi ilan edildiğini açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
+   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T09:48:19+00:00",
+   "url": "/haber/van-muradiye-afet-bolgesi-ilan-edildi-cc3fcd9a/"
+  },
+  {
+   "id": "b288b289",
+   "title": "Sebzeleri Taze Tutmak İçin Soğuk Tek Başına Yeterli mi? hyperFresh Çekmecesinde Nemin Rolü",
+   "summary": "Buzdolabında sakladığınız meyve ve sebzelerin tazeliği yalnızca sıcaklığa bağlı değil. Siemens buzdolaplarındaki hyperFresh tazelik çekmecesi, meyve ve sebzeleri ideal nem koşullarında tutuyor.",
+   "link": "https://www.webtekno.com/siemens-hyperfresh-sebze-cekmecesinde-nem-neden-onemli-h229649.html",
+   "image": "https://imgrosetta.webtekno.com/file/703724/703724-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-27T09:45:50+00:00",
+   "url": "/haber/sebzeleri-taze-tutmak-icin-soguk-tek-basina-yeterli-mi-hyperfresh-cekm-b288b289/"
+  },
+  {
+   "id": "3a328de3",
+   "title": "Dondurucuda Bir Türlü Yer Bulamadığınız Büyük Ürünleri Nasıl Sığdırırsınız? bigBox ve varioZone ile Ayarlanabilen İç Hacim",
+   "summary": "Dondurucuda boşluk var ama büyük ürün yine de sığmıyor mu? bigBox çekmecesi ve varioZone, aynı iç hacmi iki farklı biçimde kullanmanızı sağlıyor.",
+   "link": "https://www.webtekno.com/siemens-bigbox-variozone-dondurucu-raf-cekmecesi-h229646.html",
+   "image": "https://imgrosetta.webtekno.com/file/699175/699175-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-27T09:45:23+00:00",
+   "url": "/haber/dondurucuda-bir-turlu-yer-bulamadiginiz-buyuk-urunleri-nasil-sigdirirs-3a328de3/"
+  },
+  {
+   "id": "d916ba2f",
+   "title": "İsrail ordusu, işgal altındaki Batı Şeria'da 14 Filistinliyi gözaltına aldı",
+   "summary": "İsrail ordusu, işgal altındaki Batı Şeria'ya düzenlediği baskınlarda 14 Filistinliyi gözaltına aldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-isgal-altindaki-bati-seriada-14-filistinliyi-gozaltina-aldi/4172354",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T09:42:12+00:00",
+   "url": "/haber/israil-ordusu-isgal-altindaki-bati-seria-da-14-filistinliyi-gozaltina-d916ba2f/"
+  },
+  {
+   "id": "a41c4e2f",
+   "title": "The Witcher Android telefonlarda çalıştı",
+   "summary": "Hayran yapımı port, Pixel 6'da 720p çözünürlükte yaklaşık 40 FPS'e ulaşıyor. Oyunu oynamak için Enhanced Edition'ın PC kopyası ve 15 GB boş alan gerekiyor.",
+   "link": "https://shiftdelete.net/the-witcher-android-portu",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/the-witcher-gol-kiyisi-kapak-2712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-27T09:42:01+00:00",
+   "url": "/haber/the-witcher-android-telefonlarda-calisti-a41c4e2f/"
+  },
+  {
+   "id": "0368c675",
+   "title": "KGM Musso EV ve Foton Tunland, Avustralya merkezli ANCAP’in kaza testlerinden sıfır yıldız aldı",
+   "summary": "Avustralya merkezli ANCAP’in gerçekleştirdiği kaza testlerinden KGM Musso EV ve Foton Tunland hiç yıldız alamadı. Daha önce SsangYong adıyla satılan Güney Koreli markanın elektrikli pikap modeli Musso EV, güvenli…",
+   "link": "https://www.log.com.tr/kgm-musso-ev-ve-foton-tunland-ancapin-kaza-testlerinden-sifir-yildiz-aldi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-27_12-31-58_3fWJ2-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-27T09:40:48+00:00",
+   "url": "/haber/kgm-musso-ev-ve-foton-tunland-avustralya-merkezli-ancap-in-kaza-testle-0368c675/"
+  },
+  {
+   "id": "97f4ae52",
+   "title": "Suriye’nin Kuneytra kırsalında İsrail güçleriyle yaşanan çatışmada 1 kişi öldü",
+   "summary": "İsrail ordusunun Suriye'nin Kuneytra ili kırsalında insansız hava aracıyla (İHA) düzenlediği saldırıda 1 kişi hayatını kaybetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-kisi-oldu/4172349",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T09:39:33+00:00",
+   "url": "/haber/suriye-nin-kuneytra-kirsalinda-israil-gucleriyle-yasanan-catismada-1-k-97f4ae52/"
+  },
+  {
+   "id": "9d7c9d02",
+   "title": "Mehmet Akif Ersoy İstanbul'da kabri başında anıldı",
+   "summary": "İstanbul Valiliği, İstiklal Marşı’nın yazarı Mehmet Akif Ersoy'un vefatının 90. yıl dönümünde kabri başında anma töreni düzenledi.",
+   "link": "https://www.aa.com.tr/tr/kultur/mehmet-akif-ersoy-istanbulda-kabri-basinda-anildi/4172342",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T09:37:57+00:00",
+   "url": "/haber/mehmet-akif-ersoy-istanbul-da-kabri-basinda-anildi-9d7c9d02/"
+  },
+  {
+   "id": "6499be2d",
+   "title": "Yarın sabah bu ilçelere dikkat, 8 saat sürecek. İstanbul'un 22 ilçesinde elektrik kesintisi",
+   "summary": "İstanbul'da haftanın ilk iş gününe hazırlanan vatandaşları yakından ilgilendiren elektrik kesintisi uyarısı geldi. BEDAŞ, şebeke yenileme, bakım ve yatırım çalışmaları kapsamında 28 Aralık 2026 Pazartesi sabahından…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yarin-sabah-bu-ilcelere-dikkat-8-saat-surecek-istanbulun-22-ilcesinde-elektrik-kesintisi-1757468",
+   "image": "https://images.ntv.com.tr/images/iStock-1444836777-704424.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T09:30:40+00:00",
+   "url": "/haber/yarin-sabah-bu-ilcelere-dikkat-8-saat-surecek-istanbul-un-22-ilcesinde-6499be2d/"
+  },
   {
    "id": "7e09f29b",
    "title": "Nubia donanımda geriye giden tabletini tanıttı",
@@ -11,28 +165,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T09:30:00+00:00",
    "url": "/haber/nubia-donanimda-geriye-giden-tabletini-tanitti-7e09f29b/"
-  },
-  {
-   "id": "26cced85",
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 27 Aralık 2026",
-   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 27 Aralık 2026 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-27-aralik-2026-1757405",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T09:30:00+00:00",
-   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-26cced85/"
-  },
-  {
-   "id": "cc3fcd9a",
-   "title": "Van Muradiye afet bölgesi ilan edildi",
-   "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesi kırsal ve merkez mahallelerinin tamamının afet bölgesi ilan edildiğini açıkladı.",
-   "link": "https://www.ntv.com.tr/turkiye/van-muradiye-afet-bolgesi-ilan-edildi-1757469",
-   "image": "https://images.ntv.com.tr/images/AA-20261220-43406832-43406831-VANDA_57_BUYUKLUGUNDE_DEPREM-195504.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T09:28:22+00:00",
-   "url": "/haber/van-muradiye-afet-bolgesi-ilan-edildi-cc3fcd9a/"
   },
   {
    "id": "d6f2f43b",
@@ -211,6 +343,17 @@
    "url": "/haber/2b-arazilerinde-5-milyon-kisinin-tapu-engeli-kalkti-f20c6e63/"
   },
   {
+   "id": "464aa8e7",
+   "title": "Kasımpaşa son 11 sezonun en iyi 16 maçlık performansına imza attı",
+   "summary": "Kasımpaşa, Süper Lig'de ilk 16 maçlar dikkate alındığında son 11 sezonun en iyi performansına imza attı.",
+   "link": "https://www.aa.com.tr/tr/spor/kasimpasa-son-11-sezonun-en-iyi-16-maclik-performansina-imza-atti/4172301",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T08:58:26+00:00",
+   "url": "/haber/kasimpasa-son-11-sezonun-en-iyi-16-maclik-performansina-imza-atti-464aa8e7/"
+  },
+  {
    "id": "265495f2",
    "title": "Girişim ekosisteminde 2027'nin yatırım rotası yapay zeka olacak",
    "summary": "Girişim ekosisteminde gelecek yıl yapay zeka, robotik ve derin teknoloji alanlarının yatırımcıların ilgisini çekmesi bekleniyor.",
@@ -231,17 +374,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T08:55:12+00:00",
    "url": "/haber/hayatta-kalma-korku-oyunlari-en-iyi-15-oyun-e9553029/"
-  },
-  {
-   "id": "eefe79bc",
-   "title": "Melissa Vargas yılın kadın voleybolcusu seçildi",
-   "summary": "A Milli Kadın Voleybol Takımı ve Fenerbahçe Kulübünün pasör çaprazı Melissa Vargas, 2026'nın en iyi 10 kadın voleybolcusu listesinin zirvesinde yer aldı.",
-   "link": "https://www.aa.com.tr/tr/spor/melissa-vargas-yilin-kadin-voleybolcusu-secildi/4172297",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:54:24+00:00",
-   "url": "/haber/melissa-vargas-yilin-kadin-voleybolcusu-secildi-eefe79bc/"
   },
   {
    "id": "60094fe4",
@@ -266,39 +398,6 @@
    "url": "/haber/devlet-bahceli-2027-baris-yili-olsun-323ee8d7/"
   },
   {
-   "id": "11ac8cab",
-   "title": "IPARD projelerinde ortopedik engelli yatırımcılara pozitif ayrımcılık dönemi",
-   "summary": "TKDK Başkanı Ahmet Antalyalı, desteklerde kadın girişimcilere ve gençlere pozitif ayrımcılık yaptıklarını belirterek \"Şu anda ortopedik engelli olan vatandaşlarımızı da programımıza dahil ederek onlara da ilave 10 puan…",
-   "link": "https://www.aa.com.tr/tr/gundem/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-donemi/4172295",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:50:58+00:00",
-   "url": "/haber/ipard-projelerinde-ortopedik-engelli-yatirimcilara-pozitif-ayrimcilik-11ac8cab/"
-  },
-  {
-   "id": "b90c7001",
-   "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
-   "summary": "Trendyol Süper Lig'in ilk bölümünde Fenerbahçe'nin en \"hırçın\" futbolcusu Archie Brown oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown/4172294",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:50:05+00:00",
-   "url": "/haber/fenerbahce-de-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown-b90c7001/"
-  },
-  {
-   "id": "4915c72f",
-   "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular Sanchez ve Sallai",
-   "summary": "Trendyol Süper Lig'in ilk bölümünde Galatasaray'da en çok kart gören oyuncular Kolombiyalı Davinson Sanchez ile Macar Roland Sallai oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-ve-sallai/4172291",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:45:42+00:00",
-   "url": "/haber/galatasaray-da-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-sanchez-4915c72f/"
-  },
-  {
    "id": "8e196f35",
    "title": "GTA San Andreas New Nintendo 3DS'te çalıştı",
    "summary": "Hayran yapımı port, oyunun PC sürümünü emülatörsüz çalıştırıyor ve gözlüksüz 3D desteği sunuyor. Eski 3DS modelleri ise desteklenmiyor.",
@@ -308,28 +407,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T08:44:59+00:00",
    "url": "/haber/gta-san-andreas-new-nintendo-3ds-te-calisti-8e196f35/"
-  },
-  {
-   "id": "e233648c",
-   "title": "Van'ın Muradiye ilçesindeki depremlerin ardından hasar tespit çalışmaları tamamlandı",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının tamamlandığını, 19 bin 403 bağımsız bölümün incelendiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismalari-tamamlandi/4172287",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:42:40+00:00",
-   "url": "/haber/van-in-muradiye-ilcesindeki-depremlerin-ardindan-hasar-tespit-calismal-e233648c/"
-  },
-  {
-   "id": "adc4c88e",
-   "title": "Türkiye'nin gençlik endeksi \"ekonomik fırsat\"la yükseldi",
-   "summary": "Gençlerin refahını ölçmek amacıyla hesaplanan Türkiye Gençlik Endeksi'nde, 2021-2025 döneminde en büyük artış \"ekonomik fırsat\" bileşeninde gerçekleşti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-genclik-endeksi-ekonomik-firsatla-yukseldi/4172280",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:35:58+00:00",
-   "url": "/haber/turkiye-nin-genclik-endeksi-ekonomik-firsat-la-yukseldi-adc4c88e/"
   },
   {
    "id": "39d94b2c",
@@ -418,17 +495,6 @@
    "category": "gundem",
    "date": "2026-12-27T08:12:00+00:00",
    "url": "/haber/milli-mucadele-nin-kalbi-107-yil-once-ankara-da-atti-e61805e9/"
-  },
-  {
-   "id": "a2f14616",
-   "title": "Çelebi Havacılık 2026'da yaklaşık 40 milyon yolcu ve 200 bin uçuşa hizmet verdi",
-   "summary": "Çelebi Havacılık CEO’su Dave Dorner, bu yıl ~40 milyon yolcu, 200 bin+ uçuş ve ~545-550 bin ton kargoya hizmet verdiklerini; gelecek yıl gelişmekte olan pazarlarda büyümeyi sürdüreceklerini ve Bangladeş pazarına girmek…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/celebi-havacilik-2026da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hizmet-verdi/4172253",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T08:11:32+00:00",
-   "url": "/haber/celebi-havacilik-2026-da-yaklasik-40-milyon-yolcu-ve-200-bin-ucusa-hiz-a2f14616/"
   },
   {
    "id": "d4a13217",
@@ -673,17 +739,6 @@
    "url": "/haber/playstation-verileri-yapay-zekayi-egitebilecek-202d9127/"
   },
   {
-   "id": "55f729d4",
-   "title": "iQOO 16R 9.100 mAh bataryayla gelebilir",
-   "summary": "Çin Telekom listesinde ortaya çıkan telefonda Dimensity 9500M işlemci, 100 W şarj ve 200 MP ana kamera görünüyor. Lansman 13 Ocak'ta Çin'de yapılacak.",
-   "link": "https://shiftdelete.net/iqoo-16r-9100-mah-200-mp-china-telecom",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/p_iqoo-16r-arka-yuz-kapak-2612.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T04:07:19+00:00",
-   "url": "/haber/iqoo-16r-9-100-mah-bataryayla-gelebilir-55f729d4/"
-  },
-  {
    "id": "05f3eaa3",
    "title": "Pastanede dedektörle altın aradı",
    "summary": "Bartın'da satışa sunduğu yılbaşı pastalarından bazılarına gram altın koyduğunu duyuran pastaneye giden bir kişinin elinde dedektörle yaptığı arama kameraya yansıdı.",
@@ -847,17 +902,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T16:00:00+00:00",
    "url": "/haber/radyoaktif-zehirlenme-tedavisinde-yeni-bir-donemin-kapisi-acildi-a28022ab/"
-  },
-  {
-   "id": "c843fbff",
-   "title": "Elektrikli otomobillerin en büyük sorununu çözen motor",
-   "summary": "Elektrikli otomobillerin en büyük sorunlarından birine ABD'den çözüm geldi. Mıknatıs kullanmayan yeni motor, nadir toprak elementlerine bağımlılığı azaltırken yüzde 20 daha kompakt tasarlanabiliyor.",
-   "link": "https://www.donanimhaber.com/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor--214688",
-   "image": "https://www.donanimhaber.com/images/images/haber/214688/1200x675elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-26T15:30:00+00:00",
-   "url": "/haber/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor-c843fbff/"
   },
   {
    "id": "0343b724",
@@ -1058,28 +1102,6 @@
    "url": "/haber/bakan-kacir-dan-made-in-eu-odakli-yeni-aciklama-otomotiv-sanayisi-yati-a1603649/"
   },
   {
-   "id": "89143122",
-   "title": "Bakan Kacır: “Türkiye, Avrupa’nın dördüncü büyük bisiklet üreticisi konumunda”",
-   "summary": "Bakan Kacır, Düzce’nin Gümüşova Organize Sanayi Bölgesi’nde 737 milyon liralık yatırımla kurulan Volta Motor Magnezyum Döküm Tesisi’nin açılışına katıldı. Törende konuşan Bakan Kacır, bakanlığın Teknoloji Hamlesi…",
-   "link": "https://www.log.com.tr/bakan-kacir-turkiye-avrupanin-dorduncu-buyuk-bisiklet-ureticisi-konumunda/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-26_09-44-54_9mj6M-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-26T06:46:04+00:00",
-   "url": "/haber/bakan-kacir-turkiye-avrupa-nin-dorduncu-buyuk-bisiklet-ureticisi-konum-89143122/"
-  },
-  {
-   "id": "13bd342d",
-   "title": "Epic Games Store, yeni oyun hediyesini duyurdu [25 Aralık]",
-   "summary": "Epic Games Store, oyun hediyelerine hız kesmeden devam ediyor. Şirketin ücretsiz olarak verdiği son oyun “DEATHLOOP” oldu. Yapım için resmi olarak şu açıklama yapıldı: “DEATHLOOP, Dishonored serisinin arkasındaki ödüllü…",
-   "link": "https://www.log.com.tr/epic-games-store-yeni-oyun-hediyesini-duyurdu-25-aralik/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/epic-games-store-yeni-oyun-hediyelerini-duyurdu-17-eylul-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-26T06:38:30+00:00",
-   "url": "/haber/epic-games-store-yeni-oyun-hediyesini-duyurdu-25-aralik-13bd342d/"
-  },
-  {
    "id": "1a148c94",
    "title": "Lordlar Kamarası: İngiltere hükümetinin kaldırmak istediği 700 yıllık kurumun kökenleri",
    "summary": "Bir devrimden sağ çıktı, üyeliği miras yoluyla devralan aristokratların ayrılışına tanıklık etti. Şimdi ise demokrasilerde yasaları kimin yapması gerektiği sorusu, Lordlar Kamarası'nı bir kez daha zorluyor.",
@@ -1232,28 +1254,6 @@
    "category": "teknoloji",
    "date": "2026-12-25T11:19:08+00:00",
    "url": "/haber/fantastik-edebiyattan-gerilime-farkli-kategorilerden-kitap-tavsiyeleri-64283801/"
-  },
-  {
-   "id": "bd21fb4a",
-   "title": "iPhone 20 Pro Neredeyse Çerçevesiz Olacak: İşte Yeni Tasarımı",
-   "summary": "Yeni iPhone 20 Pro sızıntısı, Apple'ın 2027'de sunacağı dört kenardan kavisli cam tasarımını ve büyüyen ekran boyutlarını gözler önüne serdi.",
-   "link": "https://www.webtekno.com/iphone-20-pro-neredeyse-cercevesiz-olacak-h231233.html",
-   "image": "https://imgrosetta.webtekno.com/file/704585/704585-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-25T10:31:08+00:00",
-   "url": "/haber/iphone-20-pro-neredeyse-cercevesiz-olacak-iste-yeni-tasarimi-bd21fb4a/"
-  },
-  {
-   "id": "45265995",
-   "title": "15 Dakikada Şarj Olup 800 Bin Km Menzil Sunan BYD T5 Tanıtıldı",
-   "summary": "Shenzhen'de tanıtılan hafif ticari araç, 1.000 voltluk mimarisi ve ikinci nesil Blade bataryasıyla binek otomobil şarj istasyonlarını kullanabiliyor.",
-   "link": "https://www.webtekno.com/800-bin-km-menzil-sunan-byd-t5-tanitildi-h231220.html",
-   "image": "https://imgrosetta.webtekno.com/file/704572/704572-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-25T10:30:31+00:00",
-   "url": "/haber/15-dakikada-sarj-olup-800-bin-km-menzil-sunan-byd-t5-tanitildi-45265995/"
   },
   {
    "id": "a7e6d343",
