@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:31:17.119112+00:00",
+ "updated": "2026-12-27T05:01:18.738697+00:00",
  "items": [
   {
    "id": "26cced85",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-27T04:30:00+00:00",
+   "date": "2026-12-27T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-26cced85/"
+  },
+  {
+   "id": "46bf5f93",
+   "title": "USB uykudan sonra çalışmıyorsa ne yapmalı?",
+   "summary": "Farklı bağlantı noktası denemekten sürücüyü yeniden yüklemeye kadar Windows 11'de uygulayabileceğiniz adımları sırayla açıkladık. Microsoft'un USB seçmeli askıya alma konusundaki tavsiyesini de aktardık.",
+   "link": "https://shiftdelete.net/usb-uykudan-sonra-calismiyorsa-ne-yapmali",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/26/r_usb-uyku-surface-laptop-portlari-kapak-2612.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-27T04:46:38+00:00",
+   "url": "/haber/usb-uykudan-sonra-calismiyorsa-ne-yapmali-46bf5f93/"
   },
   {
    "id": "202d9127",
@@ -638,17 +649,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T15:30:00+00:00",
    "url": "/haber/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor-c843fbff/"
-  },
-  {
-   "id": "f9ce87b2",
-   "title": "AKINCI TİHA’dan ŞAHİN-SOM-B1 Seyir Füzesi ile İlk Atışta Tam İsabet",
-   "summary": "",
-   "link": "https://shiftdelete.net/akinci-tiha-dan-sahin-som-b1-seyir-fuzesi-ile-ilk-atista-tam-isabet",
-   "image": "https://shiftdelete.net/static/img/content/26-12/26/baykar_som_169_2026_12_25.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-26T15:27:11+00:00",
-   "url": "/haber/akinci-tiha-dan-sahin-som-b1-seyir-fuzesi-ile-ilk-atista-tam-isabet-f9ce87b2/"
   },
   {
    "id": "7322faed",
