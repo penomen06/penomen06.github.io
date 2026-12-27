@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-27T18:31:19.698610+00:00",
+ "updated": "2026-12-27T19:01:15.422906+00:00",
  "items": [
+  {
+   "id": "8880b205",
+   "title": "Tuzla'daki aslanlar, başka tesisleri nakledilecek",
+   "summary": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü, İstanbul'un Tuzla ilçesindeki Aslan Park Hayvanat Bahçesi'nde bulunan hayvanların başka tesislere nakledilmesine karar verildiğini bildirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/tuzladaki-aslanlar-baska-tesisleri-nakledilecek-1757531",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_256dc34621530f041bde0a67f453680c-933156.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-27T18:58:02+00:00",
+   "url": "/haber/tuzla-daki-aslanlar-baska-tesisleri-nakledilecek-8880b205/"
+  },
+  {
+   "id": "12c5b2d1",
+   "title": "EZTV hacklendi: dizi yerine zararlı dosya iniyor",
+   "summary": "Torrent sitesi EZTV'de kontrol edilen 500 kaydın 498'i dizi bölümü yerine Windows programı içeren bir ZIP dosyasına çıkıyor. Zararlıyı tanıyan antivirüs sayısı da oldukça az.",
+   "link": "https://shiftdelete.net/eztv-hacklendi-zararli-yazilim",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/eztv-zararli-yazilim-kapak-2712.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-27T18:56:30+00:00",
+   "url": "/haber/eztv-hacklendi-dizi-yerine-zararli-dosya-iniyor-12c5b2d1/"
+  },
+  {
+   "id": "4ae9649c",
+   "title": "Electrolux'ün Avustralya'daki çevrim içi mağazalarına siber saldırı",
+   "summary": "İsveçli ev aletleri üreticisi Electrolux Group, Avustralya'daki 5 çevrim içi mağazasında meydana gelen siber saldırı nedeniyle kredi kartı bilgileri dahil kişisel verilerin çalınmış olabileceğini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/electroluxun-avustralyadaki-cevrim-ici-magazalarina-siber-saldiri/4172683",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T18:55:27+00:00",
+   "url": "/haber/electrolux-un-avustralya-daki-cevrim-ici-magazalarina-siber-saldiri-4ae9649c/"
+  },
+  {
+   "id": "2e3602b0",
+   "title": "Isparta'nın Sütçüler ilçesinde iki köyde eğitime ara verildi",
+   "summary": "Isparta'nın Sütçüler ilçesinde etkili olan yoğun kar yağışı nedeniyle iki köyde eğitime bir gün ara verildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ispartanin-sutculer-ilcesinde-iki-koyde-egitime-ara-verildi/4172679",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T18:48:11+00:00",
+   "url": "/haber/isparta-nin-sutculer-ilcesinde-iki-koyde-egitime-ara-verildi-2e3602b0/"
+  },
   {
    "id": "5e70e159",
    "title": "İstanbul Tuzla'daki Aslan Park'ta bulunan hayvanların uygun tesislere nakledilmesine karar verildi",
@@ -453,17 +497,6 @@
    "url": "/haber/yeni-ucuz-elektrikli-volkswagen-id-up-ortaya-cikti-kamuflajsiz-goruntu-aaa32bd5/"
   },
   {
-   "id": "dcbe4a74",
-   "title": "Türkiye şampiyonu kadın güreşçiler belli oldu",
-   "summary": "Türkiye Güreş Şampiyonası, kadınlar kategorisindeki müsabakalarla tamamlandı.",
-   "link": "https://www.aa.com.tr/tr/spor/turkiye-sampiyonu-kadin-guresciler-belli-oldu/4172561",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T14:41:11+00:00",
-   "url": "/haber/turkiye-sampiyonu-kadin-guresciler-belli-oldu-dcbe4a74/"
-  },
-  {
    "id": "aa689cf8",
    "title": "600 yeni ambulans hizmete giriyor. Törene Cumhurbaşkanı Erdoğan'da katılacak",
    "summary": "Yarın Ankara’da Cumhurbaşkanı Recep Tayyip Erdoğan’ın katılımıyla düzenlenecek törenle, 600 yeni kara ambulansı ve Ulusal Medikal Kurtarma Ekibi (UMKE) aracı sağlık hizmetine katılacak.",
@@ -484,17 +517,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T14:30:00+00:00",
    "url": "/haber/youtube-da-sikayetler-artiyor-videolar-donuyor-kalite-dustu-96e7f328/"
-  },
-  {
-   "id": "360f7bd0",
-   "title": "Türkiye'nin acil sağlık filosuna 600 yeni araç katılacak",
-   "summary": "İl sağlık müdürlüklerine teslim edilecek yeni nesil araçlar, Türkiye'nin dört bir yanındaki acil sağlık istasyonları ve UMKE birimlerinde vatandaşların hizmetine sunulacak.",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiyenin-acil-saglik-filosuna-600-yeni-arac-katilacak/4172554",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T14:23:55+00:00",
-   "url": "/haber/turkiye-nin-acil-saglik-filosuna-600-yeni-arac-katilacak-360f7bd0/"
   },
   {
    "id": "f12bc520",
@@ -673,17 +695,6 @@
    "url": "/haber/lenovo-yeni-oyuncu-faresi-legion-y5-pro-yu-tanitti-ead788ea/"
   },
   {
-   "id": "7ce851c9",
-   "title": "Netflix Ocak 2027 dizi ve filmleri belli oldu",
-   "summary": "3 Cisim Problemi 2. sezon 14 Ocak'ta, Denzel Washington ile Robert Pattinson'lı Ganimet filmi 15 Ocak'ta geliyor. Squid Game: The VIP Challenge ise ayın sonunda başlıyor.",
-   "link": "https://shiftdelete.net/netflix-ocak-2027-dizileri-filmleri",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/netflix-ocak-2027-blue-eye-samurai-kapak-2712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T11:41:39+00:00",
-   "url": "/haber/netflix-ocak-2027-dizi-ve-filmleri-belli-oldu-7ce851c9/"
-  },
-  {
    "id": "1f09be10",
    "title": "Önce Paribu şimdi Coinbase: Kripto para dünyasında 2026 çok uzun sürdü",
    "summary": "Coinbase borsasının sistemlerinde oluşan bir açık nedeniyle yaklaşık 86 milyon dolarlık varlığın çalındığı ve farklı cüzdanlara dağıtıldığı açıklandı.",
@@ -858,17 +869,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T09:27:31+00:00",
    "url": "/haber/epic-games-store-yeni-oyun-hediyesini-duyurdu-26-aralik-d6f2f43b/"
-  },
-  {
-   "id": "0f1f6338",
-   "title": "Ramazan ayı takvimi 2027. Ramazan ayı ne zaman başlayacak ve bitecek?",
-   "summary": "Hicri takvimin miladi takvime göre her yıl yaklaşık 10–11 gün öne gelmesiyle birlikte bu yıl Ramazan ayı kış mevsiminin ortasında karşılanacak. İlk oruçlarını hangi tarihte tutacaklarını merak eden vatandaşlar, Diyanet…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-ramazan-ayi-takvimi-2027-ramazan-ayi-ne-zaman-baslayacak-ve-bitecek-1757463",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_d9ac036ef54a89606b41121777ddfe6d-188028.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T09:18:43+00:00",
-   "url": "/haber/ramazan-ayi-takvimi-2027-ramazan-ayi-ne-zaman-baslayacak-ve-bitecek-0f1f6338/"
   },
   {
    "id": "c19b7ff7",
