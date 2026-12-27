@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:01:08.971291+00:00",
+ "updated": "2026-12-27T22:31:05.451690+00:00",
  "items": [
   {
    "id": "b66bcc76",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-27T22:00:00+00:00",
+   "date": "2026-12-27T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b66bcc76/"
+  },
+  {
+   "id": "51ef2639",
+   "title": "İran basını: ABD, müzakerelere ilişkin Tahran'a mesaj gönderdi ancak İran ilgi göstermedi",
+   "summary": "İran basını, ABD'nin 3 hafta önce üç aracı üzerinden İran’a müzakere mektubu gönderdiğini ve doğrudan temas için WhatsApp numarası ilettiğini, İran tarafının ise mektuba ilgi göstermediğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-basini-abd-muzakerelere-iliskin-tahrana-mesaj-gonderdi-ancak-iran-ilgi-gostermedi/4172800",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T22:06:24+00:00",
+   "url": "/haber/iran-basini-abd-muzakerelere-iliskin-tahran-a-mesaj-gonderdi-ancak-ira-51ef2639/"
   },
   {
    "id": "89fb888a",
@@ -341,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T18:56:30+00:00",
    "url": "/haber/eztv-hacklendi-dizi-yerine-zararli-dosya-iniyor-12c5b2d1/"
-  },
-  {
-   "id": "73e1eab9",
-   "title": "Premier Lig'de Manchester United, son sıradan kurtuldu",
-   "summary": "İngiltere Premier Ligi'nin 17. haftasında Nottingham Forest'ı 2-0 yenen Manchester United, son sıradan kurtuldu.",
-   "link": "https://www.aa.com.tr/tr/spor/premier-ligde-manchester-united-son-siradan-kurtuldu/4172682",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T18:54:06+00:00",
-   "url": "/haber/premier-lig-de-manchester-united-son-siradan-kurtuldu-73e1eab9/"
   },
   {
    "id": "9016cefa",
