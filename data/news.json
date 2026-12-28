@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:31:09.838685+00:00",
+ "updated": "2026-12-28T07:01:13.073296+00:00",
  "items": [
   {
    "id": "b66bcc76",
@@ -9,19 +9,129 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T06:30:00+00:00",
+   "date": "2026-12-28T07:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b66bcc76/"
+  },
+  {
+   "id": "2f434772",
+   "title": "Nothing Phone (4c) resmi olarak tanıtıldı",
+   "summary": "İlk olarak Hindistan pazarında satılacak Nothing Phone (4c), bütçe dostu bir model olarak üç farklı renk seçeneğiyle geliyor. 6,67 inç boyutunda 1.600 x 720 piksellik 120 Hz LCD ekranla donatılan cihaz, gücünü 6nm…",
+   "link": "https://www.log.com.tr/nothing-phone-4c-resmi-olarak-tanitildi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-28_09-49-18_7ulvf-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:56:33+00:00",
+   "url": "/haber/nothing-phone-4c-resmi-olarak-tanitildi-2f434772/"
+  },
+  {
+   "id": "1c60e81e",
+   "title": "Samsung'un çip birimi veri ihlaline uğradı",
+   "summary": "Hackerlar, Samsung'un yarı iletken bölümüne hizmet veren bir tedarikçiden çaldıkları sertifikayla şirketin sistemlerine girdi. Güney Kore'de resmi soruşturma başladı.",
+   "link": "https://shiftdelete.net/samsung-cip-birimi-veri-ihlali-tedarikci-hack",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/28/samsung-ds-pyeongtaek-kampusu-kapak-2812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:52:56+00:00",
+   "url": "/haber/samsung-un-cip-birimi-veri-ihlaline-ugradi-1c60e81e/"
+  },
+  {
+   "id": "d1609d9c",
+   "title": "EPDK, elektrikte yıllık serbest tüketici limitini 500 kWh’ten 300 kWh’e düşürüyor",
+   "summary": "Resmi Gazete’de yayımlanan EPDK kararıyla elektrikte yıllık serbest tüketici limiti 1 Ocak 2027 itibarıyla 500 kWh’ten 300 kWh’e düşürülecek. Bu sayede daha fazla abone elektrik tedarikçisini seçebilecek. 2026 veya 2027…",
+   "link": "https://www.log.com.tr/epdk-elektrikte-yillik-serbest-tuketici-limitini-500-kwhten-300-kwhe-dusuruyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-10-30_16-31-18_n8UFu_FHD-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:48:48+00:00",
+   "url": "/haber/epdk-elektrikte-yillik-serbest-tuketici-limitini-500-kwh-ten-300-kwh-e-d1609d9c/"
+  },
+  {
+   "id": "01066e52",
+   "title": "Yeni yılla beraber yalancı bahar da geliyor. Sıcaklık 8 derece birden artacak",
+   "summary": "Yılbaşına sayılı günler kala soğuk havanın etkisi azalacak, İstanbul ve yurdun birçok yerine lodosun etkisiyle yalancı bahar gelecek.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yeni-yilla-beraber-yalanci-bahar-da-geliyor-sicaklik-8-derece-birden-artacak-1757573",
+   "image": "https://images.ntv.com.tr/images/İstanbulhava-335155.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-28T06:46:55+00:00",
+   "url": "/haber/yeni-yilla-beraber-yalanci-bahar-da-geliyor-sicaklik-8-derece-birden-a-01066e52/"
+  },
+  {
+   "id": "7abc007c",
+   "title": "İran: Hürmüz Boğazı'nda mayına çarpan 3 petrol tankerinde patlama meydana geldi",
+   "summary": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4172894",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:45:37+00:00",
+   "url": "/haber/iran-hurmuz-bogazi-nda-mayina-carpan-3-petrol-tankerinde-patlama-meyda-7abc007c/"
+  },
+  {
+   "id": "04619b4e",
+   "title": "Google Gemini Süper Lig devlerine sponsor oldu",
+   "summary": "Galatasaray, Beşiktaş ve Fenerbahçe ile Google Gemini arasında yapılan iş birliği kapsamında taraftarlar her sabah takımlarıyla ilgili taze bilgiler alabilecek.",
+   "link": "https://www.donanimhaber.com/google-gemini-super-lige-geliyor--214722",
+   "image": "https://www.donanimhaber.com/images/images/haber/214722/1200x675google-gemini-super-lige-geliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:44:57+00:00",
+   "url": "/haber/google-gemini-super-lig-devlerine-sponsor-oldu-04619b4e/"
+  },
+  {
+   "id": "333c44a9",
+   "title": "Bahçeşehir Koleji, BKT Avrupa Kupası'nda PAOK'a konuk olacak",
+   "summary": "BKT Avrupa Kupası'nın 12. haftasında Bahçeşehir Koleji, D Grubu'nda Yunanistan temsilcisi PAOK ile deplasmanda karşı karşıya gelecek.",
+   "link": "https://www.aa.com.tr/tr/spor/bahcesehir-koleji-bkt-avrupa-kupasinda-paoka-konuk-olacak/4172892",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:44:22+00:00",
+   "url": "/haber/bahcesehir-koleji-bkt-avrupa-kupasi-nda-paok-a-konuk-olacak-333c44a9/"
   },
   {
    "id": "a336b9dc",
    "title": "Son dakika. Van'da 4,4 büyüklüğünde deprem",
-   "summary": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde deprem meydana geldi.",
+   "summary": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde deprem meydana geldi. Depremde ilk belirlemelere göre herhangi bir olumsuzluk yaşanmadı.",
    "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568",
    "image": "https://images.ntv.com.tr/images/vandeprem-904037.png",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T06:29:48+00:00",
+   "date": "2026-12-28T06:42:50+00:00",
    "url": "/haber/son-dakika-van-da-4-4-buyuklugunde-deprem-a336b9dc/"
+  },
+  {
+   "id": "0fd82d64",
+   "title": "Rapor: ABD'nin silah stoklarını Çin'le olası savaşa yetecek seviyeye çıkarması 5-10 yılı bulabilir",
+   "summary": "ABD Hava Kuvvetleri için hazırlanan raporda, İran'a yönelik savaşın ilk aşamalarındaki planlama, hedef tespiti, mühimmat ve iletişim aksaklıkları giderilmezse Çin'le olası savaşa yetecek mühimmatın stoklanmasının 5-10…",
+   "link": "https://www.aa.com.tr/tr/dunya/rapor-abdnin-silah-stoklarini-cinle-olasi-savasa-yetecek-seviyeye-cikarmasi-5-10-yili-bulabilir/4172891",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:42:26+00:00",
+   "url": "/haber/rapor-abd-nin-silah-stoklarini-cin-le-olasi-savasa-yetecek-seviyeye-ci-0fd82d64/"
+  },
+  {
+   "id": "18f4d519",
+   "title": "Google, yapay zeka modellerinin şifreleme sistemlerini kırmasını engellemek için yeni güvenlik önlemleri devreye alıyor",
+   "summary": "Google, kullanıcıların gelişmiş Gemini yapay zeka modelleriyle yaygın olarak kullanılan kriptografik sistemleri kırmasını engellemek için yeni güvenlik önlemleri devreye almaya başladığını duyurdu. Önlemler şimdilik…",
+   "link": "https://www.log.com.tr/google-yapay-zeka-modellerinin-sifreleme-sistemlerini-kirmasini-engellemek-icin-yeni-guvenlik-onlemleri-devreye-aliyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-28_09-31-16_kzgc2-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:39:07+00:00",
+   "url": "/haber/google-yapay-zeka-modellerinin-sifreleme-sistemlerini-kirmasini-engell-18f4d519/"
+  },
+  {
+   "id": "76a9ab0c",
+   "title": "Fenerbahçe Tarfin, Basketbol Avrupa Ligi'nde yarın Panathinaikos'u ağırlayacak",
+   "summary": "Basketbol Avrupa Ligi'nin 20. haftasında Fenerbahçe Tarfin, yarın Yunanistan temsilcisi Panathinaikos AKTOR'u konuk edecek.",
+   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-basketbol-avrupa-liginde-yarin-panathinaikosu-agirlayacak/4172889",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:38:20+00:00",
+   "url": "/haber/fenerbahce-tarfin-basketbol-avrupa-ligi-nde-yarin-panathinaikos-u-agir-76a9ab0c/"
   },
   {
    "id": "240655cd",
@@ -297,50 +407,6 @@
    "category": "gundem",
    "date": "2026-12-27T23:39:49+00:00",
    "url": "/haber/husiler-suudi-arabistan-in-yemen-e-yonelik-saldirilarinda-1-cocuk-haya-f9f17052/"
-  },
-  {
-   "id": "b539ca99",
-   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
-   "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'ın kalesi olarak bilinen Dahiye bölgesinde patlama sesleri duyulurken, bölgeden dumanların yükseldiği görüldü.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T23:36:32+00:00",
-   "url": "/haber/lubnan-in-baskenti-beyrut-ta-dahiye-bolgesinde-patlama-sesleri-duyuldu-b539ca99/"
-  },
-  {
-   "id": "1f4ab58d",
-   "title": "Milli sporcu Eray Kılıç, Türk satranççıların gelişimi için şampiyonayı çok önemli buluyor",
-   "summary": "Milli satranççı Eray Kılıç, 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda kuvvetli rakiplerle mücadele etmenin gelişimlerine katkı sağladığını söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-sporcu-eray-kilic-turk-satranccilarin-gelisimi-icin-sampiyonayi-cok-onemli-buluyor/4172814",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T23:03:00+00:00",
-   "url": "/haber/milli-sporcu-eray-kilic-turk-satranccilarin-gelisimi-icin-sampiyonayi-1f4ab58d/"
-  },
-  {
-   "id": "0b36537b",
-   "title": "Ankara'da düzenlenen çocukların dijital güvenliği toplantısı BM raporunda \"küresel dönüm noktası\" olarak gösterildi",
-   "summary": "Aile ve Sosyal Hizmetler Bakanlığı, Ankara'da düzenlenen çocukların dijital ortamda korunmasına ilişkin uluslararası toplantının, BM'nin \"2026 Temel Başarılar Raporu\"nda yılın üç küresel dönüm noktasından biri olarak…",
-   "link": "https://www.aa.com.tr/tr/gundem/ankarada-duzenlenen-cocuklarin-dijital-guvenligi-toplantisi-bm-raporunda-kuresel-donum-noktasi-olarak-gosterildi/4172813",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T23:01:48+00:00",
-   "url": "/haber/ankara-da-duzenlenen-cocuklarin-dijital-guvenligi-toplantisi-bm-raporu-0b36537b/"
-  },
-  {
-   "id": "6d3f76e7",
-   "title": "Samsun Çarşamba Havalimanı'nın hassas yaklaşma ve iniş sistemi yenilendi",
-   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Samsun Çarşamba Havalimanı'nda hassas yaklaşma ve iniş sisteminin (ILS/DME) yenilenerek hizmete alındığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/samsun-carsamba-havalimaninin-hassas-yaklasma-ve-inis-sistemi-yenilendi/4172811",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T23:00:49+00:00",
-   "url": "/haber/samsun-carsamba-havalimani-nin-hassas-yaklasma-ve-inis-sistemi-yenilen-6d3f76e7/"
   },
   {
    "id": "329cb934",
@@ -629,17 +695,6 @@
    "url": "/haber/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-80276948/"
   },
   {
-   "id": "b3eaa469",
-   "title": "Şans Topu Sonuçları Sorgulama Ekranı 26 Ağustos | MPİ Şans Topu Sonuçları Tıkla Hızlı Bilet Sorgula",
-   "summary": "Şans Topu (5+1) çekiliş sonuçları açıklandı. Kazandıran şanslı numaraları görmek ve MPİ bilet sorgulama modülü üzerinden ikramiye kontrolü yapmak için tıklayın.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-sans-topu-sonuclari-sorgulama-ekrani-2026-51-kazandiran-numaralar-ve-mpi-bilet-sorgulama-sayfasi-1757525",
-   "image": "https://images.ntv.com.tr/images/sans-topu-sonuc-649314.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T17:17:41+00:00",
-   "url": "/haber/sans-topu-sonuclari-sorgulama-ekrani-26-agustos-mpi-sans-topu-sonuclar-b3eaa469/"
-  },
-  {
    "id": "9e312501",
    "title": "Görüşme kalitesinde dünya rekoru; Anker Soundcore AeroClip 2 incelemesi",
    "summary": "Kulak kanalını kapatmadan müzik dinleme deneyimi sunan açık kulaklıklar, özellikle gün içinde çevresindeki seslerden tamamen kopmak istemeyen kullanıcılar için önemli bir alternatif haline geldi. Anker Soundcore…",
@@ -761,17 +816,6 @@
    "url": "/haber/yapay-zekadaki-bir-sonraki-devrim-bu-eskimis-fikir-olabilir-tekrarlaya-f3ddadc7/"
   },
   {
-   "id": "00e86687",
-   "title": "Nvidia RTX 3060'ın gizli sınırı kaldırıldı",
-   "summary": "Açık kaynaklı gpu-unlock, GeForce kartlardaki Tensor çekirdeği sınırını kaldırarak Nvidia RTX 3060'ın yapay zeka hesaplamalarında yüzde 87 hızlanmasını sağlıyor. Oyunlarda ise fark oluşmuyor.",
-   "link": "https://shiftdelete.net/nvidia-rtx-3060-gizli-sinir-gpu-unlock",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/nvidia-rtx-3060-gpu-unlock-kapak-2712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T15:28:15+00:00",
-   "url": "/haber/nvidia-rtx-3060-in-gizli-siniri-kaldirildi-00e86687/"
-  },
-  {
    "id": "f1eef7ce",
    "title": "Galaxy S27 Ultra'nın renk paleti Apple ile rekabeti kızıştırabilir",
    "summary": "Samsung Galaxy S27 Ultra için beş yeni renk seçeneği ortaya çıktı. Sızıntılar, iPhone 18 Pro ile benzerlik gösteren renklerin yanı sıra Şubat ayında düzenlenebilecek bir lansmana işaret ediyor.",
@@ -847,17 +891,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T13:30:00+00:00",
    "url": "/haber/samsung-galaxy-fit-4-un-tasarimi-tum-detaylariyla-ortaya-cikti-af1761ee/"
-  },
-  {
-   "id": "649663c3",
-   "title": "BYD, Çin'de otoyollardaki 3.000'inci ultra hızlı şarj istasyonunu açtı",
-   "summary": "BYD, Çin'de otoyollardaki Flash Charging istasyonu sayısını 3.000'e çıkardı. Şirketin 1.500 kW gücündeki hızlı şarj teknolojisi, hedeflenenden hızlı büyüyor.",
-   "link": "https://www.donanimhaber.com/byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti--214704",
-   "image": "https://www.donanimhaber.com/images/images/haber/214704/1200x675byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-27T13:00:00+00:00",
-   "url": "/haber/byd-cin-de-otoyollardaki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti-649663c3/"
   },
   {
    "id": "1e8fc42e",
@@ -981,28 +1014,6 @@
    "url": "/haber/dondurucuda-bir-turlu-yer-bulamadiginiz-buyuk-urunleri-nasil-sigdirirs-3a328de3/"
   },
   {
-   "id": "0368c675",
-   "title": "KGM Musso EV ve Foton Tunland, Avustralya merkezli ANCAP’in kaza testlerinden sıfır yıldız aldı",
-   "summary": "Avustralya merkezli ANCAP’in gerçekleştirdiği kaza testlerinden KGM Musso EV ve Foton Tunland hiç yıldız alamadı. Daha önce SsangYong adıyla satılan Güney Koreli markanın elektrikli pikap modeli Musso EV, güvenli…",
-   "link": "https://www.log.com.tr/kgm-musso-ev-ve-foton-tunland-ancapin-kaza-testlerinden-sifir-yildiz-aldi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-27_12-31-58_3fWJ2-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-27T09:40:48+00:00",
-   "url": "/haber/kgm-musso-ev-ve-foton-tunland-avustralya-merkezli-ancap-in-kaza-testle-0368c675/"
-  },
-  {
-   "id": "d6f2f43b",
-   "title": "Epic Games Store, yeni oyun hediyesini duyurdu [26 Aralık]",
-   "summary": "Epic Games Store, oyun hediyelerine hız kesmeden devam ediyor. Şirketin ücretsiz olarak verdiği son oyun “UNBEATABLE” oldu. Yapım için resmi olarak şu açıklama yapıldı: “UNBEATABLE; hem mecazen hem de gerçek anlamda…",
-   "link": "https://www.log.com.tr/epic-games-store-yeni-oyun-hediyesini-duyurdu-26-aralik/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/epic-games-store-yeni-oyun-hediyelerini-duyurdu-17-eylul-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-27T09:27:31+00:00",
-   "url": "/haber/epic-games-store-yeni-oyun-hediyesini-duyurdu-26-aralik-d6f2f43b/"
-  },
-  {
    "id": "c19b7ff7",
    "title": "Muradiye Genel Hayata Etkili Afet Bölgesi ilan edildi",
    "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından yaptığı açıklamada, \"Kırsal ve merkez mahallelerinin tamamı bu bağlamda Muradiye 'Genel Hayata Etkili Afet Bölgesi'…",
@@ -1111,17 +1122,6 @@
    "category": "gundem",
    "date": "2026-12-27T05:38:00+00:00",
    "url": "/haber/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-6a85b459/"
-  },
-  {
-   "id": "bb480804",
-   "title": "Uygun fiyata uzun pil ömrü ve 5G deneyimi bir arada; Redmi 17 5G incelemesi",
-   "summary": "Akıllı telefon pazarında uzun pil ömrü, geniş ekran ve erişilebilir fiyat arayan kullanıcıları hedefleyen Redmi 17 5G, özellikle günlük kullanım ihtiyaçlarına odaklanan bir model olarak karşımıza çıkıyor. 7.500 mAh…",
-   "link": "https://www.log.com.tr/uygun-fiyata-uzun-pil-omru-ve-5g-deneyimi-bir-arada-redmi-17-5g-incelemesi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/Redmi-17-5G-25-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-26T17:10:17+00:00",
-   "url": "/haber/uygun-fiyata-uzun-pil-omru-ve-5g-deneyimi-bir-arada-redmi-17-5g-incele-bb480804/"
   },
   {
    "id": "84b372c9",
