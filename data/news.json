@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:31:00.980322+00:00",
+ "updated": "2026-12-28T05:01:10.347880+00:00",
  "items": [
   {
    "id": "b66bcc76",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T04:30:00+00:00",
+   "date": "2026-12-28T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b66bcc76/"
+  },
+  {
+   "id": "e8fd138c",
+   "title": "Nvidia yapay zeka modelinde zirveye oynuyor",
+   "summary": "Jensen Huang, Nvidia'nın öncü bir yapay zeka modeli şirketi olacağını söyledi. Şirket temel modeli kendisi geliştirecek, uzmanlaştırmayı iş ortaklarına bırakacak.",
+   "link": "https://shiftdelete.net/nvidia-yapay-zeka-modeli-oncu-sirket-plani",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/28/nvidia-nemotron-koalisyonu-kapak-2812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-28T04:36:35+00:00",
+   "url": "/haber/nvidia-yapay-zeka-modelinde-zirveye-oynuyor-e8fd138c/"
   },
   {
    "id": "c7cfaf27",
@@ -770,17 +781,6 @@
    "category": "gundem",
    "date": "2026-12-27T13:46:00+00:00",
    "url": "/haber/10-milyondan-fazla-vatandas-toki-ile-guvenli-yuvalarina-kavustu-934999a5/"
-  },
-  {
-   "id": "058e4683",
-   "title": "Android telefonda Windows programları çalışıyor",
-   "summary": "Ücretsiz ve açık kaynaklı PocketNT, Intel ve AMD işlemciler için yazılan programları Windows 11'in Prism çeviricisiyle telefonda açıyor. Uygulama için Android 12, 13 GB boş alan ve Windows 11 lisansı gerekiyor.",
-   "link": "https://shiftdelete.net/pocketnt-android-windows-programlari-x64",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/14/google-apksim-android-mac-kapak-1412.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T13:39:33+00:00",
-   "url": "/haber/android-telefonda-windows-programlari-calisiyor-058e4683/"
   },
   {
    "id": "af1761ee",
