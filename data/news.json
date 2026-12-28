@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:01:18.319847+00:00",
+ "updated": "2026-12-28T22:31:06.820082+00:00",
  "items": [
   {
    "id": "4a921477",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T22:00:00+00:00",
+   "date": "2026-12-28T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4a921477/"
+  },
+  {
+   "id": "07e387ee",
+   "title": "UKMTO: Hürmüz Boğazı'nda bir tanker kimliği belirsiz bir mühimmatla vuruldu",
+   "summary": "İngiltere Deniz Ticareti Operasyonları (UKMTO), Hürmüz Boğazı'nda seyreden bir tankerin kimliği belirsiz bir mühimmatla vurulduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vuruldu/4174077",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T22:22:24+00:00",
+   "url": "/haber/ukmto-hurmuz-bogazi-nda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vur-07e387ee/"
   },
   {
    "id": "1f892528",
@@ -473,17 +484,6 @@
    "category": "gundem",
    "date": "2026-12-28T18:22:42+00:00",
    "url": "/haber/arda-guler-maradona-odulu-nun-sahibi-oldu-8a5cd9ad/"
-  },
-  {
-   "id": "538b6805",
-   "title": "Kayseri'de fabrikada çıkan yangın söndürüldü",
-   "summary": "Kayseri Organize Sanayi Bölgesi'ndeki (OSB) çelik fabrikasında çıkan yangın söndürüldü.",
-   "link": "https://www.aa.com.tr/tr/gundem/kayseride-fabrikada-cikan-yangin-sonduruldu/4173946",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-28T18:16:08+00:00",
-   "url": "/haber/kayseri-de-fabrikada-cikan-yangin-sonduruldu-538b6805/"
   },
   {
    "id": "af4f9e20",
