@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:01:16.939851+00:00",
+ "updated": "2026-12-28T06:31:09.838685+00:00",
  "items": [
   {
    "id": "b66bcc76",
@@ -9,8 +9,151 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T06:00:00+00:00",
+   "date": "2026-12-28T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b66bcc76/"
+  },
+  {
+   "id": "a336b9dc",
+   "title": "Son dakika. Van'da 4,4 büyüklüğünde deprem",
+   "summary": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-44-buyuklugunde-deprem-1757568",
+   "image": "https://images.ntv.com.tr/images/vandeprem-904037.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-28T06:29:48+00:00",
+   "url": "/haber/son-dakika-van-da-4-4-buyuklugunde-deprem-a336b9dc/"
+  },
+  {
+   "id": "240655cd",
+   "title": "Nvidia, üst seviye yapay zeka modeli yarışına da dahil olmayı planlıyor",
+   "summary": "Katıldığı bir podcast programında konuşan Nvidia CEO’su Jensen Huang, üst seviye yapay zeka modeli yarışına da dahil olmayı planladıklarını söyledi. Nvidia’nın şu anda beş farklı açık ağırlıklı yapay zeka model ailesi…",
+   "link": "https://www.log.com.tr/nvidia-ust-seviye-yapay-zeka-modeli-yarisina-da-dahil-olmayi-planliyor/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2025/11/nvidia-ceosu-jensen-huang-yapay-zeka-yarisini-cin-kazanacak-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:27:31+00:00",
+   "url": "/haber/nvidia-ust-seviye-yapay-zeka-modeli-yarisina-da-dahil-olmayi-planliyor-240655cd/"
+  },
+  {
+   "id": "9b0b430a",
+   "title": "ABD'de Sih tapınağında düzenlenen silahlı saldırıda 6 kişi yaralandı",
+   "summary": "ABD'nin California eyaletindeki bir Sih tapınağında silahlı saldırı düzenlendiği ve 6 kişinin yaralandığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi/4172873",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:23:55+00:00",
+   "url": "/haber/abd-de-sih-tapinaginda-duzenlenen-silahli-saldirida-6-kisi-yaralandi-9b0b430a/"
+  },
+  {
+   "id": "546b2d02",
+   "title": "ASELSAN ve TUSAŞ arasında 549,3 milyon dolarlık sözleşmeler imzalandı",
+   "summary": "ASELSAN ile TUSAŞ arasında toplam tutarı 549 milyon 294 bin 621 dolar olan sözleşmeler imzalandı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-ve-tusas-arasinda-549-3-milyon-dolarlik-sozlesmeler-imzalandi/4172872",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:23:44+00:00",
+   "url": "/haber/aselsan-ve-tusas-arasinda-549-3-milyon-dolarlik-sozlesmeler-imzalandi-546b2d02/"
+  },
+  {
+   "id": "34517716",
+   "title": "Trump, ABD'den Somali'ye para transferlerini yasaklamaya hazırlanıyor",
+   "summary": "ABD Başkanı Donald Trump, transfer edilen paranın suç örgütlerinin eline geçtiğini öne sürerek, ABD'den Somali'ye para gönderilmesini yasaklama hazırlığında olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-abdden-somaliye-para-transferlerini-yasaklamaya-hazirlaniyor/4172867",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:20:47+00:00",
+   "url": "/haber/trump-abd-den-somali-ye-para-transferlerini-yasaklamaya-hazirlaniyor-34517716/"
+  },
+  {
+   "id": "af1abbaa",
+   "title": "Küresel piyasalar yılın son haftasına negatif başladı",
+   "summary": "Küresel piyasalar, ABD Başkanı Donald Trump'ın gelişmiş çiplerin ihracatına yönelik kısıtlamaları sıkılaştırmayı öngören yasa tasarısını imzalamayacağını ancak yasalaşmasına izin vereceğini açıklamasının ardından yılın…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-yilin-son-haftasina-negatif-basladi/4172861",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:16:28+00:00",
+   "url": "/haber/kuresel-piyasalar-yilin-son-haftasina-negatif-basladi-af1abbaa/"
+  },
+  {
+   "id": "0e86e20b",
+   "title": "Van'da 4,4 büyüklüğünde deprem",
+   "summary": "Van'ın Muradiye ilçesinde saat 08.54'te 4,4 büyüklüğünde deprem meydana geldi.",
+   "link": "https://www.aa.com.tr/tr/gundem/vanda-4-4-buyuklugunde-deprem/4172859",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:13:56+00:00",
+   "url": "/haber/van-da-4-4-buyuklugunde-deprem-0e86e20b/"
+  },
+  {
+   "id": "985afca2",
+   "title": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı 38 uzman yardımcısı alacak",
+   "summary": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, uzman yardımcısı pozisyonunda görevlendirmek üzere 38 personel alımı yapacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alacak/4172858",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T06:12:47+00:00",
+   "url": "/haber/cumhurbaskanligi-strateji-ve-butce-baskanligi-38-uzman-yardimcisi-alac-985afca2/"
+  },
+  {
+   "id": "3a246fc6",
+   "title": "31 yıllık kabusu spor tutkusuyla bitirdi: Yeni bir hayata başladı",
+   "summary": "Kumar bağımlılığı nedeniyle ailesini ve işini kaybeden, yıllarca karanlık bir dönemden geçen Diyarbakırlı 54 yaşındaki Akın Değirmenciler, 31 yıllık bağımlılığını tedavi ve spor sayesinde yendi",
+   "link": "https://www.ntv.com.tr/turkiye/video-31-yillik-kabusu-spor-tutkusuyla-bitirdi-yeni-bir-hayata-basladi-1757569",
+   "image": "https://images.ntv.com.tr/images/sdfdsfsd-406401.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-28T06:12:46+00:00",
+   "url": "/haber/31-yillik-kabusu-spor-tutkusuyla-bitirdi-yeni-bir-hayata-basladi-3a246fc6/"
+  },
+  {
+   "id": "75d8dadb",
+   "title": "Asus, “CES 2027’deki ROG etkinliğinde yeni nesil ekran kartları tanıtacağız” açıklamasını değiştirdi",
+   "summary": "Asus, önümüzdeki ayın başında kapılarını açacak CES 2027 için kısa süre önce paylaştığı resmi basın açıklamasında, fuardaki “ROG” etkinliğinde yeni nesil ekran kartları tanıtacağını duyurmuştu. Bu metinde değişikliğe…",
+   "link": "https://www.log.com.tr/asus-ces-2027deki-rog-etkinliginde-yeni-nesil-ekran-kartlari-tanitacagiz-aciklamasini-degistirdi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-28_09-09-52_H8my6-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:11:57+00:00",
+   "url": "/haber/asus-ces-2027-deki-rog-etkinliginde-yeni-nesil-ekran-kartlari-tanitaca-75d8dadb/"
+  },
+  {
+   "id": "65a3866d",
+   "title": "Son dakika Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
+   "summary": "Son dakika Van deprem haberleri.. Van'da deprem mi oldu? Az önce deprem Van'da nerede oldu? Van Kandilli ve AFAD son depremler.. 28 Aralık 2026 Van deprem son dakika haberleri haberin detayında... Artçı deprem mi oldu…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-vanda-deprem-mi-oldu-az-once-deprem-vanda-nerede-oldu-van-deprem-kandilli-ve-afad-son-depremler-listesi-28-aralik-2026-1757572",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-28T06:10:00+00:00",
+   "url": "/haber/son-dakika-van-da-deprem-mi-oldu-az-once-deprem-van-da-nerede-oldu-van-65a3866d/"
+  },
+  {
+   "id": "a6a993a6",
+   "title": "HTC Wildfire E9 Plus satışa çıktı",
+   "summary": "HTC Wildfire E9 Plus; 6.800 mAh batarya, 120 Hz ekran ve 64 MP kamerayla Orta Doğu'da satışta. Standart Wildfire E9'a göre daha fazla RAM ve depolama sunuyor.",
+   "link": "https://shiftdelete.net/htc-wildfire-e9-plus-satisa-cikti-ozellikleri",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/28/htc-wildfire-e9-plus-kapak-2812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:01:43+00:00",
+   "url": "/haber/htc-wildfire-e9-plus-satisa-cikti-a6a993a6/"
+  },
+  {
+   "id": "d8bceddb",
+   "title": "iPhone 20 Pro ve iPhone Duo 2 için yeni bilgiler geldi",
+   "summary": "Eylül ayında görücüye çıkarılacak iPhone 20 Pro ve iPhone Duo 2 için Çinli kaynak Fixed Focus Digital’den yeni iddialar geldi. Bugün bir kez daha söylendiği kadarıyla iPhone Duo 2’nin arkasında iPhone 18 Pro…",
+   "link": "https://www.log.com.tr/iphone-20-pro-ve-iphone-duo-2-icin-yeni-bilgiler-geldi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-24_10-13-07_dUBzZ_FHD-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-28T06:01:38+00:00",
+   "url": "/haber/iphone-20-pro-ve-iphone-duo-2-icin-yeni-bilgiler-geldi-d8bceddb/"
   },
   {
    "id": "11ca1035",
@@ -211,50 +354,6 @@
    "url": "/haber/bu-sesin-sekli-ne-dilbilimcileri-buyuleyen-test-329cb934/"
   },
   {
-   "id": "774203c9",
-   "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
-   "summary": "Ege Denizi'nde saat 01.04'te 5 büyüklüğünde deprem meydana geldi.",
-   "link": "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T22:39:10+00:00",
-   "url": "/haber/ege-denizi-nde-5-buyuklugunde-deprem-774203c9/"
-  },
-  {
-   "id": "a77213bc",
-   "title": "Trump, Küba'nın İHA ve füze üretimiyle ilgili \"memnuniyetsizliğini\" belirtti",
-   "summary": "ABD Başkanı Donald Trump, Küba'nın insansız hava araçları (İHA) ve füzeleri olduğunu söyleyerek bu durumla ilgili \"memnuniyetsizliğini\" dile getirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-kubanin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belirtti/4172803",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T22:25:19+00:00",
-   "url": "/haber/trump-kuba-nin-iha-ve-fuze-uretimiyle-ilgili-memnuniyetsizligini-belir-a77213bc/"
-  },
-  {
-   "id": "51ef2639",
-   "title": "İran basını: ABD, müzakerelere ilişkin Tahran'a mesaj gönderdi ancak İran ilgi göstermedi",
-   "summary": "İran basını, ABD'nin 3 hafta önce üç aracı üzerinden İran’a müzakere mektubu gönderdiğini ve doğrudan temas için WhatsApp numarası ilettiğini, İran tarafının ise mektuba ilgi göstermediğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-basini-abd-muzakerelere-iliskin-tahrana-mesaj-gonderdi-ancak-iran-ilgi-gostermedi/4172800",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T22:06:24+00:00",
-   "url": "/haber/iran-basini-abd-muzakerelere-iliskin-tahran-a-mesaj-gonderdi-ancak-ira-51ef2639/"
-  },
-  {
-   "id": "89fb888a",
-   "title": "Milli basketbolcu Ömer Kutluay, El Clasico tarihinin en genç 3. oyuncusu oldu",
-   "summary": "Real Madrid forması giyen milli basketbolcu Ömer Kutluay, El Clasico tarihininde en genç üçüncü oyuncusu oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-oldu/4172798",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T21:56:55+00:00",
-   "url": "/haber/milli-basketbolcu-omer-kutluay-el-clasico-tarihinin-en-genc-3-oyuncusu-89fb888a/"
-  },
-  {
    "id": "eea25d50",
    "title": "İki ilin bazı ilçelerinde eğitime kar tatili",
    "summary": "Isparta'nın iki, Konya'nın ise üç ilçesinde etkili olan yoğun kar yağışı nedeniyle eğitime bir gün ara verildi.",
@@ -288,17 +387,6 @@
    "url": "/haber/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-y-46305a2e/"
   },
   {
-   "id": "aa90b018",
-   "title": "Sırbistan'da eski Cumhurbaşkanı Vucic, partisi SNS'nin yakın zamanda gösteriler düzenleyeceğini belirtti",
-   "summary": "Sırbistan'da yapılan erken cumhurbaşkanı seçimini boykot eden Sırp İlerleme Partisinin (SNS) lideri, eski Cumhurbaşkanı Aleksandar Vucic, seçimi kazanan Radomir Saicic'i tebrik ederek, partisinin yakın zamanda…",
-   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-eski-cumhurbaskani-vucic-partisi-snsnin-yakin-zamanda-gosteriler-duzenleyecegini-belirtti/4172792",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T21:37:48+00:00",
-   "url": "/haber/sirbistan-da-eski-cumhurbaskani-vucic-partisi-sns-nin-yakin-zamanda-go-aa90b018/"
-  },
-  {
    "id": "2f88b4bc",
    "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 28 Aralık 2026",
    "summary": "Son dakika Muğla deprem haberleri.. Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla Kandilli ve AFAD son depremler.. 28 Aralık 2026 Muğla deprem son dakika haberleri haberin detayında... Artçı deprem…",
@@ -308,17 +396,6 @@
    "category": "gundem",
    "date": "2026-12-27T21:30:00+00:00",
    "url": "/haber/son-dakika-mugla-da-deprem-mi-oldu-az-once-deprem-mugla-da-nerede-oldu-2f88b4bc/"
-  },
-  {
-   "id": "55552251",
-   "title": "Beyrut'ta Hizbullah destekçisi göstericilerin attığı bomba sonucu 8 güvenlik görevlisi yaralandı",
-   "summary": "Lübnan'ın başkenti Beyrut'ta Hizbullah destekçisi göstericilerin çevik kuvvet ekiplerine bomba atması sonucu 8 güvenlik görevlisi yaralandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/beyrutta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-guvenlik-gorevlisi-yaralandi/4172786",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T21:26:45+00:00",
-   "url": "/haber/beyrut-ta-hizbullah-destekcisi-gostericilerin-attigi-bomba-sonucu-8-gu-55552251/"
   },
   {
    "id": "62b2d016",
@@ -520,14 +597,14 @@
   },
   {
    "id": "206763fa",
-   "title": "Red Dead Redemption 2 PS5 60 FPS yaması çıktı",
+   "title": "RDR2'ye jailbreak'li PS5'te 60 FPS yaması geldi",
    "summary": "Ücretsiz RDR2 PS5 PORT yaması, oyunun PS4 sürümüne PS5'te 60 FPS, tam 4K kalite modu ve DualSense tetik desteği getiriyor. Yamayı yalnızca jailbreak yapılmış konsollarda kullanmak mümkün.",
    "link": "https://shiftdelete.net/red-dead-redemption-2-ps5-60-fps-yamasi",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/red-dead-redemption-2-ps5-60-fps-yamasi-kapak-2712.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-27T17:26:21+00:00",
-   "url": "/haber/red-dead-redemption-2-ps5-60-fps-yamasi-cikti-206763fa/"
+   "url": "/haber/rdr2-ye-jailbreak-li-ps5-te-60-fps-yamasi-geldi-206763fa/"
   },
   {
    "id": "2d4a0bd4",
@@ -561,17 +638,6 @@
    "category": "gundem",
    "date": "2026-12-27T17:17:41+00:00",
    "url": "/haber/sans-topu-sonuclari-sorgulama-ekrani-26-agustos-mpi-sans-topu-sonuclar-b3eaa469/"
-  },
-  {
-   "id": "bfc401e3",
-   "title": "Dededen kalma geleneği sürdürüyor. Deve güreşlerine 64 yaşındaki Habibe teyze damga vurdu",
-   "summary": "Çanakkale’nin Bayramiç ilçesinde düzenlenen deve güreşlerine, dededen kalma devecilik geleneğini çocukluğundan bu yana sürdüren 64 yaşındaki Habibe Yüksel, iki devesiyle damga vurdu.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-dededen-kalma-gelenegi-surduruyor-deve-gureslerine-64-yasindaki-habibe-teyze-damga-vurdu-1757524",
-   "image": "https://images.ntv.com.tr/images/DEVE-GURESLERINE-64-YASINDAKI-HABIBE-TEY_1680883_499758-676386.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T17:11:50+00:00",
-   "url": "/haber/dededen-kalma-gelenegi-surduruyor-deve-gureslerine-64-yasindaki-habibe-bfc401e3/"
   },
   {
    "id": "9e312501",
@@ -662,17 +728,6 @@
    "url": "/haber/samsung-display-in-yeni-nesil-qd-oled-monitor-panelleri-ortaya-cikti-56ee699a/"
   },
   {
-   "id": "de4c0fb2",
-   "title": "Yalova sahilinde bulunan İHA, fünye ile patlatıldı",
-   "summary": "Yalova’da sahile vurmuş şekilde bulunan mühimmatsız insansız hava aracı (İHA), kontrollü şekilde patlatılarak imha edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/yalova-sahilinde-bulunan-iha-funye-ile-patlatildi-1757521",
-   "image": "https://images.ntv.com.tr/images/YALOVA-SAHILINDE-BULUNAN-IHA-FUNYE-ILE-_1680870_499755-252338(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T15:56:20+00:00",
-   "url": "/haber/yalova-sahilinde-bulunan-iha-funye-ile-patlatildi-de4c0fb2/"
-  },
-  {
    "id": "742d1b3c",
    "title": "Honda HRC Civic Type R 15 Ocak'ta tanıtılacak",
    "summary": "Seri üretim planlanan HRC Civic Type R, Tokyo Auto Salon 2027'de görücüye çıkacak. Makyajlı Civic Type R ve HRC parçalı versiyon da aynı standda yer alacak.",
@@ -682,17 +737,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T15:54:19+00:00",
    "url": "/haber/honda-hrc-civic-type-r-15-ocak-ta-tanitilacak-742d1b3c/"
-  },
-  {
-   "id": "ad35225f",
-   "title": "Elazığ'da öğrencilere silah gösteren öğretmen açığa alındı",
-   "summary": "Elazığ'da okul personeli 2 kadın ile ders sırasında öğrencilere oyuncak silah ve plastik boncuk mermiler ile Netanyahu'nun fotoğrafını gösteren öğretmen açığa alındı.",
-   "link": "https://www.ntv.com.tr/turkiye/elazigda-ogrencilere-silah-gosteren-ogretmen-aciga-alindi-1757520",
-   "image": "https://images.ntv.com.tr/images/AW863471_02-251471.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-27T15:51:48+00:00",
-   "url": "/haber/elazig-da-ogrencilere-silah-gosteren-ogretmen-aciga-alindi-ad35225f/"
   },
   {
    "id": "5047c387",
@@ -759,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T14:30:00+00:00",
    "url": "/haber/youtube-da-sikayetler-artiyor-videolar-donuyor-kalite-dustu-96e7f328/"
-  },
-  {
-   "id": "a6fec89e",
-   "title": "Kuzey Koreli hackerlar ChatGPT'den yardım aldı",
-   "summary": "WSJ'nin incelediği sunucu verileri, hackerların sohbet botlarını zararlı yazılım yazmaktan kurban seçmeye kadar kullandığını gösteriyor. FBI, FaceStealer adlı yöntemle 400 milyon doları aşkın kripto para çalındığını…",
-   "link": "https://shiftdelete.net/kuzey-koreli-hackerlar-chatgpt-gemini-claude-facestealer",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/27/kuzey-kore-facestealer-webcam-kapak-2712.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T14:17:36+00:00",
-   "url": "/haber/kuzey-koreli-hackerlar-chatgpt-den-yardim-aldi-a6fec89e/"
   },
   {
    "id": "2724cd36",
@@ -1102,17 +1135,6 @@
    "url": "/haber/izmir-de-baslatilan-yarisi-bizden-kampanyasinin-detaylari-belli-oldu-84b372c9/"
   },
   {
-   "id": "044c1e3d",
-   "title": "Paribu, 13,6 milyon dolarlık kripto varlık hırsızlığına ilişkin ön bulgu raporunu paylaştı",
-   "summary": "Kripto para borsası Paribu, 22 Aralık akşamı uğradığı saldırının ardından sözünü verdiği ön bulgu raporunu paylaştı. Kapsamlı raporun özet kısmında, “22 Aralık 2026 gecesi bir saldırgan şirket sistemlerine yetkisiz…",
-   "link": "https://www.log.com.tr/paribu-136-milyon-dolarlik-kripto-varlik-hirsizligina-iliskin-on-bulgu-raporunu-paylasti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-25_15-28-16_1syA4-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-26T10:33:56+00:00",
-   "url": "/haber/paribu-13-6-milyon-dolarlik-kripto-varlik-hirsizligina-iliskin-on-bulg-044c1e3d/"
-  },
-  {
    "id": "aeabc657",
    "title": "Cumhurbaşkanı Erdoğan: Yarısı Bizden kampanyamızı İzmir'de de başlatıyoruz",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Bugün tarihi bir adım daha atıyoruz. 'Yarısı Bizden' kampanyamızı İzmir'de de başlatıyoruz. 'Yarısı Bizden' kampanyasıyla riskli evini yenileyecek herkese 875 bin lira hibe, 875 bin…",
@@ -1133,17 +1155,6 @@
    "category": "gundem",
    "date": "2026-12-26T10:23:27+00:00",
    "url": "/haber/dunyanin-en-tehlikeli-yerlerinden-birinde-muhtaclara-kapisini-acan-kad-44bc9378/"
-  },
-  {
-   "id": "5ad233e9",
-   "title": "Maserati GranTurismo ve GranCabrio, Türkiye’ye geliyor",
-   "summary": "İtalyan lüks otomobil üreticisi Maserati, Gran Turismo geleneğinin en güçlü iki temsilcisi GranTurismo ve GranCabrio’yu Türkiye yollarıyla buluşturmaya hazırlanıyor. Henüz fiyatları açıklanmayan araçlar hakkında yapılan…",
-   "link": "https://www.log.com.tr/maserati-granturismo-ve-grancabrio-turkiyeye-geliyor/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-26_11-19-31_gIRqb-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-26T08:20:49+00:00",
-   "url": "/haber/maserati-granturismo-ve-grancabrio-turkiye-ye-geliyor-5ad233e9/"
   },
   {
    "id": "9e945841",
@@ -1177,17 +1188,6 @@
    "category": "teknoloji",
    "date": "2026-12-26T07:44:47+00:00",
    "url": "/haber/davlumbazin-etrafindaki-bos-alan-kullanisli-bir-saklama-alanina-donuse-5a5300ca/"
-  },
-  {
-   "id": "25486c10",
-   "title": "Samsung ve Nvidia, HDR10+ Gaming teknolojisini GeForce NOW’a taşımak için iş birliği yaptı",
-   "summary": "Samsung ve Nvidia, HDR10+ Gaming teknolojisini GeForce NOW’a taşımak için iş birliği yaptıklarını duyurdu. Bu konuda yapılan açıklamada, “Entegrasyonun 2027 yılının ilk yarısında hayata geçirilmesi planlanıyor.…",
-   "link": "https://www.log.com.tr/samsung-ve-nvidia-hdr10-gaming-teknolojisini-geforce-nowa-tasimak-icin-is-birligi-yapti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-26_10-31-23_VUuVT-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-26T07:33:21+00:00",
-   "url": "/haber/samsung-ve-nvidia-hdr10-gaming-teknolojisini-geforce-now-a-tasimak-ici-25486c10/"
   },
   {
    "id": "1a148c94",
