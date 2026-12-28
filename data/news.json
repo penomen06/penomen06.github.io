@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:31:11.013579+00:00",
+ "updated": "2026-12-28T00:01:14.130540+00:00",
  "items": [
   {
    "id": "b66bcc76",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-27T23:30:00+00:00",
+   "date": "2026-12-28T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b66bcc76/"
+  },
+  {
+   "id": "f9f17052",
+   "title": "Husiler: Suudi Arabistan'ın Yemen'e yönelik saldırılarında 1 çocuk hayatını kaybetti, 4 kişi yaralandı",
+   "summary": "Yemen'deki Husiler, Suudi Arabistan'ın ülkenin çeşitli bölgelerine düzenlediği hava saldırılarında 1 çocuğun hayatını kaybettiğini, 4 kişinin yaralandığını ileri sürdü.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-yemene-yonelik-saldirilarinda-1-cocuk-hayatini-kaybetti-4-kisi-yaralandi/4172821",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T23:39:49+00:00",
+   "url": "/haber/husiler-suudi-arabistan-in-yemen-e-yonelik-saldirilarinda-1-cocuk-haya-f9f17052/"
+  },
+  {
+   "id": "b539ca99",
+   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde patlama sesleri duyuldu",
+   "summary": "Lübnan'ın başkenti Beyrut'ta, Hizbullah'ın kalesi olarak bilinen Dahiye bölgesinde patlama sesleri duyulurken, bölgeden dumanların yükseldiği görüldü.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanin-baskenti-beyrutta-dahiye-bolgesinde-patlama-sesleri-duyuldu-/4172817",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-27T23:36:32+00:00",
+   "url": "/haber/lubnan-in-baskenti-beyrut-ta-dahiye-bolgesinde-patlama-sesleri-duyuldu-b539ca99/"
   },
   {
    "id": "1f4ab58d",
@@ -211,26 +233,15 @@
    "url": "/haber/roboski-katliami-neler-yasandi-15-yil-sonra-hukuki-surec-ne-asamada-66c7338d/"
   },
   {
-   "id": "d1d11527",
-   "title": "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti",
-   "summary": "Sırbistan'da Öğrenci Listesi'nin adayı akademisyen Radomir Saicic, erken cumhurbaşkanı seçiminde resmi olmayan ilk sonuçlara göre zafer ilan etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti/4172771",
+   "id": "c3577fa0",
+   "title": "Sırbistan'da Devlet Seçim Komisyonu sonuçlarına göre cumhurbaşkanı seçimini Saicic kazandı",
+   "summary": "Sırbistan'da düzenlenen erken cumhurbaşkanı seçiminin kesin olmayan ilk resmi sonuçlarına göre öğrenci hareketinin desteklediği kimya profesörü Radomir Saicic, oyların yüzde 83,75'ini alarak seçimi kazandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-27T20:46:26+00:00",
-   "url": "/haber/sirbistan-da-ogrenci-listesi-nin-adayi-saicic-cumhurbaskani-seciminde-d1d11527/"
-  },
-  {
-   "id": "ebd35d5e",
-   "title": "Filistinlilerin topraklarını gasbeden İsrailliler, Batı Şeria'da bir yapıyı kundakladı ve yeni yol açtı",
-   "summary": "Filistinlilerin topraklarını gasbeden İsrailliler, işgal altındaki Batı Şeria'da bir yapıyı ateşe verip bir eve saldırdı, yasa dışı yerleşim için yol açtı.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistinlilerin-topraklarini-gasbeden-israilliler-bati-seriada-bir-yapiyi-kundakladi-ve-yeni-yol-acti/4172769",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T20:44:30+00:00",
-   "url": "/haber/filistinlilerin-topraklarini-gasbeden-israilliler-bati-seria-da-bir-ya-ebd35d5e/"
+   "url": "/haber/sirbistan-da-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-sec-c3577fa0/"
   },
   {
    "id": "eb4a3662",
@@ -242,17 +253,6 @@
    "category": "gundem",
    "date": "2026-12-27T20:44:22+00:00",
    "url": "/haber/alman-ordusu-aachen-sehrindeki-kisla-genisletme-planini-gosteriler-son-eb4a3662/"
-  },
-  {
-   "id": "e76ed91e",
-   "title": "Bitcoin yeniden 50 bin doların üzerine çıktı",
-   "summary": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine ilişkin endişelerin kısmen azalmasıyla iki buçuk hafta aradan sonra yeniden 50 bin doların üzerine çıktı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T20:37:42+00:00",
-   "url": "/haber/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti-e76ed91e/"
   },
   {
    "id": "720b992c",
