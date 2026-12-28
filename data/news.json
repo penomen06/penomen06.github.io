@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:01:21.913298+00:00",
+ "updated": "2026-12-28T23:31:07.338141+00:00",
  "items": [
   {
    "id": "4a921477",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T23:00:00+00:00",
+   "date": "2026-12-28T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4a921477/"
+  },
+  {
+   "id": "442aa062",
+   "title": "Sağlık hizmetlerinde yeni denetim modeli Resmi Gazete’de",
+   "summary": "Hastanelerin denetimine ilişkin yeni model, Resmi Gazete'de yayımlanarak yürürlüğe girdi. Yeni sistemde sağlık tesisleri yıllık 100 puan üzerinden değerlendirilecek.",
+   "link": "https://www.ntv.com.tr/turkiye/saglik-hizmetlerinde-yeni-denetim-modeli-resmi-gazetede-1757693",
+   "image": "https://images.ntv.com.tr/images/sağlıkraporu-340445.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-28T23:20:36+00:00",
+   "url": "/haber/saglik-hizmetlerinde-yeni-denetim-modeli-resmi-gazete-de-442aa062/"
+  },
+  {
+   "id": "73512703",
+   "title": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı yönetmeliğinden değişiklik",
+   "summary": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik’te Değişiklik Yapılmasına Dair Yönetmelik, Resmi Gazete’de yayımlanarak yürürlüğe girdi.",
+   "link": "https://www.ntv.com.tr/turkiye/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisiklik-1757692",
+   "image": "https://images.ntv.com.tr/images/sağlıkbakanlığı-889228.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-28T23:01:26+00:00",
+   "url": "/haber/uluslararasi-saglik-turizmi-ve-turistin-sagligi-yonetmeliginden-degisi-73512703/"
   },
   {
    "id": "07e387ee",
@@ -22,6 +44,17 @@
    "category": "gundem",
    "date": "2026-12-28T22:22:24+00:00",
    "url": "/haber/ukmto-hurmuz-bogazi-nda-bir-tanker-kimligi-belirsiz-bir-muhimmatla-vur-07e387ee/"
+  },
+  {
+   "id": "d51bddce",
+   "title": "Gazze Sağlık Bakanlığı Genel Müdürü Burş: Ey dünya, 75 bin şehide ulaştık",
+   "summary": "Gazze'deki Sağlık Bakanlığı Genel Müdürü Münir el-Burş, İsrail'in 3 yıl 2 ayı aşkın süredir Gazze Şeridi'nde yürüttüğü soykırımda can kaybının 75 bine ulaştığını belirterek, İslam alemine ve uluslararası topluma…",
+   "link": "https://www.aa.com.tr/tr/dunya/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulastik/4174063",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T21:25:21+00:00",
+   "url": "/haber/gazze-saglik-bakanligi-genel-muduru-burs-ey-dunya-75-bin-sehide-ulasti-d51bddce/"
   },
   {
    "id": "1f892528",
@@ -475,17 +508,6 @@
    "url": "/haber/abd-den-kuba-ya-saldiri-trump-devami-gelebilir-dedi-71b1778d/"
   },
   {
-   "id": "8a5cd9ad",
-   "title": "Arda Güler \"Maradona Ödülü\"nün sahibi oldu",
-   "summary": "İspanya'nın Real Madrid ekibinde forma giyen 21 yaşındaki milli futbolcu Arda Güler, 2026 Küresel Futbol Ödülleri'nde (Globe Soccer Awards) \"Maradona Ödülü\"nün sahibi oldu.",
-   "link": "https://www.aa.com.tr/tr/spor/arda-guler-maradona-odulunun-sahibi-oldu/4173951",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-28T18:22:42+00:00",
-   "url": "/haber/arda-guler-maradona-odulu-nun-sahibi-oldu-8a5cd9ad/"
-  },
-  {
    "id": "af4f9e20",
    "title": "2 trilyon parametreli Nemotron geliştiriliyor",
    "summary": "Nvidia araştırmacısı George Grigorev, 100 milyar etkin parametreli amiral gemisi modelin gelecek yıl çıkabileceğini söyledi. Model, Nemotron 4 Ultra olabilir.",
@@ -662,17 +684,6 @@
    "url": "/haber/karsinizda-ucan-araba-tesla-roadster-74890320/"
   },
   {
-   "id": "4a028fad",
-   "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
-   "summary": "İstanbul Esenyurt'ta kentsel dönüşüm kapsamında yıkımı yapılan 16 katlı bina aniden çöktü. Araçlar D-100 Karayolu'na doğru devrilen binanın enkazı altında kalmaktan son anda kurtuldu.",
-   "link": "https://www.ntv.com.tr/turkiye/esenyurtta-11-katli-bina-yikim-sirasinda-yola-coktu-1757648",
-   "image": "https://images.ntv.com.tr/images/bina-483501.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-28T16:30:31+00:00",
-   "url": "/haber/esenyurt-ta-16-katli-bina-yikim-sirasinda-yola-coktu-4a028fad/"
-  },
-  {
    "id": "8067ef0e",
    "title": "Galaxy Z Fold 9'un Samsung Notes Kodlarında Önemli Bir İpucu Bulundu: Sevilen Özellik Dönüyor",
    "summary": "Z Fold 7 ve Z Fold 8 modellerinde incelik uğruna kaldırılan kalem desteği, uygulama kodlarında yer alan çizgi tahmini ve hızlı giriş listelerinde yeniden belirdi.",
@@ -770,17 +781,6 @@
    "category": "teknoloji",
    "date": "2026-12-28T14:00:16+00:00",
    "url": "/haber/anthropic-claude-un-masaustu-uygulamasina-ekledigi-umber-finch-modulu-bf1edb7f/"
-  },
-  {
-   "id": "ae71b101",
-   "title": "Esenyurt'taki 11 katlı binanın devrilme anı",
-   "summary": "Esenyurt’ta kentsel dönüşüm kapsamında yıkımı yapılan bina devrildi. Binanın bir kısmı yola doğru çöktü. İhbar üzerine olay yerine ekipler sevk edilirken, yol trafiğe kapatıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/video-esenyurttaki-16-katli-binanin-devrilme-ani-1757655",
-   "image": "https://images.ntv.com.tr/images/fdsfds-577867.png",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-28T13:53:49+00:00",
-   "url": "/haber/esenyurt-taki-11-katli-binanin-devrilme-ani-ae71b101/"
   },
   {
    "id": "ecc13255",
