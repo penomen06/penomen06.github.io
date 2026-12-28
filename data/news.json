@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:01:26.062785+00:00",
+ "updated": "2026-12-28T04:31:00.980322+00:00",
  "items": [
   {
    "id": "b66bcc76",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-28T04:00:00+00:00",
+   "date": "2026-12-28T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-b66bcc76/"
+  },
+  {
+   "id": "c7cfaf27",
+   "title": "Küba Dışişleri Bakanı Rodriguez, ABD'yi \"kirli siyaset\" yürütmekle suçladı",
+   "summary": "Küba Dışişleri Bakanı Bruno Rodriguez, ülkesini askeri müdahalede bulunmakla tehdit eden ABD'nin \"kirli siyaset\" yürüttüğünü savundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/kuba-disisleri-bakani-rodriguez-abdyi-kirli-siyaset-yurutmekle-sucladi/4172839",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-28T04:14:43+00:00",
+   "url": "/haber/kuba-disisleri-bakani-rodriguez-abd-yi-kirli-siyaset-yurutmekle-suclad-c7cfaf27/"
+  },
+  {
+   "id": "6e901ce7",
+   "title": "Windows 3.1 kaynak kodu internete sızdı",
+   "summary": "IBM'in OS/2 için hazırladığı eski bir CD'den çıkan Windows 3.1 kaynak kodu, Internet Archive'da yayında. Kod, çalışan bir Windows 3.1 kopyasına derlenebiliyor.",
+   "link": "https://shiftdelete.net/windows-3-1-kaynak-kodu-sizdi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/28/windows-3-1-kaynak-kodu-disket-kapak-2812.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-28T04:02:52+00:00",
+   "url": "/haber/windows-3-1-kaynak-kodu-internete-sizdi-6e901ce7/"
   },
   {
    "id": "b79a441f",
@@ -253,17 +275,6 @@
    "category": "gundem",
    "date": "2026-12-27T21:06:32+00:00",
    "url": "/haber/sirbistan-da-cumhurbaskani-secimi-ogrenci-hareketi-zafer-ilan-etti-62b2d016/"
-  },
-  {
-   "id": "12a65588",
-   "title": "İsrail basını: ABD, Lübnan'daki suikast için Tel Aviv yönetimine \"yeşil ışık\" yaktı",
-   "summary": "İsrail basını, ABD'nin Lübnan'da Hizbullah komutanlarından Muhammed Ali Şeref'in hedef alındığı saldırı için Tel Aviv yönetimine \"yeşil ışık yaktığını\" iddia etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-basini-abd-lubnandaki-suikast-icin-tel-aviv-yonetimine-yesil-isik-yakti/4172781",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-27T21:06:17+00:00",
-   "url": "/haber/israil-basini-abd-lubnan-daki-suikast-icin-tel-aviv-yonetimine-yesil-i-12a65588/"
   },
   {
    "id": "66c7338d",
@@ -792,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-27T13:00:00+00:00",
    "url": "/haber/byd-cin-de-otoyollardaki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti-649663c3/"
-  },
-  {
-   "id": "58a354f2",
-   "title": "Android 18'de tek numara iki telefona geçebilir",
-   "summary": "Google'ın Fast Switch özelliği, numarayı kilidini açtığınız telefona kendiliğinden taşıyor. Numaranın etkin olmadığı telefonda arama, SMS ve mobil veri kısıtlanabilir.",
-   "link": "https://shiftdelete.net/android-18-fast-switch-tek-numara-iki-telefon",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/18/android-18-beta-2-kapak-1812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-27T12:38:39+00:00",
-   "url": "/haber/android-18-de-tek-numara-iki-telefona-gecebilir-58a354f2/"
   },
   {
    "id": "1e8fc42e",
