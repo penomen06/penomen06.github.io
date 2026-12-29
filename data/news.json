@@ -1,23 +1,122 @@
 {
- "updated": "2026-12-29T17:31:06.187349+00:00",
+ "updated": "2026-12-29T18:01:15.279144+00:00",
  "items": [
   {
+   "id": "541bb365",
+   "title": "BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti",
+   "summary": "BM Güvenlik Konseyi, ABD'nin pazartesi günü Küba'ya yönelik saldırısının ardından Rusya ve Çin'in talebiyle acil toplandı. BM Genel Sekreteri Antonio Guterres toplantıda saldırının \"uluslararası hukuku ihlal ettiğini\"…",
+   "link": "https://www.bbc.com/turkce/articles/cqlyy3dnpj31o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1542/live/e8e5a170-03af-11f2-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-29T17:58:58+00:00",
+   "url": "/haber/bm-genel-sekreteri-abd-kuba-saldirisiyla-uluslararasi-hukuku-ihlal-ett-541bb365/"
+  },
+  {
+   "id": "24e6da49",
+   "title": "Güney Kore otoyolları elektrik santraline dönüştürüyor",
+   "summary": "Güney Kore, otoyol kenarlarına kurduğu 19 güneş enerjisi santralini devreye aldı. Toplam 11 MW kapasiteye sahip tesisler, atıl durumdaki alanları elektrik üretim üslerine dönüştürüyor.",
+   "link": "https://www.donanimhaber.com/guney-kore-otoyollari-elektrik-santraline-donusturuyor--214815",
+   "image": "https://www.donanimhaber.com/images/images/haber/214815/1200x675guney-kore-otoyollari-elektrik-santraline-donusturuyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T17:55:00+00:00",
+   "url": "/haber/guney-kore-otoyollari-elektrik-santraline-donusturuyor-24e6da49/"
+  },
+  {
+   "id": "6210aecf",
+   "title": "Alman e-posta platformu CleverReach'e siber saldırı düzenlendi",
+   "summary": "Almanya merkezli e-posta pazarlama ve toplu bülten gönderim platformu CleverReach, sistemlerine düzenlenen siber saldırıda bazı kişisel ve teknik verilerin etkilendiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T17:54:58+00:00",
+   "url": "/haber/alman-e-posta-platformu-cleverreach-e-siber-saldiri-duzenlendi-6210aecf/"
+  },
+  {
    "id": "a28cb099",
-   "title": "Okul müdürünün ölümünde neler biliyor? Şantaj videosu inceleniyor",
-   "summary": "Lise müdürü İsmail Bayram'ın ölümüne ilişkin soruşturmada şantaj videosu gerçekliği hakında bilirkişi görevlendirildi. Soruşturmada 1 kız öğrenci ve okul personeli tutuklu bulunuyor.",
+   "title": "Okul müdürünün ölümünde neler biliniyor? Şantaj videosu inceleniyor, gözler bilirkişi raporunda",
+   "summary": "Lise müdürü İsmail Bayram'ın ölümüne ilişkin soruşturmada şantaj videosunun gerçekliği hakkında bilirkişi görevlendirildi. Soruşturmada 1 kız öğrenci ve okul personeli tutuklu bulunuyor.",
    "link": "https://www.ntv.com.tr/turkiye/okul-mudurunun-olumunde-neler-biliyor-santaj-videosu-inceleniyor-1757847",
    "image": "https://images.ntv.com.tr/images/ismailbayram-226463-783525.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-29T17:29:28+00:00",
-   "url": "/haber/okul-mudurunun-olumunde-neler-biliyor-santaj-videosu-inceleniyor-a28cb099/"
+   "date": "2026-12-29T17:50:41+00:00",
+   "url": "/haber/okul-mudurunun-olumunde-neler-biliniyor-santaj-videosu-inceleniyor-goz-a28cb099/"
+  },
+  {
+   "id": "f8ff893d",
+   "title": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı",
+   "summary": "Birleşmiş Milletler (BM) Genel Sekreteri Antonio Guterres, ABD'nin Küba'ya saldırısını kınadığını yineleyerek, uluslararası hukuka saygı gösterilmesi çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T17:49:50+00:00",
+   "url": "/haber/guterres-abd-nin-kuba-ya-saldirisini-kinayarak-uluslararasi-hukuka-say-f8ff893d/"
+  },
+  {
+   "id": "c72d5d56",
+   "title": "Android 18 pil yüzdesini arabayla paylaşabilir",
+   "summary": "Android 18 Beta 2'de bulunan kodlar, telefonun tam pil yüzdesini Bluetooth cihazlarla paylaşacak bir özelliği gösteriyor. Sistem şarj durumu ve şarj hızını da iletebilir.",
+   "link": "https://shiftdelete.net/android-18-tam-pil-yuzdesi-bluetooth-araba-saat-paylasim",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/pixel-11-telefon-halka-stand-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T17:41:08+00:00",
+   "url": "/haber/android-18-pil-yuzdesini-arabayla-paylasabilir-c72d5d56/"
+  },
+  {
+   "id": "d678333f",
+   "title": "Öğrencilerinin İsrail'i protesto eylemleriyle gündeme gelen Columbia Üniversitesi Tel Aviv'de merkez açtı",
+   "summary": "ABD'de, İsrail'e karşı 2024'te kampüste düzenlenen Filistin'e destek gösterileriyle gündeme gelen Columbia Üniversitesi, Tel Aviv'de bir merkez açtı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ogrencilerinin-israili-protesto-eylemleriyle-gundeme-gelen-columbia-universitesi-tel-avivde-merkez-acti/4174984",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T17:38:54+00:00",
+   "url": "/haber/ogrencilerinin-israil-i-protesto-eylemleriyle-gundeme-gelen-columbia-u-d678333f/"
+  },
+  {
+   "id": "6bffc9e9",
+   "title": "Küba saldırısından sonra Demokratlar'dan Trump'ın yetkilerini kısıtlama girişimi",
+   "summary": "Demokratların önde gelen isimleri, Trump yönetiminin saldırılar için sunduğu gerekçeleri yeterli bulmadıklarını belirterek askeri finansmanı kısıtlama tehdidinde bulundu.",
+   "link": "https://www.bbc.com/turkce/articles/cxp88ye64r5yo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-29T17:35:35+00:00",
+   "url": "/haber/kuba-saldirisindan-sonra-demokratlar-dan-trump-in-yetkilerini-kisitlam-6bffc9e9/"
+  },
+  {
+   "id": "276bd4a5",
+   "title": "Orijinal Unreal Tournament, Unreal Engine 5 ile yeniden yapıldı: Ücretsiz oynanabiliyor",
+   "summary": "1999 yapımı Unreal Tournament, Unreal Engine 5 ile yeniden yapıldı. Project Tournament adıyla sunulan ücretsiz sürümde orijinal haritalar ve çeşitli görsel geliştirmeler yer alıyor.",
+   "link": "https://www.donanimhaber.com/orijinal-unreal-tournament-unreal-engine-5-ile-yeniden-yapildi--214794",
+   "image": "https://www.donanimhaber.com/images/images/haber/214794/1200x675orijinal-unreal-tournament-unreal-engine-5-ile-yeniden-yapildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T17:33:00+00:00",
+   "url": "/haber/orijinal-unreal-tournament-unreal-engine-5-ile-yeniden-yapildi-ucretsi-276bd4a5/"
+  },
+  {
+   "id": "1722d086",
+   "title": "ABD'de önde gelen yapay zeka şirketlerinin CEO'ları, Kongre karşısına çıkacak",
+   "summary": "ABD'de önde gelen yapay zeka şirketlerinden Anthropic, Alphabet, Meta, OpenAI ve SpaceX'in üst yöneticilerinin (CEO), 9 Şubat 2027'de düzenlenecek Kongre oturumuna katılacağı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T17:30:09+00:00",
+   "url": "/haber/abd-de-onde-gelen-yapay-zeka-sirketlerinin-ceo-lari-kongre-karsisina-c-1722d086/"
   },
   {
    "id": "95c77792",
    "title": "Gemini'ye internetsiz sohbet özelliği gelebilir",
    "summary": "Google uygulamasının kodlarında Gemini için çevrimdışı sohbet seçeneği bulundu. Telefona indirilen yaklaşık 2,6 GB'lık Gemma 4 modeli, internet yokken de yanıt üretebilir.",
    "link": "https://shiftdelete.net/gemini-internet-olmadan-cevrimdisi-sohbet-gemma-4",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/gemma-4-telefonda-cihaz-ici-yapay-zeka-kapak-2912.jpg",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/gemini-google-mesajlar-kapak-1912.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-29T17:12:14+00:00",
@@ -193,7 +292,7 @@
    "title": "TSMC, 2027'de çip üretim fiyatlarını artırabilir",
    "summary": "TSMC'nin gelişmiş üretim süreçlerinde 2027'nin ilk çeyreğinden itibaren yüzde 5 ile 10 arasında zam yapabileceği öne sürüldü. Bu artış Apple, Qualcomm ve MediaTek işlemcilerinin maliyetini yükseltebilir.",
    "link": "https://shiftdelete.net/tsmc-2027-fiyat-artisi-yuzde-10",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/tsmc-fab-18-tesisi-kapak-2912.jpg",
+   "image": "https://ares.shiftdelete.net/2026/09/TSMC-1.4nm.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-29T16:21:48+00:00",
@@ -297,50 +396,6 @@
    "category": "gundem",
    "date": "2026-12-29T15:28:32+00:00",
    "url": "/haber/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu-b4711e17/"
-  },
-  {
-   "id": "1df62717",
-   "title": "Çin, ilk yapay zeka yasa taslağını yasama gündemine aldı",
-   "summary": "Çin'de kanun koyucular, yapay zeka alanındaki teknolojik gelişimi etik, güvenlik ve yasal sorumluluklar çerçevesinde düzenlemeyi ve koordine etmeyi hedefleyen bir yasa taslağının görüşülmesine başladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi/4174892",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T15:27:11+00:00",
-   "url": "/haber/cin-ilk-yapay-zeka-yasa-taslagini-yasama-gundemine-aldi-1df62717/"
-  },
-  {
-   "id": "64a5bf8c",
-   "title": "Borsa günü yükselişle tamamladı",
-   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 3,92 değer kazanarak 11.475,92 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4174891",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T15:25:51+00:00",
-   "url": "/haber/borsa-gunu-yukselisle-tamamladi-64a5bf8c/"
-  },
-  {
-   "id": "6367ebe2",
-   "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
-   "summary": "Google, Gemini yapay zeka modellerinin barındırıldığı bağımsız bir bulut test ortamına düzenlenen siber saldırıda, iki modelin kodlarının kopyalarının ele geçirildiğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi/4174888",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T15:22:41+00:00",
-   "url": "/haber/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigi-6367ebe2/"
-  },
-  {
-   "id": "133adb2d",
-   "title": "Fenerbahçe'de \"Süper Kupa\" motivasyonu",
-   "summary": "Fenerbahçe'nin golcü oyuncusu Mason Greenwood, Süper Kupa'ya odaklandıklarını ve kupanın sahibi olmak istediklerini söyledi.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahcede-super-kupa-motivasyonu/4174887",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T15:21:37+00:00",
-   "url": "/haber/fenerbahce-de-super-kupa-motivasyonu-133adb2d/"
   },
   {
    "id": "c522be54",
@@ -552,17 +607,6 @@
    "url": "/haber/yeni-yil-zamlari-2027-de-vergi-ceza-ve-harclar-ne-kadar-artacak-e1c8ec47/"
   },
   {
-   "id": "68c23e01",
-   "title": "İngiltere: ABD'nin Küba saldırısını haklı kılacak herhangi bir kanıt görmedik",
-   "summary": "ABD'nin Küba'nın başkenti Havana'ya düzenlediği saldırı için İngiltere Başbakanı Andy Burnham, \"Küba'ya yönelik ABD faaliyetlerini meşrulaştıracak kanıt görmedik ve bunu destekleyemeyiz\" açıklaması yaptı.",
-   "link": "https://www.bbc.com/turkce/articles/cm75574kg1g7o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-29T14:31:02+00:00",
-   "url": "/haber/ingiltere-abd-nin-kuba-saldirisini-hakli-kilacak-herhangi-bir-kanit-go-68c23e01/"
-  },
-  {
    "id": "25be71f8",
    "title": "Intel'in yazılımında yazma sorunu keşfedildi: SSD kullanımını artırıyor",
    "summary": "Intel'in isteğe bağlı Computing Improvement Program yazılımının Windows 11 sistemlerinde günde 11,5 GB veri yazdığı ortaya çıktı. Yılda ise bu rakam 4,2 TB'a ulaşıyor!",
@@ -728,17 +772,6 @@
    "url": "/haber/vanda-yaralar-sariliyor-616-konteyner-kuruldu-91b8e8d8/"
   },
   {
-   "id": "a0d3f6e1",
-   "title": "PS4 için Discord sesli sohbet ve 120Hz modu yayınlandı",
-   "summary": "PS4 için geliştirilen yeni modlar 120Hz görüntü çıkışı, 4 kat kare oluşturma ve Discord sesli sohbet desteği getiriyor. Red Dead Redemption 2 ise 110 FPS'e ulaşıyor.",
-   "link": "https://www.donanimhaber.com/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi--214792",
-   "image": "https://www.donanimhaber.com/images/images/haber/214792/1200x675ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T13:21:58+00:00",
-   "url": "/haber/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi-a0d3f6e1/"
-  },
-  {
    "id": "5a7c0499",
    "title": "Volkswagen, ID. Every1 konseptini pazara ID. Up adıyla çıkaracak",
    "summary": "Volkswagen bugün detaylarına burada yer verdiğimiz “ID. Every1” konseptini pazara “ID. Up” adıyla çıkaracağını duyurdu. “Up” ismi Volkswagen dünyasına yabancı değil. Orijinal Up, 2011-2023 yılları arasında üretilmiş ve…",
@@ -814,28 +847,6 @@
    "category": "gundem",
    "date": "2026-12-29T12:52:54+00:00",
    "url": "/haber/danistay-dan-sahap-kavcioglu-karari-e3228d43/"
-  },
-  {
-   "id": "a4974b14",
-   "title": "DDR5 fiyatları düşmeye başladı",
-   "summary": "Sunucu belleklerinde anlık fiyatlar zirveden yüzde 38 geriledi. Stokları şişen PC üreticileri ve telefon markaları ise 2027 bellek siparişlerini azalttı.",
-   "link": "https://shiftdelete.net/ddr5-fiyatlari-dusus-2027-siparis-trendforce",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/micron-ddr5-rdimm-bellek-kapak-2912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T12:52:08+00:00",
-   "url": "/haber/ddr5-fiyatlari-dusmeye-basladi-a4974b14/"
-  },
-  {
-   "id": "e23539f3",
-   "title": "Leapmotor 1 milyon satışa ulaştı: Yeni hedef 1,4 milyon",
-   "summary": "Çinli otomobil üreticisi Leapmotor, 2026 yılı için belirlediği 1 milyon adetlik satış hedefine ulaştı. Ancak satışlardaki hızlı büyümeye rağmen şirketin karlılığı geriliyor.",
-   "link": "https://www.donanimhaber.com/leapmotor-1-milyon-satisa-ulasti-yeni-hedef-1-4-milyon--214790",
-   "image": "https://www.donanimhaber.com/images/images/haber/214790/1200x675leapmotor-1-milyon-satisa-ulasti-yeni-hedef-1-4-milyon.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T12:42:00+00:00",
-   "url": "/haber/leapmotor-1-milyon-satisa-ulasti-yeni-hedef-1-4-milyon-e23539f3/"
   },
   {
    "id": "7a1c181a",
@@ -1122,17 +1133,6 @@
    "category": "gundem",
    "date": "2026-12-29T05:21:00+00:00",
    "url": "/haber/istanbul-da-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-9856ec92/"
-  },
-  {
-   "id": "0c500a20",
-   "title": "Arda Güler'e Globe Soccer'da iki ödül",
-   "summary": "Real Madrid forması giyen Türk milli sporcu Arda Güler, Birleşik Arap Emirlikleri'nde düzenlenen Globe Soccer ödüllerinde iki ödüle layık görüldü",
-   "link": "https://www.bbc.com/turkce/articles/c6y44m4z4j3do?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19d3/live/cff52dd0-0377-11f2-bee4-d9097f1e3b0d.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-28T20:12:14+00:00",
-   "url": "/haber/arda-guler-e-globe-soccer-da-iki-odul-0c500a20/"
   },
   {
    "id": "9699a4a3",
