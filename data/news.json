@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:01:12.881369+00:00",
+ "updated": "2026-12-29T04:31:05.120270+00:00",
  "items": [
   {
    "id": "4a921477",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-29T04:00:00+00:00",
+   "date": "2026-12-29T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-4a921477/"
+  },
+  {
+   "id": "1d20c215",
+   "title": "GTA 6'daki Boobie karakteri için dava açıldı",
+   "summary": "Aktör George Anthony Richardson, GTA 6'daki Boobie Ike karakterinin yüzünü taşıdığını öne sürerek Rockstar ve Take-Two'yu mahkemeye verdi. Jenerikte karakterin oyuncusu Mike Forbs görünüyor.",
+   "link": "https://shiftdelete.net/gta-6-boobie-ike-rockstar-dava",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/gta-6-boobie-ike-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T04:14:25+00:00",
+   "url": "/haber/gta-6-daki-boobie-karakteri-icin-dava-acildi-1d20c215/"
+  },
+  {
+   "id": "23021930",
+   "title": "Latin Amerika ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
+   "summary": "Latin Amerika'nın bazı ülkelerinde, ABD ordusunun Küba'ya yönelik hava saldırısına karşı protesto gösterileri düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/dunya/latin-amerika-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi/4174113",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T04:06:38+00:00",
+   "url": "/haber/latin-amerika-ulkelerinde-abd-nin-kuba-ya-saldirisi-protesto-edildi-23021930/"
   },
   {
    "id": "f46adcd7",
@@ -44,6 +66,17 @@
    "category": "teknoloji",
    "date": "2026-12-29T03:36:24+00:00",
    "url": "/haber/galaxy-a18-5g-uydu-baglantisiyla-gelebilir-c36797ed/"
+  },
+  {
+   "id": "75b3314d",
+   "title": "Hava sıcaklıkları perşembe gününden itibaren artacak",
+   "summary": "Yurt genelinde azalarak mevsim normalleri civarında seyreden hava sıcaklıklarının, perşembe günü batı kesimlerden başlayarak artacağı tahmin ediliyor. Yeni yılın ilk gününde ise yurdun büyük bölümünde parçalı ve az…",
+   "link": "https://www.trthaber.com/haber/gundem/hava-sicakliklari-persembe-gununden-itibaren-artacak-968188.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2400000/istanbul-firtina-yagis-depo-2401803.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-29T03:16:00+00:00",
+   "url": "/haber/hava-sicakliklari-persembe-gununden-itibaren-artacak-75b3314d/"
   },
   {
    "id": "64d4e83a",
@@ -321,17 +354,6 @@
    "url": "/haber/belcika-da-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugrad-da8dfebe/"
   },
   {
-   "id": "d74855ae",
-   "title": "Arda Güler'e büyük onur: 2 ödülün sahibi oldu",
-   "summary": "İspanya'nın Real Madrid ekibinde forma giyen 21 yaşındaki milli futbolcu Arda Güler, 2026 Küresel Futbol Ödülleri'nde (Globe Soccer Awards) \"Maradona Ödülü\"nün sahibi oldu.",
-   "link": "https://www.trthaber.com/haber/turkiye/arda-gulere-buyuk-onur-2-odulun-sahibi-oldu-968176.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/arda-guler-trt-spor-2513574.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-28T20:26:00+00:00",
-   "url": "/haber/arda-guler-e-buyuk-onur-2-odulun-sahibi-oldu-d74855ae/"
-  },
-  {
    "id": "09cef2ef",
    "title": "Tesla FSD, Orta Doğu'ya geliyor: İlk ülke Suudi Arabistan olacak",
    "summary": "Tesla, FSD sürüş destek sistemini Orta Doğu'da ilk kez Suudi Arabistan'da kullanıma sunmaya hazırlanıyor. Böylece Tesla FSD, 42 ülke ve bölgede onaylanmış oldu.",
@@ -418,17 +440,6 @@
    "category": "gundem",
    "date": "2026-12-28T19:53:03+00:00",
    "url": "/haber/bakan-ciftci-den-kimlik-karti-uyarisi-8-milyondan-fazla-kisiyi-ilgilen-0ad488ed/"
-  },
-  {
-   "id": "60384b67",
-   "title": "Hakkari ve Van'da kar nedeniyle bazı bölgelerde eğitime bir gün ara verildi",
-   "summary": "Hakkari'de etkili olan kar yağışı nedeniyle kent merkezi ile Yüksekova ve Şemdinli ilçelerindeki okullarda eğitime bir gün ara verildi. Van'ın Başkale ilçesinde ise taşımalı eğitime ara verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-28T19:49:42+00:00",
-   "url": "/haber/hakkari-ve-van-da-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-ve-60384b67/"
   },
   {
    "id": "9a1ca55d",
@@ -627,17 +638,6 @@
    "category": "teknoloji",
    "date": "2026-12-28T18:04:00+00:00",
    "url": "/haber/samsung-un-ust-seviye-kulakligi-galaxy-studio-ilk-kez-goruntulendi-c3a37486/"
-  },
-  {
-   "id": "d1be686d",
-   "title": "Tesla FSD 15.2 güncellemesi yayınlandı",
-   "summary": "Yeni sürümle FSD'yi Grok'a sesli komut vererek başlatmak ve rotayı değiştirmek mümkün. Tap to Go ise ekrana dokunulan noktaya park ediyor.",
-   "link": "https://shiftdelete.net/tesla-fsd-15-2-guncellemesi-grok-sesli-komut",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/28/tesla-model-y-fsd-15-2-kapak-2812.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-28T17:54:00+00:00",
-   "url": "/haber/tesla-fsd-15-2-guncellemesi-yayinlandi-d1be686d/"
   },
   {
    "id": "1cf9c606",
