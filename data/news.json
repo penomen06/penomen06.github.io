@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-29T18:01:15.279144+00:00",
+ "updated": "2026-12-29T18:31:09.025132+00:00",
  "items": [
+  {
+   "id": "8029ca8e",
+   "title": "PS5 Pro Windows 11'de Nvidia RTX 5060 Ti'yi aştı",
+   "summary": "Windows 11 çalıştırılan PS5 Pro, Geekbench Vulkan testinde 141.487 puan aldı. Konsol bu sonuçla masaüstü RTX 5060 Ti'yi geçti, RTX 3070 Ti ile başa baş geldi.",
+   "link": "https://shiftdelete.net/ps5-pro-windows-11-geekbench-nvidia-rtx-5060-ti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/ps5-pro-konsol-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T18:13:16+00:00",
+   "url": "/haber/ps5-pro-windows-11-de-nvidia-rtx-5060-ti-yi-asti-8029ca8e/"
+  },
+  {
+   "id": "01a71ddc",
+   "title": "GPS'e ihtiyaç duymadan konumunu bulabilen robot geliştirildi",
+   "summary": "MIT araştırmacıları, robotların uydu bağlantısına ihtiyaç duymadan coğrafi konumlarını belirlemesini sağlayan Meridian sistemini geliştirdi. Peki sistem nasıl çalışıyor?",
+   "link": "https://www.donanimhaber.com/gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi--214814",
+   "image": "https://www.donanimhaber.com/images/images/haber/214814/1200x675gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T18:13:00+00:00",
+   "url": "/haber/gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi-01a71ddc/"
+  },
+  {
+   "id": "cecf1fea",
+   "title": "Yolda kalan minibüsü iterken iki bacağı koptu",
+   "summary": "Kocaeli'de yolda arızalanan minibüsü iten 2 kişiye otomobil çarptı. Yaralanan 2 kişiden birinin 2 bacağı koptu.",
+   "link": "https://www.ntv.com.tr/turkiye/yolda-kalan-minibusu-iterken-iki-bacagi-koptu-1757849",
+   "image": "https://images.ntv.com.tr/images/YOLDA-KALAN-MINIBUSU-ITEN-2-KISIYE-OTOMO_1683810_500676-960534.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T18:10:32+00:00",
+   "url": "/haber/yolda-kalan-minibusu-iterken-iki-bacagi-koptu-cecf1fea/"
+  },
+  {
+   "id": "d78c2c2c",
+   "title": "Almanya'da AfD'nin önergesiyle Müslümanların cuma namazı kıldığı salonun kullanımı yasaklandı",
+   "summary": "Almanya'nın Brandenburg eyaletindeki Velten kentinde, yaklaşık 40 Müslümanın cuma namazı kılmak ve dini eğitim almak için kullandığı belediyeye ait salonun dini amaçlarla kullanılması yasaklandı.",
+   "link": "https://www.aa.com.tr/tr/dunya/almanyada-afdnin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salonun-kullanimi-yasaklandi/4175007",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T18:04:03+00:00",
+   "url": "/haber/almanya-da-afd-nin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salon-d78c2c2c/"
+  },
   {
    "id": "541bb365",
    "title": "BM Genel Sekreteri: ABD Küba saldırısıyla uluslararası hukuku ihlal etti",
@@ -387,17 +431,6 @@
    "url": "/haber/renault-nun-menzil-uzatici-planlari-netlesiyor-uc-model-kapsam-disi-ff06d376/"
   },
   {
-   "id": "b4711e17",
-   "title": "Trump, Rusya ile Ukrayna arasında 1400 esirin takas edileceğini duyurdu",
-   "summary": "ABD Başkanı Donald Trump, Rusya ile Ukrayna arasında yeni yıl öncesinde her iki taraftan 700'er esirin takas edileceğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu/4174893",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T15:28:32+00:00",
-   "url": "/haber/trump-rusya-ile-ukrayna-arasinda-1400-esirin-takas-edilecegini-duyurdu-b4711e17/"
-  },
-  {
    "id": "c522be54",
    "title": "Nilüfer Apartmanı davası: Firari sanık Türkiye'ye getirildi, yargılama ne aşamada?",
    "summary": "6 Şubat depremlerinde 56 kişinin hayatını kaybettiği Nilüfer Apartmanı davasında kırmızı bültenle aranan Süleyman Sürmeli, Irak'tan Türkiye'ye getirildi. BBC Türkçe'ye konuşan davanın müşteki avukatı Naim Feyzullah…",
@@ -717,17 +750,6 @@
    "url": "/haber/izmir-in-yeni-nesil-duragina-tasli-saldiri-c4cb4320/"
   },
   {
-   "id": "d7f7da7d",
-   "title": "Türkiye’den Bangladeş’e 6 adetlik ATAK helikopteri satışı",
-   "summary": "TUSAŞ tarafından geliştirilen T129 ATAK helikopterinin yeni ihracat adresi Bangladeş oldu. İmzalanan anlaşma kapsamında ülkenin hava kuvvetlerine 6 helikopter teslim edilecek.",
-   "link": "https://www.donanimhaber.com/turkiye-den-banglades-e-6-adetlik-atak-helikopteri-satisi--214807",
-   "image": "https://www.donanimhaber.com/images/images/haber/214807/1200x675turkiye-den-banglades-e-6-adetlik-atak-helikopteri-satisi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T13:42:00+00:00",
-   "url": "/haber/turkiye-den-banglades-e-6-adetlik-atak-helikopteri-satisi-d7f7da7d/"
-  },
-  {
    "id": "a1459d7d",
    "title": "Huawei MatePad Air Z İncelemesi: Yapay Zeka Destekli Üretkenlik ve PaperMatte Ekran Bir Arada!",
    "summary": "Huawei de yeni MatePad Air Z modeliyle tam olarak bu kullanım alışkanlıklarına odaklanıyor. İnce ve hafif tasarımı, yüksek çözünürlüklü ekranı, HUAWEI Notes ve WPS Office AI gibi üretkenlik araçlarıyla desteklenen…",
@@ -781,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T13:12:57+00:00",
    "url": "/haber/volkswagen-id-every1-konseptini-pazara-id-up-adiyla-cikaracak-5a7c0499/"
-  },
-  {
-   "id": "8a009cec",
-   "title": "Ghost of Yotei PC portu çıktı",
-   "summary": "KytyPS5 tabanlı gayri resmi port, PS5'e özel oyunu bilgisayarda DLSS, ışın izleme ve FSR 3 kare oluşturmayla çalıştırıyor. Performans ise RTX 3070 Ti'da 25-30 FPS civarında.",
-   "link": "https://shiftdelete.net/ghost-of-yotei-pc-fan-portu-dlss-isin-izleme",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/ghost-of-yotei-atsu-kapak-2912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T13:11:04+00:00",
-   "url": "/haber/ghost-of-yotei-pc-portu-cikti-8a009cec/"
   },
   {
    "id": "d06954bc",
@@ -1012,17 +1023,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T09:11:41+00:00",
    "url": "/haber/laptop-yerine-kullanilabilecek-en-iyi-casper-tabletler-hangileri-f204f4c8/"
-  },
-  {
-   "id": "bdb89de3",
-   "title": "Kaçak emtia operasyonunda 11 beyin cerrahına gözaltı",
-   "summary": "Isparta'da kaçak emtia soruşturmasında 21 şüpheli gözaltına alındı. Gözaltına alınanlardan 11'inin beyin cerrahı olduğu öğrenildi.",
-   "link": "https://www.ntv.com.tr/turkiye/kacak-emtia-operasyonunda-11-beyin-cerrahina-gozalti-1757797",
-   "image": "https://images.ntv.com.tr/images/kaçak-emtia-operasyonu-461625.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T09:10:12+00:00",
-   "url": "/haber/kacak-emtia-operasyonunda-11-beyin-cerrahina-gozalti-bdb89de3/"
   },
   {
    "id": "fcf7369c",
