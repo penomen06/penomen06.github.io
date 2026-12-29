@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-29T14:01:20.528080+00:00",
+ "updated": "2026-12-29T14:31:08.750879+00:00",
  "items": [
+  {
+   "id": "940241e3",
+   "title": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
+   "summary": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T14:29:06+00:00",
+   "url": "/haber/rusya-nin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altind-940241e3/"
+  },
+  {
+   "id": "25be71f8",
+   "title": "Intel'in yazılımında yazma sorunu keşfedildi: SSD kullanımını artırıyor",
+   "summary": "Intel'in isteğe bağlı Computing Improvement Program yazılımının Windows 11 sistemlerinde günde 11,5 GB veri yazdığı ortaya çıktı. Yılda ise bu rakam 4,2 TB'a ulaşıyor!",
+   "link": "https://www.donanimhaber.com/intel-in-yaziliminda-yazma-sorunu-kesfedildi-ssd-yi-kullaniyor--214805",
+   "image": "https://www.donanimhaber.com/images/images/haber/214805/1200x675intel-in-yaziliminda-yazma-sorunu-kesfedildi-ssd-yi-kullaniyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T14:27:00+00:00",
+   "url": "/haber/intel-in-yaziliminda-yazma-sorunu-kesfedildi-ssd-kullanimini-artiriyor-25be71f8/"
+  },
+  {
+   "id": "c1fef614",
+   "title": "Vivo X500 Ultra'nın kameraları ortaya çıktı",
+   "summary": "Vivo X500 Ultra'nın test cihazında 50 MP ana kamera ve 200 MP periskop kamera bulunduğu öne sürüldü. Sızıntı iki kameranın diyafram değerlerini de veriyor.",
+   "link": "https://shiftdelete.net/vivo-x500-ultra-kamera-ozellikleri-diyafram-sizinti",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/vivo-x300-ultra-yesil-kamera-modulu-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T14:21:18+00:00",
+   "url": "/haber/vivo-x500-ultra-nin-kameralari-ortaya-cikti-c1fef614/"
+  },
+  {
+   "id": "dde73ff3",
+   "title": "Nvidia’dan 2027’de yaklaşık 2 trilyon parametreli bir yapay zeka modeli gelecek",
+   "summary": "Şirketin ön eğitim (pre-training) ekibinde görev alan George Grigorev tarafından yapılan açıklamaya göre Nvidia, 2027’de Nemotron ailesinden yaklaşık 2 trilyon parametreli bir yapay zeka modeli yayınlayacak. 100 milyar…",
+   "link": "https://www.log.com.tr/nvidiadan-2027de-yaklasik-2-trilyon-parametreli-bir-yapay-zeka-modeli-gelecek/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2025/11/donald-trump-nvidia-nin-en-guclu-yapay-zeka-sistemlerinin-abdye-ozel-olmasini-istiyor2-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-29T14:06:47+00:00",
+   "url": "/haber/nvidia-dan-2027-de-yaklasik-2-trilyon-parametreli-bir-yapay-zeka-model-dde73ff3/"
+  },
+  {
+   "id": "31b0a057",
+   "title": "30 bin nüfuslu ilçede 6 bin Renault 12 var: Sırrı ne?",
+   "summary": "Balıkesir'in Sındırgı ilçesinde her 5 kişiye yaklaşık bir Renault 12 düşüyor. Halkın “dağ keçisi” olarak adlandırdığı otomobiller, üretiminin sona ermesinden 26 yıl sonra bile yoğun ilgi görüyor.",
+   "link": "https://www.donanimhaber.com/30-bin-nufuslu-ilcede-6-bin-renault-12-var-sirri-ne--214801",
+   "image": "https://www.donanimhaber.com/images/images/haber/214801/1200x67530-bin-nufuslu-ilcede-6-bin-renault-12-var-sirri-ne.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T14:05:00+00:00",
+   "url": "/haber/30-bin-nufuslu-ilcede-6-bin-renault-12-var-sirri-ne-31b0a057/"
+  },
+  {
+   "id": "1771c104",
+   "title": "Nvidia RTX 4080'in gizli çekirdekleri açıldı",
+   "summary": "Açık kaynaklı bir araç, BIOS'a dokunmadan Nvidia RTX 4080'de 256 kapalı CUDA çekirdeğini açtı. Hesaplama performansı yüzde 2,6 arttı ama işlem her açılışta tekrarlanıyor.",
+   "link": "https://shiftdelete.net/nvidia-rtx-4080-cuda-cekirdegi-kilidi-acildi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/nvidia-geforce-rtx-4080-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T14:01:48+00:00",
+   "url": "/haber/nvidia-rtx-4080-in-gizli-cekirdekleri-acildi-1771c104/"
+  },
   {
    "id": "7f604500",
    "title": "Bundle, 2026 yılının karnesini açıkladı: Binlerce ‘clickbait’ başlık düzeltildi",
@@ -11,6 +77,17 @@
    "category": "teknoloji",
    "date": "2026-12-29T13:59:33+00:00",
    "url": "/haber/bundle-2026-yilinin-karnesini-acikladi-binlerce-clickbait-baslik-duzel-7f604500/"
+  },
+  {
+   "id": "059f13cf",
+   "title": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
+   "summary": "ABD'nin uyguladığı deniz ablukası nedeniyle petrol ihracatı büyük oranda düşen İran, enerji sektörünün finansmanına kaynak sağlamak amacıyla ham petrolü Enerji Borsası üzerinden fona dönüştürerek vatandaşların…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T13:57:55+00:00",
+   "url": "/haber/abd-nin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-ola-059f13cf/"
   },
   {
    "id": "d1ca2136",
@@ -26,7 +103,7 @@
   {
    "id": "2ce4a40f",
    "title": "İsrail ateşkese rağmen Lübnan'ın güneyindeki Muhaybib beldesinin çevresine hava saldırıları düzenledi",
-   "summary": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyinde işgal altında tuttuğu Muhaybib beldesinin çevresine 5 hava saldırısı düzenledi.",
+   "summary": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyinde işgal altında tuttuğu Muhaybib beldesinin çevresine 11 hava saldırısı düzenledi.",
    "link": "https://www.aa.com.tr/tr/dunya/israil-ateskese-ragmen-lubnanin-guneyindeki-muhaybib-beldesinin-cevresine-hava-saldirilari-duzenledi/4174779",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
@@ -66,6 +143,17 @@
    "category": "gundem",
    "date": "2026-12-29T13:45:14+00:00",
    "url": "/haber/yeka-ges-2026-ve-res-2026-yarismalarinin-sozlesmeleri-imzalandi-8647931b/"
+  },
+  {
+   "id": "22036b91",
+   "title": "Yeni yılda hava parçalı bulutlu olacak",
+   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Meteoroloji Genel Müdürlüğünün tahminlerine göre 31 Aralık ve yeni yılın ilk günlerinde ülke genelinde havanın genellikle parçalı ve az bulutlu olacağı tahmin ediliyor.",
+   "link": "https://www.aa.com.tr/tr/gundem/yeni-yilda-hava-parcali-bulutlu-olacak-/4174773",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T13:43:24+00:00",
+   "url": "/haber/yeni-yilda-hava-parcali-bulutlu-olacak-22036b91/"
   },
   {
    "id": "d7f7da7d",
@@ -154,6 +242,28 @@
    "category": "teknoloji",
    "date": "2026-12-29T13:21:58+00:00",
    "url": "/haber/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi-a0d3f6e1/"
+  },
+  {
+   "id": "05663ec9",
+   "title": "60 saniyede ekonomide bugün (29 Aralık 2026)",
+   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-29-aralik-2026/4174733",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T13:15:28+00:00",
+   "url": "/haber/60-saniyede-ekonomide-bugun-29-aralik-2026-05663ec9/"
+  },
+  {
+   "id": "684578b8",
+   "title": "60 saniyede bugün (29 Aralık 2026)",
+   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-29-aralik-2026/4174732",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T13:14:39+00:00",
+   "url": "/haber/60-saniyede-bugun-29-aralik-2026-684578b8/"
   },
   {
    "id": "277518c2",
@@ -376,17 +486,6 @@
    "url": "/haber/arka-ekranli-honor-x6f-satisa-cikti-62f0a700/"
   },
   {
-   "id": "936acf92",
-   "title": "TÜBA ve TÜBİTAK Bilim Ödülleri Töreni yapıldı",
-   "summary": "\"TÜBA ve TÜBİTAK Bilim Ödülleri Töreni\", Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla Beştepe Millet Kongre ve Kültür Merkezi'nde yapıldı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi/4174667",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T12:28:21+00:00",
-   "url": "/haber/tuba-ve-tubitak-bilim-odulleri-toreni-yapildi-936acf92/"
-  },
-  {
    "id": "8cdabdd6",
    "title": "GTA 6'ya ekran karartması ayarı gelebilir",
    "summary": "Oyun dosyalarında bulunan gizli seçenek, ekran kenarlarındaki karartmayı yumuşatıyor. Dataminer'a göre Rockstar ayarı yeni bir indirme gerekmeden açabilir.",
@@ -420,17 +519,6 @@
    "url": "/haber/gta-6-nin-gizli-grafik-ayarlari-ortaya-cikti-rockstar-dan-geri-adim-74cc9b07/"
   },
   {
-   "id": "c1edba1f",
-   "title": "İsrail, Gazze'de yaklaşık 22 bin çocuğun öldürüldüğü saldırılara rağmen UNICEF İcra Kurulunda yer alacak",
-   "summary": "İsrail, Gazze'deki saldırılarında yaklaşık 22 bin Filistinli çocuğun ölmesine ve çocuklara yönelik ihlallerinin Birleşmiş Milletler (BM) tarafından belgelenmesine rağmen yeni yılda BM Çocuklara Yardım Fonu (UNICEF) İcra…",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-gazzede-yaklasik-22-bin-cocugun-olduruldugu-saldirilara-ragmen-unicef-icra-kurulunda-yer-alacak/4174653",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T12:18:29+00:00",
-   "url": "/haber/israil-gazze-de-yaklasik-22-bin-cocugun-olduruldugu-saldirilara-ragmen-c1edba1f/"
-  },
-  {
    "id": "7c71ea2a",
    "title": "Tutuklu gazeteci Selahattin Günday'ın avukatları ikinci kez AYM'ye başvurdu",
    "summary": "Günday, eski Milli İstihbarat Teşkilatı (MİT) görevlisi Kaşif Kozinoğlu'nun cezaevinde yaşamını yitirmesine ilişkin 15 yıl sonra yeniden açılan soruşturma kapsamında dört aydan uzun süredir tutuklu olan gazeteci…",
@@ -440,17 +528,6 @@
    "category": "gundem",
    "date": "2026-12-29T12:11:40+00:00",
    "url": "/haber/tutuklu-gazeteci-selahattin-gunday-in-avukatlari-ikinci-kez-aym-ye-bas-7c71ea2a/"
-  },
-  {
-   "id": "ae904643",
-   "title": "Trabzonspor'un yıldızı Muhammed Salah'ın ismi yaşadığı sokağa verildi",
-   "summary": "Trabzonspor'un Mısırlı yıldızı Muhammed Salah'ın ismi Yomra ilçesinde yaşadığı sokağa verildi.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonsporun-yildizi-muhammed-salahin-ismi-yasadigi-sokaga-verildi/4174641",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T12:10:35+00:00",
-   "url": "/haber/trabzonspor-un-yildizi-muhammed-salah-in-ismi-yasadigi-sokaga-verildi-ae904643/"
   },
   {
    "id": "2b24dea2",
@@ -717,17 +794,6 @@
    "url": "/haber/deepseek-ve-qwen-i-sollayan-ling-3-3-flash-ucretsiz-yayinlandi-560-mil-b23695a3/"
   },
   {
-   "id": "6fc4c307",
-   "title": "Türkiye'de elektrikli araç sayısı 520 bini aştı",
-   "summary": "Şarj noktası sayısı da 50.694'e çıktı. Kasımda 3,3 milyondan fazla şarj işlemi yapıldı ve tüketim bir yılda yüzde 79,6 arttı.",
-   "link": "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/trugo-hizli-sarj-istasyonu-togg-kapak-2912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T10:16:32+00:00",
-   "url": "/haber/turkiye-de-elektrikli-arac-sayisi-520-bini-asti-6fc4c307/"
-  },
-  {
    "id": "d01486a1",
    "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
    "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Türkiye'nin Suriye politikasını anlattı ve ülkenin toprak bütünlüğüne vurgu yaparak İsrail'in saldırılarına tepki gösterdi.",
@@ -772,17 +838,6 @@
    "url": "/haber/yikim-facia-getiriyordu-esenyurt-taki-bina-neden-coktu-ihmal-var-miydi-a0a38f94/"
   },
   {
-   "id": "41a1ad7a",
-   "title": "iPhone 18, 18e ve Air 2 10 Mart'ta gelebilir",
-   "summary": "Bir sızıntı hesabına göre Apple, standart iPhone 18 ile iPhone 18e ve iPhone Air 2'yi aynı gün getirebilir. Tarihin tanıtım mı satış mı olduğu ise belli değil.",
-   "link": "https://shiftdelete.net/iphone-18-lansman-tarihi-10-mart-iphone-18e-air-2",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/iphone-17-mavi-magaza-kapak-2912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T09:59:27+00:00",
-   "url": "/haber/iphone-18-18e-ve-air-2-10-mart-ta-gelebilir-41a1ad7a/"
-  },
-  {
    "id": "b66da6e8",
    "title": "Gıda üretiminde yeni standartlar paketlere nasıl yansıyacak?",
    "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı süt ve süt ürünleri, et ürünleri ve peynir başta olmak üzere çeşitli gıda gruplarında 2027 yılında uygulanacak yeni standartları açıkladı. Yumaklı etiketlerde tüketiciyi yanıltan…",
@@ -816,17 +871,6 @@
    "url": "/haber/akaryakitta-otv-artisi-uygulanmayacak-243957d8/"
   },
   {
-   "id": "948b3205",
-   "title": "İki öğrenci Starlink'i hackledi, SpaceX 100 bin dolar ödül verdi",
-   "summary": "Viyana Teknik Üniversitesi'nden iki öğrenci, Starlink terminalini cihazı sökmeden tamamen ele geçirmeyi sağlayan bir açık buldu. SpaceX ise ikiliye 100 bin dolar ödedi.",
-   "link": "https://www.donanimhaber.com/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi--214782",
-   "image": "https://www.donanimhaber.com/images/images/haber/214782/1200x675iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T09:22:00+00:00",
-   "url": "/haber/iki-ogrenci-starlink-i-hackledi-spacex-100-bin-dolar-odul-verdi-948b3205/"
-  },
-  {
    "id": "f204f4c8",
    "title": "Laptop yerine kullanılabilecek en iyi Casper tabletler hangileri?",
    "summary": "Casper PAD Z10 Pro (PAD.Z10-PRO), 14,2 inç ekranı ve kutuya dahil Magic Keyboard ile belge, e-posta ve web ağırlıklı işlerde laptopa alternatif oluşturuyor. Daha küçük ve ekonomik bir çalışma düzeni arayan kullanıcılar…",
@@ -847,28 +891,6 @@
    "category": "gundem",
    "date": "2026-12-29T09:10:12+00:00",
    "url": "/haber/kacak-emtia-operasyonunda-11-beyin-cerrahina-gozalti-bdb89de3/"
-  },
-  {
-   "id": "5d33f6a7",
-   "title": "Oyun için ekran kartı seçerken nelere bakılır?",
-   "summary": "Oyunlarda yüksek görüntü kalitesi ve akıcılık için ekran kartı seçerken nelere dikkat etmelisiniz? Çözünürlükten grafik belleğine, FPS değerlerinden donanım özelliklerine kadar merak edilenler.",
-   "link": "https://www.donanimhaber.com/oyun-icin-ekran-karti-secerken-nelere-bakilir--214749",
-   "image": "https://www.donanimhaber.com/images/images/haber/214749/1200x675oyun-icin-ekran-karti-secerken-nelere-bakilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T09:10:00+00:00",
-   "url": "/haber/oyun-icin-ekran-karti-secerken-nelere-bakilir-5d33f6a7/"
-  },
-  {
-   "id": "a35d67e8",
-   "title": "Iğdır'da uyduyla izlenen bozkır delicesinin 53 bin 916 kilometrelik yolculuğu",
-   "summary": "Iğdır’da uydu verici takılarak takibe alınan bozkır delicesi, 996 günde 53 bin 916 kilometre uçtu.",
-   "link": "https://www.aa.com.tr/tr/gundem/igdirda-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yolculugu/4174380",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T09:04:23+00:00",
-   "url": "/haber/igdir-da-uyduyla-izlenen-bozkir-delicesinin-53-bin-916-kilometrelik-yo-a35d67e8/"
   },
   {
    "id": "d5dbdd9a",
@@ -1025,17 +1047,6 @@
    "url": "/haber/memur-ve-emeklinin-gozu-4-ocak-ta-aciklanacak-enflasyon-rakamlarinda-4efb9452/"
   },
   {
-   "id": "1b4bcf2c",
-   "title": "Honor’dan 6,39 inç ekrana sahip geniş yapılı bir model geliyor",
-   "summary": "Birden fazla kaynağın iddiasına göre Çinli üreticilerden Honor önümüzdeki yıl karşımıza 6,39 inç OLED ekrana sahip geniş yapılı bir model çıkarmaya hazırlanıyor. 800 serisine ait olması beklenen telefon, gücünü…",
-   "link": "https://www.log.com.tr/honordan-639-inc-ekrana-sahip-genis-yapili-bir-model-geliyor/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/2026-12-29_10-03-44_eW7AH-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-29T07:08:28+00:00",
-   "url": "/haber/honor-dan-6-39-inc-ekrana-sahip-genis-yapili-bir-model-geliyor-1b4bcf2c/"
-  },
-  {
    "id": "fd12ff31",
    "title": "Doğalgazda kademeli tarife: Faturalar neden yüksek?",
    "summary": "Havaların soğuması ile birlikte doğalgaz faturalarındaki artış tartışılmaya başlandı. tüketiciler geçtiğimiz yıla kıyasla çok daha fazla ödeme yapmak zorunda kaldıklarını söylüyor. Peki artışın sebebi ne? 2026'da…",
@@ -1045,17 +1056,6 @@
    "category": "gundem",
    "date": "2026-12-29T06:50:25+00:00",
    "url": "/haber/dogalgazda-kademeli-tarife-faturalar-neden-yuksek-fd12ff31/"
-  },
-  {
-   "id": "69cf83d5",
-   "title": "ABD'de Beyaz Saray'ın önünde toplanan kalabalık Küba saldırısını protesto etti",
-   "summary": "ABD'de Beyaz Saray'ın önünde, Küba'ya düzenlenen saldırı protesto edildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdde-beyaz-sarayin-onunde-toplanan-kalabalik-kuba-saldirisini-protesto-etti/4174164",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T06:42:55+00:00",
-   "url": "/haber/abd-de-beyaz-saray-in-onunde-toplanan-kalabalik-kuba-saldirisini-prote-69cf83d5/"
   },
   {
    "id": "9856ec92",
