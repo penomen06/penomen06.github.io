@@ -1,6 +1,160 @@
 {
- "updated": "2026-12-29T11:31:07.140159+00:00",
+ "updated": "2026-12-29T12:01:27.965814+00:00",
  "items": [
+  {
+   "id": "6b34c025",
+   "title": "RTX 40 ekran kartlarında gizli CUDA çekirdekleri açıldı",
+   "summary": "Modcular, Nvidia RTX 40 serisinde devre dışı bırakılan CUDA çekirdeklerini etkinleştirmeyi başardı. RTX 4080'e 256, RTX 4090'a ise 512 ek çekirdek kazandırılabilir.",
+   "link": "https://www.donanimhaber.com/rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi--214793",
+   "image": "https://www.donanimhaber.com/images/images/haber/214793/1200x675rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:58:00+00:00",
+   "url": "/haber/rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi-6b34c025/"
+  },
+  {
+   "id": "6797720c",
+   "title": "Cumhurbaşkanı Erdoğan: Yapay zekanın sınırları ele alınmalı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, yapay zekanın insanlığın işini kolaylaştırdığını ancak tehlikeleri beraberinde getirdiğini söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-yapay-zekanin-sinirlari-ele-alinmali-1757818",
+   "image": "https://images.ntv.com.tr/images/erdogan-tübitak-933886(2).jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T11:55:22+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-yapay-zekanin-sinirlari-ele-alinmali-6797720c/"
+  },
+  {
+   "id": "9c98f3f5",
+   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
+   "summary": "Rojin Kabaiş soruşturmasında ailenin mezarın açılması talebi üzerine istenen bilimsel rapor tamamlandı. 8 sayfalık raporda, diatom testi için Rojin'in mezarının açılmasının zorunlu olduğu vurgulandı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-rojin-kabaisin-mezari-acilacak-mi-8-sayfalik-yeni-rapor-hazir-1757813",
+   "image": "https://images.ntv.com.tr/images/rojinkabaiş-485812.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T11:44:39+00:00",
+   "url": "/haber/rojin-kabais-in-mezari-acilacak-mi-8-sayfalik-yeni-rapor-hazir-9c98f3f5/"
+  },
+  {
+   "id": "84a52904",
+   "title": "Windows 11, 23 yıllık işlemcilerde çalıştırıldı",
+   "summary": "WinPOPBit 1.1, eksik işlemci komutlarını çekirdek içinde taklit ederek Core 2 Duo, Athlon 64 ve Pentium 4'te Windows 11'i açıyor. Proje deneysel ve Microsoft desteği yok.",
+   "link": "https://shiftdelete.net/windows-11-eski-islemci-pentium-4-core-2-duo-winpopbit",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/pentium-4-anakart-windows-xp-donemi-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:42:07+00:00",
+   "url": "/haber/windows-11-23-yillik-islemcilerde-calistirildi-84a52904/"
+  },
+  {
+   "id": "1aba0280",
+   "title": "Netanyahu, Eisenkot için ayrılan başbakanlık konutunu boşaltmıyor",
+   "summary": "Eski İsrail Başbakanı Binyamin Netanyahu'nun koltuğunu kaybetmesinin ardından halefi Gadi Eisenkot için tahsis edilen geçici başbakanlık konutundan ayrılmayı reddettiği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor/4174563",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T11:38:11+00:00",
+   "url": "/haber/netanyahu-eisenkot-icin-ayrilan-basbakanlik-konutunu-bosaltmiyor-1aba0280/"
+  },
+  {
+   "id": "958482d3",
+   "title": "Fiat'tan 15 bin euroluk elektrikli otomobil sürprizi mi geliyor?",
+   "summary": "Fiat, 8 Ocak'ta tanıtacağı gizemli otomobilinin ilk ipucunu paylaştı. Örtünün altındaki modelin, Citroën 2CV ile aynı altyapıyı paylaşacak uygun fiyatlı elektrikli Koala olabileceği konuşuluyor.",
+   "link": "https://www.donanimhaber.com/fiat-tan-15-bin-euroluk-elektrikli-otomobil-surprizi-mi-geliyor--214788",
+   "image": "https://www.donanimhaber.com/images/images/haber/214788/1200x675fiat-tan-15-bin-euroluk-elektrikli-otomobil-surprizi-mi-geliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:36:00+00:00",
+   "url": "/haber/fiat-tan-15-bin-euroluk-elektrikli-otomobil-surprizi-mi-geliyor-958482d3/"
+  },
+  {
+   "id": "b2dd24e2",
+   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
+   "summary": "Sağlık sektöründe görev almak isteyen lisans, ön lisans ve ortaöğretim mezunu adayların merakla beklediği KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı'nın taşra ve merkez teşkilatında görev alacak 29 bin 61…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_aa888dacf5d9482895ee4c561ab9abe2-682761.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T11:33:42+00:00",
+   "url": "/haber/kpss-2026-3-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-b2dd24e2/"
+  },
+  {
+   "id": "de9914b0",
+   "title": "ÖSYM sözleşmeli sağlık personeli alımı için tercih sürecini yarın başlatacak",
+   "summary": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) Başkanlığı, Sağlık Bakanlığının sözleşmeli sağlık personeli pozisyonuna yerleştirme yapmak için adayların tercih sürecini yarın başlatacak.",
+   "link": "https://www.aa.com.tr/tr/gundem/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-baslatacak/4174555",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T11:32:47+00:00",
+   "url": "/haber/osym-sozlesmeli-saglik-personeli-alimi-icin-tercih-surecini-yarin-basl-de9914b0/"
+  },
+  {
+   "id": "74373f9b",
+   "title": "SpaceX, Starlink’i Hackleyen Öğrencilere 100 Bin Dolar Ödül Verdi",
+   "summary": "Viyana’da eğitim gören iki öğrencinin ikinci el bir uydu anteniyle yaptığı araştırma, SpaceX’le güvenlik iş birliğine dönüştü.",
+   "link": "https://www.webtekno.com/spacex-starlink-hackleyen-ogrenciler-100-bin-dolar-odul-h231361.html",
+   "image": "https://imgrosetta.webtekno.com/file/705022/705022-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:32:29+00:00",
+   "url": "/haber/spacex-starlink-i-hackleyen-ogrencilere-100-bin-dolar-odul-verdi-74373f9b/"
+  },
+  {
+   "id": "09f9eb2d",
+   "title": "GTA 6'daki Boobie Ike'ın Görünümü İçin Rockstar Games'e Dava Açıldı",
+   "summary": "Oyuncu George Anthony Richardson, hareket ve ses kaydı çalışmaları için ödeme aldığı halde benzerliğinin izinsiz kullanıldığını savunuyor.",
+   "link": "https://www.webtekno.com/gta-6-boobie-ike-rockstar-games-dava-acildi-h231349.html",
+   "image": "https://imgrosetta.webtekno.com/file/704995/704995-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:31:43+00:00",
+   "url": "/haber/gta-6-daki-boobie-ike-in-gorunumu-icin-rockstar-games-e-dava-acildi-09f9eb2d/"
+  },
+  {
+   "id": "80fa7180",
+   "title": "Anthropic’ten Tartışmalı Claude Modülü Umber Finch Hakkında Yeni Açıklama",
+   "summary": "Claude’un Windows uygulamasında fark edilen bir bileşen, uygulamanın cihazlardan hangi bilgileri topladığını gündeme taşımıştı. Anthropic’in yeni açıklaması ise testin masaüstüyle sınırlı kalmadığını ortaya koyuyor.",
+   "link": "https://www.webtekno.com/anthropic-claude-umber-finch-yeni-aciklama-h231352.html",
+   "image": "https://imgrosetta.webtekno.com/file/705004/705004-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:31:41+00:00",
+   "url": "/haber/anthropic-ten-tartismali-claude-modulu-umber-finch-hakkinda-yeni-acikl-80fa7180/"
+  },
+  {
+   "id": "32e558ef",
+   "title": "Galaxy S27 Ultra’nın Kamerası Şimdiden Hayal Kırıklığı Yarattı!",
+   "summary": "Samsung’un yeni amiral gemisinde kamera düzenini değiştireceği konuşuluyor. İlk sızıntılar, bu değişikliğin bazı çekimlerde önceki modeli aratabileceğine işaret ediyor.",
+   "link": "https://www.webtekno.com/galaxy-s27-ultra-kamera-hayal-kirikligi-h231346.html",
+   "image": "https://imgrosetta.webtekno.com/file/705001/705001-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:31:37+00:00",
+   "url": "/haber/galaxy-s27-ultra-nin-kamerasi-simdiden-hayal-kirikligi-yaratti-32e558ef/"
+  },
+  {
+   "id": "cb3e271d",
+   "title": "Arabalarda Müzik Dinleme Deneyimi Değişiyor: Android Auto’ya Dolby Atmos Geliyor!",
+   "summary": "Google'ın paylaştığı ortaklar arasında BMW, Mercedes-Benz, Renault, Škoda ve Volvo da var ancak desteğin ne kadar yaygın olacağı henüz netleşmiş değil.",
+   "link": "https://www.webtekno.com/android-auto-dolby-atmos-geliyor-h231355.html",
+   "image": "https://imgrosetta.webtekno.com/file/705010/705010-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:31:32+00:00",
+   "url": "/haber/arabalarda-muzik-dinleme-deneyimi-degisiyor-android-auto-ya-dolby-atmo-cb3e271d/"
+  },
+  {
+   "id": "80108ac8",
+   "title": "Hepsi 500 TL Altı! Amazon'da Bu Haftanın En Avantajlı Ürünleri",
+   "summary": "Amazon'da fiyatı 500 TL ve altında olan ürünler arasından işinize yarayabilecek olanları sizler için seçtik.",
+   "link": "https://www.webtekno.com/hepsi-500-tl-alti-amazon-da-bu-haftanin-en-avantajli-urunleri-h231358.html",
+   "image": "https://imgrosetta.webtekno.com/file/705016/705016-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-29T11:28:19+00:00",
+   "url": "/haber/hepsi-500-tl-alti-amazon-da-bu-haftanin-en-avantajli-urunleri-80108ac8/"
+  },
   {
    "id": "7164ced6",
    "title": "ChatGPT limitleri yeniden sıfırlanıyor",
@@ -33,17 +187,6 @@
    "category": "gundem",
    "date": "2026-12-29T11:22:57+00:00",
    "url": "/haber/trt-2-yeni-yili-iki-ozel-konserle-karsiliyor-d0d770c4/"
-  },
-  {
-   "id": "9c98f3f5",
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
-   "summary": "Rojin Kabaiş soruşturmasında ailenin mezarın açılması talebi üzerine istenen bilimsel rapor tamamlandı. 8 sayfalık raporda, diatom testi için Rojin'in mezarının açılmasının zorunlu olduğu vurgulandı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-rojin-kabaisin-mezari-acilacak-mi-8-sayfalik-yeni-rapor-hazir-1757813",
-   "image": "https://images.ntv.com.tr/images/rojinkabaiş-485812.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T11:19:10+00:00",
-   "url": "/haber/rojin-kabais-in-mezari-acilacak-mi-8-sayfalik-yeni-rapor-hazir-9c98f3f5/"
   },
   {
    "id": "77d5aa5b",
@@ -167,15 +310,15 @@
    "url": "/haber/abd-nin-kuba-ya-saldiri-icin-gerekce-gosterdigi-silahlar-tartisma-konu-690dd1ca/"
   },
   {
-   "id": "5de3de97",
-   "title": "Japon hükümetinin dosya paylaşım sistemine siber saldırıda yaklaşık 61 bin veri sızdırılmış olabilir",
-   "summary": "Japonya'da hükümetin dosya paylaşım sistemine düzenlenen siber saldırıda, kamu çalışanları ve diğer kişilere ait yaklaşık 61 bin veri kaydının sızdırılmış olabileceği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir/4174474",
+   "id": "a181b2f5",
+   "title": "Japonya, Fransa, Polonya ve Güney Kore siber saldırıların hedefi oldu",
+   "summary": "Japonya'da hükümetin dosya paylaşım sistemi, Fransa'da bir mason kuruluşu, Polonya'da Krakow Belediyesi ile Güney Kore Adalet Bakanlığına ait bazı internet siteleri siber saldırıya uğradı.",
+   "link": "https://www.aa.com.tr/tr/dunya/japonya-fransa-polonya-ve-guney-kore-siber-saldirilarin-hedefi-oldu/4174474",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2026-12-29T10:37:03+00:00",
-   "url": "/haber/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-5de3de97/"
+   "url": "/haber/japonya-fransa-polonya-ve-guney-kore-siber-saldirilarin-hedefi-oldu-a181b2f5/"
   },
   {
    "id": "32cd63fb",
@@ -277,17 +420,6 @@
    "url": "/haber/bakan-ersoy-dan-anayasa-mahkemesi-baskani-ince-ye-hayirli-olsun-ziyare-cead0966/"
   },
   {
-   "id": "fb33e52b",
-   "title": "Cumhurbaşkanı Yardımcısı Yılmaz, Bahreyn'in Ankara Büyükelçisi Marzuk'u kabul etti",
-   "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Bahreyn'in Ankara Büyükelçisi Bessam Ahmed Ali Marzuk'u kabul etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bahreynin-ankara-buyukelcisi-marzuku-kabul-etti/4174457",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T10:05:42+00:00",
-   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-bahreyn-in-ankara-buyukelcisi-marzuk-u-fb33e52b/"
-  },
-  {
    "id": "a0a38f94",
    "title": "Yıkım facia getiriyordu. Esenyurt'taki bina neden çöktü, ihmal var mıydı?",
    "summary": "Esenyurt'ta kontrollü yıkımı yapılan 11 katlı bina, D-100 kara yoluna doğru yıkıldı. Uzmanlar, çökmenin nedeninin ihmal olduğunu iddia ederek yıkımın en üst kattan başlaması gerektiğini söyledi.",
@@ -297,17 +429,6 @@
    "category": "gundem",
    "date": "2026-12-29T10:03:50+00:00",
    "url": "/haber/yikim-facia-getiriyordu-esenyurt-taki-bina-neden-coktu-ihmal-var-miydi-a0a38f94/"
-  },
-  {
-   "id": "4d8fdea9",
-   "title": "Rolls-Royce uçuş saatlerini milyarlarca sterlinlik gelire dönüştürüyor",
-   "summary": "İngiliz motor üreticisi Rolls-Royce, hava yolu şirketlerine sunduğu uçuş saati bazlı hizmet modeliyle uçak motorlarının satışından sonra da kullanım süreleri boyunca gelir elde ediyor.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rolls-royce-ucus-saatlerini-milyarlarca-sterlinlik-gelire-donusturuyor/4174448",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T09:59:31+00:00",
-   "url": "/haber/rolls-royce-ucus-saatlerini-milyarlarca-sterlinlik-gelire-donusturuyor-4d8fdea9/"
   },
   {
    "id": "41a1ad7a",
@@ -321,15 +442,15 @@
    "url": "/haber/iphone-18-18e-ve-air-2-10-mart-ta-gelebilir-41a1ad7a/"
   },
   {
-   "id": "73608fa2",
-   "title": "FNSS'nin yapay zeka destekli iş güvenliği uygulaması GÖZCÜ'ye ödül",
-   "summary": "FNSS tarafından geliştirilen yapay zeka destekli iş güvenliği uygulaması GÖZCÜ, İSG AI Challenge yarışmasında ödül aldı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/fnssnin-yapay-zeka-destekli-is-guvenligi-uygulamasi-gozcuye-odul/4174437",
+   "id": "3a7e55a9",
+   "title": "Cumhurbaşkanı Erdoğan: Türkiye'nin potansiyelini küçümseyen kibir abidelerine en güzel cevabı KAAN'ımızla verdik",
+   "summary": "Cumhurbaşkanı Erdoğan, \"Bu vatanın evlatlarını hor gören, bu ülkenin potansiyelini küçümseyen kibir abidelerine en güzel cevabı KAAN'ımızla verdik. İnşallah bu motivasyonla çalışmaya devam edeceğiz\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-turkiyenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-cevabi-kaanimizla-verdik/4174440",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-29T09:53:21+00:00",
-   "url": "/haber/fnss-nin-yapay-zeka-destekli-is-guvenligi-uygulamasi-gozcu-ye-odul-73608fa2/"
+   "date": "2026-12-29T09:55:01+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-turkiye-nin-potansiyelini-kucumseyen-kibir-abide-3a7e55a9/"
   },
   {
    "id": "b66da6e8",
@@ -341,17 +462,6 @@
    "category": "gundem",
    "date": "2026-12-29T09:53:17+00:00",
    "url": "/haber/gida-uretiminde-yeni-standartlar-paketlere-nasil-yansiyacak-b66da6e8/"
-  },
-  {
-   "id": "da10d7ed",
-   "title": "KAAN'ın P1 prototipinin ilk uçuşunda kritik alt sistemlerde TAAC imzası",
-   "summary": "TAAC Havacılık Teknolojileri, milli muharip uçak KAAN'ın seri üretim konfigürasyonuna esas teşkil edecek P1 prototipinin ilk uçuşunda, geliştirdiği alt sistemlerle yer aldı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-p1-prototipinin-ilk-ucusunda-kritik-alt-sistemlerde-taac-imzasi/4174435",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T09:51:07+00:00",
-   "url": "/haber/kaan-in-p1-prototipinin-ilk-ucusunda-kritik-alt-sistemlerde-taac-imzas-da10d7ed/"
   },
   {
    "id": "1d0464e3",
@@ -728,17 +838,6 @@
    "url": "/haber/kar-ve-tipi-tir-soforlerine-zor-anlar-yasatti-8e0bb596/"
   },
   {
-   "id": "efe14d66",
-   "title": "Bebeğin ağzına emzik bantlamıştı. O hemşire görevden uzaklaştırıldı",
-   "summary": "Hatay'da bir hastanenin yoğun bakım ünitesinde tedavi gören 4 aylık bebeğin emziğini ağzına bantladığı iddia edilen hemşire görevden uzaklaştırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-bebegin-agzina-emzik-bantlamisti-o-hemsire-gorevden-uzaklastirildi-1757752",
-   "image": "https://images.ntv.com.tr/images/emziğibebeğinağzınabantladı-960414.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T07:35:18+00:00",
-   "url": "/haber/bebegin-agzina-emzik-bantlamisti-o-hemsire-gorevden-uzaklastirildi-efe14d66/"
-  },
-  {
    "id": "f84400eb",
    "title": "Maçkolik, alacaklarına karşılık olarak Mynet'i bünyesine katıyor",
    "summary": "Maçkolik şirketi hâkim ortağı Mediazz'dan olan alacağına karşılık Mynet platformunun hisselerinin tamamını bünyesine katmaya hazırlanıyor. Anlaşma yıl bitmeden tamamlanacak.",
@@ -803,17 +902,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T06:59:54+00:00",
    "url": "/haber/samsung-galaxy-s27-ultra-icin-kamera-odakli-yeni-olumsuz-iddialar-geld-40e67a46/"
-  },
-  {
-   "id": "efeefc50",
-   "title": "Kırmızı bültenle aranan deprem davası sanığı yakalandı",
-   "summary": "Kahramanmaraş merkezli deprem felaketinde Antakya'da yıkılan Nilüfer Apartmanı'na ilişkin davanın firari sanığı Irak'ta yakalanıp Türkiye'ye getirildi.",
-   "link": "https://www.ntv.com.tr/turkiye/kirmizi-bultenle-aranan-deprem-davasi-sanigi-yakalandi-1757753",
-   "image": "https://images.ntv.com.tr/images/ss-hatay-deprem-davası-firarisi-424176.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T06:57:11+00:00",
-   "url": "/haber/kirmizi-bultenle-aranan-deprem-davasi-sanigi-yakalandi-efeefc50/"
   },
   {
    "id": "61e21ca0",
@@ -882,17 +970,6 @@
    "url": "/haber/abd-nin-kuba-saldirisi-bundan-sonra-ne-olabilir-fbf671a2/"
   },
   {
-   "id": "414b49e3",
-   "title": "AirPods Pro 3 iPhone'un hafızasını doldurabilir",
-   "summary": "Hatalı bir yazılım kaydı, iPhone'un aynı AirPods yazılımını tekrar tekrar indirmesine yol açıyor. Bazı kullanıcılarda Sistem Verileri 130 GB'ı aştı.",
-   "link": "https://shiftdelete.net/airpods-pro-3-depolama-hatasi-iphone-sistem-verileri",
-   "image": "https://ares.shiftdelete.net/2026/07/kamerali-airpods-projesi-durduruldu-mu.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T06:24:37+00:00",
-   "url": "/haber/airpods-pro-3-iphone-un-hafizasini-doldurabilir-414b49e3/"
-  },
-  {
    "id": "e98367c8",
    "title": "OpenAI, Codex Cloud kapsamında iPhone uygulamalarının doğrudan iPhone üzerinde geliştirilmesine imkan tanımaya başladı",
    "summary": "OpenAI, Codex Cloud kapsamında iPhone uygulamalarının doğrudan iPhone üzerinde geliştirilip önizlenmesine imkan tanımaya başladı. Masaüstünde de çalışan bu altyapı sayesinde kullanıcılar artık yazılı ya da sesli olarak…",
@@ -948,28 +1025,6 @@
    "url": "/haber/istanbul-da-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-9856ec92/"
   },
   {
-   "id": "1f892528",
-   "title": "Güneş enerjisinde 2026'nın en önemli çalışmalarından biri Türk araştırmacıdan geldi",
-   "summary": "Tek katmanlı silikon hücrelerin fiziksel sınırlarına yaklaşıldığı bir dönemde, Türk araştırmacının da yer aldığı ekip üç katmanlı güneş hücrelerinde yeni bir dünya rekoruna imza attı.",
-   "link": "https://www.donanimhaber.com/turk-arastirmaci-imzali-gunes-hucresi-yuzde-30-u-gecti--214772",
-   "image": "https://www.donanimhaber.com/images/images/haber/214772/1200x675turk-arastirmaci-imzali-gunes-hucresi-yuzde-30-u-gecti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-28T21:20:00+00:00",
-   "url": "/haber/gunes-enerjisinde-2026-nin-en-onemli-calismalarindan-biri-turk-arastir-1f892528/"
-  },
-  {
-   "id": "a09a6ef5",
-   "title": "Anthropic mühendisinden tepki çeken açıklama: “Yapay zeka bazı durumlarda insan öldürebilmeli”",
-   "summary": "Anthropic mühendisi Michael Graczyk tartışmalı bir açıklamada bulunarak, Claude gib yapay zeka sistemlerinin belirli koşullarda insan öldürmesine izin verilmesi gerektiğini savundu.",
-   "link": "https://www.donanimhaber.com/anthropic-muhendisi-yapay-zekanin-insan-oldurme-yetkisini-savundu--214774",
-   "image": "https://www.donanimhaber.com/images/images/haber/214774/1200x675anthropic-muhendisi-yapay-zekanin-insan-oldurme-yetkisini-savundu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-28T20:59:00+00:00",
-   "url": "/haber/anthropic-muhendisinden-tepki-ceken-aciklama-yapay-zeka-bazi-durumlard-a09a6ef5/"
-  },
-  {
    "id": "9a76371b",
    "title": "Putin, Rus füzesinin Finlandiya hava sahasına girdiğini kabul etti",
    "summary": "Rusya Devlet Başkanı, Finlandiya Devlet Başkanı Alexander Stubb ile yaptığı telefon görüşmesinin ardından, sınır ihlalinin teknik bir hatadan kaynaklandığını iddia etti.",
@@ -1001,72 +1056,6 @@
    "category": "teknoloji",
    "date": "2026-12-28T15:00:30+00:00",
    "url": "/haber/galaxy-z-fold-9-un-samsung-notes-kodlarinda-onemli-bir-ipucu-bulundu-s-8067ef0e/"
-  },
-  {
-   "id": "f521ecf7",
-   "title": "Google, Gemini Modellerinin Şifre Kırmasını Önleyecek Güvenlik Kalkanını Duyurdu",
-   "summary": "Şirket, Gemini Carbon ve Gemini Neon modellerine şifre analizi kısıtlamaları getirirken kullanım politikasını da resmî olarak güncelliyor.",
-   "link": "https://www.webtekno.com/google-gemini-sifre-kirmasini-onleyecek-guvenlik-kalkani-h231325.html",
-   "image": "https://imgrosetta.webtekno.com/file/704935/704935-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-28T14:59:58+00:00",
-   "url": "/haber/google-gemini-modellerinin-sifre-kirmasini-onleyecek-guvenlik-kalkanin-f521ecf7/"
-  },
-  {
-   "id": "9e5d2a79",
-   "title": "İkinci Elde Fiyatı En Çok Artan ve Düşen Otomobiller Açıklandı",
-   "summary": "Türkiye pazarında 2026 yılı verilerine göre ikinci el araçların medyan satış fiyatı 1 milyon 499 bin TL seviyesine ulaştı.",
-   "link": "https://www.webtekno.com/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-h231322.html",
-   "image": "https://imgrosetta.webtekno.com/file/704914/704914-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-28T14:59:43+00:00",
-   "url": "/haber/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-aciklandi-9e5d2a79/"
-  },
-  {
-   "id": "3d754717",
-   "title": "WhatsApp’a İstediğiniz Fotoğraf ya da Videoyu Şıp Diye Bulmanızı Sağlayacak Özellik Geliyor",
-   "summary": "Android beta sürümünde test edilen yeni özellik, sohbetleri tek tek açma zorunluluğunu ortadan kaldırarak alınan tüm fotoğraf, video ve bağlantıları tek bir menüde listeliyor.",
-   "link": "https://www.webtekno.com/whatsapp-istediginiz-fotograf-video-bulmanizi-saglayacak-ozellik-h231292.html",
-   "image": "https://imgrosetta.webtekno.com/file/704770/704770-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-28T14:59:32+00:00",
-   "url": "/haber/whatsapp-a-istediginiz-fotograf-ya-da-videoyu-sip-diye-bulmanizi-sagla-3d754717/"
-  },
-  {
-   "id": "9bf45081",
-   "title": "Eksi 30 Derecede Isıtan Isı Pompası Nasıl Çalışır?",
-   "summary": "Isı pompası soğuk havada çalışır mı? EVI teknolojisi, R32 soğutucu akışkan ve enerji sınıflarıyla ısı pompalarının çalışma prensibini açıkladık.",
-   "link": "https://www.webtekno.com/eksi-30-derecede-bile-isitiyor-isi-pompalarinin-arkasindaki-teknoloji-h231286.html",
-   "image": "https://imgrosetta.webtekno.com/file/704761/704761-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-28T14:31:05+00:00",
-   "url": "/haber/eksi-30-derecede-isitan-isi-pompasi-nasil-calisir-9bf45081/"
-  },
-  {
-   "id": "932ea27b",
-   "title": "Dijipol Rehberi: Trafik Sigortası Neyi Karşılar, Neyi Karşılamaz?",
-   "summary": "Zorunlu trafik sigortası, çoğu sürücünün her yıl yenilediği ama içeriğini nadiren okuduğu bir poliçedir. Kaza sonrasında ilk akla gelen soru da genellikle aynıdır: Bu poliçe benim aracımın zararını da öder mi? Cevap,…",
-   "link": "https://www.webtekno.com/dijipol-rehberi-trafik-sigortasi-neyi-karsilar-neyi-karsilamaz-h231295.html",
-   "image": "https://imgrosetta.webtekno.com/file/704764/704764-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-28T13:50:33+00:00",
-   "url": "/haber/dijipol-rehberi-trafik-sigortasi-neyi-karsilar-neyi-karsilamaz-932ea27b/"
-  },
-  {
-   "id": "e014a671",
-   "title": "Samsung’a Siber Saldırı: 1.625 Kişisel Bilgi Kaydı Ele Geçirildi",
-   "summary": "Saldırganlar, yarı iletken biriminin harici iş ortağından ele geçirdikleri sertifikalarla Samsung bulutuna sızarak telefon numaraları ve bir hesap kimliğini indirdi.",
-   "link": "https://www.webtekno.com/samsung-siber-saldiri-h231277.html",
-   "image": "https://imgrosetta.webtekno.com/file/704749/704749-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-28T13:29:03+00:00",
-   "url": "/haber/samsung-a-siber-saldiri-1-625-kisisel-bilgi-kaydi-ele-gecirildi-e014a671/"
   },
   {
    "id": "d3a7efca",
@@ -1106,7 +1095,7 @@
    "title": "Yeni Parti'den fon raporu: 'Ekonomiye maliyeti en az 270 milyar dolar'",
    "summary": "Yeni Parti, fon krizinin Türkiye ekonomisine toplam maliyetinin en az 270 milyar dolar olduğunu açıkladı.",
    "link": "https://www.bbc.com/turkce/articles/cqvggej6vmlro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eff5/live/2c7a5ed0-0379-11f2-bee4-d9097f1e3b0d.png",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c55f/live/4a361e50-037e-11f2-bee4-d9097f1e3b0d.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-28T11:09:41+00:00",
@@ -1265,6 +1254,17 @@
    "category": "gundem",
    "date": "2026-12-26T08:11:34+00:00",
    "url": "/haber/amazon-ormanlari-nda-izole-bir-kabile-disariyla-temas-kurdu-simdi-ne-y-9e945841/"
+  },
+  {
+   "id": "a9ff1ed6",
+   "title": "Üsküdar'da Gazze yararına \"Üsküdar'dan Gazze'ye Kardeşlik Eli\" kermesi düzenlendi",
+   "summary": "Üsküdar Belediyesi ile sivil toplum kuruluşlarının işbirliğinde, Gazze'deki ihtiyaç sahiplerine destek olmak amacıyla \"Üsküdar'dan Gazze'ye Kardeşlik Eli\" kermesi düzenlendi.",
+   "link": "https://www.aa.com.tr/tr/gundem/uskudarda-gazze-yararina-uskudardan-gazzeye-kardeslik-eli-kermesi-duzenlendi/4171122",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-25T14:23:28+00:00",
+   "url": "/haber/uskudar-da-gazze-yararina-uskudar-dan-gazze-ye-kardeslik-eli-kermesi-d-a9ff1ed6/"
   }
  ]
 }
