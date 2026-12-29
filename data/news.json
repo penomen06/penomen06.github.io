@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:01:16.935317+00:00",
+ "updated": "2026-12-29T23:31:14.768588+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-29T23:00:00+00:00",
+   "date": "2026-12-29T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
+  },
+  {
+   "id": "0f2287e7",
+   "title": "Analistler Tesla rekorunu sınırda görüyor",
+   "summary": "Tesla'nın derlediği 28 analistin ortalama tahmini 2026 teslimatlarını 2023 rekorunun hemen altına koyuyor. Medyan tahmin ise rekorun kırılacağına işaret ediyor.",
+   "link": "https://shiftdelete.net/tesla-teslimat-beklentisi-analist-konsensusu-2026",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/tesla-model-y-yolda-kapak-3012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T23:21:19+00:00",
+   "url": "/haber/analistler-tesla-rekorunu-sinirda-goruyor-0f2287e7/"
+  },
+  {
+   "id": "255e9c27",
+   "title": "ABD'de bomba ihbarı yapılan yolcu uçağı New York'taki havalimanına indi",
+   "summary": "ABD'de Frontier Airlines'a ait yolcu uçağı, bomba ihbarı üzerine New York'taki havalimanına güvenli şekilde iniş yaptı.",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-bomba-ihbari-yapilan-yolcu-ucagi-new-yorktaki-havalimanina-indi/4175151",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T23:18:20+00:00",
+   "url": "/haber/abd-de-bomba-ihbari-yapilan-yolcu-ucagi-new-york-taki-havalimanina-ind-255e9c27/"
   },
   {
    "id": "eb99a419",
@@ -20,7 +42,7 @@
    "image": "https://images.ntv.com.tr/images/thumbs_b_c_e3673368ef73ca6c36022e5463b340d2-157209.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-29T22:54:18+00:00",
+   "date": "2026-12-29T23:08:55+00:00",
    "url": "/haber/saglik-bakanligi-na-29-bin-personel-alinacak-eb99a419/"
   },
   {
@@ -145,6 +167,17 @@
    "url": "/haber/google-icin-felaket-olabilir-gemini-4-modellerinin-kaynak-kodlari-cali-9814ec45/"
   },
   {
+   "id": "23f110bf",
+   "title": "Çocuk katliamları nedeniyle İsrail'in UNICEF İcra Kurulu üyeliğine Filistin'den tepki",
+   "summary": "Filistinli insan hakları savunucuları, uluslararası topluma İsrail'in Birleşmiş Milletler Çocuklara Yardım Fonu (UNICEF) İcra Kurulu üyeliğini reddederek Filistinli çocuklara karşı işlediği suçlardan dolayı hesap sorma…",
+   "link": "https://www.aa.com.tr/tr/dunya/cocuk-katliamlari-nedeniyle-israilin-unicef-icra-kurulu-uyeligine-filistinden-tepki/4175125",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T21:21:51+00:00",
+   "url": "/haber/cocuk-katliamlari-nedeniyle-israil-in-unicef-icra-kurulu-uyeligine-fil-23f110bf/"
+  },
+  {
    "id": "006e08cf",
    "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
    "summary": "Yılbaşında İstanbul, Ankara ve İzmir'de bazı raylı sistem hatlarında ulaşım ücretsiz olacak.",
@@ -264,28 +297,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T20:42:39+00:00",
    "url": "/haber/honor-win-3-genis-ekran-ve-fanla-gelebilir-ab1aa8dc/"
-  },
-  {
-   "id": "6b2e63c2",
-   "title": "Eyüpspor'da sportif direktörlüğe Zafer Turan getirildi",
-   "summary": "Trendyol Süper Lig ekibi Eyüpspor'da sportif direktörlük görevine Zafer Turan getirildi.",
-   "link": "https://www.aa.com.tr/tr/spor/eyupsporda-sportif-direktorluge-zafer-turan-getirildi/4175088",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T20:36:55+00:00",
-   "url": "/haber/eyupspor-da-sportif-direktorluge-zafer-turan-getirildi-6b2e63c2/"
-  },
-  {
-   "id": "e890c74c",
-   "title": "Fenerbahçe Tarfin, Yunanistan temsilcisi Panathinaikos'u 76-72 yendi",
-   "summary": "Basketbol Avrupa Ligi'nin 20. haftasında Fenerbahçe Tarfin, sahasında Yunanistan temsilcisi Panathinaikos AKTOR'u 76-72 yendi.",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T20:31:29+00:00",
-   "url": "/haber/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikos-u-76-72-yendi-e890c74c/"
   },
   {
    "id": "2453ae26",
@@ -792,17 +803,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T15:03:30+00:00",
    "url": "/haber/fiat-uygun-fiyatli-yeni-elektrikli-sehir-otomobilini-tanitmaya-hazirla-4ff7c55a/"
-  },
-  {
-   "id": "98e3777a",
-   "title": "Honor X9e Pro'yu sokakta yere attık",
-   "summary": "Honor X9e Pro'yu yoldan geçenlere asfalta attırdık, telefon hasar görmeden çalışmaya devam etti. 11.000 mAh bataryasını, 10.000 nit ekranını, kameralarını ve Türkiye fiyatını inceledik.",
-   "link": "https://shiftdelete.net/honor-x9e-pro-inceleme-dayaniklilik-batarya-testi",
-   "image": "https://shiftdelete.net/static/img/content/26-12/29/a8ab45b5-d5b3-49d1-b60e-6419b0a9f64f.jpeg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T15:00:00+00:00",
-   "url": "/haber/honor-x9e-pro-yu-sokakta-yere-attik-98e3777a/"
   },
   {
    "id": "3f0fe1f4",
