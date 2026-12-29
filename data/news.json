@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-29T10:01:12.949337+00:00",
+ "updated": "2026-12-29T10:31:17.452784+00:00",
  "items": [
+  {
+   "id": "b23695a3",
+   "title": "DeepSeek ve Qwen'i sollayan Ling-3.3-Flash ücretsiz yayınlandı: 560 milyar parametreye sahip",
+   "summary": "560 milyar parametreye sahip Ling-3.3-Flash, açık ağırlıklı yapay zekâ modelleri arasında üst sıralara yerleşti. Çok modlu model 1 milyon tokenlık bağlam penceresi sunuyor.",
+   "link": "https://www.donanimhaber.com/deepseek-ve-qwen-i-gecen-ling-3-3-flash-ucretsiz-indirmeye-acildi--214787",
+   "image": "https://www.donanimhaber.com/images/images/haber/214787/1200x675deepseek-ve-qwen-i-gecen-ling-3-3-flash-ucretsiz-indirmeye-acildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T10:29:00+00:00",
+   "url": "/haber/deepseek-ve-qwen-i-sollayan-ling-3-3-flash-ucretsiz-yayinlandi-560-mil-b23695a3/"
+  },
+  {
+   "id": "6fc4c307",
+   "title": "Türkiye'de elektrikli araç sayısı 520 bini aştı",
+   "summary": "Şarj noktası sayısı da 50.694'e çıktı. Kasımda 3,3 milyondan fazla şarj işlemi yapıldı ve tüketim bir yılda yüzde 79,6 arttı.",
+   "link": "https://shiftdelete.net/elektrikli-arac-ve-sarj-noktasi-sayisi-kasim-2026",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/trugo-hizli-sarj-istasyonu-togg-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T10:16:32+00:00",
+   "url": "/haber/turkiye-de-elektrikli-arac-sayisi-520-bini-asti-6fc4c307/"
+  },
+  {
+   "id": "d01486a1",
+   "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Türkiye'nin Suriye politikasını anlattı ve ülkenin toprak bütünlüğüne vurgu yaparak İsrail'in saldırılarına tepki gösterdi.",
+   "link": "https://www.ntv.com.tr/turkiye/iletisim-baskani-durandan-suriye-mesaji-suriyenin-geleceginde-teror-orgutlerine-yer-yok-1757811",
+   "image": "https://images.ntv.com.tr/images/Ekrangörüntüsü2026-12-29130552-875864.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T10:11:53+00:00",
+   "url": "/haber/iletisim-baskani-duran-dan-suriye-mesaji-suriye-nin-geleceginde-teror-d01486a1/"
+  },
+  {
+   "id": "ebb1a902",
+   "title": "Windows 11, Windows XP döneminden kalma işlemcilerde çalıştırıldı",
+   "summary": "Windows 11, 2004 yılında çıkan tek çekirdekli AMD Athlon 64 işlemcide çalıştırıldı. Geliştiriciler, Microsoft'un işlemci gereksinimlerini aşarak eski bilgisayarlara destek sağladı.",
+   "link": "https://www.donanimhaber.com/23-yillik-islemcide-windows-11-calistirildi-peki-nasil--214786",
+   "image": "https://www.donanimhaber.com/images/images/haber/214786/1200x67523-yillik-islemcide-windows-11-calistirildi-peki-nasil.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T10:08:00+00:00",
+   "url": "/haber/windows-11-windows-xp-doneminden-kalma-islemcilerde-calistirildi-ebb1a902/"
+  },
+  {
+   "id": "cead0966",
+   "title": "Bakan Ersoy'dan Anayasa Mahkemesi Başkanı İnce'ye hayırlı olsun ziyareti",
+   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Anayasa Mahkemesi Başkanlığı görevine seçilen Muhterem İnce’ye hayırlı olsun ziyaretinde bulundu.",
+   "link": "https://www.ntv.com.tr/turkiye/bakan-ersoydan-anayasa-mahkemesi-baskani-inceye-hayirli-olsun-ziyareti-1757807",
+   "image": "https://images.ntv.com.tr/images/01-KÜLTÜRVETURİZMBAKANIMEHMETNURİERSOY-495697.jpeg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T10:05:49+00:00",
+   "url": "/haber/bakan-ersoy-dan-anayasa-mahkemesi-baskani-ince-ye-hayirli-olsun-ziyare-cead0966/"
+  },
+  {
+   "id": "fb33e52b",
+   "title": "Cumhurbaşkanı Yardımcısı Yılmaz, Bahreyn'in Ankara Büyükelçisi Marzuk'u kabul etti",
+   "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, Bahreyn'in Ankara Büyükelçisi Bessam Ahmed Ali Marzuk'u kabul etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmaz-bahreynin-ankara-buyukelcisi-marzuku-kabul-etti/4174457",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T10:05:42+00:00",
+   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-bahreyn-in-ankara-buyukelcisi-marzuk-u-fb33e52b/"
+  },
+  {
+   "id": "a0a38f94",
+   "title": "Yıkım facia getiriyordu. Esenyurt'taki bina neden çöktü, ihmal var mıydı?",
+   "summary": "Esenyurt'ta kontrollü yıkımı yapılan 11 katlı bina, D-100 kara yoluna doğru yıkıldı. Uzmanlar, çökmenin nedeninin ihmal olduğunu iddia ederek yıkımın en üst kattan başlaması gerektiğini söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-yikim-facia-getiriyordu-esenyurttaki-bina-neden-coktu-ihmal-var-miydi-1757801",
+   "image": "https://images.ntv.com.tr/images/esenyurt-137655.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T10:03:50+00:00",
+   "url": "/haber/yikim-facia-getiriyordu-esenyurt-taki-bina-neden-coktu-ihmal-var-miydi-a0a38f94/"
+  },
+  {
+   "id": "0580235a",
+   "title": "Kadıköy'de ağaç şantiyedeki konteynerlerin üzerine devrildi. Bir işçi yaralandı",
+   "summary": "İstanbul Kadıköy'de şantiyenin bahçesindeki bir ağacın konteynerlerin üzerine devrilmesi sonucu bir işçi yaralandı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-kadikoyde-agac-santiyedeki-konteynerlerin-uzerine-devrildi-bir-isci-yaralandi-1757809",
+   "image": "https://images.ntv.com.tr/dha/ISTANBUL--KADIKOYDE-AGAC-SANTIYEDEKI-KO_1683235_500486-632904.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T10:02:06+00:00",
+   "url": "/haber/kadikoy-de-agac-santiyedeki-konteynerlerin-uzerine-devrildi-bir-isci-y-0580235a/"
+  },
+  {
+   "id": "4d8fdea9",
+   "title": "Rolls-Royce uçuş saatlerini milyarlarca sterlinlik gelire dönüştürüyor",
+   "summary": "İngiliz motor üreticisi Rolls-Royce, hava yolu şirketlerine sunduğu uçuş saati bazlı hizmet modeliyle uçak motorlarının satışından sonra da kullanım süreleri boyunca gelir elde ediyor.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rolls-royce-ucus-saatlerini-milyarlarca-sterlinlik-gelire-donusturuyor/4174448",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T09:59:31+00:00",
+   "url": "/haber/rolls-royce-ucus-saatlerini-milyarlarca-sterlinlik-gelire-donusturuyor-4d8fdea9/"
+  },
   {
    "id": "41a1ad7a",
    "title": "iPhone 18, 18e ve Air 2 10 Mart'ta gelebilir",
@@ -44,17 +143,6 @@
    "category": "gundem",
    "date": "2026-12-29T09:50:59+00:00",
    "url": "/haber/genclerbirligi-altyapisinda-yetisen-arda-guler-i-tebrik-etti-e465a4d3/"
-  },
-  {
-   "id": "a0a38f94",
-   "title": "Yıkım facia getiriyordu. Esenyurt'taki bina neden çöktü, ihmal var mıydı?",
-   "summary": "Esenyurt'ta kontrollü yıkımı yapılan 11 katlı bina, D-100 kara yoluna doğru yıkıldı. Uzmanlar, çökmenin nedeninin ihmal olduğunu iddia ederek yıkımın en üst kattan başlaması gerektiğini söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yikim-facia-getiriyordu-esenyurttaki-bina-neden-coktu-ihmal-var-miydi-1757801",
-   "image": "https://images.ntv.com.tr/images/esenyurt-137655.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T09:49:42+00:00",
-   "url": "/haber/yikim-facia-getiriyordu-esenyurt-taki-bina-neden-coktu-ihmal-var-miydi-a0a38f94/"
   },
   {
    "id": "03b61f9a",
@@ -105,7 +193,7 @@
    "title": "Akaryakıtta ÖTV artışı uygulanmayacak",
    "summary": "Hazine ve Maliye Bakanlığı tarafından ocak ayı başında son 6 aylık yurt içi üretici fiyat endeksi artışı oranında otomatik olarak güncellenmesi öngörülen akaryakıt ÖTV'sinin artırılmaması planlanıyor.",
    "link": "https://www.trthaber.com/haber/ekonomi/akaryakitta-otv-artisi-uygulanmayacak-968266.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1474000/benzin-akaryakit-1475191.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-29T09:38:00+00:00",
@@ -242,17 +330,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T09:10:00+00:00",
    "url": "/haber/oyun-icin-ekran-karti-secerken-nelere-bakilir-5d33f6a7/"
-  },
-  {
-   "id": "1b390eed",
-   "title": "Arabuluculukta 2027 ücret tarifesi belirlendi",
-   "summary": "Özel hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesi için 2027'de yapılacak ödemeye ilişkin asgari ücret tarifesi belli oldu.",
-   "link": "https://www.aa.com.tr/tr/gundem/arabuluculukta-2027-ucret-tarifesi-belirlendi/4174384",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T09:08:11+00:00",
-   "url": "/haber/arabuluculukta-2027-ucret-tarifesi-belirlendi-1b390eed/"
   },
   {
    "id": "95e6a21c",
@@ -407,17 +484,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T08:19:18+00:00",
    "url": "/haber/apple-surpriz-kutu-satacak-hangi-rengin-cikacagi-belli-degil-a8c725ba/"
-  },
-  {
-   "id": "a44d011c",
-   "title": "Havalimanlarında görev yapan \"ramp ekipleri\" uçakları karşılayarak bir sonraki sefere hazırlıyor",
-   "summary": "Havalimanlarında uçakları karşılayan, bagaj ve kargoları yükleyen, uçuş öncesi yer hizmetlerini yürüten ramp çalışanları, uçakların yeni seferlerine hazırlanmasında görev alıyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/havalimanlarinda-gorev-yapan-ramp-ekipleri-ucaklari-karsilayarak-bir-sonraki-sefere-hazirliyor/4174292",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T08:16:19+00:00",
-   "url": "/haber/havalimanlarinda-gorev-yapan-ramp-ekipleri-ucaklari-karsilayarak-bir-s-a44d011c/"
   },
   {
    "id": "58540472",
@@ -772,17 +838,6 @@
    "url": "/haber/hem-vatandasin-hem-polisin-guvenligi-icin-ekipler-yeni-nesil-yaka-kame-d3a8cbfe/"
   },
   {
-   "id": "c645fb40",
-   "title": "Başvurusu reddedilmişti: Mahkemeden yeşil pasaport kararı",
-   "summary": "Akdeniz Üniversitesi'nde görevli bir araştırma görevlisinin yeşil pasaport başvurusunun uygun kadro bulunmadığı gerekçesiyle reddedilmesi yargıya taşındı. Mahkeme dikkat çeken bir karara imza attı.",
-   "link": "https://www.ntv.com.tr/turkiye/basvurusu-reddedilmisti-mahkemeden-yesil-pasaport-karari-1757723",
-   "image": "https://images.ntv.com.tr/images/yeşilpasaport-421132.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T06:06:53+00:00",
-   "url": "/haber/basvurusu-reddedilmisti-mahkemeden-yesil-pasaport-karari-c645fb40/"
-  },
-  {
    "id": "82450d14",
    "title": "Bir yıl kullanılmayan telefonlar kapanabilir",
    "summary": "Mobil şebekeden kesintisiz bir yıl sinyal almayan telefonların IMEI numarası siyah listeye alınıyor. Ancak 1 Ocak'ta toplu kapatma yok; süre her cihaz için ayrı işliyor.",
@@ -814,28 +869,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T06:00:00+00:00",
    "url": "/haber/abd-cinli-bellek-ureticisi-cxmt-ye-yonelik-yasagi-kaldirdi-633067d5/"
-  },
-  {
-   "id": "f78df682",
-   "title": "İlçe nüfus müdürlüklerinde ehliyet-pasaport kuyruğu. İşte kalem kalem yeni fiyatlar",
-   "summary": "Yeni yılda pasaport ve ehliyet ücreti ile harç, defter bedelleri artacak. Yüzde 27,83'lük artıştan etkilenmek isteyemeyen vatandaşlar, ilçe nüfus müdürlüklerinde yoğunluk oluşturdu.",
-   "link": "https://www.ntv.com.tr/turkiye/ilce-nufus-mudurluklerinde-ehliyet-pasaport-kuyrugu-iste-kalem-kalem-yeni-fiyatlar-1757718",
-   "image": "https://images.ntv.com.tr/images/pasaport-969234.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T05:52:32+00:00",
-   "url": "/haber/ilce-nufus-mudurluklerinde-ehliyet-pasaport-kuyrugu-iste-kalem-kalem-y-f78df682/"
-  },
-  {
-   "id": "e8552fcc",
-   "title": "Son dakika Adıyaman'da deprem mi oldu? Az önce deprem Adıyaman'da nerede oldu? Adıyaman deprem Kandilli ve AFAD son depremler listesi 29 Aralık 2026",
-   "summary": "Son dakika Adıyaman deprem haberleri.. Adıyaman'da deprem mi oldu? Az önce deprem Adıyaman'da nerede oldu? Adıyaman Kandilli ve AFAD son depremler.. 29 Aralık 2026 Adıyaman deprem son dakika haberleri haberin…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-adiyamanda-deprem-mi-oldu-az-once-deprem-adiyamanda-nerede-oldu-adiyaman-deprem-kandilli-ve-afad-son-depremler-listesi-29-aralik-2026-1757721",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T05:50:00+00:00",
-   "url": "/haber/son-dakika-adiyaman-da-deprem-mi-oldu-az-once-deprem-adiyaman-da-nered-e8552fcc/"
   },
   {
    "id": "d58ddd41",
@@ -880,17 +913,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T04:39:18+00:00",
    "url": "/haber/xiaomi-18-kuresel-pazara-cikmayabilir-c084a91c/"
-  },
-  {
-   "id": "1d20c215",
-   "title": "GTA 6'daki Boobie karakteri için dava açıldı",
-   "summary": "Aktör George Anthony Richardson, GTA 6'daki Boobie Ike karakterinin yüzünü taşıdığını öne sürerek Rockstar ve Take-Two'yu mahkemeye verdi. Jenerikte karakterin oyuncusu Mike Forbs görünüyor.",
-   "link": "https://shiftdelete.net/gta-6-boobie-ike-rockstar-dava",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/gta-6-boobie-ike-kapak-2912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T04:14:25+00:00",
-   "url": "/haber/gta-6-daki-boobie-karakteri-icin-dava-acildi-1d20c215/"
   },
   {
    "id": "1f892528",
@@ -946,28 +968,6 @@
    "category": "teknoloji",
    "date": "2026-12-28T20:22:51+00:00",
    "url": "/haber/tesla-fsd-orta-dogu-ya-geliyor-ilk-ulke-suudi-arabistan-olacak-09cef2ef/"
-  },
-  {
-   "id": "adc59409",
-   "title": "PlayStation 6 beklenenden ucuz olabilir: İşte nedeni",
-   "summary": "Sony'nin PlayStation 6'yı daha uygun fiyatla sunmak için konsolu başlangıçta sübvanse edebileceği öne sürüldü. Amaç, mevcut PlayStation kullanıcılarını ekosistemde tutmak.",
-   "link": "https://www.donanimhaber.com/playstation-6-beklenenden-ucuz-olabilir-iste-nedeni--214759",
-   "image": "https://www.donanimhaber.com/images/images/haber/214759/1200x675playstation-6-beklenenden-ucuz-olabilir-iste-nedeni.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-28T19:54:00+00:00",
-   "url": "/haber/playstation-6-beklenenden-ucuz-olabilir-iste-nedeni-adc59409/"
-  },
-  {
-   "id": "5395c10d",
-   "title": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
-   "summary": "Nvidia CEO'su Jensen Huang, şirketin fiziksel yapay zekâdan robotik teknolojilerine kadar farklı alanlarda öncü modeller geliştireceğini açıkladı. Şirket ayrıca AI çiplerini kiralamayı planlıyor.",
-   "link": "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
-   "image": "https://www.donanimhaber.com/images/images/haber/214769/1200x675nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-28T19:32:00+00:00",
-   "url": "/haber/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor-5395c10d/"
   },
   {
    "id": "8067ef0e",
