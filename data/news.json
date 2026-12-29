@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:01:20.492979+00:00",
+ "updated": "2026-12-29T21:31:05.312035+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,13 +9,79 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-29T21:00:00+00:00",
+   "date": "2026-12-29T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
+  },
+  {
+   "id": "006e08cf",
+   "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
+   "summary": "Yılbaşında İstanbul, Ankara ve İzmir'de bazı raylı sistem hatlarında ulaşım ücretsiz olacak.",
+   "link": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+   "image": "https://images.ntv.com.tr/images/marmaray-711978.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T21:16:53+00:00",
+   "url": "/haber/1-ocak-ta-marmaray-izban-ve-baskentray-ucretsiz-olacak-006e08cf/"
+  },
+  {
+   "id": "3793d428",
+   "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+   "summary": "Sağlık Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere 29 bin 61 sözleşmeli personel alınmasına ilişkin ilan Resmi Gazete'de yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-29-bin-61-personel-alacak/4175121",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T21:13:27+00:00",
+   "url": "/haber/saglik-bakanligi-29-bin-61-personel-alacak-3793d428/"
+  },
+  {
+   "id": "afd32b18",
+   "title": "İletişim Başkanı Duran: Terörsüz Türkiye hedefinden önemli aşamalar kaydedildi",
+   "summary": "İletişim Başkanı Burhanettin Duran, Terörsüz Türkiye ve Terörsüz Bölge hedeflerinde önemli aşamalar kaydedildiğini belirterek, \"Ümit ediyorum ki 2027'de çok önemli gelişmeler yaşanacak\" dedi.",
+   "link": "https://www.ntv.com.tr/turkiye/iletisim-baskani-duran-terorsuz-turkiye-hedefinden-onemli-asamalar-kaydedildi-1757863",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_84f5cdffa72cd42953db540ad5a431d9-583699.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T21:12:26+00:00",
+   "url": "/haber/iletisim-baskani-duran-terorsuz-turkiye-hedefinden-onemli-asamalar-kay-afd32b18/"
+  },
+  {
+   "id": "a5cc81e6",
+   "title": "İngiltere'de 2027'de 65 yaş üzeri nüfusun 18 yaş altı nüfusu geçmesi bekleniyor",
+   "summary": "İngiltere'de 2027'de 65 yaş üzeri nüfusun 18 yaş altı nüfusu geçeceği, 65 yaş üzeri grubun tüm yetişkin nüfusun üçte birini oluşturacağı tahmin ediliyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/ingilterede-2027de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-bekleniyor/4175118",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T21:12:10+00:00",
+   "url": "/haber/ingiltere-de-2027-de-65-yas-uzeri-nufusun-18-yas-alti-nufusu-gecmesi-b-a5cc81e6/"
+  },
+  {
+   "id": "89e8b64d",
+   "title": "Milli Eğitim Bakanı Tekin: İmam hatip okullarını devam ettiren nesil olacağız",
+   "summary": "Milli Eğitim Bakanı Yusuf Tekin, \"Sayın Cumhurbaşkanımız imam hatip okullarının üçüncü kurucusu olmuştur ve inşallah bizler de onu devam ettiren nesil olacağız.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-imam-hatip-okullarini-devam-ettiren-nesil-olacagiz/4175116",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T21:06:42+00:00",
+   "url": "/haber/milli-egitim-bakani-tekin-imam-hatip-okullarini-devam-ettiren-nesil-ol-89e8b64d/"
+  },
+  {
+   "id": "4a1c1b83",
+   "title": "Husiler: Suudi Arabistan'ın çeşitli bölgelerinde 4 farklı noktayı hedef aldık",
+   "summary": "Yemen'deki Husiler, Suudi Arabistan'da enerji tesisleri ve bir havalimanının da aralarında bulunduğu 4 noktaya yönelik saldırı düzenlediklerini iddia etti.",
+   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-cesitli-bolgelerinde-4-farkli-noktayi-hedef-aldik/4175114",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T21:04:03+00:00",
+   "url": "/haber/husiler-suudi-arabistan-in-cesitli-bolgelerinde-4-farkli-noktayi-hedef-4a1c1b83/"
   },
   {
    "id": "0f589944",
    "title": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanı Duran, \"Gerek Rusya-Ukrayna arasındaki savaşta gerek ABD-İran-İsrail arasındaki savaşta Türkiye fikir üreten, inisiyatiflerin oluşmasına katkı veren, barışı önceleyen kurucu bir…",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"Gerek Rusya-Ukrayna arasındaki savaşta gerek ABD-İran-İsrail arasındaki savaşta Türkiye inisiyatiflerin oluşmasına katkı veren, barışı önceleyen kurucu bir konumda.\"…",
    "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
@@ -37,7 +103,7 @@
   {
    "id": "680ccdcf",
    "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
-   "summary": "Sivas'ın Zara ilçesinde olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.",
+   "summary": "Sivas'ın Zara ilçesinde olumsuz hava koşulları nedeniyle bugün eğitime ara verildi.",
    "link": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
@@ -255,17 +321,6 @@
    "url": "/haber/turk-telekom-london-lions-i-farkli-maglup-etti-41cfbb3f/"
   },
   {
-   "id": "6f397685",
-   "title": "Rap sanatçısı Ceza, Filistin için \"Mahcup\" şarkısını hazırladı",
-   "summary": "Türkçe rap müziğin öncü isimlerinden Ceza, Filistin'de yaşananlara dikkati çekmek amacıyla \"Mahcup\" adlı yeni bir şarkı hazırladı.",
-   "link": "https://www.aa.com.tr/tr/kultur/rap-sanatcisi-ceza-filistin-icin-mahcup-sarkisini-hazirladi/4175041",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T18:57:59+00:00",
-   "url": "/haber/rap-sanatcisi-ceza-filistin-icin-mahcup-sarkisini-hazirladi-6f397685/"
-  },
-  {
    "id": "44b89489",
    "title": "NBA All-Star oylamasında ilk sonuçlar açıklandı",
    "summary": "Amerikan Basketbol Ligi'nde (NBA) 2026-27 sezonu All-Star maçı için devam eden taraftar oylamasının ilk sonuçları açıklandı.",
@@ -299,17 +354,6 @@
    "url": "/haber/volkswagen-id-up-ilk-kez-goruntulenmis-olabilir-9a980948/"
   },
   {
-   "id": "07518860",
-   "title": "Hollandalı Bianca, Manavgat'ta Müslüman olup Zeynep ismini aldı",
-   "summary": "Antalya'nın Manavgat ilçesinde 11 yıldır yaşayan Hollanda uyruklu Bianca Viveen, düzenlenen ihtida merasimiyle Müslüman olarak Zeynep ismini aldı.",
-   "link": "https://www.aa.com.tr/tr/gundem/hollandali-bianca-manavgatta-musluman-olup-zeynep-ismini-aldi/4175029",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T18:36:09+00:00",
-   "url": "/haber/hollandali-bianca-manavgat-ta-musluman-olup-zeynep-ismini-aldi-07518860/"
-  },
-  {
    "id": "ca8ea51c",
    "title": "Dans edip şarkı söyleyebilen “android” robot NORA tanıtıldı",
    "summary": "AgiBot, bale yapabilen, şarkı söyleyen ve insanlarla etkileşim kurabilen android robotu NORA'yı tanıttı. Robot, gerçekçi yüz ifadeleri ve gelişmiş hareket kabiliyetiyle öne çıkıyor.",
@@ -319,17 +363,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T18:35:00+00:00",
    "url": "/haber/dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi-ca8ea51c/"
-  },
-  {
-   "id": "edb0a942",
-   "title": "Lübnan'da Hizbullah destekçileri Beyrut'taki bazı yolları trafiğe kapatarak protestolarını sürdürdü",
-   "summary": "Lübnan'da hükümetin Hizbullah'a ait patlayıcılara ilişkin dosyayı Adalet Konseyine sevk etme kararını protesto eden Hizbullah destekçileri, başkent Beyrut'ta bazı yolları yeniden trafiğe kapattı.",
-   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcileri-beyruttaki-bazi-yollari-trafige-kapatarak-protestolarini-surdurdu/4175025",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T18:31:48+00:00",
-   "url": "/haber/lubnan-da-hizbullah-destekcileri-beyrut-taki-bazi-yollari-trafige-kapa-edb0a942/"
   },
   {
    "id": "8029ca8e",
@@ -363,17 +396,6 @@
    "category": "gundem",
    "date": "2026-12-29T18:10:32+00:00",
    "url": "/haber/yolda-kalan-minibusu-iterken-iki-bacagi-koptu-cecf1fea/"
-  },
-  {
-   "id": "d78c2c2c",
-   "title": "Almanya'da AfD'nin önergesiyle Müslümanların cuma namazı kıldığı salonun kullanımı yasaklandı",
-   "summary": "Almanya'nın Brandenburg eyaletindeki Velten kentinde, yaklaşık 40 Müslümanın cuma namazı kılmak ve dini eğitim almak için kullandığı belediyeye ait salonun dini amaçlarla kullanılması yasaklandı.",
-   "link": "https://www.aa.com.tr/tr/dunya/almanyada-afdnin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salonun-kullanimi-yasaklandi/4175007",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T18:04:03+00:00",
-   "url": "/haber/almanya-da-afd-nin-onergesiyle-muslumanlarin-cuma-namazi-kildigi-salon-d78c2c2c/"
   },
   {
    "id": "541bb365",
@@ -992,17 +1014,6 @@
    "url": "/haber/tutuklu-gazeteci-selahattin-gunday-in-avukatlari-ikinci-kez-aym-ye-bas-7c71ea2a/"
   },
   {
-   "id": "9c98f3f5",
-   "title": "Rojin Kabaiş'in mezarı açılacak mı? 8 sayfalık yeni rapor hazır",
-   "summary": "Rojin Kabaiş soruşturmasında ailenin mezarın açılması talebi üzerine istenen bilimsel rapor tamamlandı. 8 sayfalık raporda, diatom testi için Rojin'in mezarının açılmasının zorunlu olduğu vurgulandı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-rojin-kabaisin-mezari-acilacak-mi-8-sayfalik-yeni-rapor-hazir-1757813",
-   "image": "https://images.ntv.com.tr/images/rojinkabaiş-485812.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T11:44:39+00:00",
-   "url": "/haber/rojin-kabais-in-mezari-acilacak-mi-8-sayfalik-yeni-rapor-hazir-9c98f3f5/"
-  },
-  {
    "id": "ea2bc0d7",
    "title": "Cumhurbaşkanı Erdoğan: Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık",
    "summary": "Cumhurbaşkanı Erdoğan, 2026 TÜBA ve TÜBİTAK Bilim Ödülleri Töreni'nde konuştu. Cumhurbaşkanı Erdoğan, \"Türkiye'ye çok nitelikli, çok şahsiyetli ufuk ve vizyon sahibi güçlü bir nesil kazandırdık. Savunmadan siber…",
@@ -1012,17 +1023,6 @@
    "category": "gundem",
    "date": "2026-12-29T11:35:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-turkiye-ye-cok-nitelikli-cok-sahsiyetli-ufuk-ve-ea2bc0d7/"
-  },
-  {
-   "id": "b2dd24e2",
-   "title": "KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı personel alımı tercihleri nasıl yapılır?",
-   "summary": "Sağlık sektöründe görev almak isteyen lisans, ön lisans ve ortaöğretim mezunu adayların merakla beklediği KPSS 2026/3 tercih kılavuzu yayımlandı. Sağlık Bakanlığı'nın taşra ve merkez teşkilatında görev alacak 29 bin 61…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-kpss-20263-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-tercihleri-nasil-yapilir-1757816",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_aa888dacf5d9482895ee4c561ab9abe2-682761.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T11:33:42+00:00",
-   "url": "/haber/kpss-2026-3-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-b2dd24e2/"
   },
   {
    "id": "b66da6e8",
