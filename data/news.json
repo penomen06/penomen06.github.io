@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-29T19:31:08.343781+00:00",
+ "updated": "2026-12-29T20:01:13.334616+00:00",
  "items": [
+  {
+   "id": "38b72761",
+   "title": "Elektrik hatlarının kapasitesini yüzde 18 artıran kaplama geliştirildi",
+   "summary": "Suudi Arabistanlı araştırmacılar, güneş ışığının %92'sini yansıtan ve üretilen ısıyı dışarı atan özel bir kaplama geliştirdi. Teknoloji, elektrik iletim kapasitesini %18'e kadar artırabiliyor.",
+   "link": "https://www.donanimhaber.com/elektrik-hatlarinin-kapasitesini-yuzde-18-artiran-kaplama-gelistirildi--214817",
+   "image": "https://www.donanimhaber.com/images/images/haber/214817/1200x675elektrik-hatlarinin-kapasitesini-yuzde-18-artiran-kaplama-gelistirildi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T19:55:00+00:00",
+   "url": "/haber/elektrik-hatlarinin-kapasitesini-yuzde-18-artiran-kaplama-gelistirildi-38b72761/"
+  },
+  {
+   "id": "b1b46f7b",
+   "title": "Nvidia RTX 20'de Resizable BAR açan araç çıktı",
+   "summary": "Scorpion's Rebar, Nvidia RTX 20 ve GTX 16 kartlarında Resizable BAR'ı USB bellekten açıyor. BIOS'a hiçbir şey yazılmıyor ve RTX 2070'te bir oyunda yüzde 17 FPS artışı görüldü.",
+   "link": "https://shiftdelete.net/nvidia-rtx-20-gtx-16-resizable-bar-bios-yazmadan-scorpions-rebar",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/nvidia-geforce-rtx-20-serisi-ekran-karti-kapak-2912.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-29T19:43:16+00:00",
+   "url": "/haber/nvidia-rtx-20-de-resizable-bar-acan-arac-cikti-b1b46f7b/"
+  },
+  {
+   "id": "072d2819",
+   "title": "Süper Loto çekiliş sonuçları belli oldu: 29 Aralık 2026 MPİ Süper Loto kazandıran numaraları sorgulama ekranı",
+   "summary": "Süper Loto sonuçları için beklenen an geldi. Milyonlarca liralık büyük ikramiyenin sahibini bulup bulmadığı merak ediliyor. Süper Loto oyununda 6 bilen büyük ikramiyeyi almaya hak kazanırken; 5, 4, 3 ve 2 bilenler de…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-super-loto-cekilis-sonuclari-belli-oldu-mpi-super-loto-kazandiran-numaralari-sorgulama-ekrani-1757856",
+   "image": "https://images.ntv.com.tr/images/super-loto-cekilis-625467.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T19:42:49+00:00",
+   "url": "/haber/super-loto-cekilis-sonuclari-belli-oldu-29-aralik-2026-mpi-super-loto-072d2819/"
+  },
+  {
+   "id": "9818ee5a",
+   "title": "Hatay'da bebeğin emziğini ağzına bantladığı iddia edilen hemşire görevden uzaklaştırıldı",
+   "summary": "Sağlık Bakanlığı, Hatay'da bir hastanede tedavi gören 4 aylık bir bebeğin emziğini ağzına bantladığı iddia edilen hemşirenin görevden uzaklaştırıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/hatayda-bebegin-emzigini-agzina-bantladigi-iddia-edilen-hemsire-gorevden-uzaklastirildi/4175056",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-29T19:42:32+00:00",
+   "url": "/haber/hatay-da-bebegin-emzigini-agzina-bantladigi-iddia-edilen-hemsire-gorev-9818ee5a/"
+  },
+  {
+   "id": "d39c3ce9",
+   "title": "TAYFUN Blok-3 füze, TSK envanterine girdi",
+   "summary": "ROKETSAN tarafından geliştirilen TAYFUN Blok-3 balistik füze, Türk Silahlı Kuvvetleri'nin envanterine girdi.",
+   "link": "https://www.ntv.com.tr/turkiye/tayfun-blok-3-fuze-tsk-envanterine-girdi-1757855",
+   "image": "https://images.ntv.com.tr/images/AA-20261229-43483326-43483322-TAYFUN_FUZESININ_TURK_SILAHLI_KUVVETLERINE_TESLIMINE_ILISKIN_TOREN_DUZENLENDI-343894.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T19:39:23+00:00",
+   "url": "/haber/tayfun-blok-3-fuze-tsk-envanterine-girdi-d39c3ce9/"
+  },
+  {
+   "id": "8e601bfa",
+   "title": "Meta'nın Muse Network'ü, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor",
+   "summary": "Meta'nın yeni sistemi, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor. Böylece asistanlar takvimleri karşılaştırıp ortak planlar yapabiliyor ve günlük işleri üstlenebiliyor.",
+   "link": "https://www.donanimhaber.com/meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor--214808",
+   "image": "https://www.donanimhaber.com/images/images/haber/214808/1200x675meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-29T19:34:00+00:00",
+   "url": "/haber/meta-nin-muse-network-u-farkli-kullanicilarin-yapay-zeka-ajanlarini-bi-8e601bfa/"
+  },
   {
    "id": "dd4ba051",
    "title": "AK Parti Genel Başkan Yardımcısı Zorlu: KAAN gururumuz olarak semalarda yerini aldı",
@@ -226,7 +292,7 @@
    "title": "İletişim Başkanı Duran: Türkiye, barış için inisiyatiflerin oluşmasına katkı veriyor",
    "summary": "İletişim Başkanı Duran, \"Türkiye gerek Rusya-Ukrayna arasındaki savaşta gerek ABD-İran-İsrail arasındaki savaşta kimi zaman görülen, kimi zaman biraz kapıların arkasında fikir üreten, inisiyatiflerin oluşmasına katkı…",
    "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-baris-icin-inisiyatiflerin-olusmasina-katki-veriyor-968338.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/iletisim-baskani-burhanettin-duran-trt-haber-2513755.jpg",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/burhanettin-duran-2513758.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-29T17:47:00+00:00",
@@ -363,17 +429,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T16:55:37+00:00",
    "url": "/haber/iphone-20-pro-ya-samsung-un-m17-paneli-gelebilir-e5d1ab60/"
-  },
-  {
-   "id": "e62f2cad",
-   "title": "Bakan Çiftçi: Van'ın Muradiye ilçesinde kalıcı konutların yapımına ilkbaharda başlanacak",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından kalıcı konutların yapımına ilkbaharda başlayacaklarını, 2027'nin eylül ayından itibaren konutları vatandaşlara teslim etmeyi…",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-vanin-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkbaharda-baslanacak/4174954",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T16:53:22+00:00",
-   "url": "/haber/bakan-ciftci-van-in-muradiye-ilcesinde-kalici-konutlarin-yapimina-ilkb-e62f2cad/"
   },
   {
    "id": "eaa3ae8e",
@@ -596,17 +651,6 @@
    "url": "/haber/fiat-uygun-fiyatli-yeni-elektrikli-sehir-otomobilini-tanitmaya-hazirla-4ff7c55a/"
   },
   {
-   "id": "268846f8",
-   "title": "2026'nın En İyi Ev Teknolojileri Hangileri? | Philips x DonanımHaber",
-   "summary": "Philips iş birliğiyle hazırladığımız bu videoda, beş farklı kategoriden Philips ürünlerini öne çıkan özellikleri, yenilikçi teknolojileri ve günlük kullanım avantajlarıyla inceliyoruz.",
-   "link": "https://www.donanimhaber.com/2026-nin-en-iyi-ev-teknolojileri-hangileri--214806",
-   "image": "https://www.donanimhaber.com/images/images/haber/214806/1200x6752026-nin-en-iyi-ev-teknolojileri-hangileri.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T15:00:23+00:00",
-   "url": "/haber/2026-nin-en-iyi-ev-teknolojileri-hangileri-philips-x-donanimhaber-268846f8/"
-  },
-  {
    "id": "98e3777a",
    "title": "Honor X9e Pro'yu sokakta yere attık",
    "summary": "Honor X9e Pro'yu yoldan geçenlere asfalta attırdık, telefon hasar görmeden çalışmaya devam etti. 11.000 mAh bataryasını, 10.000 nit ekranını, kameralarını ve Türkiye fiyatını inceledik.",
@@ -627,17 +671,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T14:58:28+00:00",
    "url": "/haber/gta-6-oyuncularinin-bekledigi-ozellik-geliyor-o-sinir-bozucu-efekt-kal-3f0fe1f4/"
-  },
-  {
-   "id": "37daa19d",
-   "title": "Daha önce rafa kaldırılan Star Wars filmi için hazırlıklar yeniden başladı",
-   "summary": "Lucasfilm'in yıllardır hayata geçirmek istediği, ancak bir türlü çekilemeyip en son rafa kaldırılan bir Star Wars projesi, yıllar sonra yeniden gündemde. Film versiyonu ile geri döneceği söyleniyor.",
-   "link": "https://www.donanimhaber.com/daha-once-rafa-kaldirilan-star-wars-filmi-geri-dondu--214804",
-   "image": "https://www.donanimhaber.com/images/images/haber/214804/1200x675daha-once-rafa-kaldirilan-star-wars-filmi-geri-dondu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-29T14:47:00+00:00",
-   "url": "/haber/daha-once-rafa-kaldirilan-star-wars-filmi-icin-hazirliklar-yeniden-bas-37daa19d/"
   },
   {
    "id": "59cd00e3",
@@ -737,17 +770,6 @@
    "category": "gundem",
    "date": "2026-12-29T14:06:00+00:00",
    "url": "/haber/bakan-bolat-ab-nin-made-in-eu-politikasi-icin-is-dunyasiyla-bir-araya-4b371eb9/"
-  },
-  {
-   "id": "1771c104",
-   "title": "Nvidia RTX 4080'in gizli çekirdekleri açıldı",
-   "summary": "Açık kaynaklı bir araç, BIOS'a dokunmadan Nvidia RTX 4080'de 256 kapalı CUDA çekirdeğini açtı. Hesaplama performansı yüzde 2,6 arttı ama işlem her açılışta tekrarlanıyor.",
-   "link": "https://shiftdelete.net/nvidia-rtx-4080-cuda-cekirdegi-kilidi-acildi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/nvidia-geforce-rtx-4080-kapak-2912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T14:01:48+00:00",
-   "url": "/haber/nvidia-rtx-4080-in-gizli-cekirdekleri-acildi-1771c104/"
   },
   {
    "id": "d1ca2136",
@@ -959,17 +981,6 @@
    "url": "/haber/kpss-2026-3-tercih-kilavuzu-yayimlandi-saglik-bakanligi-personel-alimi-b2dd24e2/"
   },
   {
-   "id": "3580aa12",
-   "title": "Kadıköy'de ağaç konteynerin üzerine devrildi. Bir işçi yaralandı",
-   "summary": "İstanbul Kadıköy'de şantiye alanındaki ağaç, işçi konteynerinin üzerine devrildi. Olayda yaralanan bir işçi hastaneye kaldırıldı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-kadikoyde-agac-konteynerin-uzerine-devrildi-bir-isci-yaralandi-1757809",
-   "image": "https://images.ntv.com.tr/dha/ISTANBUL--KADIKOYDE-AGAC-SANTIYEDEKI-KO_1683235_500486-632904.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T10:32:56+00:00",
-   "url": "/haber/kadikoy-de-agac-konteynerin-uzerine-devrildi-bir-isci-yaralandi-3580aa12/"
-  },
-  {
    "id": "d01486a1",
    "title": "İletişim Başkanı Duran'dan Suriye mesajı. \"Suriye'nin geleceğinde terör örgütlerine yer yok\"",
    "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Türkiye'nin Suriye politikasını anlattı ve ülkenin toprak bütünlüğüne vurgu yaparak İsrail'in saldırılarına tepki gösterdi.",
@@ -990,17 +1001,6 @@
    "category": "gundem",
    "date": "2026-12-29T10:05:49+00:00",
    "url": "/haber/bakan-ersoy-dan-anayasa-mahkemesi-baskani-ince-ye-hayirli-olsun-ziyare-cead0966/"
-  },
-  {
-   "id": "a0a38f94",
-   "title": "Yıkım facia getiriyordu. Esenyurt'taki bina neden çöktü, ihmal var mıydı?",
-   "summary": "Esenyurt'ta kontrollü yıkımı yapılan 11 katlı bina, D-100 kara yoluna doğru yıkıldı. Uzmanlar, çökmenin nedeninin ihmal olduğunu iddia ederek yıkımın en üst kattan başlaması gerektiğini söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yikim-facia-getiriyordu-esenyurttaki-bina-neden-coktu-ihmal-var-miydi-1757801",
-   "image": "https://images.ntv.com.tr/images/esenyurt-137655.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T10:03:50+00:00",
-   "url": "/haber/yikim-facia-getiriyordu-esenyurt-taki-bina-neden-coktu-ihmal-var-miydi-a0a38f94/"
   },
   {
    "id": "b66da6e8",
