@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:01:18.796983+00:00",
+ "updated": "2026-12-30T23:31:10.791584+00:00",
  "items": [
   {
    "id": "0de59290",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-30T23:00:00+00:00",
+   "date": "2026-12-30T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-0de59290/"
+  },
+  {
+   "id": "2119c701",
+   "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
+   "summary": "Rusya ve Ukrayna 30 Aralık Çarşamba günü karşılıklı 350'şer savaş esirini takas ederken, taraflar arasındaki ikinci 48 saatlik ateşkes başladı. Ateşkesin 1 Ocak akşamına kadar sürmesi bekleniyor.",
+   "link": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/204e/live/b5638010-046d-11f2-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-30T23:19:48+00:00",
+   "url": "/haber/ukrayna-rusya-700-savas-esirini-takas-etti-ikinci-ateskes-basladi-2119c701/"
+  },
+  {
+   "id": "1bd65b35",
+   "title": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
+   "summary": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı.",
+   "link": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/910d/live/84a1ca30-045a-11f2-857b-116d6e26972c.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-30T23:06:05+00:00",
+   "url": "/haber/imrali-da-ocalan-koordinatorlugundeki-kurulda-kimler-var-nasil-calisac-1bd65b35/"
   },
   {
    "id": "2d24509a",
@@ -55,17 +77,6 @@
    "category": "gundem",
    "date": "2026-12-30T21:56:32+00:00",
    "url": "/haber/cenaze-donusu-feci-kaza-3-kisi-hayatini-kaybetti-32f2d8bd/"
-  },
-  {
-   "id": "2119c701",
-   "title": "Ukrayna-Rusya 700 savaş esirini takas etti, ikinci ateşkes başladı",
-   "summary": "Rusya ve Ukrayna 30 Aralık Çarşamba günü karşılıklı 350'şer savaş esirini takas ederken, taraflar arasındaki ikinci 48 saatlik ateşkes başladı. Ateşkesin 1 Ocak akşamına kadar sürmesi bekleniyor.",
-   "link": "https://www.bbc.com/turkce/articles/c6x2208lxlygo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/204e/live/b5638010-046d-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-30T21:52:19+00:00",
-   "url": "/haber/ukrayna-rusya-700-savas-esirini-takas-etti-ikinci-ateskes-basladi-2119c701/"
   },
   {
    "id": "92def1b4",
@@ -759,17 +770,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T14:55:00+00:00",
    "url": "/haber/tencent-bilgisayar-kullanabilen-yeni-yapay-zekasi-hy4-1-flash-i-yayinl-0a383412/"
-  },
-  {
-   "id": "1bd65b35",
-   "title": "İmralı'da Öcalan koordinatörlüğündeki kurulda kimler var, nasıl çalışacak?",
-   "summary": "PKK lideri Abdullah Öcalan koordinatörlüğünde kurulduğu duyurulan Barış ve Demokratik Toplum Koordinasyonu'nun üyeleri ve süreçte üstleneceği görevler netleşmeye başladı.",
-   "link": "https://www.bbc.com/turkce/articles/c3qjj4l2lp7zo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/910d/live/84a1ca30-045a-11f2-857b-116d6e26972c.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-30T14:53:50+00:00",
-   "url": "/haber/imrali-da-ocalan-koordinatorlugundeki-kurulda-kimler-var-nasil-calisac-1bd65b35/"
   },
   {
    "id": "12eb725e",
