@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:31:05.688767+00:00",
+ "updated": "2026-12-30T04:01:10.763874+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-30T03:30:00+00:00",
+   "date": "2026-12-30T04:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
+  },
+  {
+   "id": "a4478322",
+   "title": "ASUS 239 dizüstü modelini kullanmayın diyor",
+   "summary": "Touchpad sürücüsündeki açık, saldırgana Windows'ta SYSTEM yetkisi verebiliyor. Sürücü destek dışı kaldığı için yama gelmeyecek.",
+   "link": "https://shiftdelete.net/asus-239-eski-dizustu-touchpad-surucu-acigi-kullanmayin",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/asus-rog-gx700-su-sogutmali-dizustu-kapak-3012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-30T03:48:27+00:00",
+   "url": "/haber/asus-239-dizustu-modelini-kullanmayin-diyor-a4478322/"
   },
   {
    "id": "dabc4fe2",
@@ -715,17 +726,6 @@
    "category": "gundem",
    "date": "2026-12-29T16:22:00+00:00",
    "url": "/haber/muradiye-ye-618-konteyner-ve-1497-cadir-kuruldu-f1bf3292/"
-  },
-  {
-   "id": "c9d2a6ef",
-   "title": "TSMC, 2027'de çip üretim fiyatlarını artırabilir",
-   "summary": "TSMC'nin gelişmiş üretim süreçlerinde 2027'nin ilk çeyreğinden itibaren yüzde 5 ile 10 arasında zam yapabileceği öne sürüldü. Bu artış Apple, Qualcomm ve MediaTek işlemcilerinin maliyetini yükseltebilir.",
-   "link": "https://shiftdelete.net/tsmc-2027-fiyat-artisi-yuzde-10",
-   "image": "https://ares.shiftdelete.net/2026/09/TSMC-1.4nm.webp",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T16:21:48+00:00",
-   "url": "/haber/tsmc-2027-de-cip-uretim-fiyatlarini-artirabilir-c9d2a6ef/"
   },
   {
    "id": "0b0297b1",
