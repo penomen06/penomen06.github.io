@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T18:01:12.851578+00:00",
+ "updated": "2026-12-30T18:31:14.779034+00:00",
  "items": [
+  {
+   "id": "eb10f09f",
+   "title": "Alman finans denetleme kurumundan büyüyen siber tehdit uyarısı",
+   "summary": "Almanya Federal Finansal Denetleme Kurumu (BaFin) Başkanı Mark Branson, finans sektörünün son yıllarda siber saldırılara karşı korumasını güçlendirmesine karşın kırılganlığının arttığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/alman-finans-denetleme-kurumundan-buyuyen-siber-tehdit-uyarisi/4176177",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T18:27:29+00:00",
+   "url": "/haber/alman-finans-denetleme-kurumundan-buyuyen-siber-tehdit-uyarisi-eb10f09f/"
+  },
+  {
+   "id": "e146bdc6",
+   "title": "Samsung Galaxy S28 Ultra, 200 MP telefoto kamerayla gelebilir",
+   "summary": "Samsung Galaxy S28 Ultra'nın kamera donanımına ilişkin ilk iddialar ortaya çıktı. Güvenilir bir kaynağa göre şirket, yeni modelde 200 MP çözünürlüklü telefoto kamera kullanmayı değerlendiriyor.",
+   "link": "https://www.donanimhaber.com/samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir--214852",
+   "image": "https://www.donanimhaber.com/images/images/haber/214852/1200x675samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-30T18:15:00+00:00",
+   "url": "/haber/samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir-e146bdc6/"
+  },
+  {
+   "id": "658c1238",
+   "title": "WiFi File Transfer kopan aktarımı sürdürüyor",
+   "summary": "Uygulamanın 1.2.3 sürümü, bağlantı koptuğunda ya da uygulama kapandığında büyük dosyaların baştan gönderilmesine gerek bırakmıyor. Bilgisayar tarafında tarayıcı yeterli.",
+   "link": "https://shiftdelete.net/wifi-file-transfer-iphone-yarim-kalan-aktarim",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/iphone-17-pro-gumus-kamera-kapak-3012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-30T18:14:04+00:00",
+   "url": "/haber/wifi-file-transfer-kopan-aktarimi-surduruyor-658c1238/"
+  },
+  {
+   "id": "1e524464",
+   "title": "Yemen Dışişleri Bakanından uluslararası topluma Taiz kuşatmasının kaldırılması için acil adım atma çağrısı",
+   "summary": "Yemen Dışişleri Bakanı Efrah ez-Zube, Husilerin Taiz kuşatmasının kaldırılması, örgüte silah akışının önlenmesi ve sivillere yönelik saldırılardan sorumlu liderlere yaptırım uygulanması için uluslararası topluma acil…",
+   "link": "https://www.aa.com.tr/tr/dunya/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kaldirilmasi-icin-acil-adim-atma-cagrisi/4176165",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T18:12:06+00:00",
+   "url": "/haber/yemen-disisleri-bakanindan-uluslararasi-topluma-taiz-kusatmasinin-kald-1e524464/"
+  },
   {
    "id": "1136e2d9",
    "title": "Gucci, Balenciaga ve YSL'in CEO'su 'VIP müşterilerimizi inek gibi sağıyoruz' dedikten sonra özür diledi",
@@ -11,6 +55,17 @@
    "category": "gundem",
    "date": "2026-12-30T17:56:11+00:00",
    "url": "/haber/gucci-balenciaga-ve-ysl-in-ceo-su-vip-musterilerimizi-inek-gibi-sagiyo-1136e2d9/"
+  },
+  {
+   "id": "3482c6bb",
+   "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+   "summary": "ABD merkezli SpaceX şirketinin mühendislerinin, yapay zeka sohbet robotu Grok'u eğitmek amacıyla rakip şirket Anthropic'in yapay zeka modellerini gizlice kullandığı iddia edildi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T17:54:32+00:00",
+   "url": "/haber/spacex-muhendislerinin-grok-u-egitmek-icin-anthropic-modellerini-gizli-3482c6bb/"
   },
   {
    "id": "227cd2b4",
@@ -288,17 +343,6 @@
    "url": "/haber/30-bin-dolarlik-tesla-cybercab-test-edildi-ciddi-kisitlamalar-var-c3e434cf/"
   },
   {
-   "id": "5729d609",
-   "title": "Meteksan Savunma, Retinar PTR radarını Afrika'ya ihraç etti",
-   "summary": "Meteksan Savunma, Türk Silahlı Kuvvetleri (TSK) envanterinde bulunan Retinar PTR Kara Gözetleme Radarı'nı, ismi açıklanmayan bir Afrika ülkesine ihraç etti.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/meteksan-savunma-retinar-ptr-radarini-afrikaya-ihrac-etti/4176061",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T15:33:47+00:00",
-   "url": "/haber/meteksan-savunma-retinar-ptr-radarini-afrika-ya-ihrac-etti-5729d609/"
-  },
-  {
    "id": "4f17a7c4",
    "title": "TÜBİTAK BiGG Yatırım Programı'nda 103 girişimci \"Mükemmeliyet Mührü\" aldı",
    "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı'nın 2026 yılı 2. çağrısı sonucunda 103 girişimciye \"Mükemmeliyet Mührü\" verildiğini bildirdi.",
@@ -308,17 +352,6 @@
    "category": "gundem",
    "date": "2026-12-30T15:30:48+00:00",
    "url": "/haber/tubitak-bigg-yatirim-programi-nda-103-girisimci-mukemmeliyet-muhru-ald-4f17a7c4/"
-  },
-  {
-   "id": "604fe562",
-   "title": "Filistin Kadın İşleri Bakanlığı: İsrail, Ekim 2023'ten bu yana Gazze'de 12 bin 500'den fazla kadını öldürdü",
-   "summary": "Filistin Kadın İşleri Bakanlığı, İsrail'in Ekim 2023'ten bu yana Gazze Şeridi'ne düzenlediği saldırılarda 12 bin 500'den fazla kadının hayatını kaybettiğini, yaklaşık 1 milyon kadın ve kız çocuğunun yerinden edildiğini…",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-kadin-isleri-bakanligi-israil-ekim-2023ten-bu-yana-gazzede-12-bin-500den-fazla-kadini-oldurdu-/4176042",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T15:24:05+00:00",
-   "url": "/haber/filistin-kadin-isleri-bakanligi-israil-ekim-2023-ten-bu-yana-gazze-de-604fe562/"
   },
   {
    "id": "e275c81e",
@@ -407,17 +440,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T15:07:22+00:00",
    "url": "/haber/samsung-expert-raw-a-yeni-ozellikler-ekliyor-200-mp-ve-gelismis-manuel-a3686104/"
-  },
-  {
-   "id": "57d37115",
-   "title": "9. Etnospor Forumu Dakar'da yapılacak",
-   "summary": "Dünya Etnospor Birliği, 9. Etnospor Forumu'nu, 29-31 Ocak 2027 tarihlerinde Senegal'de düzenleyecek.",
-   "link": "https://www.aa.com.tr/tr/spor/9-etnospor-forumu-dakarda-yapilacak/4176014",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T15:06:49+00:00",
-   "url": "/haber/9-etnospor-forumu-dakar-da-yapilacak-57d37115/"
   },
   {
    "id": "bf88c158",
@@ -717,17 +739,6 @@
    "url": "/haber/turkiye-de-2026-bilim-odulleri-sahiplerini-buldu-dacbc940/"
   },
   {
-   "id": "0819a2b6",
-   "title": "WhatsApp gruplarına üyelik soruları gelebilir",
-   "summary": "Yöneticiler, gruba katılmak isteyenlere en fazla üç soru sorabilecek ve cevaplara bakarak isteği onaylayabilecek. Üye etiketi de zorunlu hale getirilebilecek.",
-   "link": "https://shiftdelete.net/whatsapp-grup-uyelik-sorulari-android-beta",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/whatsapp-grup-uyelik-sorulari-kapak-3012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-30T13:21:19+00:00",
-   "url": "/haber/whatsapp-gruplarina-uyelik-sorulari-gelebilir-0819a2b6/"
-  },
-  {
    "id": "0e3ca7b5",
    "title": "Avrupa’da bankalar siber güvenlik alarmına geçti",
    "summary": "Avrupa'da birçok banka, artan siber tehditler nedeniyle dijital hizmetlerini geçici olarak kapattı. Fransa, Belçika ve Hollanda’da yaşanan olaylarda veri ihlalleri ve kesintiler dikkat çekti.",
@@ -781,17 +792,6 @@
    "category": "gundem",
    "date": "2026-12-30T13:00:48+00:00",
    "url": "/haber/eminonu-nde-18-metrelik-hanzala-sirti-donuk-cocuk-galata-yuruyusunu-be-9002c873/"
-  },
-  {
-   "id": "ec0f8e43",
-   "title": "Geely'nin patronu açıkladı: Çin otomotivinde bir dönem bitti",
-   "summary": "Geely Holding Yönetim Kurulu Başkanı Li Shufu, Çin otomotiv sektöründe ihracatı hızla artırarak büyüme döneminin sona erdiğini belirterek fiyat savaşlarının sürdürülebilir olmadığına dikkat çekti.",
-   "link": "https://www.donanimhaber.com/geely-nin-patronu-acikladi-cin-otomotivinde-bir-donem-bitti--214845",
-   "image": "https://www.donanimhaber.com/images/images/haber/214845/1200x675geely-nin-patronu-acikladi-cin-otomotivinde-bir-donem-bitti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-30T12:56:00+00:00",
-   "url": "/haber/geely-nin-patronu-acikladi-cin-otomotivinde-bir-donem-bitti-ec0f8e43/"
   },
   {
    "id": "31e08bcc",
