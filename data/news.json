@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:01:16.740308+00:00",
+ "updated": "2026-12-30T05:31:04.150456+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-30T05:00:00+00:00",
+   "date": "2026-12-30T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
+  },
+  {
+   "id": "da48dc67",
+   "title": "İstanbul'un en kalabalık ilçesine metro geliyor: Tünelde ışık göründü, açılış tarihi belli oldu",
+   "summary": "Mahmutbey-Bahçeşehir-Esenyurt Metro Hattı'nın birinci etabında tünel kazısı tamamlandı. Esenyurt'a raylı sistemi getirecek projenin ilk etabı için açılış tarihi belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-istanbulun-en-kalabalik-ilcesine-metro-geliyor-tunelde-isik-gorundu-acilis-tarihi-belli-oldu-1757884",
+   "image": "https://images.ntv.com.tr/images/mahmutbey-esenyurt-metrosu-504154.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-30T05:29:44+00:00",
+   "url": "/haber/istanbul-un-en-kalabalik-ilcesine-metro-geliyor-tunelde-isik-gorundu-a-da48dc67/"
+  },
+  {
+   "id": "d0b40fdc",
+   "title": "Galaxy Watch 6 One UI 9 Watch güncellemesi geldi",
+   "summary": "Wear OS 7 tabanlı kararlı sürüm Kore'nin ardından Avrupa ve Hindistan'da dağıtılıyor. Vitals ve Heart Health Score gibi sağlık özellikleri Watch 6 serisine geliyor.",
+   "link": "https://shiftdelete.net/galaxy-watch-6-one-ui-9-watch-guncellemesi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/galaxy-watch-6-serisi-renkler-kapak-3012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-30T05:13:43+00:00",
+   "url": "/haber/galaxy-watch-6-one-ui-9-watch-guncellemesi-geldi-d0b40fdc/"
+  },
+  {
+   "id": "e85e8b0a",
+   "title": "Küba: Rusya ve Çin'in desteğiyle toplanan BMGK'de ABD saldırısı kınandı",
+   "summary": "Küba yönetimi, Rusya ve Çin'in desteğiyle talep ettiği Birleşmiş Milletler Güvenlik Konseyi (BMGK) acil oturumunun, ABD'nin ülkesine yönelik yasa dışı ve haksız saldırısının geniş çapta kınandığını ortaya koyduğunu…",
+   "link": "https://www.aa.com.tr/tr/dunya/kuba-rusya-ve-cinin-destegiyle-toplanan-bmgkde-abd-saldirisi-kinandi/4175201",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T04:56:22+00:00",
+   "url": "/haber/kuba-rusya-ve-cin-in-destegiyle-toplanan-bmgk-de-abd-saldirisi-kinandi-e85e8b0a/"
   },
   {
    "id": "746a07f5",
@@ -343,17 +376,6 @@
    "url": "/haber/husiler-suudi-arabistan-in-cesitli-bolgelerinde-4-farkli-noktayi-hedef-4a1c1b83/"
   },
   {
-   "id": "0f589944",
-   "title": "Cumhurbaşkanlığı İletişim Başkanı Duran: Türkiye barışı önceleyen kurucu bir konumda",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"Gerek Rusya-Ukrayna arasındaki savaşta gerek ABD-İran-İsrail arasındaki savaşta Türkiye inisiyatiflerin oluşmasına katkı veren, barışı önceleyen kurucu bir konumda.\"…",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-29T20:55:42+00:00",
-   "url": "/haber/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kuruc-0f589944/"
-  },
-  {
    "id": "768bef93",
    "title": "Çin, kripto para madenciliği ekipmanlarının üretimini ve satışını yasaklamaya hazırlanıyor",
    "summary": "Çin, kripto para madenciliği yasağını genişletmeye hazırlanıyor. Yeni düzenleme kabul edilirse Bitcoin madencilik cihazlarının üretimi, satışı, depolanması ve onarılması da yasak kapsamına girecek.",
@@ -651,17 +673,6 @@
    "url": "/haber/atakla-basladi-gokbey-ve-milli-motorla-taclandi-turkiyenin-helikopter-c68903b1/"
   },
   {
-   "id": "95c77792",
-   "title": "Gemini'ye internetsiz sohbet özelliği gelebilir",
-   "summary": "Google uygulamasının kodlarında Gemini için çevrimdışı sohbet seçeneği bulundu. Telefona indirilen yaklaşık 2,6 GB'lık Gemma 4 modeli, internet yokken de yanıt üretebilir.",
-   "link": "https://shiftdelete.net/gemini-internet-olmadan-cevrimdisi-sohbet-gemma-4",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/19/gemini-google-mesajlar-kapak-1912.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-29T17:12:14+00:00",
-   "url": "/haber/gemini-ye-internetsiz-sohbet-ozelligi-gelebilir-95c77792/"
-  },
-  {
    "id": "8016eb2d",
    "title": "Çin'de 85 ton taşıyan kamyonların bataryası 6 dakikada değişiyor",
    "summary": "Çin'deki bir kömür madeninde kullanılan elektrikli ve otonom kamyonların sayısı 300'e ulaştı. Sürücü kabini bile bulunmayan kamyonların bataryaları 6 dakikadan kısa sürede değiştirilebiliyor.",
@@ -935,17 +946,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T13:49:07+00:00",
    "url": "/haber/iphone-18e-kamera-denetimi-butonuna-sahip-olabilir-78697d7a/"
-  },
-  {
-   "id": "c4cb4320",
-   "title": "İzmir’in yeni nesil durağına taşlı saldırı",
-   "summary": "İzmir Büyükşehir Belediyesi’nin özgün tasarımı ve konforuyla İzmirlilerin beğenisini kazanan yeni nesil Koruluk Durağı, taşlı saldırıya uğradı.",
-   "link": "https://www.ntv.com.tr/turkiye/video-izmirin-yeni-nesil-duragina-tasli-saldiri-1757835",
-   "image": "https://images.ntv.com.tr/images/AW864832_01-982169.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T13:47:58+00:00",
-   "url": "/haber/izmir-in-yeni-nesil-duragina-tasli-saldiri-c4cb4320/"
   },
   {
    "id": "aa32bcba",
