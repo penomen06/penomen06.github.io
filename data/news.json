@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T19:31:07.681154+00:00",
+ "updated": "2026-12-30T20:01:12.692590+00:00",
  "items": [
+  {
+   "id": "22635b9b",
+   "title": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor",
+   "summary": "Oracle, OpenAI'ın özel tasarım yapay zeka çiplerini satın almak için 15,7 milyar dolara kadar kredi kullanacak. Şirketin bu çipleri OpenAI'a kiralaması bekleniyor.",
+   "link": "https://www.donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+   "image": "https://www.donanimhaber.com/images/images/haber/214858/1200x675oracle-openai-in-yapay-zeka-ciplerini-satin-alacak.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-30T19:55:00+00:00",
+   "url": "/haber/oracle-openai-in-yapay-zeka-cipleri-icin-16-milyar-dolar-borclaniyor-22635b9b/"
+  },
+  {
+   "id": "d9074408",
+   "title": "Intel Core Ultra 9 4990X'in test sonucu sızdı",
+   "summary": "Nova Lake ailesinin 52 çekirdekli en üst modeli, sızan CPU-Z testinde Ryzen 9 9950X3D2'yi çok çekirdekte yaklaşık 2,6 kat geride bıraktı. Sonuç henüz doğrulanmadı.",
+   "link": "https://shiftdelete.net/intel-core-ultra-9-4990x-bfc-cpu-z-test-sonucu-sizdi",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/intel-masaustu-islemci-kalipsiz-kapak-3012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-30T19:49:01+00:00",
+   "url": "/haber/intel-core-ultra-9-4990x-in-test-sonucu-sizdi-d9074408/"
+  },
+  {
+   "id": "dd028706",
+   "title": "Yandex, Rusya'da Telegram ve YouTube'a yönelik reklam hizmetlerini durdurdu",
+   "summary": "Rus teknoloji şirketi Yandex, Rusya'da Telegram ve YouTube üzerinden reklam yayımlanmasına ve içerik üreticilerinin reklam geliri elde etmesine yönelik hizmetlerini durdurdu.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu/4176231",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T19:47:27+00:00",
+   "url": "/haber/yandex-rusya-da-telegram-ve-youtube-a-yonelik-reklam-hizmetlerini-durd-dd028706/"
+  },
+  {
+   "id": "46a2096a",
+   "title": "Yemen hükümeti: Husilerin Taiz'de düzenlediği balistik füze saldırısında 1 kişi öldü, 52 kişi yaralandı",
+   "summary": "Yemen hükümeti, Husilerin ülkenin güneybatısındaki Taiz kentinde bir yerleşim bölgesine düzenlediği balistik füze saldırısında, 1 kişinin hayatını kaybettiğini, aralarında kadın ve çocukların da bulunduğu 52 sivilin…",
+   "link": "https://www.aa.com.tr/tr/dunya/yemen-hukumeti-husilerin-taizde-duzenledigi-balistik-fuze-saldirisinda-1-kisi-oldu-52-kisi-yaralandi/4176229",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T19:42:12+00:00",
+   "url": "/haber/yemen-hukumeti-husilerin-taiz-de-duzenledigi-balistik-fuze-saldirisind-46a2096a/"
+  },
   {
    "id": "53f105ce",
    "title": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek",
@@ -11,6 +55,17 @@
    "category": "teknoloji",
    "date": "2026-12-30T19:30:00+00:00",
    "url": "/haber/musk-altman-ve-zuckerberg-abd-kongre-sinde-yapay-zeka-icin-ifade-verec-53f105ce/"
+  },
+  {
+   "id": "3f630595",
+   "title": "Belçika'da hükümet artan siber saldırılara karşı önlem almaya çalışıyor",
+   "summary": "Son haftalarda siber saldırıların arttığı Belçika'da hükümet, ulusal siber güvenlik merkezini güçlendirmeyi planlarken, ülkenin Federal Savcılığı siber suçlarla mücadelede ek personel talebinde bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/belcikada-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyor/4176221",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T19:29:54+00:00",
+   "url": "/haber/belcika-da-hukumet-artan-siber-saldirilara-karsi-onlem-almaya-calisiyo-3f630595/"
   },
   {
    "id": "bb5699c2",
@@ -156,6 +211,17 @@
    "url": "/haber/badminton-dunya-sampiyonu-cinli-robota-21-4-maglup-oldu-ab189566/"
   },
   {
+   "id": "2bd20f95",
+   "title": "4 ilde eğitime kar engeli",
+   "summary": "Kars, Şırnak, Muş ve Hakkari'de etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-968507.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-30T18:40:00+00:00",
+   "url": "/haber/4-ilde-egitime-kar-engeli-2bd20f95/"
+  },
+  {
    "id": "1ac1bda5",
    "title": "Google TPU üretimi 2027'de Nvidia'ya yetişebilir",
    "summary": "Reuters'a göre Google, TSMC gibi üreticilerde ürettirdiği TPU miktarını Nvidia'nın seviyesine çıkarmayı bekliyor. Meta da Crux AI'ın 2027 TPU kapasitesinin büyük bölümünü kiraladı.",
@@ -299,6 +365,17 @@
    "url": "/haber/2027-de-cikacak-en-dikkat-cekici-30-oyun-c8123ba4/"
   },
   {
+   "id": "6fcc4e3e",
+   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "summary": "Türkiye'nin sanat, televizyon ve spor dünyasından isimler, Filistin ve Gazze'de yaşanan insanlık dramına dikkati çekmek amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne katılım çağrısında bulundu.",
+   "link": "https://www.trthaber.com/haber/gundem/unlu-isimlerden-gazzeye-destek-yuruyusune-katilim-cagrisi-968502.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-30T17:24:00+00:00",
+   "url": "/haber/unlu-isimlerden-gazze-ye-destek-yuruyusune-katilim-cagrisi-6fcc4e3e/"
+  },
+  {
    "id": "efc5c215",
    "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
    "summary": "Cumhurbaşkanı Erdoğan, kızı vefat eden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'le telefonda görüşerek taziyelerini bildirdi.",
@@ -319,17 +396,6 @@
    "category": "gundem",
    "date": "2026-12-30T17:18:16+00:00",
    "url": "/haber/hakkari-ve-kars-ta-kar-nedeniyle-egitime-bir-gun-ara-verildi-82fcb3c3/"
-  },
-  {
-   "id": "0c49bf9b",
-   "title": "Gençlerbirliği'nden orta sahaya transfer",
-   "summary": "Trendyol Süper Lig ekiplerinden Gençlerbirliği, 31 yaşındaki orta saha oyuncusu Morten Bjorlo ile anlaştı.",
-   "link": "https://www.aa.com.tr/tr/spor/genclerbirliginden-orta-sahaya-transfer/4176134",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T17:17:56+00:00",
-   "url": "/haber/genclerbirligi-nden-orta-sahaya-transfer-0c49bf9b/"
   },
   {
    "id": "5eddc03c",
@@ -363,17 +429,6 @@
    "category": "gundem",
    "date": "2026-12-30T17:03:54+00:00",
    "url": "/haber/ukrayna-rusya-700-savas-esirini-takas-etti-trump-putin-savasi-bitirmek-2119c701/"
-  },
-  {
-   "id": "68fc541e",
-   "title": "İsrail'de Ortak Liste, İsrailli taraftarların Filistinlilere yönelik ırkçı sloganlarını FIFA'ya şikayet etti",
-   "summary": "Ortak Liste, FIFA'dan Beitar Jerusalem taraftarlarının Filistinlilere yönelik ırkçı sloganlarının soruşturulmasını ve sorumlu kulübe caydırıcı yaptırımlar uygulamasını istedi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-ortak-liste-israilli-taraftarlarin-filistinlilere-yonelik-irkci-sloganlarini-fifaya-sikayet-etti/4176126",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T17:02:18+00:00",
-   "url": "/haber/israil-de-ortak-liste-israilli-taraftarlarin-filistinlilere-yonelik-ir-68fc541e/"
   },
   {
    "id": "816f72ab",
@@ -420,6 +475,17 @@
    "url": "/haber/mediamarkt-peaq-marka-yeni-mini-led-google-tv-modellerini-satisa-sundu-ba726394/"
   },
   {
+   "id": "fa64dcfe",
+   "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
+   "summary": "2026 Dünya Yıldırım Satranç Şampiyonası sona erdi. Milli satranççı Ediz Gürel, organizasyonu ikinci sırada bitirdi.",
+   "link": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/ediz-gurel-aa-2513807.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-30T16:23:00+00:00",
+   "url": "/haber/ediz-gurel-dunya-satranc-sampiyonasi-nda-ikinci-oldu-fa64dcfe/"
+  },
+  {
    "id": "1b7747f4",
    "title": "UMIDIGI A78C, 6600 mAh bataryayla tanıtıldı",
    "summary": "IP65 ve MIL-STD-810H dayanıklılığına sahip telefon, 64 MP kamera, 256 GB depolama ve Android 16 ile geliyor. 20W şarj destekli batarya 24 saate kadar video oynatabiliyor.",
@@ -429,17 +495,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T16:14:44+00:00",
    "url": "/haber/umidigi-a78c-6600-mah-bataryayla-tanitildi-1b7747f4/"
-  },
-  {
-   "id": "039aa4b2",
-   "title": "Bu sene 14 şehirde 2 milyon metrekareden fazla alan fidanla buluşturuldu",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026'da 14 şehirde 2 milyon metrekareden fazla alanın fidanla buluşturulduğunu, 2021'den bu yana 11 milyon metrekareyi aşan karbon yutak alanıyla doğanın…",
-   "link": "https://www.aa.com.tr/tr/gundem/bu-sene-14-sehirde-2-milyon-metrekareden-fazla-alan-fidanla-bulusturuldu/4176087",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T16:06:55+00:00",
-   "url": "/haber/bu-sene-14-sehirde-2-milyon-metrekareden-fazla-alan-fidanla-bulusturul-039aa4b2/"
   },
   {
    "id": "d829ccc4",
@@ -717,17 +772,6 @@
    "url": "/haber/gps-olmadan-yolunu-bulan-robotlar-gelistirildi-peki-bunu-nasil-yapiyor-1f3214b0/"
   },
   {
-   "id": "faee31fe",
-   "title": "Galaxy S27'de Expert RAW 16:9 çekim yapabilir",
-   "summary": "200 MP seçeneği yalnız Galaxy S27 Pro ve S27 Ultra'da olabilir. Yeni Expert RAW'ın, One UI 9.5 ile mevcut Galaxy amiral gemilerine de gelmesi bekleniyor.",
-   "link": "https://shiftdelete.net/galaxy-s27-expert-raw-16-9-200-mp-fotograf",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/galaxy-s26-ultra-200-mp-ornek-fotograf-temsili-kapak-3012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-30T14:32:23+00:00",
-   "url": "/haber/galaxy-s27-de-expert-raw-16-9-cekim-yapabilir-faee31fe/"
-  },
-  {
    "id": "d0d637ba",
    "title": "Samsung ve Razer'dan dev iş birliği: 45 inç OLED monitörler geliyor",
    "summary": "Samsung, CES 2027'de 360Hz yenileme hızını destekleyen 57 inç Odyssey Neo G9 modelini ve Razer iş birliğiyle geliştirdiği iki yeni 45 inç OLED oyuncu monitörünü tanıtacağını duyurdu.",
@@ -792,17 +836,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T13:49:49+00:00",
    "url": "/haber/turkcell-trabzonspor-un-stadyum-ve-forma-sponsoru-oldu-c89865d0/"
-  },
-  {
-   "id": "5ed36f4b",
-   "title": "AirPods Pro 3'te can sıkan hata: iPhone'un hafızasını dolduruyor!",
-   "summary": "AirPods Pro 3'teki yazılım hatası, iPhone'un depolama alanını hızla tüketiyor. Bir kullanıcı, yalnızca üç gün içinde 12.81 GB alan kaybettiğini bildirdi.",
-   "link": "https://www.donanimhaber.com/airpods-pro-3-te-can-sikan-hata-iphone-un-hafizasini-dolduruyor--214838",
-   "image": "https://www.donanimhaber.com/images/images/haber/214838/1200x675airpods-pro-3-te-can-sikan-hata-iphone-un-hafizasini-dolduruyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-30T13:48:00+00:00",
-   "url": "/haber/airpods-pro-3-te-can-sikan-hata-iphone-un-hafizasini-dolduruyor-5ed36f4b/"
   },
   {
    "id": "a20537c5",
@@ -1221,39 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-29T06:50:25+00:00",
    "url": "/haber/dogalgazda-kademeli-tarife-faturalar-neden-yuksek-fd12ff31/"
-  },
-  {
-   "id": "9856ec92",
-   "title": "İstanbul'da yılbaşında 52 bin güvenlik personeli görev yapacak",
-   "summary": "İstanbul Valiliği, yılbaşı güvenlik tedbirleri kapsamında 1667 noktada toplam 52 bin 239 personelin görev yapacağını, sağlık, gıda ve fahiş fiyat denetimlerinin aralıksız süreceğini, ayrıca 8 ilçeye ağır tonajlı araç…",
-   "link": "https://www.trthaber.com/haber/gundem/istanbulda-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-968201.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2426000/istanbul-yilbasi-aa-2427818.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-29T05:21:00+00:00",
-   "url": "/haber/istanbul-da-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak-9856ec92/"
-  },
-  {
-   "id": "275dfe8e",
-   "title": "KAAN gökyüzünde: Kazasız ilk uçuş başarılı başlangıç",
-   "summary": "KAAN-1’in son derece başarılı test uçuşu Türk mühendisliğinin geldiğini noktayı göstermesi adına da hayli önemli. Türkiye, dünyada 5. nesil savaş uçağı projesini kendi imkanlarıyla geliştiren sayılı ülkeden.…",
-   "link": "https://www.trthaber.com/haber/gundem/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-968119.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/kaan-milli-muharip-ucak-yapay-zeka-2513165.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-28T11:00:00+00:00",
-   "url": "/haber/kaan-gokyuzunde-kazasiz-ilk-ucus-basarili-baslangic-275dfe8e/"
-  },
-  {
-   "id": "19597d1e",
-   "title": "Cumhurbaşkanı Erdoğan: Milli gururumuz GÖKBEY 2027'de milletimizin hizmetinde olacak",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, kara, hava ve deniz ambulanslarıyla en kritik anlarda vatandaşların yanında olduklarını belirterek, \"Coğrafi engellerin, mesafelerin insan hayatının önüne geçmesine izin vermedik.…",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027de-milletimizin-hizmetinde-olacak-968132.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/cumhurbaskani-erdogan-ambulans-toren-aa-2513533.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-28T10:13:00+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-milli-gururumuz-gokbey-2027-de-milletimizin-hizm-19597d1e/"
   },
   {
    "id": "8ae9a659",
