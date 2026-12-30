@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-30T20:01:12.692590+00:00",
+ "updated": "2026-12-30T20:31:05.817121+00:00",
  "items": [
+  {
+   "id": "3bffd5f8",
+   "title": "World Labs'ın yeni yapay zekâsı, haritaları 3D dünyalara dönüştürüyor",
+   "summary": "World Labs'ın geliştirdiği Martel, yapay zekâ ile sanal dünya oluşturma sürecine farklı bir yaklaşım getiriyor. Sistem, kullanıcıların belirlediği harita düzenini üç boyutlu bir ortama aktarabiliyor.",
+   "link": "https://www.donanimhaber.com/world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor--214860",
+   "image": "https://www.donanimhaber.com/images/images/haber/214860/1200x675world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-30T20:20:00+00:00",
+   "url": "/haber/world-labs-in-yeni-yapay-zekasi-haritalari-3d-dunyalara-donusturuyor-3bffd5f8/"
+  },
+  {
+   "id": "76a21aeb",
+   "title": "Elon Musk, Tesla'nın Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını açıkladı",
+   "summary": "Tesla ve SpaceX'in Üst Yöneticisi (CEO) Elon Musk, Tesla'nın geçen hafta Anthropic ile uzun vadeli bir kullanım anlaşması imzaladığını ve Anthropic ile ilişkilerinin \"çok olumlu\" olduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/elon-musk-teslanin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-imzaladigini-acikladi/4176254",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T20:18:53+00:00",
+   "url": "/haber/elon-musk-tesla-nin-anthropic-ile-uzun-vadeli-bir-kullanim-anlasmasi-i-76a21aeb/"
+  },
+  {
+   "id": "d0d8f3a9",
+   "title": "Huawei'nin geliri ilk kez 1 trilyon yuanı aşıyor",
+   "summary": "Huawei'nin 2026 geliri, 2020'deki 891,4 milyar yuanlık rekoru geride bırakıyor. HarmonyOS çalışan cihaz sayısı da 100 milyonu geçti.",
+   "link": "https://shiftdelete.net/huawei-2026-geliri-1-trilyon-yuan-rekor",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/huawei-shenzhen-kampusu-havadan-kapak-3012.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-30T20:18:35+00:00",
+   "url": "/haber/huawei-nin-geliri-ilk-kez-1-trilyon-yuani-asiyor-d0d8f3a9/"
+  },
+  {
+   "id": "894c1aa7",
+   "title": "ABD yönetimi, Türkiye’nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını açıkladı",
+   "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını ve bu adımla F-35 savaş uçaklarına ilişkin iki ülke arasında yeniden işbirliği yapılmasının önünün açılacağını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-30T20:12:26+00:00",
+   "url": "/haber/abd-yonetimi-turkiye-nin-s-400-lere-iliskin-adimini-memnuniyetle-karsi-894c1aa7/"
+  },
   {
    "id": "22635b9b",
    "title": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor",
@@ -211,15 +255,15 @@
    "url": "/haber/badminton-dunya-sampiyonu-cinli-robota-21-4-maglup-oldu-ab189566/"
   },
   {
-   "id": "2bd20f95",
-   "title": "4 ilde eğitime kar engeli",
-   "summary": "Kars, Şırnak, Muş ve Hakkari'de etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/4-ilde-egitime-kar-engeli-968507.html",
+   "id": "2ce62d38",
+   "title": "5 ilde eğitime kar engeli",
+   "summary": "Kars, Şırnak, Ağrı, Muş ve Hakkari'de etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/5-ilde-egitime-kar-engeli-968507.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2026-12-30T18:40:00+00:00",
-   "url": "/haber/4-ilde-egitime-kar-engeli-2bd20f95/"
+   "url": "/haber/5-ilde-egitime-kar-engeli-2ce62d38/"
   },
   {
    "id": "1ac1bda5",
@@ -374,28 +418,6 @@
    "category": "gundem",
    "date": "2026-12-30T17:24:00+00:00",
    "url": "/haber/unlu-isimlerden-gazze-ye-destek-yuruyusune-katilim-cagrisi-6fcc4e3e/"
-  },
-  {
-   "id": "efc5c215",
-   "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
-   "summary": "Cumhurbaşkanı Erdoğan, kızı vefat eden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'le telefonda görüşerek taziyelerini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-kizi-vefat-eden-ahmet-turke-bassagligi-dilegi/4176139",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T17:21:49+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-dan-kizi-vefat-eden-ahmet-turk-e-bassagligi-dile-efc5c215/"
-  },
-  {
-   "id": "82fcb3c3",
-   "title": "Hakkari ve Kars'ta kar nedeniyle eğitime bir gün ara verildi",
-   "summary": "Hakkari ve Kars'ta etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle il genelinde eğitime ara verildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/hakkari-ve-karsta-kar-nedeniyle-egitime-bir-gun-ara-verildi/4176135",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T17:18:16+00:00",
-   "url": "/haber/hakkari-ve-kars-ta-kar-nedeniyle-egitime-bir-gun-ara-verildi-82fcb3c3/"
   },
   {
    "id": "5eddc03c",
@@ -706,17 +728,6 @@
    "url": "/haber/ram-fiyat-artisi-yavasliyor-ssd-ucuzlayabilir-8f17a386/"
   },
   {
-   "id": "39b53c3f",
-   "title": "Honor Play 90 Pro 8.300 mAh bataryayla tanıtıldı",
-   "summary": "Honor'un yeni telefonu 6 yıllık batarya ömrü hedefi ve 2,5 metre düşme dayanımıyla geliyor. Fiyatı yaklaşık 390 dolardan başlıyor.",
-   "link": "https://shiftdelete.net/honor-play-90-pro-tanitildi-ozellikleri-fiyati",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/honor-play-90-pro-turuncu-kapak-3012.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-30T14:37:27+00:00",
-   "url": "/haber/honor-play-90-pro-8-300-mah-bataryayla-tanitildi-39b53c3f/"
-  },
-  {
    "id": "12eb725e",
    "title": "5 Dakikada Yüzde 70 Şarj: BYD’nin Rekor Kıran Yeni Spor Otomobili Tanıtıldı",
    "summary": "BYD’nin premium markası Denza, ilk kez yıl içinde gösterdiği elektrikli spor otomobili Denza Z’yi Çin’de satışa çıkardı. Nürburgring’de seri üretim elektrikli rekorunu elinde tutan model, şarj hızı ve fiyatıyla süper…",
@@ -781,17 +792,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T14:32:00+00:00",
    "url": "/haber/samsung-ve-razer-dan-dev-is-birligi-45-inc-oled-monitorler-geliyor-d0d637ba/"
-  },
-  {
-   "id": "a9b582d2",
-   "title": "Intel Core Ultra 9 4990X rekor kırdı: Ryzen 9 9950X3D'ye fark attı",
-   "summary": "Intel Core Ultra 9 4990X BFC işlemcisi, sızdırılan CPU-Z testlerinde 1.032 tek çekirdek ve 44.908 çoklu çekirdek puanına ulaştı. AMD Ryzen 9 9950X3D ile karşılaştırıldı.",
-   "link": "https://www.donanimhaber.com/intel-in-yeni-islemcisi-rekor-kirdi-ryzen-9-9950x3d-ye-fark-atti--214844",
-   "image": "https://www.donanimhaber.com/images/images/haber/214844/1200x675intel-in-yeni-islemcisi-rekor-kirdi-ryzen-9-9950x3d-ye-fark-atti.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-30T14:10:00+00:00",
-   "url": "/haber/intel-core-ultra-9-4990x-rekor-kirdi-ryzen-9-9950x3d-ye-fark-atti-a9b582d2/"
   },
   {
    "id": "d022f988",
