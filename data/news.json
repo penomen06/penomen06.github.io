@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:31:14.768588+00:00",
+ "updated": "2026-12-30T00:01:19.052843+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-29T23:30:00+00:00",
+   "date": "2026-12-30T00:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
+  },
+  {
+   "id": "1befeeef",
+   "title": "Depo görünümlü kaçak sigara imalathanesine operasyon. 32 şüpheli gözaltına alındı",
+   "summary": "Adana'da kaçak sigara imalathanesine dönüştürülen inşaat malzemesi deposuna düzenlenen baskında paketlenmiş sigara ile makaron ve tütün ele geçirildi, yabancı uyruklu 32 şüpheli de gözaltına alındı.",
+   "link": "https://www.ntv.com.tr/turkiye/depo-gorunumlu-kacak-sigara-imalathanesine-operasyon-32-supheli-gozaltina-alindi-1757870",
+   "image": "https://images.ntv.com.tr/images/DEPO-GORUNUMLU-KACAK-SIGARA-IMALATHANESI_1684098_500760-192535.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-29T23:31:33+00:00",
+   "url": "/haber/depo-gorunumlu-kacak-sigara-imalathanesine-operasyon-32-supheli-gozalt-1befeeef/"
   },
   {
    "id": "0f2287e7",
@@ -990,17 +1001,6 @@
    "category": "teknoloji",
    "date": "2026-12-29T12:59:38+00:00",
    "url": "/haber/realme-17-ultra-fana-sahip-ozel-kilifiyla-fark-yaratacak-64d07cd3/"
-  },
-  {
-   "id": "e3228d43",
-   "title": "Danıştay'dan Şahap Kavcıoğlu kararı",
-   "summary": "Danıştay 1. Dairesi, eski BDDK Başkanı Şahap Kavcıoğlu ile dört kurum yöneticisi hakkında verilen soruşturma iznine yapılan itirazı reddetti.",
-   "link": "https://www.ntv.com.tr/turkiye/danistaydan-sahap-kavcioglu-karari-1757830",
-   "image": "https://images.ntv.com.tr/images/kavcıoğlu-343468.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T12:52:54+00:00",
-   "url": "/haber/danistay-dan-sahap-kavcioglu-karari-e3228d43/"
   },
   {
    "id": "0b75f9cb",
