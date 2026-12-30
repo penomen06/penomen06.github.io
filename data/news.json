@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:31:07.059686+00:00",
+ "updated": "2026-12-30T01:01:15.228063+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-30T00:30:00+00:00",
+   "date": "2026-12-30T01:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
   },
   {
@@ -22,6 +22,17 @@
    "category": "gundem",
    "date": "2026-12-30T00:20:04+00:00",
    "url": "/haber/1-ocak-ta-marmaray-izban-ve-baskentray-ucretsiz-olacak-006e08cf/"
+  },
+  {
+   "id": "33710e0b",
+   "title": "Küba'nın elindeki İHA ve silahlar ABD'ye tehdit mi? Uzmanlar ne düşünüyor?",
+   "summary": "Bazı uzmanlar, Küba ordusunun ABD anakarasını tehdit edebilecek teknik kapasiteye sahip olup olmadığını sorguluyor.",
+   "link": "https://www.bbc.com/turkce/articles/cme3349500x3o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7635/live/2896d880-0378-11f2-bee4-d9097f1e3b0d.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-30T00:16:35+00:00",
+   "url": "/haber/kuba-nin-elindeki-iha-ve-silahlar-abd-ye-tehdit-mi-uzmanlar-ne-dusunuy-33710e0b/"
   },
   {
    "id": "1befeeef",
@@ -1254,17 +1265,6 @@
    "category": "gundem",
    "date": "2026-12-27T22:53:58+00:00",
    "url": "/haber/bu-sesin-sekli-ne-dilbilimcileri-buyuleyen-test-329cb934/"
-  },
-  {
-   "id": "2ba3690b",
-   "title": "En eski mağara resminden, Türkiye'de bulunan en eski batığa 2026'da bilimdeki keşifler",
-   "summary": "Minik parçacıklardan antik gemi batıklarına kadar bu yıl, sevinçle karşılayabileceğimiz pek çok keşfe sahne oldu.",
-   "link": "https://www.bbc.com/turkce/articles/c8n55z2514kqo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2ea/live/db3ef890-0379-11f2-bee4-d9097f1e3b0d.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-27T07:33:37+00:00",
-   "url": "/haber/en-eski-magara-resminden-turkiye-de-bulunan-en-eski-batiga-2026-da-bil-2ba3690b/"
   }
  ]
 }
