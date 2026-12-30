@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:01:19.052843+00:00",
+ "updated": "2026-12-30T00:31:07.059686+00:00",
  "items": [
   {
    "id": "508900f1",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-30T00:00:00+00:00",
+   "date": "2026-12-30T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-508900f1/"
+  },
+  {
+   "id": "006e08cf",
+   "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
+   "summary": "2027 yılının ilk günü dolayısıyla İstanbul, Ankara ve İzmir'de bazı raylı sistem hatlarında ulaşım ücretsiz olacak.",
+   "link": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
+   "image": "https://images.ntv.com.tr/images/marmaray-711978.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-30T00:20:04+00:00",
+   "url": "/haber/1-ocak-ta-marmaray-izban-ve-baskentray-ucretsiz-olacak-006e08cf/"
   },
   {
    "id": "1befeeef",
@@ -25,14 +36,14 @@
   },
   {
    "id": "0f2287e7",
-   "title": "Analistler Tesla rekorunu sınırda görüyor",
-   "summary": "Tesla'nın derlediği 28 analistin ortalama tahmini 2026 teslimatlarını 2023 rekorunun hemen altına koyuyor. Medyan tahmin ise rekorun kırılacağına işaret ediyor.",
+   "title": "Tesla teslimat rekorunu kıl payı kaçırabilir",
+   "summary": "Analistlerin ortalama tahmini, Tesla'nın 2026'da 2023 rekorunun birkaç bin araç gerisinde kalacağını gösteriyor. Yine de analistlerin yarısı rekorun kırılacağını düşünüyor.",
    "link": "https://shiftdelete.net/tesla-teslimat-beklentisi-analist-konsensusu-2026",
    "image": "https://ares.shiftdelete.net/static/img/content/26-12/30/tesla-model-y-yolda-kapak-3012.jpg",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2026-12-29T23:21:19+00:00",
-   "url": "/haber/analistler-tesla-rekorunu-sinirda-goruyor-0f2287e7/"
+   "url": "/haber/tesla-teslimat-rekorunu-kil-payi-kacirabilir-0f2287e7/"
   },
   {
    "id": "255e9c27",
@@ -187,17 +198,6 @@
    "category": "gundem",
    "date": "2026-12-29T21:21:51+00:00",
    "url": "/haber/cocuk-katliamlari-nedeniyle-israil-in-unicef-icra-kurulu-uyeligine-fil-23f110bf/"
-  },
-  {
-   "id": "006e08cf",
-   "title": "1 Ocak'ta Marmaray, İZBAN ve Başkentray ücretsiz olacak",
-   "summary": "Yılbaşında İstanbul, Ankara ve İzmir'de bazı raylı sistem hatlarında ulaşım ücretsiz olacak.",
-   "link": "https://www.ntv.com.tr/turkiye/1-ocakta-marmaray-izban-ve-baskentray-ucretsiz-olacak-1757864",
-   "image": "https://images.ntv.com.tr/images/marmaray-711978.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-29T21:16:53+00:00",
-   "url": "/haber/1-ocak-ta-marmaray-izban-ve-baskentray-ucretsiz-olacak-006e08cf/"
   },
   {
    "id": "45337413",
