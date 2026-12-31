@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-31T10:01:15.786439+00:00",
+ "updated": "2026-12-31T10:31:08.342976+00:00",
  "items": [
+  {
+   "id": "78f5c2f5",
+   "title": "Erzurum'da tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti",
+   "summary": "Diyarbakır'dan Gürcistan'ın başkenti Tiflis'e giden bir tur otobüsü Erzurum'da şarampole devrildi. Kazada 23 kişinin yaşamını yitirdiği, bazıları ağır olmak üzere 26 kişinin ise yaralandığı kaydedildi.",
+   "link": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0533/live/22cfcb30-04e2-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-31T10:30:34+00:00",
+   "url": "/haber/erzurum-da-tur-otobusu-sarampole-devrildi-23-kisi-hayatini-kaybetti-78f5c2f5/"
+  },
+  {
+   "id": "bda2ee13",
+   "title": "Claude kullanıcıları Anthropic'e dava açtı",
+   "summary": "İki Claude kullanıcısı, Claude Desktop'taki Umber Finch testi nedeniyle Anthropic'e ABD'de toplu dava açtı. Davacılar, şirketin bilgisayarlarını izinsiz incelediğini ve cihazlarından parmak izi çıkardığını öne sürüyor.",
+   "link": "https://shiftdelete.net/claude-kullanicilari-anthropic-dava-umber-finch",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/abd-federal-mahkeme-salonu-kapak-3112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:22:49+00:00",
+   "url": "/haber/claude-kullanicilari-anthropic-e-dava-acti-bda2ee13/"
+  },
+  {
+   "id": "0c2716eb",
+   "title": "2026 Yılında Teknoloji Gündeminde Neler Yaşandı? İşte Öne Çıkanlar",
+   "summary": "iPhone Duo'dan GTA 6'ya, Türkçe Siri'den 5G'ye kadar yılın teknoloji gelişmelerini kategori kategori derledik. Yapay zeka, telefon, oyun ve Türkiye gündemi tek yerde.",
+   "link": "https://shiftdelete.net/2026-teknoloji-gundemi-yilin-one-cikanlari",
+   "image": "https://shiftdelete.net/static/img/content/26-12/31/gelecegin-dort-teknoloji-yildizi.png",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:18:34+00:00",
+   "url": "/haber/2026-yilinda-teknoloji-gundeminde-neler-yasandi-iste-one-cikanlar-0c2716eb/"
+  },
+  {
+   "id": "1a116d07",
+   "title": "Land Rover’dan 15 Bin Aracı Kapsayan Geri Çağırma: İşte Sebebi",
+   "summary": "Land Rover, ABD’de yeni model yılına ait binlerce SUV’u servise çağırıyor. Sorun, araçların arka tarafında yer alan ve çoğumuzun adını bile duymadığı kritik bir metal parçada.",
+   "link": "https://www.webtekno.com/land-rover-range-rover-geri-cagirma-sebebi-h231523.html",
+   "image": "https://imgrosetta.webtekno.com/file/705358/705358-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:14:53+00:00",
+   "url": "/haber/land-rover-dan-15-bin-araci-kapsayan-geri-cagirma-iste-sebebi-1a116d07/"
+  },
+  {
+   "id": "51080f27",
+   "title": "OpenAI’ın Yeni Düzenlemesi ChatGPT’de Sorun Yarattı",
+   "summary": "ChatGPT’de mesajları düzenlemeye yarayan, çoğumuzun alışkanlık hâline getirdiği bir özellik, bazı kullanıcılarda ortadan kayboldu. Sorunun arkasında OpenAI’ın uygulamada yaptığı son değişiklik olduğu düşünülüyor.",
+   "link": "https://www.webtekno.com/openai-chatgpt-duzenle-butonu-hatasi-h231529.html",
+   "image": "https://imgrosetta.webtekno.com/file/705373/705373-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:14:17+00:00",
+   "url": "/haber/openai-in-yeni-duzenlemesi-chatgpt-de-sorun-yaratti-51080f27/"
+  },
+  {
+   "id": "098230fa",
+   "title": "Google, eski telefonlara kuantum koruması getiriyor",
+   "summary": "Google, Android 12 ve üzeri cihazlara kuantum dirençli şifreleme desteği getiriyor. Ocak 2027'de dağıtılacak güncelleme, uygulamaların internet bağlantılarını gelecekteki tehditlere karşı koruyacak.",
+   "link": "https://www.donanimhaber.com/google-eski-telefonlara-kuantum-korumasi-getiriyor--214877",
+   "image": "https://www.donanimhaber.com/images/images/haber/214877/1200x675google-eski-telefonlara-kuantum-korumasi-getiriyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:14:00+00:00",
+   "url": "/haber/google-eski-telefonlara-kuantum-korumasi-getiriyor-098230fa/"
+  },
+  {
+   "id": "8cbcd135",
+   "title": "419 TL Değerindeki Oyun Epic Games'te Bugün Ücretsiz Oldu [30-31 Aralık]",
+   "summary": "Epic Games'in ücretsiz vereceği yeni oyun belli oldu.",
+   "link": "https://www.webtekno.com/epic-games-ucretsiz-oyun-30-31-aralik-h231526.html",
+   "image": "https://imgrosetta.webtekno.com/file/705361/705361-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:13:56+00:00",
+   "url": "/haber/419-tl-degerindeki-oyun-epic-games-te-bugun-ucretsiz-oldu-30-31-aralik-8cbcd135/"
+  },
+  {
+   "id": "fd6a586f",
+   "title": "Xiaomi’nin Yeni Robotu 3.294 Kutu Katlayıp 20 Saat Kesintisiz Çalıştı!",
+   "summary": "Xiaomi, robotların yeni ortamlarda ek eğitime gerek duymadan çalışmasını hedefleyen Xiaomi-Robotics-2'yi tanıttı. Fabrikadaki 20 saatlik sınav, genel amaçlı bu yapay zekâ modelinin iddiasını rakamlara döküyor.",
+   "link": "https://www.webtekno.com/xiaomi-robotics-2-robot-modeli-h231511.html",
+   "image": "https://imgrosetta.webtekno.com/file/705331/705331-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:13:43+00:00",
+   "url": "/haber/xiaomi-nin-yeni-robotu-3-294-kutu-katlayip-20-saat-kesintisiz-calisti-fd6a586f/"
+  },
+  {
+   "id": "26b4de4b",
+   "title": "Apple’ın Katlanabilir Telefonunda İlginç Deney: Nano-Texture Kaplama Söküldü!",
+   "summary": "Sökülen nano-texture kaplama iPhone Duo’da renkleri canlandırsa da ayna gibi yansıma, leke ve servis maliyeti getiriyor.",
+   "link": "https://www.webtekno.com/apple-katlanabilir-telefonunda-ilginc-deney-h231514.html",
+   "image": "https://imgrosetta.webtekno.com/file/705316/705316-640xauto.jpg",
+   "source": "Webtekno",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:13:28+00:00",
+   "url": "/haber/apple-in-katlanabilir-telefonunda-ilginc-deney-nano-texture-kaplama-so-26b4de4b/"
+  },
+  {
+   "id": "d1e38bfb",
+   "title": "Ankara'da yolcu otobüslerine denetim yapıldı",
+   "summary": "Ankara Şehirlerarası Terminal İşletmesi'nde (AŞTİ) yolcu otobüslerine yönelik denetim gerçekleştirildi.",
+   "link": "https://www.aa.com.tr/tr/gundem/ankarada-yolcu-otobuslerine-denetim-yapildi/4176868",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:10:35+00:00",
+   "url": "/haber/ankara-da-yolcu-otobuslerine-denetim-yapildi-d1e38bfb/"
+  },
   {
    "id": "0f3b4325",
    "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
@@ -9,8 +119,52 @@
    "image": "https://images.ntv.com.tr/anadolu-ajansi/20261231_2_77609779_132607904_Web.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T09:55:26+00:00",
+   "date": "2026-12-31T10:07:52+00:00",
    "url": "/haber/erzurum-daki-otobus-kazasindan-kurtulan-yolcunun-iddiasi-sofor-gaza-ba-0f3b4325/"
+  },
+  {
+   "id": "88dd0955",
+   "title": "UKMTO: Hürmüz Boğazı'nda aralık başından bu yana 22 gemi saldırıya uğradı",
+   "summary": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Hürmüz Boğazı'nda aralık ayının başından bu yana 22 geminin saldırıya uğradığını ve gemi trafiğindeki kısıtlamaların devam etmesinin beklendiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-aralik-basindan-bu-yana-22-gemi-saldiriya-ugradi/4176862",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:07:25+00:00",
+   "url": "/haber/ukmto-hurmuz-bogazi-nda-aralik-basindan-bu-yana-22-gemi-saldiriya-ugra-88dd0955/"
+  },
+  {
+   "id": "c06df5a4",
+   "title": "Dışişleri Bakanı Fidan, 2026'da 84 ülkeden 244 mevkidaşıyla bir araya geldi",
+   "summary": "Dışişleri Bakanı Hakan Fidan, 2026'da yurt içinde ve dışında 84 ülkeden mevkidaşlarıyla 244, diğer düzeylerdeki muhataplarıyla 284 görüşme yaptı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-2026da-84-ulkeden-244-mevkidasiyla-bir-araya-geldi/4176855",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:03:25+00:00",
+   "url": "/haber/disisleri-bakani-fidan-2026-da-84-ulkeden-244-mevkidasiyla-bir-araya-g-c06df5a4/"
+  },
+  {
+   "id": "8fa7692e",
+   "title": "BM: 2026'da deniz güzergahlarında 4 bin 400 mülteci ve göçmen öldü veya kayboldu",
+   "summary": "Birleşmiş Milletler Mülteciler Yüksek Komiserliği (BMMYK), 2026'da dünya genelindeki 6 önemli deniz güzergahında en az 4 bin 400 mülteci ve göçmenin hayatını kaybettiğini veya kaybolduğunu bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-2026da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-kayboldu/4176853",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:00:28+00:00",
+   "url": "/haber/bm-2026-da-deniz-guzergahlarinda-4-bin-400-multeci-ve-gocmen-oldu-veya-8fa7692e/"
+  },
+  {
+   "id": "5e3e8483",
+   "title": "Kitaplardan ilham alan tasarım, güçlü bağlantı; HUAWEI WiFi Mesh X2 Pro incelemesi",
+   "summary": "İnternet bağlantısı artık yalnızca bilgisayar veya akıllı telefonlarla sınırlı değil. Akıllı televizyonlar, oyun konsolları, tabletler, güvenlik kameraları, akıllı ev ürünleri ve diğer kablosuz cihazlar aynı ağa…",
+   "link": "https://www.log.com.tr/kitaplardan-ilham-alan-tasarim-guclu-baglanti-huawei-wifi-mesh-x2-pro-incelemesi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/12/huawei-88-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2026-12-31T09:58:30+00:00",
+   "url": "/haber/kitaplardan-ilham-alan-tasarim-guclu-baglanti-huawei-wifi-mesh-x2-pro-5e3e8483/"
   },
   {
    "id": "c682c257",
@@ -24,6 +178,17 @@
    "url": "/haber/ios-28-ozellikleri-netlesiyor-iphone-lara-uc-buyuk-yenilik-yolda-c682c257/"
   },
   {
+   "id": "02500521",
+   "title": "Rekabet Kurumu dondurma sektörüne ilişkin kapsamlı inceleme raporu yayımladı",
+   "summary": "Rekabet Kurumu, endüstriyel dondurma sektöründeki rekabet sorunlarını tespit ederek çözüm önerileri geliştirmek için sektör inceleme raporu yayımladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumu-dondurma-sektorune-iliskin-kapsamli-inceleme-raporu-yayimladi/4176835",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:49:03+00:00",
+   "url": "/haber/rekabet-kurumu-dondurma-sektorune-iliskin-kapsamli-inceleme-raporu-yay-02500521/"
+  },
+  {
    "id": "7c759235",
    "title": "WhatsApp ocakta eski iOS sürümlerinde kapanıyor",
    "summary": "Sorun WhatsApp'ta değil, güncellenmemiş iOS'ta. Uygulamayı güncellemek işe yaramıyor; telefonun işletim sistemini yükseltmeniz gerekiyor.",
@@ -33,6 +198,17 @@
    "category": "teknoloji",
    "date": "2026-12-31T09:48:20+00:00",
    "url": "/haber/whatsapp-ocakta-eski-ios-surumlerinde-kapaniyor-7c759235/"
+  },
+  {
+   "id": "21f6beba",
+   "title": "Belçika'da artan siber saldırılar nedeniyle savcılığın kapasitesinin artırılması istendi",
+   "summary": "Belçika'da Federal Savcılık, siber saldırılar nedeniyle soruşturmaları yürüten uzman personelin yetersiz kaldığını bildirerek acilen takviye yapılması çağrısında bulunurken, Belçika Siber Güvenlik Merkezine 5 milyon…",
+   "link": "https://www.aa.com.tr/tr/dunya/belcikada-artan-siber-saldirilar-nedeniyle-savciligin-kapasitesinin-artirilmasi-istendi/4176831",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:44:34+00:00",
+   "url": "/haber/belcika-da-artan-siber-saldirilar-nedeniyle-savciligin-kapasitesinin-a-21f6beba/"
   },
   {
    "id": "a28c7467",
@@ -46,6 +222,17 @@
    "url": "/haber/galata-kulesi-ne-filistin-kefiyesi-asildi-a28c7467/"
   },
   {
+   "id": "438e9add",
+   "title": "Filistin Ulusal Girişimi Hareketi Genel Sekreteri Bergusi: Filistinliler, İsrail'in tehcir planlarını boşa çıkardı",
+   "summary": "Filistin Ulusal Girişimi Hareketi Genel Sekreteri Mustafa Bergusi, Gazze Şeridi ve işgal altındaki Batı Şeria'da artan saldırılara rağmen Filistinlilerin 2026 yılında İsrail'in tehcir ve etnik temizlik planlarını boşa…",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-ulusal-girisimi-hareketi-genel-sekreteri-bergusi-filistinliler-israilin-tehcir-planlarini-bosa-cikardi/4176809",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:32:15+00:00",
+   "url": "/haber/filistin-ulusal-girisimi-hareketi-genel-sekreteri-bergusi-filistinlile-438e9add/"
+  },
+  {
    "id": "5679deef",
    "title": "SpaceX, Grok'u eğitmek için Claude'u mu kullandı? Musk'tan açıklama",
    "summary": "Elon Musk, SpaceX'in Claude modellerini kullanarak Grok'u eğittiği iddiasını reddetti. Anthropic'e erişimi kendisinin kestiğini açıklayan Musk, krizin \"kirli verilerden\" kaynaklandığını söyledi.",
@@ -57,15 +244,15 @@
    "url": "/haber/spacex-grok-u-egitmek-icin-claude-u-mu-kullandi-musk-tan-aciklama-5679deef/"
   },
   {
-   "id": "5dd69643",
-   "title": "TBMM Başkanı Kurtulmuş'tan yeni yıl mesajı",
-   "summary": "TBMM Başkanı Numan Kurtulmuş, \"2027 yılının kardeşliğimizin hukukla tahkim edildiği, demokrasimizin güçlendiği, ülkemizde, bölgemizde ve dünyada barış, huzur ve esenliğin egemen olduğu bir yıl olmasını diliyorum.\"…",
-   "link": "https://www.aa.com.tr/tr/gundem/tbmm-baskani-kurtulmustan-yeni-yil-mesaji/4176800",
+   "id": "db11268a",
+   "title": "Brüksel'de yılbaşı gecesi için askerlerin de görevlendirildiği kapsamlı güvenlik tedbirleri alındı",
+   "summary": "AB kurumları ve NATO karargahına ev sahipliği yapan Belçika'nın başkenti Brüksel'de, geçmiş yıllardaki yılbaşı kutlamalarında yaşanan şiddet olayları nedeniyle güvenlik önlemleri artırılırken askerler de polise destek…",
+   "link": "https://www.aa.com.tr/tr/dunya/brukselde-yilbasi-gecesi-icin-askerlerin-de-gorevlendirildigi-kapsamli-guvenlik-tedbirleri-alindi/4176806",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-31T09:28:44+00:00",
-   "url": "/haber/tbmm-baskani-kurtulmus-tan-yeni-yil-mesaji-5dd69643/"
+   "date": "2026-12-31T09:32:01+00:00",
+   "url": "/haber/bruksel-de-yilbasi-gecesi-icin-askerlerin-de-gorevlendirildigi-kapsaml-db11268a/"
   },
   {
    "id": "8759129d",
@@ -79,15 +266,15 @@
    "url": "/haber/gokboru-online-da-180-fps-siniri-nasil-calisiyor-8759129d/"
   },
   {
-   "id": "e7377a52",
-   "title": "Bakan Kurum: 2026'da meteorolojik gözlem ve tahmin altyapısını güçlendirdik",
-   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, 2026'da meteorolojik gözlem ve tahmin altyapısını güçlendirdiklerini, erken uyarı hizmetlerini ileriye taşıdıklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/bakan-kurum-2026da-meteorolojik-gozlem-ve-tahmin-altyapisini-guclendirdik/4176793",
+   "id": "4181c32b",
+   "title": "\"Milli Eğitim Bakanlığı e-Bülten Ocak-Aralık 2026\" yayımlandı",
+   "summary": "Milli Eğitim Bakanlığı merkez teşkilatı birimlerince yürütülen bir yıllık çalışmaları içeren \"e-Bülten Ocak-Aralık 2026\" yayımlandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi/4176791",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-31T09:27:05+00:00",
-   "url": "/haber/bakan-kurum-2026-da-meteorolojik-gozlem-ve-tahmin-altyapisini-guclendi-e7377a52/"
+   "date": "2026-12-31T09:26:45+00:00",
+   "url": "/haber/milli-egitim-bakanligi-e-bulten-ocak-aralik-2026-yayimlandi-4181c32b/"
   },
   {
    "id": "e4361f98",
@@ -110,6 +297,50 @@
    "category": "gundem",
    "date": "2026-12-31T09:24:58+00:00",
    "url": "/haber/uludag-da-ortalik-karisti-kayak-takimlariyla-saldirdilar-d024102b/"
+  },
+  {
+   "id": "12213915",
+   "title": "Rusya: Zaporijya NGS'nin dış elektrik bağlantısı bir günde 2 kez kesildi",
+   "summary": "Rusya'nın kontrolündeki Zaporijya Nükleer Güç Santrali (NGS) yönetimi, santralin dış elektrik bağlantısının dün 2 kez kesildiğini ve tesise yeniden elektrik sağlandığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-zaporijya-ngsnin-dis-elektrik-baglantisi-bir-gunde-2-kez-kesildi/4176781",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:24:24+00:00",
+   "url": "/haber/rusya-zaporijya-ngs-nin-dis-elektrik-baglantisi-bir-gunde-2-kez-kesild-12213915/"
+  },
+  {
+   "id": "367d4927",
+   "title": "Fransa: Cumhurbaşkanı seçimlerinin yaklaşmasıyla siber saldırılar giderek artıyor",
+   "summary": "Fransa İçişleri Bakanı Laurent Nunez, Nisan 2027'de düzenlenecek cumhurbaşkanı seçimlerinin yaklaşmasıyla ülkedeki siber saldırılarda giderek artış yaşandığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-giderek-artiyor/4176780",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:24:17+00:00",
+   "url": "/haber/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-gider-367d4927/"
+  },
+  {
+   "id": "2bb903d3",
+   "title": "Hamas: İsrail'in Filistinli gazetecileri hedef alması gerçeğin ortaya çıkmasını engelleyemeyecek",
+   "summary": "Hamas, İsrail'in Filistinli gazetecileri hedef alarak gerçekleri gizleyemeyeceğini ve gazetecilerin sesini susturamayacağını vurgulayarak gazetecilere yönelik suçların faillerinin uluslararası mahkemelerde yargılanması…",
+   "link": "https://www.aa.com.tr/tr/dunya/hamas-israilin-filistinli-gazetecileri-hedef-almasi-gercegin-ortaya-cikmasini-engelleyemeyecek-/4176779",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:24:09+00:00",
+   "url": "/haber/hamas-israil-in-filistinli-gazetecileri-hedef-almasi-gercegin-ortaya-c-2bb903d3/"
+  },
+  {
+   "id": "d529dc44",
+   "title": "STM, 35'inci yılında milli gemi projeleri ve insansız sistem ihracatıyla öne çıktı",
+   "summary": "Türk savunma sanayisinin öncü mühendislik şirketlerinden STM, kuruluşunun 35'inci yılında askeri denizcilikten otonom sistemlere, NATO projelerinden ihracat başarılarına kadar pek çok alanda önemli gelişmelere imza attı.",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/stm-35inci-yilinda-milli-gemi-projeleri-ve-insansiz-sistem-ihracatiyla-one-cikti/4176770",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:22:13+00:00",
+   "url": "/haber/stm-35-inci-yilinda-milli-gemi-projeleri-ve-insansiz-sistem-ihracatiyl-d529dc44/"
   },
   {
    "id": "611b65aa",
@@ -145,6 +376,17 @@
    "url": "/haber/cumhurbaskani-erdogan-dan-yeni-yil-mesaji-turk-ekonomisi-2026-yili-boy-2a5f18f2/"
   },
   {
+   "id": "9b7ca68e",
+   "title": "İsrail, Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru için bakanlar komitesi kurmayı planlıyor",
+   "summary": "İsrail hükümeti, fizibilite, finansman ve diplomatik engellerle karşı karşıya olan Hindistan-Orta Doğu-Avrupa Ekonomik Koridoru (IMEC) projesinin ilerletilmesi için bakanlar komitesi kurulmasını görüşmeye hazırlanıyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-hindistan-orta-dogu-avrupa-ekonomik-koridoru-icin-bakanlar-komitesi-kurmayi-planliyor-/4176749",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T09:15:24+00:00",
+   "url": "/haber/israil-hindistan-orta-dogu-avrupa-ekonomik-koridoru-icin-bakanlar-komi-9b7ca68e/"
+  },
+  {
    "id": "7dd082fe",
    "title": "Milli Savunma Bakanlığı’ndan yeni S-400 açıklaması: “Güvenlik hassasiyetleri nedeniyle sistemlerin devredildiği ülke şu aşamada açıklanmayacaktır.”",
    "summary": "Milli Savunma Bakanlığı, “S-400” savunma sistemlerinin Türkiye’den gönderilmesine yönelik son açıklamasında, “Savunma sanayimizin ulaştığı seviye, teknolojik gelişmeler ve Türk Silahlı Kuvvetlerimizin mevcut ve muhtemel…",
@@ -156,15 +398,15 @@
    "url": "/haber/milli-savunma-bakanligi-ndan-yeni-s-400-aciklamasi-guvenlik-hassasiyet-7dd082fe/"
   },
   {
-   "id": "23c944d6",
-   "title": "MEB'in evde ve hastanede eğitim hizmetlerinden bu yıl 11 bin 671 öğrenci yararlandı",
-   "summary": "Milli Eğitim Bakanlığının (MEB) sunduğu evde ve hastanede eğitim hizmetleri sayesinde sağlık sorunları nedeniyle okula devam edemeyen 11 bin 671 öğrenci, 2026 yılında eğitimini kesintisiz sürdürdü.",
-   "link": "https://www.aa.com.tr/tr/gundem/mebin-evde-ve-hastanede-egitim-hizmetlerinden-bu-yil-11-bin-671-ogrenci-yararlandi/4176700",
+   "id": "9f2cfeba",
+   "title": "Otomotiv ürünlerine ilişkin piyasa denetiminde düzenleme yapıldı",
+   "summary": "Güvenli olmadığı tespit edilen otomotiv ürünlerinin piyasaya arzının yasaklanmasında ve piyasadan toplatılmasında düzenlemeye gidildi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-urunlerine-iliskin-piyasa-denetiminde-duzenleme-yapildi/4176699",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-31T09:04:01+00:00",
-   "url": "/haber/meb-in-evde-ve-hastanede-egitim-hizmetlerinden-bu-yil-11-bin-671-ogren-23c944d6/"
+   "date": "2026-12-31T09:03:43+00:00",
+   "url": "/haber/otomotiv-urunlerine-iliskin-piyasa-denetiminde-duzenleme-yapildi-9f2cfeba/"
   },
   {
    "id": "239ecb06",
@@ -200,17 +442,6 @@
    "url": "/haber/esref-tek-4-bolum-ne-zaman-yayinlanacak-ec9fd304/"
   },
   {
-   "id": "a6e02779",
-   "title": "Bazı çelik ürünlerinin ithalatında uygulanan önlemlere ilişkin esaslar düzenlendi",
-   "summary": "Çin ve Kore Cumhuriyeti menşeli bazı çelik ürünlerinin ithalatında uygulanan önlemlere ilişkin usul ve esaslar yeniden belirlendi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bazi-celik-urunlerinin-ithalatinda-uygulanan-onlemlere-iliskin-esaslar-duzenlendi/4176684",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:53:23+00:00",
-   "url": "/haber/bazi-celik-urunlerinin-ithalatinda-uygulanan-onlemlere-iliskin-esaslar-a6e02779/"
-  },
-  {
    "id": "fb20fde4",
    "title": "Honor Magic V6'yı ana telefonumuz yaptık denedik!",
    "summary": "Honor Magic V6 ile geçen birkaç ayın ardından katlanabilir telefona geçmeye değip değmediğini anlattık, telefonu Galaxy Z Fold8 Ultra ile ekran, batarya ve kamerada karşılaştırdık.",
@@ -231,17 +462,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T08:50:51+00:00",
    "url": "/haber/yerli-yapay-zeka-modelleri-hangileri-2026-17acc897/"
-  },
-  {
-   "id": "eeea38d6",
-   "title": "Japonya Başbakanı, yabancı liderlere kendisini taklit eden kişilerce sahte mesaj gönderildiğini belirtti",
-   "summary": "Japonya Başbakanı Takaiçi Sanae, kendisini taklit eden kişiler tarafından yabancı ülke liderlerine ve hükümet kurumlarına doğrudan sahte mesajlar gönderildiğinin tespit edildiğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/japonya-basbakani-yabanci-liderlere-kendisini-taklit-eden-kisilerce-sahte-mesaj-gonderildigini-belirtti/4176681",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:50:21+00:00",
-   "url": "/haber/japonya-basbakani-yabanci-liderlere-kendisini-taklit-eden-kisilerce-sa-eeea38d6/"
   },
   {
    "id": "570d8083",
@@ -299,17 +519,6 @@
    "url": "/haber/erzurum-daki-otobus-kazasinda-tur-firmasinin-sahibi-de-yasamini-yitirm-994aef3a/"
   },
   {
-   "id": "3a675fdd",
-   "title": "Kocaelispor, Muharrem Cinan ile yollarını ayırdı",
-   "summary": "Trendyol Süper Lig ekiplerinden Kocaelispor, sol bek Muharrem Cinan ile yollarını ayırdı.",
-   "link": "https://www.aa.com.tr/tr/spor/kocaelispor-muharrem-cinan-ile-yollarini-ayirdi/4176665",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:39:52+00:00",
-   "url": "/haber/kocaelispor-muharrem-cinan-ile-yollarini-ayirdi-3a675fdd/"
-  },
-  {
    "id": "1b1e1be8",
    "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek; F-35 programına dönüş nasıl olacak?",
    "summary": "Milli Savunma Bakanlığı, 30 Aralık'ta Rus yapımı S-400 füze savunma sistemlerinin ülkeden ayrıldığını açıkladı. Böylece Ankara'nın ABD yapımı F-35 savaş uçaklarını satın almasının önündeki önemli engellerden biri…",
@@ -319,28 +528,6 @@
    "category": "gundem",
    "date": "2026-12-31T08:39:12+00:00",
    "url": "/haber/s-400-lerin-turkiye-den-cikisi-sonrasi-takvim-nasil-isleyecek-f-35-pro-1b1e1be8/"
-  },
-  {
-   "id": "2dbe5aa7",
-   "title": "Al Jazeera, Sudan'da kameramanının hayatını kaybettiği İHA saldırısının soruşturulmasını istedi",
-   "summary": "Katar merkezli Al Jazeera Medya Ağı, Sudan'ın doğusundaki Gedarif kentinde ekibinin konakladığı otele düzenlenen ve kameramanı Tayyib Hasan'ın hayatını kaybettiği insansız hava aracı (İHA) saldırısını kınadı.",
-   "link": "https://www.aa.com.tr/tr/dunya/al-jazeera-sudanda-kameramaninin-hayatini-kaybettigi-iha-saldirisinin-sorusturulmasini-istedi/4176662",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:38:56+00:00",
-   "url": "/haber/al-jazeera-sudan-da-kameramaninin-hayatini-kaybettigi-iha-saldirisinin-2dbe5aa7/"
-  },
-  {
-   "id": "854b38b6",
-   "title": "AR-GE faaliyetlerinde kullanılacak eşyaların gümrük beyannamesiyle ithalatına ilişkin düzenleme yapıldı",
-   "summary": "Bilimsel ve teknolojik AR-GE ve benzeri faaliyetlerde kullanılmak üzere posta veya hızlı kargo yoluyla getirilen, brüt ağırlığı 30 kilogramı ve kıymeti 30 avroyu geçmeyen eşyalar, basitleştirilmiş gümrük beyannamesiyle…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ar-ge-faaliyetlerinde-kullanilacak-esyalarin-gumruk-beyannamesiyle-ithalatina-iliskin-duzenleme-yapildi/4176659",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:37:55+00:00",
-   "url": "/haber/ar-ge-faaliyetlerinde-kullanilacak-esyalarin-gumruk-beyannamesiyle-ith-854b38b6/"
   },
   {
    "id": "0763ce88",
@@ -365,17 +552,6 @@
    "url": "/haber/tolun-f-bayraktar-tb3-ten-ilk-atisini-yapti-baca53c0/"
   },
   {
-   "id": "12182d68",
-   "title": "Rus savunma şirketi Rostec'in cirosunun 5 trilyon rubleyi aşması bekleniyor",
-   "summary": "Rus devlet savunma sanayi şirketi Rostec'in Genel Müdürü Sergey Çemezov, şirketin bu yılki cirosunun 5 trilyon rubleyi (yaklaşık 60,2 milyar dolar) aşarak rekor düzeye ulaşmasını beklediklerini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rus-savunma-sirketi-rostecin-cirosunun-5-trilyon-rubleyi-asmasi-bekleniyor/4176649",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:32:25+00:00",
-   "url": "/haber/rus-savunma-sirketi-rostec-in-cirosunun-5-trilyon-rubleyi-asmasi-bekle-12182d68/"
-  },
-  {
    "id": "fcea62a2",
    "title": "GTA 6 Bilgisayara Geldiğinde Hangi Donanım Yetecek?",
    "summary": "GTA 6 PC gereksinimleri resmen açıklanmadı. 1080p için RTX 5060, 2K için RTX 5070 ve en az 16 GB RAM makul bir hazırlık. Laptop önerileri ve fiyatları.",
@@ -396,17 +572,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T08:29:27+00:00",
    "url": "/haber/oyun-laptopunda-pil-omru-nasil-uzar-casper-excalibur-da-guc-modlari-ve-dfb1dea8/"
-  },
-  {
-   "id": "4fdf398a",
-   "title": "Genel amaçlı yapay zeka modelleri, özel bir eğitim almadan otomobil kullanmayı başardı",
-   "summary": "Yapay zeka araştırmacıları, genel amaçlı yapay zeka modellerinin araç kullanmaya yönelik özel eğitim almadan otomobil kullanabildiğini ortaya koydu.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/genel-amacli-yapay-zeka-modelleri-ozel-bir-egitim-almadan-otomobil-kullanmayi-basardi/4176637",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:27:17+00:00",
-   "url": "/haber/genel-amacli-yapay-zeka-modelleri-ozel-bir-egitim-almadan-otomobil-kul-4fdf398a/"
   },
   {
    "id": "d61cda30",
@@ -442,50 +607,6 @@
    "url": "/haber/ps-plus-ocak-2027-oyunlari-aciklandi-iste-yeni-ps-plus-essential-oyunl-8cea67e4/"
   },
   {
-   "id": "3ed7b370",
-   "title": "Ukrayna, 2027'ye savaşın gölgesinde ve barışa dair umutlarla giriyor",
-   "summary": "Beşinci yılındaki Rusya-Ukrayna Savaşı, hem ülkelerinde yaşamlarını sürdüren hem de savaş nedeniyle yurt dışına yerleşen Ukraynalıların hayatını şekillendirmeye devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-2027ye-savasin-golgesinde-ve-barisa-dair-umutlarla-giriyor/4176619",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:19:52+00:00",
-   "url": "/haber/ukrayna-2027-ye-savasin-golgesinde-ve-barisa-dair-umutlarla-giriyor-3ed7b370/"
-  },
-  {
-   "id": "c6c427bb",
-   "title": "Beyrut'ta Hükümet Sarayı çevresindeki olaylar nedeniyle mahalleli gazdan, esnaf müşteri kaybından şikayetçi",
-   "summary": "Beyrut'ta Hizbullah yanlıları ile güvenlik güçleri arasında yaklaşık bir aydır hemen her gece yaşanan olaylarda evlerine göz yaşartıcı gaz ulaşan mahalle sakinleri ve işleri yarı yarıya azalan esnaf, gerginliğin bir an…",
-   "link": "https://www.aa.com.tr/tr/dunya/beyrutta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazdan-esnaf-musteri-kaybindan-sikayetci/4176612",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:15:03+00:00",
-   "url": "/haber/beyrut-ta-hukumet-sarayi-cevresindeki-olaylar-nedeniyle-mahalleli-gazd-c6c427bb/"
-  },
-  {
-   "id": "8cbab30d",
-   "title": "Çin siyasetinde 2026'da üst düzey yolsuzluk soruşturmaları yine odaktaydı",
-   "summary": "Çin'de son yıllarda olduğu gibi 2026'da da üst düzey yolsuzluk soruşturmaları iç siyaseti en fazla etkileyen konulardan biri oldu, yıl boyunca bakan yardımcısı, bakan ve üzeri konumlardaki 66 yetkili hakkında yolsuzluk…",
-   "link": "https://www.aa.com.tr/tr/dunya/cin-siyasetinde-2026da-ust-duzey-yolsuzluk-sorusturmalari-yine-odaktaydi/4176611",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:14:57+00:00",
-   "url": "/haber/cin-siyasetinde-2026-da-ust-duzey-yolsuzluk-sorusturmalari-yine-odakta-8cbab30d/"
-  },
-  {
-   "id": "382a8456",
-   "title": "ODMD Yönetim Kurulu Başkanı Tiftik, otomotiv sektörünün performansını değerlendirdi",
-   "summary": "Otomotiv Distribütörleri ve Mobilite Derneği Yönetim Kurulu Başkanı Hakan Tiftik, Türkiye'nin AB'nin \"Made in EU\" düzenlemesi dışında kalmasının, Türkiye'de üretim yapan Avrupalı markaları ve tedarik zincirlerini de…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/odmd-yonetim-kurulu-baskani-tiftik-otomotiv-sektorunun-performansini-degerlendirdi/4176603",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:12:50+00:00",
-   "url": "/haber/odmd-yonetim-kurulu-baskani-tiftik-otomotiv-sektorunun-performansini-d-382a8456/"
-  },
-  {
    "id": "e1c8ec47",
    "title": "Yeni yıl zamları: 2027'de vergi, ceza ve harçlar ne kadar artacak?",
    "summary": "Yeni yılda vergi, harç ve cezalar Kasım 2026'da belirlenen yeniden değerleme oranı kapsamında yüzde 27,83 artacak. Peki hangi kalem ne kadar yükselecek? Son dönemde rekor kıran akaryakıt fiyatlarına ÖTV zammı…",
@@ -506,28 +627,6 @@
    "category": "gundem",
    "date": "2026-12-31T08:08:49+00:00",
    "url": "/haber/milli-piyango-yilbasi-cekilisi-2027-1-milyar-tl-buyuk-ikramiye-cekilis-3728a20d/"
-  },
-  {
-   "id": "be3a549f",
-   "title": "Türkiye, kruvaziyer turizminde önemli bir kaynak pazar olmayı hedefliyor",
-   "summary": "Kruvaziyer sektörü, Türkiye'yi yalnızca uluslararası gemilerin geldiği değil, aynı zamanda seyahatlerin başladığı ve sona erdiği bir merkez haline getirme hedefine odaklandı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-kruvaziyer-turizminde-onemli-bir-kaynak-pazar-olmayi-hedefliyor/4176567",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T08:05:50+00:00",
-   "url": "/haber/turkiye-kruvaziyer-turizminde-onemli-bir-kaynak-pazar-olmayi-hedefliyo-be3a549f/"
-  },
-  {
-   "id": "78f5c2f5",
-   "title": "Erzurum'da tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti",
-   "summary": "Diyarbakır'dan Gürcistan'ın başkenti Tiflis'e giden bir tur otobüsü Erzurum'da şarampole devrildi. Kazada 23 kişinin yaşamını yitirdiği, bazıları ağır olmak üzere 26 kişinin ise yaralandığı kaydedildi.",
-   "link": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0533/live/22cfcb30-04e2-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-31T08:05:19+00:00",
-   "url": "/haber/erzurum-da-tur-otobusu-sarampole-devrildi-23-kisi-hayatini-kaybetti-78f5c2f5/"
   },
   {
    "id": "647ea28e",
@@ -882,39 +981,6 @@
    "url": "/haber/nsa-ortak-aciklamayla-bir-kez-daha-uyardi-yaygin-sifreleme-yontemleri-dd00fd09/"
   },
   {
-   "id": "2d5465e9",
-   "title": "KVKK, “Aytemiz Akaryakıt” için veri ihlali bildirimi geçti",
-   "summary": "Kişisel Verileri Koruma Kurumu (KVKK), bugün “Aytemiz Akaryakıt Dağıtım Anonim Şirketi” için veri ihlali bildirimi geçti. Bu konuda yapılan resmi açıklamada, “Veri sorumlusu sıfatını haiz Aytemiz Akaryakıt Dağıtım…",
-   "link": "https://www.log.com.tr/kvkk-aytemiz-akaryakit-icin-veri-ihlali-bildirimi-gecti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2023/07/kvkk-duyurdu-vodafone-toyota-ve-fazlasini-etkileyen-mivento-merkezli-siber-saldiri-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2026-12-31T06:15:38+00:00",
-   "url": "/haber/kvkk-aytemiz-akaryakit-icin-veri-ihlali-bildirimi-gecti-2d5465e9/"
-  },
-  {
-   "id": "acfed7a1",
-   "title": "Huawei Watch Kids X1 serisi neler sunuyor?",
-   "summary": "Beşli uydu desteği, Güvenli Bölge 2.0 ve ebeveyn onaylı rehberle gelen saat, iPhone ve Android telefonlarda HUAWEI FamCare uygulamasıyla yönetiliyor. Pro modelin gövdesi ise el kamerasına dönüşüyor.",
-   "link": "https://shiftdelete.net/huawei-watch-kids-x1-serisi-ozellikleri",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/29/huawei-watch-kids-x1-sdn-yilin-en-inovatif-urunu-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-31T06:00:00+00:00",
-   "url": "/haber/huawei-watch-kids-x1-serisi-neler-sunuyor-acfed7a1/"
-  },
-  {
-   "id": "89329c01",
-   "title": "Matematik çözüldü: Levent Alpöge'den 18 milyon satırlık yapay zeka destekli ispat",
-   "summary": "GitHub’da paylaşılan 18 milyon satırlık Lean ispatı Langlands Programı iddiasını gündeme taşıdı; gözler Levent Alpöge ve MIT doğrulamasında.",
-   "link": "https://shiftdelete.net/matematik-cozuldu-levent-alpoge-den-18-milyon-satirlik-yapay-zeka-destekli-ispat",
-   "image": "https://shiftdelete.net/static/img/content/26-12/31/depositphotos_473938110-stock-photo-thinking-ai-humanoid-robot-analyzing.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-31T05:43:32+00:00",
-   "url": "/haber/matematik-cozuldu-levent-alpoge-den-18-milyon-satirlik-yapay-zeka-dest-89329c01/"
-  },
-  {
    "id": "d7699246",
    "title": "Soykırımcı Netanyahu başbakanlık konutunu da işgal etti",
    "summary": "İsrail'in yeni başbakanı, katil Netanyahu başbakanlık konutu olarak kullanılan daireden çıkmadığı için otelde kalıyor",
@@ -1036,17 +1102,6 @@
    "url": "/haber/7-ilde-egitime-kar-engeli-3aac1b4b/"
   },
   {
-   "id": "e146bdc6",
-   "title": "Samsung Galaxy S28 Ultra, 200 MP telefoto kamerayla gelebilir",
-   "summary": "Samsung Galaxy S28 Ultra'nın kamera donanımına ilişkin ilk iddialar ortaya çıktı. Güvenilir bir kaynağa göre şirket, yeni modelde 200 MP çözünürlüklü telefoto kamera kullanmayı değerlendiriyor.",
-   "link": "https://www.donanimhaber.com/samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir--214852",
-   "image": "https://www.donanimhaber.com/images/images/haber/214852/1200x675samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-30T18:15:00+00:00",
-   "url": "/haber/samsung-galaxy-s28-ultra-200-mp-telefoto-kamerayla-gelebilir-e146bdc6/"
-  },
-  {
    "id": "1136e2d9",
    "title": "Gucci, Balenciaga ve YSL'in CEO'su 'VIP müşterilerimizi inek gibi sağıyoruz' dedikten sonra özür diledi",
    "summary": "Kering, medya kuruluşlarına yaptığı açıklamada, bu ifadelerin \"görüşmenin içeriğini veya ruhunu yansıtmadığını\" belirtti.",
@@ -1078,61 +1133,6 @@
    "category": "gundem",
    "date": "2026-12-30T16:23:00+00:00",
    "url": "/haber/ediz-gurel-dunya-satranc-sampiyonasi-nda-ikinci-oldu-fa64dcfe/"
-  },
-  {
-   "id": "56a6f4e6",
-   "title": "349 TL Değerindeki Oyun Epic Games'te Bugün Ücretsiz Oldu [29-30 Aralık]",
-   "summary": "Epic Games'in ücretsiz vereceği yeni oyun belli oldu.",
-   "link": "https://www.webtekno.com/epic-games-ucretsiz-oyun-29-30-aralik-h231418.html",
-   "image": "https://imgrosetta.webtekno.com/file/705130/705130-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-30T15:08:55+00:00",
-   "url": "/haber/349-tl-degerindeki-oyun-epic-games-te-bugun-ucretsiz-oldu-29-30-aralik-56a6f4e6/"
-  },
-  {
-   "id": "adec0d48",
-   "title": "Apple’ın 20. Yıl Sürprizi: iPhone 20 Pro Daha Küçük Ve Titanyum Gövdeli Olabilir",
-   "summary": "Kore basınındaki haberlere göre Apple, 2027 için iki farklı tasarıma sahip dört yeni Pro modeli geliştiriyor.",
-   "link": "https://www.webtekno.com/iphone-20-pro-daha-kucuk-ve-titanyum-govdeli-olabilir-h231478.html",
-   "image": "https://imgrosetta.webtekno.com/file/705259/705259-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-30T15:08:43+00:00",
-   "url": "/haber/apple-in-20-yil-surprizi-iphone-20-pro-daha-kucuk-ve-titanyum-govdeli-adec0d48/"
-  },
-  {
-   "id": "3907bbda",
-   "title": "Samsung, Apple’a Mobil RAM Fiyatlarında Yüzde 30 Zam Yaptı",
-   "summary": "Yapay zekâ rüzgarı akıllı telefon dünyasında parça krizini büyütürken yeni sektör raporları, Samsung’un Apple’a sattığı mobil RAM fiyatlarında sert bir artışa gittiğini gösteriyor.",
-   "link": "https://www.webtekno.com/samsung-apple-mobil-ram-yuzde-30-zam-h231485.html",
-   "image": "https://imgrosetta.webtekno.com/file/705277/705277-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-30T15:08:12+00:00",
-   "url": "/haber/samsung-apple-a-mobil-ram-fiyatlarinda-yuzde-30-zam-yapti-3907bbda/"
-  },
-  {
-   "id": "467feda7",
-   "title": "Honor’un İlk Geniş Ekranlı Katlanabilir Telefonu MWC 2027'de Tanıtılacak: Katlama İzi de Olmayacak",
-   "summary": "Honor’un ekranında hiçbir katlama izi bulunmayan ilk geniş ekranlı katlanabilir telefonunu MWC 2027 sahnesine çıkaracağı iddia ediliyor.",
-   "link": "https://www.webtekno.com/honor-genis-ekranli-katlanabilir-telefon-mwc-2027-h231487.html",
-   "image": "https://imgrosetta.webtekno.com/file/705289/705289-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-30T15:07:34+00:00",
-   "url": "/haber/honor-un-ilk-genis-ekranli-katlanabilir-telefonu-mwc-2027-de-tanitilac-467feda7/"
-  },
-  {
-   "id": "a3686104",
-   "title": "Samsung Expert RAW’a Yeni Özellikler Ekliyor: 200 MP ve Gelişmiş Manuel Kontroller...",
-   "summary": "Samsung Expert RAW, Galaxy S27 serisiyle 200 MP'ye kadar 16:9 fotoğraf çekme desteği sunarak sonradan kırpma ihtiyacını ortadan kaldırıyor.",
-   "link": "https://www.webtekno.com/samsung-expert-raw-yeni-ozellikler-ekliyor-h231482.html",
-   "image": "https://imgrosetta.webtekno.com/file/705271/705271-640xauto.jpg",
-   "source": "Webtekno",
-   "category": "teknoloji",
-   "date": "2026-12-30T15:07:22+00:00",
-   "url": "/haber/samsung-expert-raw-a-yeni-ozellikler-ekliyor-200-mp-ve-gelismis-manuel-a3686104/"
   },
   {
    "id": "304e0900",
