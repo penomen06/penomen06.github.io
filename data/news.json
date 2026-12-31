@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-31T16:01:17.877261+00:00",
+ "updated": "2026-12-31T16:31:01.884851+00:00",
  "items": [
+  {
+   "id": "33e83e12",
+   "title": "FBI, Gemini yapay zeka modellerine yönelik siber saldırıya el attı",
+   "summary": "FBI, Google'ın iki Gemini yapay zeka modelinin kaynak kodlarının çalındığı siber saldırıyı soruşturuyor. Saldırganların ele geçirdiği verilerin kapsamı henüz bilinmiyor.",
+   "link": "https://www.donanimhaber.com/fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti--214883",
+   "image": "https://www.donanimhaber.com/images/images/haber/214883/1200x675fbi-gemini-yapay-zekalarina-yonelik-siber-saldiriya-el-atti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-31T16:29:00+00:00",
+   "url": "/haber/fbi-gemini-yapay-zeka-modellerine-yonelik-siber-saldiriya-el-atti-33e83e12/"
+  },
+  {
+   "id": "d3d0387c",
+   "title": "2027 MTV tutarları belli oldu",
+   "summary": "2027'de en düşük MTV 758 TL, en yüksek MTV ise 350 bin 784 tl olarak belirlendi.",
+   "link": "https://www.ntv.com.tr/turkiye/2027-mtv-ucretleri-belli-oldu-1758179",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_f2878c4d6fbb96b0cba1e93acb2fa1ba-116434.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-31T16:26:51+00:00",
+   "url": "/haber/2027-mtv-tutarlari-belli-oldu-d3d0387c/"
+  },
+  {
+   "id": "bb2faad2",
+   "title": "Trump, Güney Afrika ve Ruanda'yı gümrüksüz ticaret programından çıkardı",
+   "summary": "ABD Başkanı Donald Trump, Güney Afrika ve Ruanda'nın gümrüksüz ticaret programından yararlanmalarına imkan veren statülerini iptal etti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/trump-guney-afrika-ve-ruandayi-gumruksuz-ticaret-programindan-cikardi/4177302",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:23:29+00:00",
+   "url": "/haber/trump-guney-afrika-ve-ruanda-yi-gumruksuz-ticaret-programindan-cikardi-bb2faad2/"
+  },
   {
    "id": "a9f0cb53",
    "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oluyor",
@@ -9,8 +42,118 @@
    "image": "https://images.ntv.com.tr/images/NY_Sonuc_Mobile-746608.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T16:00:52+00:00",
+   "date": "2026-12-31T16:23:03+00:00",
    "url": "/haber/milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikra-a9f0cb53/"
+  },
+  {
+   "id": "0408a206",
+   "title": "Yurt dışına çıkış harcı 1590 TL, pasaport defter bedeli 1727 lira oldu",
+   "summary": "Yurt dışına çıkış harcı, 1 Ocak 2027 itibarıyla yüzde 27,2 artışla 1590 liraya yükselecek.",
+   "link": "https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
+   "image": "https://images.ntv.com.tr/images/pasaport3-609982-673186.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-31T16:22:43+00:00",
+   "url": "/haber/yurt-disina-cikis-harci-1590-tl-pasaport-defter-bedeli-1727-lira-oldu-0408a206/"
+  },
+  {
+   "id": "1f70b9c3",
+   "title": "İsrail güçlerinin Kuneytra kırsalında çobanlara ateş açması sonucu 10 koyun telef oldu",
+   "summary": "İsrail işgal güçlerinin, Suriye'nin güneyindeki Kuneytra kırsalında birden fazla yerleşimde baskınlar düzenlerken, Hanut köyündeki çobanlara ve sürülere yönelik ateş açması sonucu 10 koyun telef oldu.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-guclerinin-kuneytra-kirsalinda-cobanlara-ates-acmasi-sonucu-10-koyun-telef-oldu/4177301",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:21:44+00:00",
+   "url": "/haber/israil-guclerinin-kuneytra-kirsalinda-cobanlara-ates-acmasi-sonucu-10-1f70b9c3/"
+  },
+  {
+   "id": "dc970a5a",
+   "title": "Pilli S Pen, Galaxy Z Fold 9 ile dönebilir",
+   "summary": "Samsung, 2027'deki dört katlanabilir telefonundan üçünde kalemi geri getirmeyi düşünüyor. Yeni S Pen telefonu kalınlaştıran katmana ihtiyaç duymayacak ama şarj edilmesi gerekecek.",
+   "link": "https://shiftdelete.net/pilli-s-pen-galaxy-z-fold-9-aes",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/galaxy-z-fold5-s-pen-fold-edition-kapak-3112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2026-12-31T16:21:17+00:00",
+   "url": "/haber/pilli-s-pen-galaxy-z-fold-9-ile-donebilir-dc970a5a/"
+  },
+  {
+   "id": "7ac71931",
+   "title": "Taksim Meydanı ve İstiklal Caddesi'nde yılbaşı yoğunluğu",
+   "summary": "İstanbul'un en önemli buluşma noktalarından Taksim Meydanı ve İstiklal Caddesi'nde yeni yıla saatler kala yoğunluk arttı.",
+   "link": "https://www.aa.com.tr/tr/gundem/taksim-meydani-ve-istiklal-caddesinde-yilbasi-yogunlugu/4177299",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:18:18+00:00",
+   "url": "/haber/taksim-meydani-ve-istiklal-caddesi-nde-yilbasi-yogunlugu-7ac71931/"
+  },
+  {
+   "id": "b2ba0b94",
+   "title": "İstanbul'da yılın son mesai gününde trafik yoğunluğu yüzde 80'e çıktı",
+   "summary": "İstanbul'da yılın son mesai günü bitiminde ana arter, cadde ve yollardaki trafik yoğunluğu yüzde 80'e ulaştı.",
+   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-yilin-son-mesai-gununde-trafik-yogunlugu-yuzde-80e-cikti/4177296",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:15:42+00:00",
+   "url": "/haber/istanbul-da-yilin-son-mesai-gununde-trafik-yogunlugu-yuzde-80-e-cikti-b2ba0b94/"
+  },
+  {
+   "id": "af677f50",
+   "title": "Volkswagen'den bir ilk: Çin'de geliştirilen 1.651 km menzilli dev SUV yurt dışında",
+   "summary": "Volkswagen ilk kez Çin'de geliştirdiği bir yeni enerji aracını Çin dışında satışa sundu. 1.651 km toplam menzile sahip ID. ERA 9X, markanın bugüne kadarki en büyük SUV modeli olarak öne çıkıyor.",
+   "link": "https://www.donanimhaber.com/volkswagen-in-en-buyuk-suv-u-ilk-kez-cin-disinda-satisa-cikti--214904",
+   "image": "https://www.donanimhaber.com/images/images/haber/214904/1200x675volkswagen-in-en-buyuk-suv-u-ilk-kez-cin-disinda-satisa-cikti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-31T16:15:00+00:00",
+   "url": "/haber/volkswagen-den-bir-ilk-cin-de-gelistirilen-1-651-km-menzilli-dev-suv-y-af677f50/"
+  },
+  {
+   "id": "52f14b5e",
+   "title": "Alperen Şengün, NBA'de 2026 yılının en iyi Avrupalı oyuncusu oldu",
+   "summary": "NBA'de Houston Rockets'te forma giyen milli oyuncu Alperen Şengün, 2026 yılının en iyi Avrupalı oyuncusu oldu.",
+   "link": "https://www.aa.com.tr/tr/spor/alperen-sengun-nbade-2026-yilinin-en-iyi-avrupali-oyuncusu-oldu/4177295",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:09:56+00:00",
+   "url": "/haber/alperen-sengun-nba-de-2026-yilinin-en-iyi-avrupali-oyuncusu-oldu-52f14b5e/"
+  },
+  {
+   "id": "6095929a",
+   "title": "Gazze'de İsrail soykırımında 2 bin 700'den fazla Filistinli aile tamamen yok oldu, 63 bin çocuk yetim kaldı",
+   "summary": "Gazze'deki Hükümetin Medya Ofisi, Ekim 2023'te başlayan İsrail soykırımından bu yana 2 bin 700'den fazla Filistinli ailenin tüm fertleriyle yok olduğunu ve 63 bin 77 çocuğun ise anne veya babasını kaybederek yetim…",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzede-israil-soykiriminda-2-bin-700den-fazla-filistinli-aile-tamamen-yok-oldu-63-bin-cocuk-yetim-kaldi/4177294",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:08:18+00:00",
+   "url": "/haber/gazze-de-israil-soykiriminda-2-bin-700-den-fazla-filistinli-aile-tamam-6095929a/"
+  },
+  {
+   "id": "03b96999",
+   "title": "Yapay zeka çipleri o kadar ısınıyor ki bu özel soğutma gerekiyor: LiquidJet",
+   "summary": "Broadcom'un 3.000W'ın üzerinde güç tüketen yeni nesil yapay zeka çipleri için özel sıvı soğutma geliştirildi. Teknolojinin watt başına performansı yüzde 25'e kadar artırabileceği belirtiliyor.",
+   "link": "https://www.donanimhaber.com/yapay-zeka-cipleri-o-kadar-isiniyor-ki-ozel-sogutma-gerekiyor--214903",
+   "image": "https://www.donanimhaber.com/images/images/haber/214903/1200x675yapay-zeka-cipleri-o-kadar-isiniyor-ki-ozel-sogutma-gerekiyor.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-31T16:08:00+00:00",
+   "url": "/haber/yapay-zeka-cipleri-o-kadar-isiniyor-ki-bu-ozel-sogutma-gerekiyor-liqui-03b96999/"
+  },
+  {
+   "id": "384ded69",
+   "title": "2026 yılında yatırım araçları arasında en fazla kazandıran dolar oldu",
+   "summary": "2026 yılında yatırım araçları arasında en fazla kazandıran yüzde 21,09 ile dolar/TL olurken, BIST 100 endeksi yüzde 4,45 ve avro/TL yüzde 9,24 arttı ve Cumhuriyet altını yüzde 1,73 azalış gösterdi.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/2026-yilinda-yatirim-araclari-arasinda-en-fazla-kazandiran-dolar-oldu/4177291",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T16:01:01+00:00",
+   "url": "/haber/2026-yilinda-yatirim-araclari-arasinda-en-fazla-kazandiran-dolar-oldu-384ded69/"
   },
   {
    "id": "9c6a68c1",
@@ -101,6 +244,17 @@
    "url": "/haber/gelecek-yil-ithal-edilecek-bazi-urunlere-iliskin-denetim-tebligleri-ya-e1009661/"
   },
   {
+   "id": "7abff376",
+   "title": "Çalışma ve Sosyal Güvenlik Bakanı Işıkhan'dan 2026 değerlendirmesi",
+   "summary": "Bakan Işıkhan, 2026'da çalışma hayatının geliştirilmesi, istihdamın artırılması, çalışanların haklarının güçlendirilmesi, vatandaşın sosyal güvenlik ve sağlık hizmetlerine erişiminin kolaylaştırılması için kapsamlı…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/calisma-ve-sosyal-guvenlik-bakani-isikhandan-2026-degerlendirmesi/4177268",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T15:33:56+00:00",
+   "url": "/haber/calisma-ve-sosyal-guvenlik-bakani-isikhan-dan-2026-degerlendirmesi-7abff376/"
+  },
+  {
    "id": "c8254887",
    "title": "Kahramanmaraş'ta toptancılar halinde depoda yangın çıktı",
    "summary": "Kahramanmaraş'ta toptancılar halinde bir iş yerine ait depoda çıkan yangına itfaiye ekiplerince müdahale ediliyor.",
@@ -145,17 +299,6 @@
    "url": "/haber/super-loto-cekilis-sonuclari-belli-oldu-31-aralik-2026-mpi-super-loto-f7cbd001/"
   },
   {
-   "id": "2d2b3168",
-   "title": "Bosna Hersek Savunma Bakanı Helez, 6 Bayraktar İHA'nın ülkeye ulaştığını bildirdi",
-   "summary": "Bosna Hersek Savunma Bakanı Zukan Helez, Türkiye'den temin edilen 6 Bayraktar insansız hava aracının (İHA) ülkeye ulaştığını belirterek, bu gelişmenin görev süresini taçlandıran bir gelişme olduğunu ifade etti.",
-   "link": "https://www.aa.com.tr/tr/dunya/bosna-hersek-savunma-bakani-helez-6-bayraktar-ihanin-ulkeye-ulastigini-bildirdi/4177250",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T15:21:55+00:00",
-   "url": "/haber/bosna-hersek-savunma-bakani-helez-6-bayraktar-iha-nin-ulkeye-ulastigin-2d2b3168/"
-  },
-  {
    "id": "a901b821",
    "title": "2027: Doğu Asya ülkeleri de yeni yıla girdi",
    "summary": "Türkiye'de yeni yıl için geri sayım başladı. Asya ülkeleri ise 2027'ye merhaba diyor.",
@@ -165,17 +308,6 @@
    "category": "gundem",
    "date": "2026-12-31T15:20:08+00:00",
    "url": "/haber/2027-dogu-asya-ulkeleri-de-yeni-yila-girdi-a901b821/"
-  },
-  {
-   "id": "36908518",
-   "title": "Borsa günü yükselişle tamamladı",
-   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 2,13 değer kazanarak 11.762,39 puandan tamamladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4177244",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T15:19:46+00:00",
-   "url": "/haber/borsa-gunu-yukselisle-tamamladi-36908518/"
   },
   {
    "id": "60eaebda",
@@ -189,17 +321,6 @@
    "url": "/haber/ps6-islemcisi-amd-surucusunde-gorunmus-olabilir-60eaebda/"
   },
   {
-   "id": "268ad007",
-   "title": "Trabzonspor, Mehmet Umut Nayir ile yollarını ayırdı",
-   "summary": "Trabzonspor, Mehmet Umut Nayir ile sözleşmesini feshettiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-mehmet-umut-nayir-ile-yollarini-ayirdi/4177241",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T15:19:14+00:00",
-   "url": "/haber/trabzonspor-mehmet-umut-nayir-ile-yollarini-ayirdi-268ad007/"
-  },
-  {
    "id": "6e8cc309",
    "title": "Erzurum'daki otobüs kazasında ihmaller zinciri. \"Şoför gaza basınca duramadı, 31 tane cezası var\"",
    "summary": "Tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 23 kişi yaşamını yitirdi. Sağ kurtulan yolcuların sözleri ve şoförün 31 cezası olduğu yönündeki iddia dikkat çekti.",
@@ -209,28 +330,6 @@
    "category": "gundem",
    "date": "2026-12-31T15:17:40+00:00",
    "url": "/haber/erzurum-daki-otobus-kazasinda-ihmaller-zinciri-sofor-gaza-basinca-dura-6e8cc309/"
-  },
-  {
-   "id": "26b3ab52",
-   "title": "Türkiye, İsrail'in Suriye'deki son saldırıları ile sivillere yönelik ihlallerini en güçlü şekilde kınadı",
-   "summary": "Dışişleri Bakanlığı, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerinde gerçekleştirdiği son saldırıları ve sivillere yönelik devam eden ihlallerini en güçlü şekilde kınadı.",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiye-israilin-suriyedeki-son-saldirilari-ile-sivillere-yonelik-ihlallerini-en-guclu-sekilde-kinadi/4177237",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T15:14:35+00:00",
-   "url": "/haber/turkiye-israil-in-suriye-deki-son-saldirilari-ile-sivillere-yonelik-ih-26b3ab52/"
-  },
-  {
-   "id": "4bb4117b",
-   "title": "İçişleri Bakanı Çiftçi, yılbaşında görevli personele telsizden seslendi",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, yılbaşında görevi başındaki İçişleri Bakanlığı, emniyet, jandarma ve sahil güvenlik teşkilatı personeline telsizden seslendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/icisleri-bakani-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi/4177230",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T15:07:19+00:00",
-   "url": "/haber/icisleri-bakani-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi-4bb4117b/"
   },
   {
    "id": "96d2be21",
@@ -277,15 +376,15 @@
    "url": "/haber/kripto-para-hirsizligi-rekor-kirdi-10-milyar-dolar-calindi-25423273/"
   },
   {
-   "id": "a81d0f10",
-   "title": "Türkiye genelinde 80 bin 243 sağlık çalışanı görev başında",
-   "summary": "Sağlık Bakanı Kemal Memişoğlu, 1094 sağlık tesisinde 8 bin 540 ekip ve 80 bin 243 sağlık neferiyle kesintisiz hizmet sunulduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiye-genelinde-80-bin-243-saglik-calisani-gorev-basinda-/4177220",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
+   "id": "c448266a",
+   "title": "Çelik Kubbeye SİPER takviyesi",
+   "summary": "Savunma Sanayii Başkanı Haluk Görgün, Uzun Menzilli Hava ve Füze Savunma Sistemi SİPER 1'in seri üretim kabul atışının yapılarak bir batarya sisteminin daha envantere kazandırıldığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/savunma/celik-kubbeye-siper-takviyesi-968649.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-12-31T14:56:17+00:00",
-   "url": "/haber/turkiye-genelinde-80-bin-243-saglik-calisani-gorev-basinda-a81d0f10/"
+   "date": "2026-12-31T14:58:00+00:00",
+   "url": "/haber/celik-kubbeye-siper-takviyesi-c448266a/"
   },
   {
    "id": "d1c625c0",
@@ -352,28 +451,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T14:36:55+00:00",
    "url": "/haber/altyapidan-dijital-platformlara-gelecegin-mimari-turk-telekom-679ff49d/"
-  },
-  {
-   "id": "4ed0fe11",
-   "title": "Kastamonu'nun ormanlarında kar ve sisin oluşturduğu manzara görüntülendi",
-   "summary": "Kastamonu'da karla kaplanan ormanların sisle bütünleşmesiyle ortaya çıkan manzara, dronla kaydedildi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kastamonunun-ormanlarinda-kar-ve-sisin-olusturdugu-manzara-goruntulendi/4177194",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T14:33:23+00:00",
-   "url": "/haber/kastamonu-nun-ormanlarinda-kar-ve-sisin-olusturdugu-manzara-goruntulen-4ed0fe11/"
-  },
-  {
-   "id": "d0728a25",
-   "title": "Kars Harakani Havalimanı'nın yeni pisti hizmete açıldı",
-   "summary": "Ulaştırma ve Altyapı Bakanı Uraloğlu, Kars Harakani Havalimanı'nda 3 bin 500 metre uzunluğunda ve 60 metre genişliğinde inşa edilen yeni pistin hizmete alındığını belirterek, \"Yeni pistimize ilk uçuş bugün…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kars-harakani-havalimaninin-yeni-pisti-hizmete-acildi/4177188",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T14:29:35+00:00",
-   "url": "/haber/kars-harakani-havalimani-nin-yeni-pisti-hizmete-acildi-d0728a25/"
   },
   {
    "id": "6a1f68ab",
@@ -827,17 +904,6 @@
    "url": "/haber/12-yil-sonra-aym-de-gorev-alacak-ilk-kadin-uye-sukran-dogan-kim-9f4a7617/"
   },
   {
-   "id": "9ad9fe23",
-   "title": "Prime Video Ocak 2027 dizi ve filmleri açıklandı",
-   "summary": "Prime Video'nun ocak takviminde Charlie Hunnam'lı suç dizisi Criminal, Vikings'in yaratıcısından Kanlı Balta ve 1 milyon dolar ödüllü Fallout Shelter: Deney var.",
-   "link": "https://shiftdelete.net/prime-video-ocak-2027-yeni-dizi-ve-filmler",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/prime-video-kanli-balta-bloodaxe-kapak-3112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-31T11:21:37+00:00",
-   "url": "/haber/prime-video-ocak-2027-dizi-ve-filmleri-aciklandi-9ad9fe23/"
-  },
-  {
    "id": "b7a4d8af",
    "title": "Sony, aylardır PlayStation kullanıcılarının verileriyle yapay zekasını eğitiyor",
    "summary": "Sony, eylülde yürürlüğe giren gizlilik politikasıyla PlayStation kullanıcılarının kişisel verilerini yapay zeka eğitimi için kullanmaya başladı. Değişiklik aylar sonra kullanıcılara bildirildi.",
@@ -860,17 +926,6 @@
    "url": "/haber/aselsan-celik-kubbe-kapsaminda-yeni-teslimatlar-gerceklestirdi-b9a650ad/"
   },
   {
-   "id": "7c90121b",
-   "title": "Tencent, Hy-World 3'ü tanıttı: Yapay zekâ ile 3D dünyalar oluşturmak artık daha kolay",
-   "summary": "Tencent'in yeni yapay zekâsı Hy-World 3, metin ve görsellerden üç boyutlu dünyalar oluşturabiliyor. Üstelik kullanıcılar bu dünyaların içindeki nesneleri sonradan değiştirmesine de olanak tanıyor.",
-   "link": "https://www.donanimhaber.com/tencent-hy-world-3-yapay-zeka-ile-3d-dunyalar-olusturuyor--214875",
-   "image": "https://www.donanimhaber.com/images/images/haber/214875/1200x675tencent-hy-world-3-yapay-zeka-ile-3d-dunyalar-olusturuyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T10:56:00+00:00",
-   "url": "/haber/tencent-hy-world-3-u-tanitti-yapay-zeka-ile-3d-dunyalar-olusturmak-art-7c90121b/"
-  },
-  {
    "id": "db890b2e",
    "title": "Havai fişekler farklı renklerini nereden alıyor?",
    "summary": "Havai fişekler renklerini, desenlerini ve seslerini dikkatle zamanlanmış kimyasal tepkimeler sayesinde oluşturuyor. Fakat bu gösterilere yönelik duygusal bağlılığa rağmen, havai fişekler gökyüzümüzü sonsuza kadar…",
@@ -880,28 +935,6 @@
    "category": "gundem",
    "date": "2026-12-31T10:41:43+00:00",
    "url": "/haber/havai-fisekler-farkli-renklerini-nereden-aliyor-db890b2e/"
-  },
-  {
-   "id": "314466fb",
-   "title": "Google Gemini için çevrimdışı yapay zekâ özelliği geliyor!",
-   "summary": "Google, Gemini için çevrimdışı sohbet özelliği üzerinde çalışıyor. Gemma 4 modelini telefona indirerek internet bağlantısı olmadan yapay zekâ ile konuşmak mümkün olabilir.",
-   "link": "https://www.donanimhaber.com/gemini-internet-baglantisi-olmadan-da-calisabilecek--214874",
-   "image": "https://www.donanimhaber.com/images/images/haber/214874/1200x675gemini-internet-baglantisi-olmadan-da-calisabilecek.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T10:35:00+00:00",
-   "url": "/haber/google-gemini-icin-cevrimdisi-yapay-zeka-ozelligi-geliyor-314466fb/"
-  },
-  {
-   "id": "098230fa",
-   "title": "Google, eski telefonlara kuantum koruması getiriyor",
-   "summary": "Google, Android 12 ve üzeri cihazlara kuantum dirençli şifreleme desteği getiriyor. Ocak 2027'de dağıtılacak güncelleme, uygulamaların internet bağlantılarını gelecekteki tehditlere karşı koruyacak.",
-   "link": "https://www.donanimhaber.com/google-eski-telefonlara-kuantum-korumasi-getiriyor--214877",
-   "image": "https://www.donanimhaber.com/images/images/haber/214877/1200x675google-eski-telefonlara-kuantum-korumasi-getiriyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T10:14:00+00:00",
-   "url": "/haber/google-eski-telefonlara-kuantum-korumasi-getiriyor-098230fa/"
   },
   {
    "id": "5e3e8483",
@@ -1012,28 +1045,6 @@
    "category": "gundem",
    "date": "2026-12-31T08:10:41+00:00",
    "url": "/haber/yeni-yil-zamlari-2027-de-vergi-ceza-ve-harclar-ne-kadar-artacak-e1c8ec47/"
-  },
-  {
-   "id": "3728a20d",
-   "title": "Milli Piyango yılbaşı çekilişi 2027. 1 milyar TL büyük ikramiye çekilişi ne zaman, saat kaçta?",
-   "summary": "Yeni yılın ilk gününe saatler kala milyonlarca bilet sahibinin merakla beklediği 2027 Milli Piyango Yılbaşı Özel Çekilişi için geri sayım başladı. Toplamda 5 milyar 796 milyon 300 bin TL ikramiyenin dağıtılacağı Milli…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-yilbasi-cekilisi-2027-1-milyar-tl-buyuk-ikramiye-cekilisi-ne-zaman-saat-kacta-1758117",
-   "image": "https://images.ntv.com.tr/images/6b127114e1210a046d04bcd0-165979.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T08:08:49+00:00",
-   "url": "/haber/milli-piyango-yilbasi-cekilisi-2027-1-milyar-tl-buyuk-ikramiye-cekilis-3728a20d/"
-  },
-  {
-   "id": "647ea28e",
-   "title": "40 virajlı yol devre dışı kalacak: Yeni tünel bugün açılıyor, yolculuk 12 dakikaya düşecek",
-   "summary": "Konya ile Antalya arasındaki ulaşımı kolaylaştıracak Alacabel Tüneli bugün açılıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-40-virajli-yol-devre-disi-kalacak-yeni-tunel-bugun-aciliyor-yolculuk-12-dakikaya-dusecek-1758119",
-   "image": "https://images.ntv.com.tr/images/Image-560437.jfif",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T08:02:33+00:00",
-   "url": "/haber/40-virajli-yol-devre-disi-kalacak-yeni-tunel-bugun-aciliyor-yolculuk-1-647ea28e/"
   },
   {
    "id": "1ed4e4cc",
@@ -1199,17 +1210,6 @@
    "category": "gundem",
    "date": "2026-12-30T11:36:27+00:00",
    "url": "/haber/turk-dil-kurumu-yilin-kelimesini-duyurdu-gerceklik-45ada43d/"
-  },
-  {
-   "id": "f1817e6a",
-   "title": "2026 yılının kelimesi gerçeklik oldu",
-   "summary": "Türk Dil Kurumu'nun 317 bini aşkın kişinin katılımıyla düzenlediği halk oylamasında 2026 yılının kelimesi \"gerçeklik\" seçildi.",
-   "link": "https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/tdk-kelime-2513790.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-30T11:00:00+00:00",
-   "url": "/haber/2026-yilinin-kelimesi-gerceklik-oldu-f1817e6a/"
   },
   {
    "id": "e4db79ef",
