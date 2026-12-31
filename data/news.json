@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:01:48.713006+00:00",
+ "updated": "2026-12-31T03:31:22.757212+00:00",
  "items": [
   {
    "id": "0de59290",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T03:00:00+00:00",
+   "date": "2026-12-31T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-0de59290/"
+  },
+  {
+   "id": "a8dbd6ef",
+   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü",
+   "summary": "Erzurum-Artvin kara yolunda otobüsün şarampole devrilmesi sonucu meydana gelen kazada 23 kişi hayatını kaybetti.",
+   "link": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/otobus-kaza-2513816.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-31T02:34:00+00:00",
+   "url": "/haber/erzurum-da-sarampole-devrilen-otobusteki-23-kisi-oldu-a8dbd6ef/"
   },
   {
    "id": "2d798352",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-29T08:49:51+00:00",
    "url": "/haber/turkiye-dahil-6-ulkenin-ortak-aciklama-yaptigi-sudan-da-ne-oluyor-60231f3c/"
-  },
-  {
-   "id": "0c0aff99",
-   "title": "Milyonlarca televizyon 2038'de bozulabilir",
-   "summary": "İngiltere'de milyonlarca televizyonun, 2038 yılında ortaya çıkabilecek yazılım hataları nedeniyle bazı işlevlerini kaybedebileceği belirtildi.",
-   "link": "https://www.trthaber.com/haber/dunya/milyonlarca-televizyon-2038de-bozulabilir-968243.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1484000/televizyontv-1484734.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-29T08:25:00+00:00",
-   "url": "/haber/milyonlarca-televizyon-2038-de-bozulabilir-0c0aff99/"
   },
   {
    "id": "58540472",
