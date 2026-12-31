@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:01:17.718375+00:00",
+ "updated": "2026-12-31T21:31:03.640983+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T21:00:00+00:00",
+   "date": "2026-12-31T21:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "a9f0cb53",
+   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
+   "summary": "2027 Milli Piyango yılbaşı çekiliş sonuçlarında ilk numaralar açıklanmaya başladı. Bayilerden ve Milli Piyango İdaresi (MPİ) online üzerinden çeyrek, yarım ve tam bilet alan vatandaşlar, yeni yıla zengin olma umuduyla…",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikramiye-numaralari-belli-oluyor-1758144",
+   "image": "https://images.ntv.com.tr/images/NY_Sonuc_Mobile-746608.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-31T21:24:45+00:00",
+   "url": "/haber/milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikra-a9f0cb53/"
   },
   {
    "id": "6ca8763e",
@@ -99,17 +110,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T20:35:00+00:00",
    "url": "/haber/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri-a3ca4eb4/"
-  },
-  {
-   "id": "a9f0cb53",
-   "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
-   "summary": "2027 Milli Piyango yılbaşı çekiliş sonuçlarında ilk numaralar açıklanmaya başladı. Bayilerden ve Milli Piyango İdaresi (MPİ) online üzerinden çeyrek, yarım ve tam bilet alan vatandaşlar, yeni yıla zengin olma umuduyla…",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikramiye-numaralari-belli-oluyor-1758144",
-   "image": "https://images.ntv.com.tr/images/NY_Sonuc_Mobile-746608.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T20:34:47+00:00",
-   "url": "/haber/milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikra-a9f0cb53/"
   },
   {
    "id": "35685075",
@@ -319,6 +319,17 @@
    "category": "gundem",
    "date": "2026-12-31T19:14:42+00:00",
    "url": "/haber/axios-trump-iran-a-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-var-4564e413/"
+  },
+  {
+   "id": "bfa593c5",
+   "title": "Vicdanın sesi yarın sabah Galata Köprüsü'nden yükselecek",
+   "summary": "Milli İrade Platformu tarafından, Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde ve İnsanlık İttifakı çatısı altında yarın sabah Galata Köprüsü'nde \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Gazze…",
+   "link": "https://www.trthaber.com/haber/gundem/vicdanin-sesi-yarin-sabah-galata-koprusunden-yukselecek-968688.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-31T19:09:00+00:00",
+   "url": "/haber/vicdanin-sesi-yarin-sabah-galata-koprusu-nden-yukselecek-bfa593c5/"
   },
   {
    "id": "f64dcc82",
@@ -641,14 +652,14 @@
   },
   {
    "id": "a901b821",
-   "title": "Dünyada yeni yıl kutlamaları: Türkiye 2027'yi karşıladı",
-   "summary": "Türkiye'de yeni yıl için geri sayım başladı. Asya ve Orta Doğu ülkelerinin ardından Türkiye 2027'ye merhaba dedi.",
+   "title": "Dünyada yeni yıl: Türkiye 2027'ye merhaba dedi",
+   "summary": "Dünyada yeni yıl: Asya ve Orta Doğu ülkelerinin ardından Türkiye 2027'ye merhaba dedi.",
    "link": "https://www.bbc.com/turkce/articles/cmgrrgdx8vqno?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7dc6/live/57baf4c0-051c-11f2-8926-5b8e201ee494.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-31T15:20:08+00:00",
-   "url": "/haber/dunyada-yeni-yil-kutlamalari-turkiye-2027-yi-karsiladi-a901b821/"
+   "url": "/haber/dunyada-yeni-yil-turkiye-2027-ye-merhaba-dedi-a901b821/"
   },
   {
    "id": "60eaebda",
@@ -1210,17 +1221,6 @@
    "category": "gundem",
    "date": "2026-12-30T23:06:05+00:00",
    "url": "/haber/imrali-da-ocalan-koordinatorlugundeki-kurulda-kimler-var-nasil-calisac-1bd65b35/"
-  },
-  {
-   "id": "3aac1b4b",
-   "title": "7 ilde eğitime kar engeli",
-   "summary": "Kars, Şırnak, Ağrı, Van, Muş, Hakkari ve Iğdır'da etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle eğitime bir gün ara verildi.",
-   "link": "https://www.trthaber.com/haber/turkiye/7-ilde-egitime-kar-engeli-968507.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2144000/kar-tatili-aa-2144208.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-30T18:40:00+00:00",
-   "url": "/haber/7-ilde-egitime-kar-engeli-3aac1b4b/"
   },
   {
    "id": "6fcc4e3e",
