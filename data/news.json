@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:31:17.876192+00:00",
+ "updated": "2026-12-31T23:01:19.309922+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T22:30:00+00:00",
+   "date": "2026-12-31T23:00:01+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "10b86041",
+   "title": "Milli Piyango'nun yılbaşı özel çekilişi",
+   "summary": "Milli Piyango tarafından düzenlenen yılbaşı özel çekilişinde ikramiye kazanan numaraların tam listesi açıklandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/milli-piyangonun-yilbasi-ozel-cekilisi/4177572",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T22:36:56+00:00",
+   "url": "/haber/milli-piyango-nun-yilbasi-ozel-cekilisi-10b86041/"
   },
   {
    "id": "869719e3",
@@ -55,6 +66,17 @@
    "category": "gundem",
    "date": "2026-12-31T21:14:26+00:00",
    "url": "/haber/siyasilerden-yeni-yil-mesajlari-138d7244/"
+  },
+  {
+   "id": "5b11f4e8",
+   "title": "Türkiye'de yeni yıl kutlamaları",
+   "summary": "Türkiye genelinde vatandaşlar, yeni yıl kutlamaları için meydanlarda toplandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiyede-yeni-yil-kutlamalari/4177526",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T21:12:32+00:00",
+   "url": "/haber/turkiye-de-yeni-yil-kutlamalari-5b11f4e8/"
   },
   {
    "id": "6ca8763e",
@@ -321,17 +343,6 @@
    "url": "/haber/trt-cocuk-ebeveyn-akademisi-uygulamasi-yayinda-96a982d5/"
   },
   {
-   "id": "188c6e91",
-   "title": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
-   "summary": "Fransa'da bankalar ve kamu kuruluşları son dönemlerde artan siber saldırıların hedefi olurken kimlik, pasaport ve ehliyet işlemlerinin yürütüldüğü internet sitesi, veri sızıntısı nedeniyle geçici olarak erişime…",
-   "link": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T19:17:42+00:00",
-   "url": "/haber/fransa-da-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemleri-188c6e91/"
-  },
-  {
    "id": "25a5d945",
    "title": "İletişim Başkanı Duran'dan 2026'da yürütülen faaliyetlere ilişkin paylaşım",
    "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, 2026 yılında yaptıkları çalışmalara ilişkin paylaşımda bulundu.",
@@ -341,17 +352,6 @@
    "category": "gundem",
    "date": "2026-12-31T19:16:18+00:00",
    "url": "/haber/iletisim-baskani-duran-dan-2026-da-yurutulen-faaliyetlere-iliskin-payl-25a5d945/"
-  },
-  {
-   "id": "4564e413",
-   "title": "Axios: Trump, İran'a yönelik yeni saldırı konusunda henüz bir karara varmadı",
-   "summary": "ABD Başkanı Donald Trump'ın İran'a yönelik saldırıları yeniden başlatıp başlatmama konusunda henüz bir karara varmadığı öne sürüldü.",
-   "link": "https://www.aa.com.tr/tr/dunya/axios-trump-irana-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-varmadi/4177426",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T19:14:42+00:00",
-   "url": "/haber/axios-trump-iran-a-yonelik-yeni-saldiri-konusunda-henuz-bir-karara-var-4564e413/"
   },
   {
    "id": "bfa593c5",
@@ -666,7 +666,7 @@
    "title": "Dünyada yeni yıl: Türkiye 2027'ye merhaba dedi",
    "summary": "Dünyada yeni yıl: Asya ve Orta Doğu ülkelerinin ardından Türkiye 2027'ye merhaba dedi.",
    "link": "https://www.bbc.com/turkce/articles/cmgrrgdx8vqno?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7dc6/live/57baf4c0-051c-11f2-8926-5b8e201ee494.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c31/live/f9491d10-0569-11f2-bb58-e9584a650857.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-31T15:20:08+00:00",
