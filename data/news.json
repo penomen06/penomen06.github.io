@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:01:13.254350+00:00",
+ "updated": "2026-12-31T22:31:17.876192+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T22:00:00+00:00",
+   "date": "2026-12-31T22:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "869719e3",
+   "title": "Yeni yılın ilk bebekleri dünyaya geldi",
+   "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi Sarıyer Yerleşkesi'ndeki yeni yılın ilk bebeklerini ziyaret etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/yeni-yilin-ilk-bebekleri-dunyaya-geldi/4177556",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T22:17:32+00:00",
+   "url": "/haber/yeni-yilin-ilk-bebekleri-dunyaya-geldi-869719e3/"
   },
   {
    "id": "0ca17dcc",
@@ -33,6 +44,17 @@
    "category": "gundem",
    "date": "2026-12-31T21:39:49+00:00",
    "url": "/haber/milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikra-a9f0cb53/"
+  },
+  {
+   "id": "138d7244",
+   "title": "Siyasilerden yeni yıl mesajları",
+   "summary": "Siyasiler, yeni yıl dolayısıyla tebrik mesajları yayımladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/siyasilerden-yeni-yil-mesajlari/4177528",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T21:14:26+00:00",
+   "url": "/haber/siyasilerden-yeni-yil-mesajlari-138d7244/"
   },
   {
    "id": "6ca8763e",
@@ -354,17 +376,6 @@
    "url": "/haber/yeni-hat-vergisi-2027-de-890-tl-oldu-f64dcc82/"
   },
   {
-   "id": "d38dead9",
-   "title": "İsrail'in 2026'da işgal altındaki Batı Şeria'da artan baskısı Filistinlileri ekonomik ve insani krize sürükledi",
-   "summary": "İsrail, 2026 yılı boyunca işgal altındaki Batı Şeria ve Doğu Kudüs'te Filistinlilere yönelik baskılarını artırarak yerleşim alanlarını genişletti, Filistinlilerin topraklarına ve mülklerine saldırıları yoğunlaştırdı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-2026da-isgal-altindaki-bati-seriada-artan-baskisi-filistinlileri-ekonomik-ve-insani-krize-surukledi/4177419",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T19:06:46+00:00",
-   "url": "/haber/israil-in-2026-da-isgal-altindaki-bati-seria-da-artan-baskisi-filistin-d38dead9/"
-  },
-  {
    "id": "2564c312",
    "title": "İlginç araştırma: Bellek krizinde donanım hırsızlığı başladı",
    "summary": "Yapay zekâ yatırımlarının tetiklediği bellek kıtlığı, RAM ve SSD fiyatlarını yükseltirken donanım hırsızlıklarını da artırdı. Güney Kore'de üç ayrı olay yaşandı.",
@@ -638,17 +649,6 @@
    "category": "gundem",
    "date": "2026-12-31T15:51:19+00:00",
    "url": "/haber/turkiye-den-israil-in-suriye-nin-guneyindeki-saldirilarina-tepki-45f9aefc/"
-  },
-  {
-   "id": "e2f3c178",
-   "title": "Otobüs kazalarının önlenmesi için yapay zeka destekli sürücü takip sistemi üzerinde çalışılıyor",
-   "summary": "İçişleri Bakanlığınca, çoklu ölümlere sebebiyet veren otobüs kazalarının önlenmesi ve trafik güvenliğinin artırılması amacıyla yapay zeka destekli sürücü takip sistemlerinin yolcu otobüslerine entegre edilmesi için…",
-   "link": "https://www.aa.com.tr/tr/gundem/otobus-kazalarinin-onlenmesi-icin-yapay-zeka-destekli-surucu-takip-sistemi-uzerinde-calisiliyor/4177277",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T15:44:42+00:00",
-   "url": "/haber/otobus-kazalarinin-onlenmesi-icin-yapay-zeka-destekli-surucu-takip-sis-e2f3c178/"
   },
   {
    "id": "f7cbd001",
@@ -938,14 +938,14 @@
   },
   {
    "id": "78f5c2f5",
-   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yedi yaralı entübe edildi",
+   "title": "Erzurum'da 23 kişinin hayatını kaybettiği otobüs kazasında yaralı sürücü için gözaltı kararı",
    "summary": "Diyarbakır'dan Gürcistan'ın başkenti Tiflis'e giden bir tur otobüsü Erzurum'da şarampole devrildi. Kazada 23 kişinin yaşamını yitirdiği, bazıları ağır olmak üzere 26 kişinin ise yaralandığı kaydedildi.",
    "link": "https://www.bbc.com/turkce/articles/c8kgg2l4k6dxo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b63/live/42073190-0510-11f2-8c99-63d4bb1b0bbe.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-31T11:52:30+00:00",
-   "url": "/haber/erzurum-da-23-kisinin-hayatini-kaybettigi-otobus-kazasinda-yedi-yarali-78f5c2f5/"
+   "url": "/haber/erzurum-da-23-kisinin-hayatini-kaybettigi-otobus-kazasinda-yarali-suru-78f5c2f5/"
   },
   {
    "id": "723a5f61",
