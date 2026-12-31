@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:31:05.164308+00:00",
+ "updated": "2026-12-31T05:01:16.298647+00:00",
  "items": [
   {
    "id": "0de59290",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T04:30:00+00:00",
+   "date": "2026-12-31T05:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-0de59290/"
   },
   {
@@ -55,6 +55,28 @@
    "category": "gundem",
    "date": "2026-12-31T03:33:11+00:00",
    "url": "/haber/dunya-sampiyonu-para-okcu-busra-un-un-yeni-hedefi-akademide-iz-birakma-945d9088/"
+  },
+  {
+   "id": "2a7e534d",
+   "title": "Hayatını judoya adadı",
+   "summary": "Judoya 1977 yılında teyzesinin teşvikiyle başlayan Türkiye Judo Federasyonu Genel Koordinatörü ve Judo Milli Takımlar Teknik Direktörü Mesut Kapan, yaklaşık 50 yıldır Türk judosuna hizmet ediyor.",
+   "link": "https://www.aa.com.tr/tr/spor/hayatini-judoya-adadi/4176365",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T03:29:39+00:00",
+   "url": "/haber/hayatini-judoya-adadi-2a7e534d/"
+  },
+  {
+   "id": "1314e904",
+   "title": "Behçet hastalığında erken tanı kalıcı görme kaybını önlüyor",
+   "summary": "Türk Oftalmoloji Derneği Üvea-Behçet Birimi Başkanı Prof. Dr. Özlem Yıldırım, Behçet hastalığında erken tanı ile kalıcı görme kaybının önüne geçilebildiğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/behcet-hastaliginda-erken-tani-kalici-gorme-kaybini-onluyor/4176364",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T03:28:42+00:00",
+   "url": "/haber/behcet-hastaliginda-erken-tani-kalici-gorme-kaybini-onluyor-1314e904/"
   },
   {
    "id": "a8dbd6ef",
@@ -189,17 +211,6 @@
    "url": "/haber/disisleri-bakanligi-mozambik-te-gerceklestirilen-teror-saldirilarini-s-d4e781d3/"
   },
   {
-   "id": "48e7fbb4",
-   "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
-   "summary": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen 48 saatlik 2. geçici ateşkes yürürlüğe girdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T21:15:09+00:00",
-   "url": "/haber/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ates-48e7fbb4/"
-  },
-  {
    "id": "304cf26a",
    "title": "2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ödül töreni yapıldı",
    "summary": "İstanbul'da düzenlenen 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın ödül töreni gerçekleştirildi.",
@@ -253,17 +264,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T20:51:12+00:00",
    "url": "/haber/tsmc-her-10-dolarlik-buyumenin-9-unu-alabilir-776acfae/"
-  },
-  {
-   "id": "3d346463",
-   "title": "Küba lideri Diaz-Canel'den ABD'ye \"Boyun eğmeyeceğiz\" mesajı",
-   "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, Washington'un saldırıları sonrası ABD'ye \"boyun eğmeyeceklerini\" vurguladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/kuba-lideri-diaz-canelden-abdye-boyun-egmeyecegiz-mesaji/4176284",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T20:50:16+00:00",
-   "url": "/haber/kuba-lideri-diaz-canel-den-abd-ye-boyun-egmeyecegiz-mesaji-3d346463/"
   },
   {
    "id": "20f32687",
