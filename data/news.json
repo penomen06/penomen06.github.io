@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:01:16.718013+00:00",
+ "updated": "2026-12-31T01:31:05.269510+00:00",
  "items": [
   {
    "id": "0de59290",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T01:00:00+00:00",
+   "date": "2026-12-31T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-0de59290/"
+  },
+  {
+   "id": "38504c09",
+   "title": "Arap Koalisyonu: Husilerin Suudi Arabistan’a gönderdiği balistik füze imha edildi",
+   "summary": "Yemen'de meşru hükümeti destekleyen Suudi Arabistan öncülüğündeki Arap Koalisyonu, İran destekli Husilerin Suudi Arabistan topraklarına gönderdiği balistik füzeyi imha ettiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/arap-koalisyonu-husilerin-suudi-arabistan-a-gonderdigi-balistik-fuze-imha-edildi/4176354",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T01:27:14+00:00",
+   "url": "/haber/arap-koalisyonu-husilerin-suudi-arabistan-a-gonderdigi-balistik-fuze-i-38504c09/"
   },
   {
    "id": "96595cc2",
@@ -308,17 +319,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T19:49:01+00:00",
    "url": "/haber/intel-core-ultra-9-4990x-in-test-sonucu-sizdi-d9074408/"
-  },
-  {
-   "id": "dd028706",
-   "title": "Yandex, Rusya'da Telegram ve YouTube'a yönelik reklam hizmetlerini durdurdu",
-   "summary": "Rus teknoloji şirketi Yandex, Rusya'da Telegram ve YouTube üzerinden reklam yayımlanmasına ve içerik üreticilerinin reklam geliri elde etmesine yönelik hizmetlerini durdurdu.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yandex-rusyada-telegram-ve-youtubea-yonelik-reklam-hizmetlerini-durdurdu/4176231",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T19:47:27+00:00",
-   "url": "/haber/yandex-rusya-da-telegram-ve-youtube-a-yonelik-reklam-hizmetlerini-durd-dd028706/"
   },
   {
    "id": "53f105ce",
