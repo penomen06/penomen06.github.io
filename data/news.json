@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:01:19.309922+00:00",
+ "updated": "2026-12-31T23:31:08.986220+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,7 +9,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T23:00:01+00:00",
+   "date": "2026-12-31T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
   },
   {
@@ -22,6 +22,17 @@
    "category": "gundem",
    "date": "2026-12-31T22:36:56+00:00",
    "url": "/haber/milli-piyango-nun-yilbasi-ozel-cekilisi-10b86041/"
+  },
+  {
+   "id": "c075dcfb",
+   "title": "İletişim Başkanı Duran: Cumhurbaşkanımız Sayın Recep Tayyip Erdoğan, 2026 boyunca yoğun diplomatik temaslarda bulundu",
+   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın 2026 yılı mesaisine ilişkin paylaşımda bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-cumhurbaskanimiz-sayin-recep-tayyip-erdogan-2026-boyunca-yogun-diplomatik-temaslarda-bulundu/4177570",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T22:35:55+00:00",
+   "url": "/haber/iletisim-baskani-duran-cumhurbaskanimiz-sayin-recep-tayyip-erdogan-202-c075dcfb/"
   },
   {
    "id": "869719e3",
@@ -341,17 +352,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T19:21:55+00:00",
    "url": "/haber/trt-cocuk-ebeveyn-akademisi-uygulamasi-yayinda-96a982d5/"
-  },
-  {
-   "id": "25a5d945",
-   "title": "İletişim Başkanı Duran'dan 2026'da yürütülen faaliyetlere ilişkin paylaşım",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, 2026 yılında yaptıkları çalışmalara ilişkin paylaşımda bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-durandan-2026da-yurutulen-faaliyetlere-iliskin-paylasim/4177428",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T19:16:18+00:00",
-   "url": "/haber/iletisim-baskani-duran-dan-2026-da-yurutulen-faaliyetlere-iliskin-payl-25a5d945/"
   },
   {
    "id": "bfa593c5",
