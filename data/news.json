@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:31:05.269510+00:00",
+ "updated": "2026-12-31T02:01:17.990539+00:00",
  "items": [
   {
    "id": "0de59290",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2026-12-31T01:30:00+00:00",
+   "date": "2026-12-31T02:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-0de59290/"
+  },
+  {
+   "id": "2d798352",
+   "title": "Sudan'da Al Jazeera kameramanı İHA saldırısında hayatını kaybetti",
+   "summary": "Al Jazeera kameramanı Ettayyib Hasan'ın, ordu ile Hızlı Destek Kuvvetleri (HDK) arasında çatışmaların sürdüğü Sudan'da insansız hava aracı (İHA) saldırısında hayatını kaybettiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/sudanda-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti/4176355",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T01:47:02+00:00",
+   "url": "/haber/sudan-da-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti-2d798352/"
   },
   {
    "id": "38504c09",
@@ -286,17 +297,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T20:18:35+00:00",
    "url": "/haber/huawei-nin-geliri-ilk-kez-1-trilyon-yuani-asiyor-d0d8f3a9/"
-  },
-  {
-   "id": "894c1aa7",
-   "title": "ABD yönetimi, Türkiye’nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını açıkladı",
-   "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400'lere ilişkin adımını memnuniyetle karşıladıklarını ve bu adımla F-35 savaş uçaklarına ilişkin iki ülke arasında yeniden işbirliği yapılmasının önünün açılacağını belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-yonetimi-turkiye-nin-s-400lere-iliskin-adimini-memnuniyetle-karsiladiklarini-acikladi/4176252",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-30T20:12:26+00:00",
-   "url": "/haber/abd-yonetimi-turkiye-nin-s-400-lere-iliskin-adimini-memnuniyetle-karsi-894c1aa7/"
   },
   {
    "id": "22635b9b",
