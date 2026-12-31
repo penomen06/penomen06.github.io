@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-31T10:31:08.342976+00:00",
+ "updated": "2026-12-31T10:38:34.412909+00:00",
  "items": [
+  {
+   "id": "28af954f",
+   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Erzurum'da meydana gelen trafik kazasında yaşamını yitirenlerin yakınlarına başsağlığı diledi. Erdoğan, kazanın tüm yönleriyle aydınlatılacağını söyledi.",
+   "link": "https://www.ntv.com.tr/turkiye/erzurumdaki-tur-otobusu-kazasi-sonrasi-siyasilerden-taziye-mesajlari-1758096",
+   "image": "https://images.ntv.com.tr/anadolu-ajansi/20261231_2_77608624_132606171_Web.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-31T10:36:15+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-erzurum-daki-kaza-tum-yonleriyle-aydinlatilacak-28af954f/"
+  },
+  {
+   "id": "314466fb",
+   "title": "Google Gemini için çevrimdışı yapay zekâ özelliği geliyor!",
+   "summary": "Google, Gemini için çevrimdışı sohbet özelliği üzerinde çalışıyor. Gemma 4 modelini telefona indirerek internet bağlantısı olmadan yapay zekâ ile konuşmak mümkün olabilir.",
+   "link": "https://www.donanimhaber.com/gemini-internet-baglantisi-olmadan-da-calisabilecek--214874",
+   "image": "https://www.donanimhaber.com/images/images/haber/214874/1200x675gemini-internet-baglantisi-olmadan-da-calisabilecek.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2026-12-31T10:35:00+00:00",
+   "url": "/haber/google-gemini-icin-cevrimdisi-yapay-zeka-ozelligi-geliyor-314466fb/"
+  },
+  {
+   "id": "0e1c6d08",
+   "title": "ÖSYM, bu yıl 14 milyondan fazla adaya sınav hizmeti verdi",
+   "summary": "ÖSYM Başkanı Bayram Ali Ersoy, 2026 yılında düzenlenen sınavlara katılan en genç adayın 13, en yaşlı adayın ise 89 yaşında olduğunu ve sınavlara katılan kadın aday sayısının erkek aday sayısından yaklaşık 2 milyon fazla…",
+   "link": "https://www.aa.com.tr/tr/gundem/osym-bu-yil-14-milyondan-fazla-adaya-sinav-hizmeti-verdi/4176899",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:33:15+00:00",
+   "url": "/haber/osym-bu-yil-14-milyondan-fazla-adaya-sinav-hizmeti-verdi-0e1c6d08/"
+  },
+  {
+   "id": "23653b70",
+   "title": "Rusya ile Ukrayna arasında yeniden esir takası yapıldı",
+   "summary": "Rusya Savunma Bakanlığı, Ukrayna ile yeniden yapılan esir takası kapsamında 350 Rus ve 350 Ukraynalı askerin serbest bırakıldığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi/4176898",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:32:55+00:00",
+   "url": "/haber/rusya-ile-ukrayna-arasinda-yeniden-esir-takasi-yapildi-23653b70/"
+  },
+  {
+   "id": "0f3b4325",
+   "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
+   "summary": "Diyarbakır'dan Gürcistan'a giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 23 kişi yaşamını yitirdi, 26 kişi yaralandı. Sağ kurtulan yolcuların iddiaları dikkati çekti.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasindan-kurtulan-yolcunun-iddiasi-sofor-gaza-basinca-duramadi-1758128",
+   "image": "https://images.ntv.com.tr/anadolu-ajansi/20261231_2_77609779_132607904_Web.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2026-12-31T10:32:20+00:00",
+   "url": "/haber/erzurum-daki-otobus-kazasindan-kurtulan-yolcunun-iddiasi-sofor-gaza-ba-0f3b4325/"
+  },
   {
    "id": "78f5c2f5",
    "title": "Erzurum'da tur otobüsü şarampole devrildi: 23 kişi hayatını kaybetti",
@@ -11,6 +66,17 @@
    "category": "gundem",
    "date": "2026-12-31T10:30:34+00:00",
    "url": "/haber/erzurum-da-tur-otobusu-sarampole-devrildi-23-kisi-hayatini-kaybetti-78f5c2f5/"
+  },
+  {
+   "id": "94efedd0",
+   "title": "Küresel askeri trendler ve Türk savunma sanayisi: 2026 panoraması ve 2027 projeksiyonları",
+   "summary": "Dünya giderek daha tehlikeli bir küresel mahalle haline gelirken, Türk savunma sanayisi de gelişmelere hızla ayak uyduruyor.",
+   "link": "https://www.aa.com.tr/tr/analiz/kuresel-askeri-trendler-ve-turk-savunma-sanayisi-2026-panoramasi-ve-2027-projeksiyonlari/4176892",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T10:26:42+00:00",
+   "url": "/haber/kuresel-askeri-trendler-ve-turk-savunma-sanayisi-2026-panoramasi-ve-20-94efedd0/"
   },
   {
    "id": "bda2ee13",
@@ -112,17 +178,6 @@
    "url": "/haber/ankara-da-yolcu-otobuslerine-denetim-yapildi-d1e38bfb/"
   },
   {
-   "id": "0f3b4325",
-   "title": "Erzurum'daki otobüs kazasından kurtulan yolcunun iddiası: \"Şoför gaza basınca duramadı\"",
-   "summary": "Diyarbakır'dan Gürcistan'a giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 23 kişi yaşamını yitirdi, 26 kişi yaralandı. Sağ kurtulan yolcuların iddiaları dikkati çekti.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasindan-kurtulan-yolcunun-iddiasi-sofor-gaza-basinca-duramadi-1758128",
-   "image": "https://images.ntv.com.tr/anadolu-ajansi/20261231_2_77609779_132607904_Web.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T10:07:52+00:00",
-   "url": "/haber/erzurum-daki-otobus-kazasindan-kurtulan-yolcunun-iddiasi-sofor-gaza-ba-0f3b4325/"
-  },
-  {
    "id": "88dd0955",
    "title": "UKMTO: Hürmüz Boğazı'nda aralık başından bu yana 22 gemi saldırıya uğradı",
    "summary": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Hürmüz Boğazı'nda aralık ayının başından bu yana 22 geminin saldırıya uğradığını ve gemi trafiğindeki kısıtlamaların devam etmesinin beklendiğini bildirdi.",
@@ -176,17 +231,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T09:53:00+00:00",
    "url": "/haber/ios-28-ozellikleri-netlesiyor-iphone-lara-uc-buyuk-yenilik-yolda-c682c257/"
-  },
-  {
-   "id": "02500521",
-   "title": "Rekabet Kurumu dondurma sektörüne ilişkin kapsamlı inceleme raporu yayımladı",
-   "summary": "Rekabet Kurumu, endüstriyel dondurma sektöründeki rekabet sorunlarını tespit ederek çözüm önerileri geliştirmek için sektör inceleme raporu yayımladı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-kurumu-dondurma-sektorune-iliskin-kapsamli-inceleme-raporu-yayimladi/4176835",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T09:49:03+00:00",
-   "url": "/haber/rekabet-kurumu-dondurma-sektorune-iliskin-kapsamli-inceleme-raporu-yay-02500521/"
   },
   {
    "id": "7c759235",
@@ -310,17 +354,6 @@
    "url": "/haber/rusya-zaporijya-ngs-nin-dis-elektrik-baglantisi-bir-gunde-2-kez-kesild-12213915/"
   },
   {
-   "id": "367d4927",
-   "title": "Fransa: Cumhurbaşkanı seçimlerinin yaklaşmasıyla siber saldırılar giderek artıyor",
-   "summary": "Fransa İçişleri Bakanı Laurent Nunez, Nisan 2027'de düzenlenecek cumhurbaşkanı seçimlerinin yaklaşmasıyla ülkedeki siber saldırılarda giderek artış yaşandığını belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-giderek-artiyor/4176780",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T09:24:17+00:00",
-   "url": "/haber/fransa-cumhurbaskani-secimlerinin-yaklasmasiyla-siber-saldirilar-gider-367d4927/"
-  },
-  {
    "id": "2bb903d3",
    "title": "Hamas: İsrail'in Filistinli gazetecileri hedef alması gerçeğin ortaya çıkmasını engelleyemeyecek",
    "summary": "Hamas, İsrail'in Filistinli gazetecileri hedef alarak gerçekleri gizleyemeyeceğini ve gazetecilerin sesini susturamayacağını vurgulayarak gazetecilere yönelik suçların faillerinin uluslararası mahkemelerde yargılanması…",
@@ -396,17 +429,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T09:14:30+00:00",
    "url": "/haber/milli-savunma-bakanligi-ndan-yeni-s-400-aciklamasi-guvenlik-hassasiyet-7dd082fe/"
-  },
-  {
-   "id": "9f2cfeba",
-   "title": "Otomotiv ürünlerine ilişkin piyasa denetiminde düzenleme yapıldı",
-   "summary": "Güvenli olmadığı tespit edilen otomotiv ürünlerinin piyasaya arzının yasaklanmasında ve piyasadan toplatılmasında düzenlemeye gidildi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/otomotiv-urunlerine-iliskin-piyasa-denetiminde-duzenleme-yapildi/4176699",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T09:03:43+00:00",
-   "url": "/haber/otomotiv-urunlerine-iliskin-piyasa-denetiminde-duzenleme-yapildi-9f2cfeba/"
   },
   {
    "id": "239ecb06",
@@ -520,10 +542,10 @@
   },
   {
    "id": "1b1e1be8",
-   "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek; F-35 programına dönüş nasıl olacak?",
+   "title": "S-400'lerin Türkiye'den çıkışı sonrası takvim nasıl işleyecek, F-35 programına dönüş nasıl olacak?",
    "summary": "Milli Savunma Bakanlığı, 30 Aralık'ta Rus yapımı S-400 füze savunma sistemlerinin ülkeden ayrıldığını açıkladı. Böylece Ankara'nın ABD yapımı F-35 savaş uçaklarını satın almasının önündeki önemli engellerden biri…",
    "link": "https://www.bbc.com/turkce/articles/cj755dqn1kvlo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/33be/live/62f07830-04f2-11f2-b114-f7f97bf34b2c.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6787/live/231e7280-0505-11f2-b979-8da7a3a83feb.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2026-12-31T08:39:12+00:00",
@@ -583,17 +605,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T08:24:48+00:00",
    "url": "/haber/1-ocak-2027-de-teknolojide-neler-degisiyor-d61cda30/"
-  },
-  {
-   "id": "28af954f",
-   "title": "Cumhurbaşkanı Erdoğan: Erzurum'daki kaza tüm yönleriyle aydınlatılacak",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Erzurum'da meydana gelen trafik kazasında yaşamını yitirenlerin yakınlarına başsağlığı diledi. Erdoğan, kazanın tüm yönleriyle aydınlatılacağını söyledi.",
-   "link": "https://www.ntv.com.tr/turkiye/erzurumdaki-tur-otobusu-kazasi-sonrasi-siyasilerden-taziye-mesajlari-1758096",
-   "image": "https://images.ntv.com.tr/anadolu-ajansi/20261231_2_77608624_132606171_Web.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T08:24:45+00:00",
-   "url": "/haber/cumhurbaskani-erdogan-erzurum-daki-kaza-tum-yonleriyle-aydinlatilacak-28af954f/"
   },
   {
    "id": "8cea67e4",
@@ -1078,17 +1089,6 @@
    "category": "teknoloji",
    "date": "2026-12-30T19:05:00+00:00",
    "url": "/haber/matematigin-buyuk-birlesik-teorisini-gizemli-bir-kisi-cozdu-levent-alp-b7f1900a/"
-  },
-  {
-   "id": "ab189566",
-   "title": "Badminton dünya şampiyonu, Çinli robota 21-4 mağlup oldu",
-   "summary": "Badminton dünya şampiyonu Shi Yuqi, Çin'de geliştirilen yapay zekâ kontrollü bir robota karşı ilk seti 21-4 kaybetti. Ancak karşılaşmanın devamında robotun bazı sınırlamalarını keşfetti.",
-   "link": "https://www.donanimhaber.com/badminton-dunya-sampiyonu-cinli-robota-maglup-oldu--214848",
-   "image": "https://www.donanimhaber.com/images/images/haber/214848/1200x675badminton-dunya-sampiyonu-cinli-robota-maglup-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-30T18:40:00+00:00",
-   "url": "/haber/badminton-dunya-sampiyonu-cinli-robota-21-4-maglup-oldu-ab189566/"
   },
   {
    "id": "3aac1b4b",
