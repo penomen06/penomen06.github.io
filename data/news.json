@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:30:58.749312+00:00",
+ "updated": "2027-01-01T23:01:13.799484+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,19 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T22:30:00+00:00",
+   "date": "2027-01-01T23:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
   },
   {
-   "id": "cd9db0f0",
-   "title": "İran basını: Meşhed kentinde 3 ayrı patlama sesi duyuldu",
-   "summary": "İran'ın Meşhed kentinde 3 patlama sesinin duyulduğu, patlamaların nedeni ve meydana geldiği yerlerin henüz belirlenemediği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/live-blog/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu/7622",
+   "id": "0ee5234c",
+   "title": "İran'da 6 kentte patlama sesleri duyuldu",
+   "summary": "İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan kentlerinde patlama sesleri duyuldu.",
+   "link": "https://www.aa.com.tr/tr/live-blog/iranda-6-kentte-patlama-sesleri-duyuldu/7622",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2027-01-01T22:18:05+00:00",
-   "url": "/haber/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-cd9db0f0/"
+   "url": "/haber/iran-da-6-kentte-patlama-sesleri-duyuldu-0ee5234c/"
   },
   {
    "id": "90fd7476",
@@ -827,17 +827,6 @@
    "url": "/haber/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-cbc03e77/"
   },
   {
-   "id": "52062a67",
-   "title": "İstanbul'da Gazze'ye destek yürüyüşü",
-   "summary": "İstanbul'da yeni yılın ilk gününde Gazze'ye destek amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Türkiye Gençlik Vakfı (TÜGVA), Millî İrade Platformu ve İnsanlık İttifakı çatısı altında gerçekleştirilen etkinliğe,…",
-   "link": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3da2/live/9934f320-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-01T09:36:26+00:00",
-   "url": "/haber/istanbul-da-gazze-ye-destek-yuruyusu-52062a67/"
-  },
-  {
    "id": "e0e3bdb2",
    "title": "2027’nin zamları: Yeni araç muayene ücretleri belli oldu",
    "summary": "1 Ocak 2027 itibarıyla otomobil, minibüs, kamyonet, özel amaçlı taşıt, arazi taşıtı, römork ve yarı römorkların muayene ücreti 3.288 TL’den 4.202,40 TL’ye yükseldi. Otobüs, kamyon, çekici ve tankerlerin muayene ücreti…",
@@ -1254,6 +1243,17 @@
    "category": "gundem",
    "date": "2026-12-30T23:19:48+00:00",
    "url": "/haber/ukrayna-rusya-yilbasi-ateskesi-sona-erdi-iki-taraf-da-ihlal-bildirdi-2119c701/"
+  },
+  {
+   "id": "1136e2d9",
+   "title": "Gucci, Balenciaga ve YSL'in CEO'su 'VIP müşterilerimizi inek gibi sağıyoruz' dedikten sonra özür diledi",
+   "summary": "Kering, medya kuruluşlarına yaptığı açıklamada, bu ifadelerin \"görüşmenin içeriğini veya ruhunu yansıtmadığını\" belirtti.",
+   "link": "https://www.bbc.com/turkce/articles/cm0qqnd30y84o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-30T17:56:11+00:00",
+   "url": "/haber/gucci-balenciaga-ve-ysl-in-ceo-su-vip-musterilerimizi-inek-gibi-sagiyo-1136e2d9/"
   },
   {
    "id": "8e2146f6",
