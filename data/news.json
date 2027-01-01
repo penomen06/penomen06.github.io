@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:01:08.220543+00:00",
+ "updated": "2027-01-01T06:31:01.460214+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,19 +9,74 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T06:00:00+00:00",
+   "date": "2027-01-01T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
   },
   {
    "id": "746223be",
    "title": "Galata'da Filistin'e destek yürüyüşü",
-   "summary": "İstanbul'da \"Herkes sussa biz susmayız\" sloganıyla Filistin'e destek yürüyüşü için bir araya gelen on binlerce kişi Galata Köprüsü'nde toplandı.",
+   "summary": "İstanbul'da Filistin'e destek için \"Herkes sussa biz susmayız\" sloganıyla yürüyen on binlerce kişi, Galata Köprüsü'nde toplandı.",
    "link": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-1758193",
-   "image": "https://images.ntv.com.tr/images/resim-292222.png",
+   "image": "https://images.ntv.com.tr/images/ISTANBUL--GAZZE-YURUYUSU-ICIN-GALATA-KOP_1687934_501964-450894.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T05:58:02+00:00",
+   "date": "2027-01-01T06:26:56+00:00",
    "url": "/haber/galata-da-filistin-e-destek-yuruyusu-746223be/"
+  },
+  {
+   "id": "8c8aac66",
+   "title": "Erzurum'da 23 kişinin öldüğü kazada şoför hakkında gözaltı kararı",
+   "summary": "Erzurum'daki 23 kişinin hayatını kaybettiği kazaya ilişkin soruşturmada yaralı şoför için gözaltı kararı verildi.",
+   "link": "https://www.ntv.com.tr/turkiye/erzurumda-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-1758209",
+   "image": "https://images.ntv.com.tr/images/AA-20261231-43496764-43496755-ERZURUMDA_TUR_OTOBUSUNUN_SARAMPOLE_DEVRILDIGI_KAZADA_23_KISI_OLDU_25_KISI_YARALANDI-746180.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T06:22:59+00:00",
+   "url": "/haber/erzurum-da-23-kisinin-oldugu-kazada-sofor-hakkinda-gozalti-karari-8c8aac66/"
+  },
+  {
+   "id": "ac2f9d78",
+   "title": "İsveç'te yılbaşı kutlamasını iptal eden onlarca kişi Filistin'e destek gösterisi düzenledi",
+   "summary": "İsveç'in başkenti Stockholm'de Gazze halkıyla dayanışma göstermek amacıyla yılbaşı kutlamalarını iptal eden onlarca kişi, Filistin'e destek gösterisi düzenledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/isvecte-yilbasi-kutlamasini-iptal-eden-onlarca-kisi-filistine-destek-gosterisi-duzenledi/4177655",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T06:16:20+00:00",
+   "url": "/haber/isvec-te-yilbasi-kutlamasini-iptal-eden-onlarca-kisi-filistin-e-destek-ac2f9d78/"
+  },
+  {
+   "id": "5b76baac",
+   "title": "Uludağ kayak uygulamasına sıralama geldi",
+   "summary": "Uygulamanın 5.4 sürümü turları GPS ile kaydediyor ve haftalık, aylık, sezonluk tablolara ekliyor. Sıralamaya 18 yaşını dolduranlar katılabiliyor.",
+   "link": "https://shiftdelete.net/uludag-kayak-uygulamasi-siralama-apple-watch",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/kayak-pisti-kayakci-temsili-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T06:08:32+00:00",
+   "url": "/haber/uludag-kayak-uygulamasina-siralama-geldi-5b76baac/"
+  },
+  {
+   "id": "c89b5aaf",
+   "title": "AB dönem başkanlığı Litvanya'ya geçti",
+   "summary": "Litvanya, Avrupa Birliği (AB) Konseyi dönem başkanlığını 6 aylığına İrlanda'dan devraldı.",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-donem-baskanligi-litvanyaya-gecti/4177649",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T06:08:07+00:00",
+   "url": "/haber/ab-donem-baskanligi-litvanya-ya-gecti-c89b5aaf/"
+  },
+  {
+   "id": "586db039",
+   "title": "Trump, Küba'nın Mar-a-Lago'yu hedef alabileceği konusunda bilgilendirildiğini söyledi",
+   "summary": "ABD Başkanı Donald Trump, Küba'ya ait insansız hava araçlarının (İHA) Florida eyaletindeki Mar-a-Lago konutunu hedef alabileceğine ilişkin İsrail istihbaratı konusunda bilgilendirildiğini belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-kubanin-mar-a-lagoyu-hedef-alabilecegi-konusunda-bilgilendirildigini-soyledi/4177646",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T05:55:11+00:00",
+   "url": "/haber/trump-kuba-nin-mar-a-lago-yu-hedef-alabilecegi-konusunda-bilgilendiril-586db039/"
   },
   {
    "id": "b131c6fc",
@@ -35,15 +90,26 @@
    "url": "/haber/eski-kuba-lideri-castro-abd-saldirisini-degerlendirdi-bu-durumun-ustes-b131c6fc/"
   },
   {
-   "id": "f2b5e4dd",
-   "title": "İsrail'in yeni yılın ilk saatlerinde Gazze'ye düzenlediği saldırıda 6 Filistinli hayatını kaybetti",
-   "summary": "İsrail ordusunun yeni yılın ilk günü sabaha karşı Gazze kentinin doğusundaki eve düzenlediği topçu saldırısında aralarında kadın ve çocukların da bulunduğu 6 Filistinli yaşamını yitirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-yeni-yilin-ilk-saatlerinde-gazzeye-duzenledigi-saldirida-6-filistinli-hayatini-kaybetti/4177641",
+   "id": "5b51c1a7",
+   "title": "İsrail'in yeni yılın ilk saatlerinde Gazze'ye düzenlediği saldırıda 9 Filistinli hayatını kaybetti",
+   "summary": "İsrail ordusunun yeni yılın ilk saatlerinde Gazze Şeridi'ne düzenlediği saldırılarda aralarında kadın ve çocukların da bulunduğu 9 Filistinli hayatını kaybetti.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-yeni-yilin-ilk-saatlerinde-gazzeye-duzenledigi-saldirida-9-filistinli-hayatini-kaybetti/4177641",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2027-01-01T05:46:36+00:00",
-   "url": "/haber/israil-in-yeni-yilin-ilk-saatlerinde-gazze-ye-duzenledigi-saldirida-6-f2b5e4dd/"
+   "url": "/haber/israil-in-yeni-yilin-ilk-saatlerinde-gazze-ye-duzenledigi-saldirida-9-5b51c1a7/"
+  },
+  {
+   "id": "293dc749",
+   "title": "İsrail yılın ilk saatlerinde Gazze'ye saldırdı: 6 Filistinli hayatını kaybetti",
+   "summary": "İsrail ordusunun yeni yılın ilk günü sabaha karşı Gazze kentinin doğusundaki eve düzenlediği topçu saldırısında aralarında kadın ve çocukların da bulunduğu 6 Filistinli yaşamını yitirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/israil-yilin-ilk-saatlerinde-gazzeye-saldirdi-6-filistinli-hayatini-kaybetti-968729.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/gazze-saldiri-a-2494552.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-01T05:44:00+00:00",
+   "url": "/haber/israil-yilin-ilk-saatlerinde-gazze-ye-saldirdi-6-filistinli-hayatini-k-293dc749/"
   },
   {
    "id": "5b7d4c38",
@@ -70,7 +136,7 @@
   {
    "id": "b04d7ae1",
    "title": "Türkiye Gazze'nin sesi oluyor: Binlerce kişi Galata Köprüsü'nde",
-   "summary": "Milli İrade Platformu tarafından, Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde ve İnsanlık İttifakı çatısı altında Galata Köprüsü'nde düzenlenen \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Gazze…",
+   "summary": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla…",
    "link": "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -123,15 +189,15 @@
    "url": "/haber/iphone-20-pro-nun-magsafe-tasarimi-degisebilir-6b841390/"
   },
   {
-   "id": "6b179aa3",
-   "title": "Filistin'e destek için on binlerce kişinin Galata Köprüsü'ne yürüyüşü başladı",
-   "summary": "Filistin'deki katliamın durdurulması amacıyla düzenlenen eylem için sabah namazında camilerde bir araya gelen on binlerce katılımcı, kortejler halinde Galata Köprüsü'ne doğru yürüyüşe başladı.",
-   "link": "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-on-binlerce-kisinin-galata-koprusune-yuruyusu-basladi/7590",
+   "id": "ae459c8f",
+   "title": "Filistin'e destek için Galata Köprüsü'nde düzenlenen eylem başladı",
+   "summary": "Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde, Milli İrade Platformu ve İnsanlık İttifakı çatısı altında, Filistin'deki katliamın durdurulması amacıyla Galata Köprüsü'nde düzenlenen eylem başladı.",
+   "link": "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenen-eylem-basladi/7590",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2027-01-01T03:48:18+00:00",
-   "url": "/haber/filistin-e-destek-icin-on-binlerce-kisinin-galata-koprusu-ne-yuruyusu-6b179aa3/"
+   "url": "/haber/filistin-e-destek-icin-galata-koprusu-nde-duzenlenen-eylem-basladi-ae459c8f/"
   },
   {
    "id": "f56080d3",
@@ -244,28 +310,6 @@
    "url": "/haber/burdur-da-gencler-yeni-yila-otonom-egitim-ve-ar-ge-ciftliginde-calisar-ad162289/"
   },
   {
-   "id": "aa72e6ed",
-   "title": "UKMTO: Umman açıklarında bir tankerin iskele tarafında patlama meydana geldi",
-   "summary": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman'ın Suhar kentinin 9 deniz mili kuzeyinde bir tankerin iskele tarafında, kaynağı bilinmeyen bir mühimmat nedeniyle patlama meydana geldiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tankerin-iskele-tarafinda-patlama-meydana-geldi/4177605",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T00:59:36+00:00",
-   "url": "/haber/ukmto-umman-aciklarinda-bir-tankerin-iskele-tarafinda-patlama-meydana-aa72e6ed/"
-  },
-  {
-   "id": "9563d376",
-   "title": "Zelenskiy, Ukrayna'nın 2026'da 1200 kilometrekarelik alanda yeniden kontrolü sağladığını belirtti",
-   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, 2026'da ülkesinde 1200 kilometrekarelik alanda yeniden kontrolü sağladıklarını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/zelenskiy-ukraynanin-2026da-1200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti/4177599",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T00:09:19+00:00",
-   "url": "/haber/zelenskiy-ukrayna-nin-2026-da-1200-kilometrekarelik-alanda-yeniden-kon-9563d376/"
-  },
-  {
    "id": "3acbdaa9",
    "title": "Akşamdan kalmalığın çözümü gerçekten 'çivi çiviyi söker' olabilir mi?",
    "summary": "Yılbaşı ve tatil dönemindeki kutlamaların ardından kendinizi kötü hissediyorsanız, halk arasında \"akşamdan kalmalığa iyi geldiği\" düşünülen, yeniden içki içme yöntemini denemek isteyebilirsiniz. Peki bu yöntem gerçekten…",
@@ -299,17 +343,6 @@
    "url": "/haber/2027-nin-ilk-bebekleri-dunyaya-geldi-a68608b6/"
   },
   {
-   "id": "8f135553",
-   "title": "FAA, hava sahası yönetimini modernize etmek için anlaşma imzaladı",
-   "summary": "ABD Federal Havacılık İdaresi (FAA), Air Space Intelligence (ASI) şirketiyle hava sahası yönetimini modernize etmeyi ve Amerikan vergi mükelleflerine şirketin gelecekteki büyümesinden pay alma imkanı sunmayı amaçlayan…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/faa-hava-sahasi-yonetimini-modernize-etmek-icin-anlasma-imzaladi/4177562",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T22:34:20+00:00",
-   "url": "/haber/faa-hava-sahasi-yonetimini-modernize-etmek-icin-anlasma-imzaladi-8f135553/"
-  },
-  {
    "id": "a9f0cb53",
    "title": "Milli Piyango sonuçları 2027 yılbaşı bilet sorgulama ekranı. Büyük ikramiye numaraları belli oldu",
    "summary": "2027 Milli Piyango yılbaşı çekiliş sonuçlarında ilk numaralar açıklanmaya başladı. Bayilerden ve Milli Piyango İdaresi (MPİ) online üzerinden çeyrek, yarım ve tam bilet alan vatandaşlar, yeni yıla zengin olma umuduyla…",
@@ -321,17 +354,6 @@
    "url": "/haber/milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikra-a9f0cb53/"
   },
   {
-   "id": "cd97fb21",
-   "title": "Soykırımcı İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
-   "summary": "Soykırımcı İsrail'in saldırıları sonucu 2026'da Gazze Şeridi ve işgal altındaki Batı Şeria'da 1563 Filistinlinin hayatını kaybettiği belirtildi.",
-   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/siyam-ikizleri-gazze-aa-2511325.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T21:13:00+00:00",
-   "url": "/haber/soykirimci-israil-2026-da-gazze-ve-bati-seria-da-1563-filistinliyi-old-cd97fb21/"
-  },
-  {
    "id": "6ca8763e",
    "title": "Xiaomi SU7 için sahte çarpışma testi videosu çeken fenomen hapis cezasına çarptırıldı",
    "summary": "Xiaomi SU7'nin yer aldığı manipüle edilmiş bir çarpışma testi videosu çeken sosyal medya fenomeni, mahkeme kararıyla 1 yıl 8 ay hapis ve 100 bin yuan para cezasına çarptırıldı.",
@@ -341,17 +363,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T20:59:00+00:00",
    "url": "/haber/xiaomi-su7-icin-sahte-carpisma-testi-videosu-ceken-fenomen-hapis-cezas-6ca8763e/"
-  },
-  {
-   "id": "daeca8e8",
-   "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
-   "summary": "Türkiye'nin milli muharip uçağı KAAN'ın seri üretime esas prototipi KAAN P1, ikinci uçuşunu başarıyla gerçekleştirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/kaan-p1-ikinci-ucusunu-gerceklestirdi-1758172",
-   "image": "https://images.ntv.com.tr/images/MILLI-MUHARIP-UCAK-KAAN-15-BIN-FEET-IRT_1687461_501836-979460.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T20:55:16+00:00",
-   "url": "/haber/kaan-p1-ikinci-ucusunu-gerceklestirdi-daeca8e8/"
   },
   {
    "id": "dcc27523",
@@ -627,17 +638,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T17:32:00+00:00",
    "url": "/haber/resmi-gazete-de-yayimlandi-2027-de-imei-mtv-ve-yurt-disi-cikis-harci-n-bb3f02d8/"
-  },
-  {
-   "id": "bdb07972",
-   "title": "PlayStation Portal Android el konsoluna dönüştü",
-   "summary": "Andy Nguyen'in Q-HEN projesi, PlayStation Portal'a Android 15 kurarak emülatör ve Android uygulamalarının önünü açıyor. Yöntem yalnızca eski sistem yazılımında çalışıyor.",
-   "link": "https://shiftdelete.net/playstation-portal-android-15-mod-q-hen",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/playstation-portal-midnight-black-kapak-3112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-31T17:24:34+00:00",
-   "url": "/haber/playstation-portal-android-el-konsoluna-donustu-bdb07972/"
   },
   {
    "id": "0070509f",
