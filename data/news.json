@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:01:08.405379+00:00",
+ "updated": "2027-01-01T12:31:00.893599+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T12:00:00+00:00",
+   "date": "2027-01-01T12:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "f225b9e6",
+   "title": "Grok 5 beta sürümü yayınlandı",
+   "summary": "Yeni model şimdilik başvuru formu ve seçilen kurumsal ekiplerle sınırlı. Aylık 200 dolarlık Ultra abonelerine yakında açılacak, API fiyatlarında ise beta süresince yüzde 50 indirim var.",
+   "link": "https://shiftdelete.net/grok-5-beta-yayinlandi-kimler-kullanabilir",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/grok-5-beta-colossus-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T12:26:08+00:00",
+   "url": "/haber/grok-5-beta-surumu-yayinlandi-f225b9e6/"
+  },
+  {
+   "id": "ea8c9ced",
+   "title": "BBC 2026'nın en önemli bilimsel keşiflerini yayınladı. Türkiye ilk sırada",
+   "summary": "BBC, 2026'nın en önemli bilimsel keşiflerini derledi. Türkiye kıyılarında bulunan 4 bin 400 ila 4 bin 700 yıllık batık, dünyanın bilinen en eski gemi batığı olarak öne çıktı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bbc-2026nin-en-onemli-bilimsel-kesiflerini-yayinladi-turkiye-ilk-sirada-1758273",
+   "image": "https://images.ntv.com.tr/images/AW866985_11-994280.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T12:24:23+00:00",
+   "url": "/haber/bbc-2026-nin-en-onemli-bilimsel-kesiflerini-yayinladi-turkiye-ilk-sira-ea8c9ced/"
+  },
+  {
+   "id": "1930bbc0",
+   "title": "Belediye başkanı tarih verdi. Bir ile daha metro geliyor",
+   "summary": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, Gebze-Darıca Metro Hattı’nın bahar aylarında hizmete açılmasının hedeflendiğini açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/belediye-baskani-tarih-verdi-bir-ile-daha-metro-geliyor-1758286",
+   "image": "https://images.ntv.com.tr/images/02.07_2F1_2FNew_20folder_2FNew_20folder_20_2F20240305_2_62837859_98404425-658038.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T12:20:03+00:00",
+   "url": "/haber/belediye-baskani-tarih-verdi-bir-ile-daha-metro-geliyor-1930bbc0/"
+  },
+  {
+   "id": "550e3215",
+   "title": "iPhone 18 render görüntüleri ortaya çıktı",
+   "summary": "Sızan görüntülerde iki kamera doğrudan arka cama yerleşiyor. Standart modelin 9 GB RAM ile gelmesi ise en gelişmiş Siri AI modelini dışarıda bırakabilir.",
+   "link": "https://shiftdelete.net/iphone-18-render-goruntuleri-dynamic-island-9-gb-ram",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/iphone-18-render-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T12:01:48+00:00",
+   "url": "/haber/iphone-18-render-goruntuleri-ortaya-cikti-550e3215/"
   },
   {
    "id": "c373e3ab",
@@ -123,17 +167,6 @@
    "url": "/haber/ingiltere-de-18-yas-alti-icin-omur-boyu-sigara-yasagi-yururluge-girdi-3e4ab82c/"
   },
   {
-   "id": "3ff79b1c",
-   "title": "AB: Çin'in Tayvan açıklarındaki faaliyetleri bölgesel istikrar açısından risk oluşturuyor",
-   "summary": "Avrupa Birliği (AB), Çin'in Tayvan'ın doğusundaki sularda yürüttüğü son faaliyetlerin bölgesel istikrar ve uluslararası deniz taşımacılığının güvenliği açısından risk oluşturduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/ab-cinin-tayvan-aciklarindaki-faaliyetleri-bolgesel-istikrar-acisindan-risk-olusturuyor/4177953",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T11:10:43+00:00",
-   "url": "/haber/ab-cin-in-tayvan-aciklarindaki-faaliyetleri-bolgesel-istikrar-acisinda-3ff79b1c/"
-  },
-  {
    "id": "e495fa13",
    "title": "Ar-Ge amaçlı ithalatta gümrük kolaylığı başladı",
    "summary": "Bilimsel ve teknolojik projelerde kullanılacak küçük gönderiler basitleştirilmiş beyanla, tek bir vergi oranıyla getirilebilecek. Kapsamdaki ürünleri Ticaret Bakanlığı belirleyecek.",
@@ -156,17 +189,6 @@
    "url": "/haber/2026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon-36076eee/"
   },
   {
-   "id": "c7a06442",
-   "title": "İsrail'in gözaltına aldığı Filistin asıllı ABD vatandaşı Mohtaseb açlık grevine başladı",
-   "summary": "İsrail'in gözaltına aldığı Filistin asıllı ABD vatandaşı Hatem Mohtaseb'in açlık grevine başladığı bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-gozaltina-aldigi-filistin-asilli-abd-vatandasi-mohtaseb-aclik-grevine-basladi/4177941",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T10:53:08+00:00",
-   "url": "/haber/israil-in-gozaltina-aldigi-filistin-asilli-abd-vatandasi-mohtaseb-acli-c7a06442/"
-  },
-  {
    "id": "a60fc1bd",
    "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'ye gitti. Cumhurbaşkanı Erdoğan, cuma namazını Sahil Camii’nde kıldı.",
@@ -176,6 +198,17 @@
    "category": "gundem",
    "date": "2027-01-01T10:49:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-memleketi-rize-de-a60fc1bd/"
+  },
+  {
+   "id": "a48ad376",
+   "title": "Gazze'deki Eğitim Bakanlığı: İsrail, Gazzeli çocukları yaşam ve eğitim haklarından mahrum bırakmayı sürdürüyor",
+   "summary": "Gazze Şeridi'ndeki Eğitim ve Yükseköğretim Bakanlığı, İsrail'in çocukları hedef almayı, yaşam ve eğitim haklarından mahrum bırakmayı sürdürmesinin Gazzeli çocukların yaşadığı trajediyi gözler önüne serdiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/gazzedeki-egitim-bakanligi-israil-gazzeli-cocuklari-yasam-ve-egitim-haklarindan-mahrum-birakmayi-surduruyor/4177931",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T10:44:21+00:00",
+   "url": "/haber/gazze-deki-egitim-bakanligi-israil-gazzeli-cocuklari-yasam-ve-egitim-h-a48ad376/"
   },
   {
    "id": "a1ff8f8a",
@@ -374,6 +407,17 @@
    "category": "gundem",
    "date": "2027-01-01T09:14:57+00:00",
    "url": "/haber/dunya-gundeminin-ana-eksenini-2027-de-secimler-ve-uluslararasi-zirvele-fe440df1/"
+  },
+  {
+   "id": "7957c34b",
+   "title": "Filistin'in Ankara Büyükelçisi Ebu Ceyş: Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek",
+   "summary": "Filistin'in Ankara Büyükelçisi Nasri Halil Selim Ebu Ceyş, Türkiye'nin Filistin halkına verdiği desteğin önemini vurgulayarak, \"Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistinin-ankara-buyukelcisi-ebu-ceys-tum-dunya-sussa-bile-turkiye-filistinin-yaninda-olmayi-surdurecek/4177840",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T09:08:28+00:00",
+   "url": "/haber/filistin-in-ankara-buyukelcisi-ebu-ceys-tum-dunya-sussa-bile-turkiye-f-7957c34b/"
   },
   {
    "id": "0254f600",
@@ -728,17 +772,6 @@
    "url": "/haber/galata-koprusu-nden-dunyaya-gazze-mesaji-f3c14cd6/"
   },
   {
-   "id": "489fd674",
-   "title": "2027 MTV tutarları belli oldu",
-   "summary": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
-   "link": "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/2027-mtv-tutarlari-toyota-c-hr-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T05:07:58+00:00",
-   "url": "/haber/2027-mtv-tutarlari-belli-oldu-489fd674/"
-  },
-  {
    "id": "43aaaa15",
    "title": "Oğlunu kurtarmak isterken can verdi",
    "summary": "Denizli'de oğlunu evinde çıkan yangından kurtarmak isteyen 68 yaşındaki Nurettin Güntekin hayatını kaybetti. Oğlu ağır yaralandı.",
@@ -748,17 +781,6 @@
    "category": "gundem",
    "date": "2027-01-01T04:46:01+00:00",
    "url": "/haber/oglunu-kurtarmak-isterken-can-verdi-43aaaa15/"
-  },
-  {
-   "id": "b9da1d4e",
-   "title": "Android Auto'ya Dolby Atmos ses desteği geliyor",
-   "summary": "Google'ın duyurduğu uzamsal ses desteği, Android Auto'nun yeni tasarımıyla ilk otomobillerde görünmeye başladı. Türkiye'de satılan BMW, Mercedes-Benz, Renault, Škoda ve Volvo da ilk markalar arasında.",
-   "link": "https://shiftdelete.net/android-auto-dolby-atmos-destegi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/android-auto-dolby-atmos-arac-hoparlor-kapak-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T04:32:52+00:00",
-   "url": "/haber/android-auto-ya-dolby-atmos-ses-destegi-geliyor-b9da1d4e/"
   },
   {
    "id": "3acbdaa9",
@@ -860,17 +882,6 @@
    "url": "/haber/2027-de-gosterime-girecek-en-heyecan-verici-30-film-a55fefcd/"
   },
   {
-   "id": "8d237a36",
-   "title": "Son dakika İzmir'de deprem mi oldu? Az önce deprem İzmir'de nerede oldu? İzmir deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
-   "summary": "Son dakika İzmir deprem haberleri.. İzmir'de deprem mi oldu? Az önce deprem İzmir'de nerede oldu? İzmir Kandilli ve AFAD son depremler.. 31 Aralık 2026 İzmir deprem son dakika haberleri haberin detayında... Artçı deprem…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-izmirde-deprem-mi-oldu-az-once-deprem-izmirde-nerede-oldu-izmir-deprem-kandilli-ve-afad-son-depremler-listesi-31-aralik-2026-1758187",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T19:50:00+00:00",
-   "url": "/haber/son-dakika-izmir-de-deprem-mi-oldu-az-once-deprem-izmir-de-nerede-oldu-8d237a36/"
-  },
-  {
    "id": "cfcb3566",
    "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
    "summary": "Google'ın ardından Anthropic de siber saldırıların hedefi oldu. Şirket, saldırıları engellediğini ve yapay zeka modelleri dahil hassas verilerin çalınmadığını açıkladı.",
@@ -913,17 +924,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T18:42:00+00:00",
    "url": "/haber/hisense-ten-320-hz-lik-rgb-mini-led-monitor-iste-fiyati-40ddd038/"
-  },
-  {
-   "id": "198a14d3",
-   "title": "Gabar'da petrol üretiminde yeni rekor. Günlük 86 bin 600 varile ulaşıldı",
-   "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aştığını belirtti.",
-   "link": "https://www.ntv.com.tr/turkiye/gabarda-petrol-uretiminde-yeni-rekor-gunkuk-86-bin-600-varile-ulasildi-1758183",
-   "image": "https://images.ntv.com.tr/images/AA-20261224-43444946-43444941-ENERJI_VE_TABII_KAYNAKLAR_BAKANI_BAYRAKTAR_YUKSELEN_TURKIYE_ZIRVELERI_PROGRAMINDA_KONUSTU-728809(2).jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T18:26:21+00:00",
-   "url": "/haber/gabar-da-petrol-uretiminde-yeni-rekor-gunluk-86-bin-600-varile-ulasild-198a14d3/"
   },
   {
    "id": "cdc31ce7",
