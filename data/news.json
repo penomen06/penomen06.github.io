@@ -1,6 +1,61 @@
 {
- "updated": "2027-01-01T16:04:06.337473+00:00",
+ "updated": "2027-01-01T16:31:08.201909+00:00",
  "items": [
+  {
+   "id": "de999e92",
+   "title": "OpenAI, Einstein evrenini sarsabilir: Kara delikler her şeyi gizleyemiyor mu?",
+   "summary": "OpenAI, 55 araştırma makalesiyle Einstein'ın genel görelilik kuramına meydan okuyan sonuçlar ortaya koydu. Şirket, kara deliklerin tekillikleri her zaman gizleyemeyeceğini öne sürüyor.",
+   "link": "https://www.donanimhaber.com/openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir--214917",
+   "image": "https://www.donanimhaber.com/images/images/haber/214917/1200x675openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-01T16:30:00+00:00",
+   "url": "/haber/openai-einstein-evrenini-sarsabilir-kara-delikler-her-seyi-gizleyemiyo-de999e92/"
+  },
+  {
+   "id": "ffab6693",
+   "title": "Binance Wallet, güvenlik olayı sonrası blokzincirler arası kripto transferlerinde önlem aldı",
+   "summary": "Binance'in dijital cüzdan hizmeti Binance Wallet, üçüncü taraf zincirler arası köprü hizmeti sağlayıcısı Relay Protocol'de yaşanan güvenlik olayı nedeniyle bu platform tarafından sağlanan işlem rotasını devre dışı…",
+   "link": "https://www.aa.com.tr/tr/ekonomi/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-transferlerinde-onlem-aldi/4178199",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T16:18:47+00:00",
+   "url": "/haber/binance-wallet-guvenlik-olayi-sonrasi-blokzincirler-arasi-kripto-trans-ffab6693/"
+  },
+  {
+   "id": "6e2a4e0c",
+   "title": "FKÖ Ulusal Konseyi: Dünyanın Gazze'deki ölümleri durdurmakta aciz kalması güvenilirliğini zedeliyor",
+   "summary": "FKÖ Ulusal Konseyi Başkanı Ruhi Fettuh, Gazze Şeridi'nde Filistinlilerin öldürülmeye devam etmesinin, uluslararası toplumun İsrail saldırılarını durdurmaktaki acziyetini ortaya koyduğunu ve güvenilirliğini zedelediğini…",
+   "link": "https://www.aa.com.tr/tr/dunya/fko-ulusal-konseyi-dunyanin-gazzedeki-olumleri-durdurmakta-aciz-kalmasi-guvenilirligini-zedeliyor/4178194",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T16:15:02+00:00",
+   "url": "/haber/fko-ulusal-konseyi-dunyanin-gazze-deki-olumleri-durdurmakta-aciz-kalma-6e2a4e0c/"
+  },
+  {
+   "id": "8f471606",
+   "title": "Nefes borusuna kusmuk kaçan bebek, 112 görevlisinin yönlendirmesiyle kurtarıldı",
+   "summary": "Burdur'da annesi emzirdikten sonra nefes borusuna kusmuk kaçan 1 aylık bebek, 112 Acil Çağrı Merkezi'ndeki görevlinin telefonla yaptığı yönlendirmeyle kurtarıldı.",
+   "link": "https://www.ntv.com.tr/turkiye/video-nefes-borusuna-kusmuk-kacan-bebek-112-gorevlisinin-yonlendirmesiyle-kurtarildi-1758310",
+   "image": "https://images.ntv.com.tr/images/NEFES-BORUSUNA-KUSMUK-KACAN-BEBEK-112-G_1688798_502165-439048.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T16:12:44+00:00",
+   "url": "/haber/nefes-borusuna-kusmuk-kacan-bebek-112-gorevlisinin-yonlendirmesiyle-ku-8f471606/"
+  },
+  {
+   "id": "c48ab6a0",
+   "title": "PS5 oyun kayıtları USB'ye yedeklenebilir",
+   "summary": "Bir güvenlik araştırmacısı, kayıtları USB belleğe kopyalayan gizli menüyü ortaya çıkardı. Bugün ise PS5 kayıtlarını konsol dışında saklamak için PS Plus bulut depolamaya ihtiyacınız var.",
+   "link": "https://shiftdelete.net/ps5-oyun-kayitlari-usb-yedekleme-ps-plus",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/ps5-bulut-kayit-yedekleme-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T16:09:03+00:00",
+   "url": "/haber/ps5-oyun-kayitlari-usb-ye-yedeklenebilir-c48ab6a0/"
+  },
   {
    "id": "b27ad09e",
    "title": "KAAN 1'i gören öğrencilerin sevinci",
@@ -44,6 +99,17 @@
    "category": "gundem",
    "date": "2027-01-01T15:47:43+00:00",
    "url": "/haber/genc-milli-satranccilar-dunya-siralamasinda-1-ve-2-numaraya-yukseldi-b7ff13e4/"
+  },
+  {
+   "id": "843ad16a",
+   "title": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
+   "summary": "Gençlik Konağı-Kitap Kafe, Sanat Akademisi Konağı ve Müze Konağını gezen Emine Erdoğan, Sanat ve Zanaat Çarşısı'ndaki atölyelerde yürütülen çalışmaları inceledi.",
+   "link": "https://www.aa.com.tr/tr/gundem/emine-erdogan-rize-kultur-ve-sanat-merkezini-ziyaret-etti/4178172",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T15:41:39+00:00",
+   "url": "/haber/emine-erdogan-rize-kultur-ve-sanat-merkezi-ni-ziyaret-etti-843ad16a/"
   },
   {
    "id": "f16e5586",
@@ -189,6 +255,17 @@
    "url": "/haber/filistin-ulusal-girisim-hareketi-genel-sekreteri-bergusi-gazze-de-soyk-4925d455/"
   },
   {
+   "id": "c325ecba",
+   "title": "Van'ın Muradiye ilçesinde okullar bir hafta tatil edildi",
+   "summary": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
+   "link": "https://www.trthaber.com/haber/turkiye/vanin-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-968801.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2162000/okul-sinif-2162021.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-01T14:55:00+00:00",
+   "url": "/haber/van-in-muradiye-ilcesinde-okullar-bir-hafta-tatil-edildi-c325ecba/"
+  },
+  {
    "id": "542e8583",
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "summary": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
@@ -233,17 +310,6 @@
    "url": "/haber/istanbul-da-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-a6401025/"
   },
   {
-   "id": "2b08b383",
-   "title": "Barcelona'da başantrenörlüğe, Paolo Galbiati getirildi",
-   "summary": "Barcelona Erkek Basketbol Takımı, başantrenörlük görevine İtalyan çalıştırıcı Paolo Galbiati'yi getirdi.",
-   "link": "https://www.aa.com.tr/tr/spor/barcelonada-basantrenorluge-paolo-galbiati-getirildi/4178121",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T14:33:31+00:00",
-   "url": "/haber/barcelona-da-basantrenorluge-paolo-galbiati-getirildi-2b08b383/"
-  },
-  {
    "id": "776e9055",
    "title": "Galaxy S27 Pro ve Ultra maketleri ortaya çıktı",
    "summary": "Beyaz Ultra ve siyah Pro maketleri, iPhone 18 Pro Max'in yanında Samsung'un yeni tasarım yönünü gösteriyor. Tek tek kamera halkalarının yerini arka yüzü boydan boya kaplayan bir ada alıyor.",
@@ -286,28 +352,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T14:08:39+00:00",
    "url": "/haber/whatsapp-sim-baglamayi-baslatti-1f530b06/"
-  },
-  {
-   "id": "d168a922",
-   "title": "Çin, ABD'nin saldırısı sonrası Küba'ya elektrik yardımını sürdürecek",
-   "summary": "Çin, ABD'nin Küba'ya saldırısı sonrasında, halihazırda Washington'ın uyguladığı abluka nedeniyle enerji tedarikinde sıkıntılarla karşı karşıya olan ülkeye elektrik yardımını sürdüreceğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/cin-abdnin-saldirisi-sonrasi-kubaya-elektrik-yardimini-surdurecek/4178099",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T14:06:16+00:00",
-   "url": "/haber/cin-abd-nin-saldirisi-sonrasi-kuba-ya-elektrik-yardimini-surdurecek-d168a922/"
-  },
-  {
-   "id": "7ab863d3",
-   "title": "Meteoroloji tarih verdi: İstanbul'da bahar havasından sonra sağanak yağmur gelecek",
-   "summary": "Türkiye'nin batı ve iç bölgeleri hafta sonuyla birleşen yılbaşı tatilini bahar havasında geçirecek. Yeni yılın ilk haftası ise sağanak geçişleriyle başlayacak.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-meteoroloji-tarih-verdi-istanbulda-bahar-havasindan-sonra-saganak-yagmur-gelecek-1758216",
-   "image": "https://images.ntv.com.tr/images/istanbul-saganak-aa-1908681-921204.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-01T14:01:10+00:00",
-   "url": "/haber/meteoroloji-tarih-verdi-istanbul-da-bahar-havasindan-sonra-saganak-yag-7ab863d3/"
   },
   {
    "id": "8cae811f",
@@ -418,17 +462,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T13:30:00+00:00",
    "url": "/haber/fircaya-dolanan-saclar-robot-supurge-secerken-firca-tasarimi-neden-one-46599755/"
-  },
-  {
-   "id": "f059cea5",
-   "title": "Trabzonspor'un yeni transferi Richarlison, Trabzon'da",
-   "summary": "Trabzonspor'un yeni transferi Brezilyalı forvet Richarlison de Andrade, Trabzon'a geldi.",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonsporun-yeni-transferi-richarlison-trabzonda/4178065",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T13:24:03+00:00",
-   "url": "/haber/trabzonspor-un-yeni-transferi-richarlison-trabzon-da-f059cea5/"
   },
   {
    "id": "3f05f53c",
@@ -627,17 +660,6 @@
    "category": "gundem",
    "date": "2027-01-01T10:49:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-memleketi-rize-de-a60fc1bd/"
-  },
-  {
-   "id": "c104b575",
-   "title": "Togg'un 2026 üretim rakamı belli oldu",
-   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Gemlik'teki fabrikanın geçen yılki üretimini paylaştı. Yollardaki Togg sayısı da 150 bini geçti.",
-   "link": "https://shiftdelete.net/togg-2026-uretim-rakami",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/togg-t10x-2026-uretim-kapak-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T10:33:16+00:00",
-   "url": "/haber/togg-un-2026-uretim-rakami-belli-oldu-c104b575/"
   },
   {
    "id": "010ee97f",
@@ -981,17 +1003,6 @@
    "url": "/haber/microsoft-tan-mac-te-office-kullananlara-kritik-guncelleme-uyarisi-f967e6cc/"
   },
   {
-   "id": "2564c312",
-   "title": "İlginç araştırma: Bellek krizinde donanım hırsızlığı başladı",
-   "summary": "Yapay zekâ yatırımlarının tetiklediği bellek kıtlığı, RAM ve SSD fiyatlarını yükseltirken donanım hırsızlıklarını da artırdı. Güney Kore'de üç ayrı olay yaşandı.",
-   "link": "https://www.donanimhaber.com/ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi--214896",
-   "image": "https://www.donanimhaber.com/images/images/haber/214896/1200x675ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T19:05:00+00:00",
-   "url": "/haber/ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi-2564c312/"
-  },
-  {
    "id": "ff60f663",
    "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
    "summary": "Dışişleri Bakanlığı, katil İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarına ve sivillere yönelik ihlallerine sert tepki göstererek bu saldırılara derhal son verilmesini istedi.",
@@ -1221,17 +1232,6 @@
    "category": "gundem",
    "date": "2026-12-31T07:15:00+00:00",
    "url": "/haber/ankara-ve-istanbul-un-simge-noktalarina-filistin-kefiyesi-asildi-8d5fd7f4/"
-  },
-  {
-   "id": "d7699246",
-   "title": "Soykırımcı Netanyahu başbakanlık konutunu da işgal etti",
-   "summary": "İsrail'in yeni başbakanı, katil Netanyahu başbakanlık konutu olarak kullanılan daireden çıkmadığı için otelde kalıyor",
-   "link": "https://www.trthaber.com/haber/dunya/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-968542.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/netanyahu-2495398.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T04:14:00+00:00",
-   "url": "/haber/soykirimci-netanyahu-basbakanlik-konutunu-da-isgal-etti-d7699246/"
   },
   {
    "id": "1bd65b35",
