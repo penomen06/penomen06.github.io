@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-01T20:01:28.310543+00:00",
+ "updated": "2027-01-01T20:31:05.892554+00:00",
  "items": [
+  {
+   "id": "6caac427",
+   "title": "Ahsoka 2. sezonuyla geri dönüyor: Yeni sezon fragmanı yayınlandı",
+   "summary": "Star Wars dizisi Ahsoka, uzun bir aranın ardından 2. sezonuyla ekranlara dönüyor. Disney+, yayın tarihi iyiden iyiye yaklaşan 2. sezon için yeni bir fragman paylaştı.",
+   "link": "https://www.donanimhaber.com/ahsoka-2-sezon-fragmani-yayinlandi--214926",
+   "image": "https://www.donanimhaber.com/images/images/haber/214926/1200x675ahsoka-2-sezon-fragmani-yayinlandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-01T20:30:00+00:00",
+   "url": "/haber/ahsoka-2-sezonuyla-geri-donuyor-yeni-sezon-fragmani-yayinlandi-6caac427/"
+  },
+  {
+   "id": "9c3ac083",
+   "title": "Türkiye'nin Kahire Büyükelçisi, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını söyledi",
+   "summary": "Türkiye'nin Kahire Büyükelçisi Salih Mutlu Şen, Türkiye ile Mısır'ın bölgesel istikrar vizyonunda kararlı olduklarını, ilişkilerin her alanda ilerlediğini söyledi.",
+   "link": "https://www.aa.com.tr/tr/dunya/turkiyenin-kahire-buyukelcisi-turkiye-ile-misirin-bolgesel-istikrar-vizyonunda-kararli-olduklarini-soyledi/4178322",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T20:19:51+00:00",
+   "url": "/haber/turkiye-nin-kahire-buyukelcisi-turkiye-ile-misir-in-bolgesel-istikrar-9c3ac083/"
+  },
+  {
+   "id": "b4ba820e",
+   "title": "iPhone 3G çalışan bir web sunucusuna dönüştü",
+   "summary": "Jailbreak'li telefon, iOS 4.2.1 üzerinde lighttpd ve bash ile bir siteyi kendi başına sunuyor. Ziyaretçilerin attığı imzalar ise doğrudan cihazın flash belleğine yazılıyor.",
+   "link": "https://shiftdelete.net/iphone-3g-web-sunucusu",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/iphone-3g-web-sunucusu-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T20:19:41+00:00",
+   "url": "/haber/iphone-3g-calisan-bir-web-sunucusuna-donustu-b4ba820e/"
+  },
+  {
+   "id": "79984fbe",
+   "title": "Süper Kupa'da basın toplantıları ortak düzenlenecek",
+   "summary": "Turkcell Süper Kupa yarı finalinde Galatasaray ile TÜMOSAN Konyaspor ve Trabzonspor ile Fenerbahçe arasında oynanacak müsabakalar öncesinde ortak basın toplantıları düzenlenecek.",
+   "link": "https://www.aa.com.tr/tr/spor/super-kupada-basin-toplantilari-ortak-duzenlenecek/4178316",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T20:04:08+00:00",
+   "url": "/haber/super-kupa-da-basin-toplantilari-ortak-duzenlenecek-79984fbe/"
+  },
   {
    "id": "e16b3b97",
    "title": "Poco X3 Pro'ya Nvidia GeForce GTX 1650 bağlandı",
@@ -226,7 +270,7 @@
    "title": "Bellek krizinde RAM hırsızlığı arttı",
    "summary": "SK hynix'in Icheon tesisinde çalışan bir taşeron personeli, ayakkabısına sakladığı belleklerle yaklaşık 128 bin dolarlık hırsızlık yaptı. Pil fabrikasından SSD, depodan ekran kartı çalınan vakalar da kayda geçti.",
    "link": "https://shiftdelete.net/bellek-krizi-ram-hirsizligi-sk-hynix-guney-kore",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/sk-hynix-icheon-m16-bellek-hirsizligi-0101.jpg",
+   "image": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/ram-savas-odalari-kapak-2811.webp",
    "source": "ShiftDelete.Net",
    "category": "teknoloji",
    "date": "2027-01-01T18:16:08+00:00",
@@ -330,28 +374,6 @@
    "category": "gundem",
    "date": "2027-01-01T17:18:21+00:00",
    "url": "/haber/a-milli-kadin-voleybol-takimi-dunyanin-en-iyi-9-takimi-9c4bff74/"
-  },
-  {
-   "id": "ae64b0cb",
-   "title": "Ankete göre, İsraillilerin yüzde 70'i ülkede iç çatışmadan endişe duyuyor",
-   "summary": "İsrail'de yapılan kamuoyu araştırmasına göre, İsraillilerin yüzde 70'i Gadi Eisenkot hükümetinin destekçileri ile muhalifleri arasında geniş çaplı şiddet olayları çıkmasından ve iç çatışmadan endişe duyuyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/ankete-gore-israillilerin-yuzde-70i-ulkede-ic-catismadan-endise-duyuyor/4178226",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T17:15:24+00:00",
-   "url": "/haber/ankete-gore-israillilerin-yuzde-70-i-ulkede-ic-catismadan-endise-duyuy-ae64b0cb/"
-  },
-  {
-   "id": "3aa98767",
-   "title": "Küba Devlet Başkanı Diaz-Canel \"en ağır tehdit ve riskler altında\" olduklarını belirtti",
-   "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD saldırısının ardından \"en ağır tehdit ve riskler altında\" olduklarını belirterek Devrim'in 68'inci yıl dönümünü kutladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altinda-olduklarini-belirtti/4178221",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T17:05:25+00:00",
-   "url": "/haber/kuba-devlet-baskani-diaz-canel-en-agir-tehdit-ve-riskler-altinda-olduk-3aa98767/"
   },
   {
    "id": "6c54c45a",
@@ -506,17 +528,6 @@
    "category": "gundem",
    "date": "2027-01-01T14:58:36+00:00",
    "url": "/haber/erkek-arkadasini-bogarak-oldurdu-6a5a139c/"
-  },
-  {
-   "id": "8f19dcae",
-   "title": "iPhone Air 2 siyah ve beyaz renkte gelebilir",
-   "summary": "Sızıntı hesabı Sunny'nin paylaştığı fotoğraflarda mat siyah ve gümüş çerçeveli beyaz iki maket yer alıyor. İkisinde de yan yana duran çift kamera dikkat çekiyor.",
-   "link": "https://shiftdelete.net/iphone-air-2-siyah-beyaz-maket",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/iphone-air-renkler-yandan-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T14:57:26+00:00",
-   "url": "/haber/iphone-air-2-siyah-ve-beyaz-renkte-gelebilir-8f19dcae/"
   },
   {
    "id": "c325ecba",
@@ -992,17 +1003,6 @@
    "url": "/haber/2027-nin-ilk-bebekleri-dunyaya-geldi-a68608b6/"
   },
   {
-   "id": "6ca8763e",
-   "title": "Xiaomi SU7 için sahte çarpışma testi videosu çeken fenomen hapis cezasına çarptırıldı",
-   "summary": "Xiaomi SU7'nin yer aldığı manipüle edilmiş bir çarpışma testi videosu çeken sosyal medya fenomeni, mahkeme kararıyla 1 yıl 8 ay hapis ve 100 bin yuan para cezasına çarptırıldı.",
-   "link": "https://www.donanimhaber.com/xiaomi-su7-hakkinda-sahte-video-hazirlayan-fenomen-hapse-girdi--214912",
-   "image": "https://www.donanimhaber.com/images/images/haber/214912/1200x675xiaomi-su7-hakkinda-sahte-video-hazirlayan-fenomen-hapse-girdi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T20:59:00+00:00",
-   "url": "/haber/xiaomi-su7-icin-sahte-carpisma-testi-videosu-ceken-fenomen-hapis-cezas-6ca8763e/"
-  },
-  {
    "id": "facb1fd9",
    "title": "Yollara çıkan Togg sayısı 150 bini aştı",
    "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
@@ -1210,17 +1210,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T11:24:10+00:00",
    "url": "/haber/stellantis-samsung-ile-elektrikli-arac-bataryasi-ortakligini-bitiriyor-7f4655a4/"
-  },
-  {
-   "id": "db890b2e",
-   "title": "Havai fişekler farklı renklerini nereden alıyor?",
-   "summary": "Havai fişekler renklerini, desenlerini ve seslerini dikkatle zamanlanmış kimyasal tepkimeler sayesinde oluşturuyor. Fakat bu gösterilere yönelik duygusal bağlılığa rağmen, havai fişekler gökyüzümüzü sonsuza kadar…",
-   "link": "https://www.bbc.com/turkce/articles/cxvgge11v223o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-31T10:41:43+00:00",
-   "url": "/haber/havai-fisekler-farkli-renklerini-nereden-aliyor-db890b2e/"
   },
   {
    "id": "e89967e3",
