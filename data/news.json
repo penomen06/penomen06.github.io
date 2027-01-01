@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:01:13.799484+00:00",
+ "updated": "2027-01-01T23:31:04.124919+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,19 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T23:00:00+00:00",
+   "date": "2027-01-01T23:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
   },
   {
-   "id": "0ee5234c",
-   "title": "İran'da 6 kentte patlama sesleri duyuldu",
-   "summary": "İran devlet televizyonuna göre, ülkenin başkenti Tahran'ın yanı sıra Meşhed, Kereç, İsfahan, Gazvin ve Merivan kentlerinde patlama sesleri duyuldu.",
-   "link": "https://www.aa.com.tr/tr/live-blog/iranda-6-kentte-patlama-sesleri-duyuldu/7622",
+   "id": "3695e826",
+   "title": "İsrail basını: ABD, Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları gönderdi",
+   "summary": "ABD'nin İran'a saldırı düzenleme ihtimaline ilişkin gerginlik sürerken, İsrail basını, ABD'nin Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları sevk ettiğini yazdı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-basini-abd-orta-dogudaki-askeri-uslerinden-israile-yakit-ikmal-ucaklari-gonderdi/4178403",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T22:57:27+00:00",
+   "url": "/haber/israil-basini-abd-orta-dogu-daki-askeri-uslerinden-israil-e-yakit-ikma-3695e826/"
+  },
+  {
+   "id": "e5460d18",
+   "title": "ABD - İsrail, İran'a ortak hava saldırısı başlattı",
+   "summary": "Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu.",
+   "link": "https://www.aa.com.tr/tr/live-blog/abd-israil-irana-ortak-hava-saldirisi-baslatti/7622",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2027-01-01T22:18:05+00:00",
-   "url": "/haber/iran-da-6-kentte-patlama-sesleri-duyuldu-0ee5234c/"
+   "url": "/haber/abd-israil-iran-a-ortak-hava-saldirisi-baslatti-e5460d18/"
   },
   {
    "id": "90fd7476",
@@ -113,14 +124,14 @@
   },
   {
    "id": "0ae201fd",
-   "title": "İngiltere İran'daki büyükelçilik personelini geçici olarak geri çekti",
-   "summary": "ABD Başkanı Donald Trump, İran'a karşı yeniden saldırılar düzenlemeyi düşündüğüne dair haberlerin ardından, İran'a karşı \"yakın vadede bir eylem planlanmadığını\" söyledi.",
+   "title": "İran'da patlamalar: Neler biliniyor?",
+   "summary": "İran devlet televizyonu ve haber ajansları, İran'ın başkenti Tahran'ın yanı sıra Meşhed ve İsfahan kentlerinde cumartesi sabahı erken saatlerde patlamalar meydana geldiğini bildirdi.",
    "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-01T20:29:30+00:00",
-   "url": "/haber/ingiltere-iran-daki-buyukelcilik-personelini-gecici-olarak-geri-cekti-0ae201fd/"
+   "url": "/haber/iran-da-patlamalar-neler-biliniyor-0ae201fd/"
   },
   {
    "id": "9c3ac083",
@@ -352,17 +363,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T18:30:00+00:00",
    "url": "/haber/bellek-krizine-ragmen-yapay-zeka-bilgisayarlarinin-sayisi-artiyor-6b0cabb6/"
-  },
-  {
-   "id": "539f1e9d",
-   "title": "Tayvan lideri Lai, kendilerini Çin ile özdeşleştiren Trump'a tepki gösterdi",
-   "summary": "Tayvan lideri Lai Ching-te, ABD Başkanı Donald Trump'ın Tayvan'ı Çin'in parçası olarak ifade ettiği paylaşımına karşılık Çin ve Tayvan'ın \"birbirine bağlı olmadığını\" savundu.",
-   "link": "https://www.aa.com.tr/tr/dunya/tayvan-lideri-lai-kendilerini-cin-ile-ozdeslestiren-trumpa-tepki-gosterdi/4178254",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T18:21:53+00:00",
-   "url": "/haber/tayvan-lideri-lai-kendilerini-cin-ile-ozdeslestiren-trump-a-tepki-gost-539f1e9d/"
   },
   {
    "id": "01f111d6",
