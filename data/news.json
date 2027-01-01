@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:01:10.714703+00:00",
+ "updated": "2027-01-01T05:31:02.910696+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,52 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T05:00:00+00:00",
+   "date": "2027-01-01T05:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "746223be",
+   "title": "Galata'da Filistin'e destek yürüyüşü",
+   "summary": "İstanbul'da \"Herkes sussa biz susmayız\" sloganıyla Filistin'e destek yürüyüşü için bir araya gelen on binlerce kişi Galata Köprüsü'nde toplandı.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-1758193",
+   "image": "https://images.ntv.com.tr/images/resim-292222.png",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T05:29:47+00:00",
+   "url": "/haber/galata-da-filistin-e-destek-yuruyusu-746223be/"
+  },
+  {
+   "id": "0f8173c8",
+   "title": "Milli Piyango bilet sorgulama ekranı 2027: Piyango yılbaşı çekiliş sonuçları MPİ online",
+   "summary": "Milli Piyango yılbaşı çekiliş sonuçları 2027 bilet sorgulama ekranı erişime açıldı. Yılbaşı özel çekilişiyle birlikte 1 milyar liralık büyük ikramiyeyi kazanan şanslı numaralar belli oldu.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-milli-piyango-bilet-sorgulama-ekrani-2027-piyango-yilbasi-cekilis-sonuclari-mpi-online-1758207",
+   "image": "https://images.ntv.com.tr/images/mpi-yılbaşı-sonuçları-2027-732220.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T05:24:05+00:00",
+   "url": "/haber/milli-piyango-bilet-sorgulama-ekrani-2027-piyango-yilbasi-cekilis-sonu-0f8173c8/"
+  },
+  {
+   "id": "b04d7ae1",
+   "title": "Türkiye Gazze'nin sesi oluyor: Binlerce kişi Galata Köprüsünde",
+   "summary": "Milli İrade Platformu tarafından, Türkiye Gençlik Vakfı (TÜGVA) öncülüğünde ve İnsanlık İttifakı çatısı altında Galata Köprüsü'nde düzenlenen \"Herkes sussa biz susmayız, Filistin için Galata'dayız!\" sloganıyla Gazze…",
+   "link": "https://www.trthaber.com/haber/gundem/turkiye-gazzenin-sesi-oluyor-binlerce-kisi-galata-koprusunde-968728.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-01T05:12:00+00:00",
+   "url": "/haber/turkiye-gazze-nin-sesi-oluyor-binlerce-kisi-galata-koprusunde-b04d7ae1/"
+  },
+  {
+   "id": "489fd674",
+   "title": "2027 MTV tutarları belli oldu",
+   "summary": "Vergi yeniden değerleme oranı olan yüzde 27,83 kadar arttı. Elektrikli otomobillerde tutarın yüzde 25'i uygulanıyor, ilk taksit ocak ayında ödenecek.",
+   "link": "https://shiftdelete.net/2027-mtv-tutarlari-belli-oldu",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/2027-mtv-tutarlari-toyota-c-hr-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T05:07:58+00:00",
+   "url": "/haber/2027-mtv-tutarlari-belli-oldu-489fd674/"
   },
   {
    "id": "43aaaa15",
@@ -35,17 +79,6 @@
    "url": "/haber/android-auto-ya-dolby-atmos-ses-destegi-geliyor-b9da1d4e/"
   },
   {
-   "id": "0ca17dcc",
-   "title": "Galata'da Filistin'e destek yürüyüşü",
-   "summary": "İstanbul'da yeni yılın ilk gününde on binlerce kişi, dördüncü defa \"Herkes sussa biz susmayız\" sloganıyla Galata'da Filistin'e destek yürüyüşü için bir araya geliyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-galatada-filistine-destek-yuruyusu-hangi-yollar-kapali-olacak-1758193",
-   "image": "https://images.ntv.com.tr/images/galata-koprusu-yuruyus-aa-2317902-836537.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-01T04:30:46+00:00",
-   "url": "/haber/galata-da-filistin-e-destek-yuruyusu-0ca17dcc/"
-  },
-  {
    "id": "6b841390",
    "title": "iPhone 20 Pro'nun MagSafe tasarımı değişebilir",
    "summary": "Sızan parçada tek mıknatıs halkası yerine iç içe iki halka görülüyor. Bu tasarımın telefonu inceltmesi ve aksesuarları daha sıkı tutması bekleniyor.",
@@ -57,15 +90,15 @@
    "url": "/haber/iphone-20-pro-nun-magsafe-tasarimi-degisebilir-6b841390/"
   },
   {
-   "id": "6ca6e5ea",
-   "title": "Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı",
+   "id": "81450a46",
+   "title": "Filistin'e destek için Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı",
    "summary": "İnsanlık İttifakı ve Milli İrade Platformu çatısı altında, Filistin'deki katliama \"dur\" demek amacıyla İstanbul'daki Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı.",
-   "link": "https://www.trthaber.com/haber/gundem/galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi-968723.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/gazze-yuruyus-aa-2514293.jpg",
-   "source": "TRT Haber Manşet Haberleri",
+   "link": "https://www.aa.com.tr/tr/live-blog/filistine-destek-icin-galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi/7590",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-01T03:44:00+00:00",
-   "url": "/haber/galata-koprusu-nde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-6ca6e5ea/"
+   "date": "2027-01-01T03:48:18+00:00",
+   "url": "/haber/filistin-e-destek-icin-galata-koprusu-nde-duzenlenecek-yuruyuse-katila-81450a46/"
   },
   {
    "id": "f56080d3",
@@ -222,15 +255,15 @@
    "url": "/haber/dunyadan-yeni-yil-kutlamalari-ef153cda/"
   },
   {
-   "id": "7e635510",
-   "title": "İsrail'in kısıtlamaları Gazze'de 5 bin 200 çocuğun tedavi için yurt dışına çıkışını engelliyor",
-   "summary": "İsrail'in Gazze Şeridi'ne uyguladığı abluka ve sınır kapılarındaki kısıtlamalar nedeniyle tedavi için yurt dışına çıkamayan 5 bin 200 çocuk, hastalıklarıyla baş başa yaşam mücadelesi veriyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/israilin-kisitlamalari-gazzede-5-bin-200-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor/4177563",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
+   "id": "a68608b6",
+   "title": "2027'nin ilk bebekleri dünyaya geldi",
+   "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş İstanbul'da, Sağlık Bakanı Kemal Memişoğlu da Rize'de yeni yılın ilk bebeklerini ve ailelerini ziyaret etti.",
+   "link": "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/van-2027nin-ilk-bebekleri-aa-2514238.jpg",
+   "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
-   "date": "2026-12-31T22:34:28+00:00",
-   "url": "/haber/israil-in-kisitlamalari-gazze-de-5-bin-200-cocugun-tedavi-icin-yurt-di-7e635510/"
+   "date": "2026-12-31T22:36:00+00:00",
+   "url": "/haber/2027-nin-ilk-bebekleri-dunyaya-geldi-a68608b6/"
   },
   {
    "id": "8f135553",
@@ -264,6 +297,17 @@
    "category": "gundem",
    "date": "2026-12-31T21:14:31+00:00",
    "url": "/haber/trump-kuba-daki-amerikalilarin-tahliyesi-icin-calistiklarini-soyledi-e37867b5/"
+  },
+  {
+   "id": "cd97fb21",
+   "title": "Soykırımcı İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
+   "summary": "Soykırımcı İsrail'in saldırıları sonucu 2026'da Gazze Şeridi ve işgal altındaki Batı Şeria'da 1563 Filistinlinin hayatını kaybettiği belirtildi.",
+   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2510000/siyam-ikizleri-gazze-aa-2511325.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2026-12-31T21:13:00+00:00",
+   "url": "/haber/soykirimci-israil-2026-da-gazze-ve-bati-seria-da-1563-filistinliyi-old-cd97fb21/"
   },
   {
    "id": "f425085a",
@@ -640,17 +684,6 @@
    "url": "/haber/cin-ay-yuzeyi-icin-yuksek-hizli-manyetik-levitasyonlu-arac-gelistirdi-39ab6bf0/"
   },
   {
-   "id": "a4577ea7",
-   "title": "Kamera Denetimi tuşu iPhone'larda sadeleşebilir",
-   "summary": "iOS 27.4 betasındaki iki değişiklik, dokunmaya duyarlı olmayan bir tuşa işaret ediyor. Yeni bir ayar da hafif basışla fotoğraf çekmeyi sağlıyor.",
-   "link": "https://shiftdelete.net/iphone-kamera-denetimi-dokunmatik-olmayan-tus-ios-27-4",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/iphone-18-pro-mavi-kapak-3112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-31T16:48:39+00:00",
-   "url": "/haber/kamera-denetimi-tusu-iphone-larda-sadelesebilir-a4577ea7/"
-  },
-  {
    "id": "43ffa94a",
    "title": "Epic Games'in yılbaşı ücretsiz oyunu belli oldu! 31 Aralık - 1 Ocak",
    "summary": "Epic Games Store yılbaşına özel düzenlediği ücretsiz oyun fırsatlarına devam ediyor. Son olarak etkinliğin yılbaşı gizemli oyunu erişime açıldı. İşte bugünün ücretsizi...",
@@ -836,17 +869,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T13:23:32+00:00",
    "url": "/haber/tolga-ozuygur-gunesle-sarj-olabilen-bir-citroen-ami-hazirladi-video-4af59ae8/"
-  },
-  {
-   "id": "1e373574",
-   "title": "Taksim Meydanı ve çevresinde yılbaşı için güvenlik önlemleri alındı",
-   "summary": "Yeni yıl için geri sayım başladı. İstanbul'da Taksim Meydanı ve çevresinde yılbaşı için güvenlik önemli alındı.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-taksim-meydani-ve-cevresinde-yilbasi-icin-guvenlik-onlemleri-alindi-1758169",
-   "image": "https://images.ntv.com.tr/images/taksim-önlem-283676.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T13:20:07+00:00",
-   "url": "/haber/taksim-meydani-ve-cevresinde-yilbasi-icin-guvenlik-onlemleri-alindi-1e373574/"
   },
   {
    "id": "04504e8d",
@@ -1223,17 +1245,6 @@
    "url": "/haber/imrali-da-ocalan-koordinatorlugundeki-kurulda-kimler-var-nasil-calisac-1bd65b35/"
   },
   {
-   "id": "6fcc4e3e",
-   "title": "Ünlü isimlerden Gazze'ye destek yürüyüşüne katılım çağrısı",
-   "summary": "Türkiye'nin sanat, televizyon ve spor dünyasından isimler, Filistin ve Gazze'de yaşanan insanlık dramına dikkati çekmek amacıyla 1 Ocak'ta Galata Köprüsü'nde düzenlenecek destek yürüyüşüne katılım çağrısında bulundu.",
-   "link": "https://www.trthaber.com/haber/gundem/unlu-isimlerden-gazzeye-destek-yuruyusune-katilim-cagrisi-968502.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/galata-koprusu-filistine-destek-2513581.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-30T17:24:00+00:00",
-   "url": "/haber/unlu-isimlerden-gazze-ye-destek-yuruyusune-katilim-cagrisi-6fcc4e3e/"
-  },
-  {
    "id": "fa64dcfe",
    "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
    "summary": "2026 Dünya Yıldırım Satranç Şampiyonası sona erdi. Milli satranççı Ediz Gürel, organizasyonu ikinci sırada bitirdi.",
@@ -1243,17 +1254,6 @@
    "category": "gundem",
    "date": "2026-12-30T16:23:00+00:00",
    "url": "/haber/ediz-gurel-dunya-satranc-sampiyonasi-nda-ikinci-oldu-fa64dcfe/"
-  },
-  {
-   "id": "e4db79ef",
-   "title": "MSB: S400 hava savunma sistemi ülkemizden ayrıldı",
-   "summary": "Milli Savunma Bakanlığı (MSB) S-400 Uzun Menzilli Hava ve Füze Savunma Sistemlerinin Türkiye'den ayrıldığını duyurdu. Konuya dair mektup Bakan Yaşar Güler tarafından ABD Savaş Bakanı'na gönderildi.",
-   "link": "https://www.trthaber.com/haber/gundem/msb-s-400-hava-savunma-sistemi-ulkemizden-ayrildi-968415.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1896000/s400-aa-1897788.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-30T07:48:00+00:00",
-   "url": "/haber/msb-s400-hava-savunma-sistemi-ulkemizden-ayrildi-e4db79ef/"
   },
   {
    "id": "30b73960",
