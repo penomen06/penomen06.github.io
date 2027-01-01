@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:31:15.846796+00:00",
+ "updated": "2027-01-01T12:01:08.405379+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,19 +9,107 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T11:30:00+00:00",
+   "date": "2027-01-01T12:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
   },
   {
-   "id": "ede1810c",
+   "id": "c373e3ab",
    "title": "Erzurum'daki otobüs kazasında ölenlere gözyaşlarıyla veda",
    "summary": "Erzurum'da meydana gelen otobüs kazasında yaşamını yitirenler son yolculuklarına uğurlanıyor.",
-   "link": "https://www.ntv.com.tr/turkiye/galeri-yilbasi-tatili-icin-yola-cikmislardi-kiz-kardeslere-aci-veda-1758235",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-erzurumdaki-otobus-kazasinda-olenlere-gozyaslariyla-veda-1758235",
    "image": "https://images.ntv.com.tr/images/kaza-veda-407214.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T11:18:51+00:00",
-   "url": "/haber/erzurum-daki-otobus-kazasinda-olenlere-gozyaslariyla-veda-ede1810c/"
+   "date": "2027-01-01T11:55:10+00:00",
+   "url": "/haber/erzurum-daki-otobus-kazasinda-olenlere-gozyaslariyla-veda-c373e3ab/"
+  },
+  {
+   "id": "2b3a600f",
+   "title": "Basketbol Süper Ligi'nde yılın ilk derbisi yarın oynanacak",
+   "summary": "Türkiye Sigorta Basketbol Süper Ligi'nin 14. haftasında Fenerbahçe Tarfin, yarın derbide Galatasaray MCT Technic'i ağırlayacak.",
+   "link": "https://www.aa.com.tr/tr/spor/basketbol-super-liginde-yilin-ilk-derbisi-yarin-oynanacak/4177989",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T11:51:38+00:00",
+   "url": "/haber/basketbol-super-ligi-nde-yilin-ilk-derbisi-yarin-oynanacak-2b3a600f/"
+  },
+  {
+   "id": "1b935fdc",
+   "title": "Voleybol Vodafone Sultanlar Ligi'nde yarın derbi heyecanı yaşanacak",
+   "summary": "Voleybol Vodafone Sultanlar Ligi'nin 15. haftasında Fenerbahçe Medicana, yarın Beşiktaş'ı ağırlayacak.",
+   "link": "https://www.aa.com.tr/tr/spor/voleybol-vodafone-sultanlar-liginde-yarin-derbi-heyecani-yasanacak/4177984",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T11:48:03+00:00",
+   "url": "/haber/voleybol-vodafone-sultanlar-ligi-nde-yarin-derbi-heyecani-yasanacak-1b935fdc/"
+  },
+  {
+   "id": "ffe7782a",
+   "title": "AK Parti'de \"Çeyrek Asırlık Hikaye\" temasıyla 103 bin teşkilat mensubuna eğitim",
+   "summary": "AK Parti, \"Çeyrek Asırlık Hikaye\" temasıyla 81 ilde yaklaşık 103 bin teşkilat mensubunu kapsayan eğitim programı gerçekleştirecek.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-partide-ceyrek-asirlik-hikaye-temasiyla-103-bin-teskilat-mensubuna-egitim/4177983",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T11:45:52+00:00",
+   "url": "/haber/ak-parti-de-ceyrek-asirlik-hikaye-temasiyla-103-bin-teskilat-mensubuna-ffe7782a/"
+  },
+  {
+   "id": "e2d0fa7b",
+   "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+   "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya'nın Kekova Adası açıklarında keşfedilen 4 bin 700 yıllık dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde ilk sırada yer…",
+   "link": "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2500000/kekova-batigi-2501094.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-01T11:41:00+00:00",
+   "url": "/haber/kekova-batigi-bbc-nin-2026-bilimsel-kesifler-listesinde-zirvede-e2d0fa7b/"
+  },
+  {
+   "id": "2e69daf6",
+   "title": "Elektrik santrallerine kasımda 1,09 milyar liralık kapasite mekanizması desteği",
+   "summary": "Türkiye Elektrik İletim AŞ (TEİAŞ), 14 elektrik üretim santraline kasım ayı için 1 milyar 87 milyon 800 bin lira kapasite ödemesi yapacak.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmasi-destegi/4177973",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T11:33:38+00:00",
+   "url": "/haber/elektrik-santrallerine-kasimda-1-09-milyar-liralik-kapasite-mekanizmas-2e69daf6/"
+  },
+  {
+   "id": "5c19b82d",
+   "title": "Geçen yıl 21 tünel ve 161 köprü tamamlandı",
+   "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026 yılında toplam 62,8 kilometre uzunluğunda 21 tünel ile 28,7 kilometre uzunluğunda 161 köprünün yapımının tamamlandığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/gecen-yil-21-tunel-ve-161-kopru-tamamlandi/4177972",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T11:33:24+00:00",
+   "url": "/haber/gecen-yil-21-tunel-ve-161-kopru-tamamlandi-5c19b82d/"
+  },
+  {
+   "id": "ab47b39c",
+   "title": "Google Pixel 11 fiyatlarına zam geldi",
+   "summary": "Satışa çıkışının dördüncü ayında Pixel 11 serisi üç ülkede pahalandı. Yüksek depolamalı Pro modellerde fark yüzde 29'a kadar çıkarken İngiltere'de temel Pixel 11'in fiyatı değişmedi.",
+   "link": "https://shiftdelete.net/google-pixel-11-fiyatlari-zam-ingiltere-almanya-japonya",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/google-pixel-11-pro-ve-pro-xl-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T11:31:50+00:00",
+   "url": "/haber/google-pixel-11-fiyatlarina-zam-geldi-ab47b39c/"
+  },
+  {
+   "id": "7b164204",
+   "title": "Kubbetüs Sahra, öğretmen ve öğrencilerin el emeğiyle okul duvarına taşındı",
+   "summary": "Ankara Sincan Şehit Ömer İpek Kız Anadolu İmam Hatip Lisesi'nde, görsel sanatlar öğretmeni Elif Zehra Yüksel ve öğrencileri, Mescid-i Aksa hareminin sembolü olan Kubbetüs Sahra Camisi'ni okul duvarlarına yansıtan rölyef…",
+   "link": "https://www.aa.com.tr/tr/kultur/kubbetus-sahra-ogretmen-ve-ogrencilerin-el-emegiyle-okul-duvarina-tasindi/4177965",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T11:29:19+00:00",
+   "url": "/haber/kubbetus-sahra-ogretmen-ve-ogrencilerin-el-emegiyle-okul-duvarina-tasi-7b164204/"
   },
   {
    "id": "3e4ab82c",
@@ -46,39 +134,6 @@
    "url": "/haber/ab-cin-in-tayvan-aciklarindaki-faaliyetleri-bolgesel-istikrar-acisinda-3ff79b1c/"
   },
   {
-   "id": "f2db08bc",
-   "title": "Kekova batığı, BBC'nin 2026'nın en önemli bilimsel keşifleri listesinde ilk sırada yer aldı",
-   "summary": "Kültür ve Turizm Bakanı Ersoy, Kekova Adası açıklarında keşfedilen ve geçmişi 4 bin 700 yıl öncesine uzanan dünyanın bilinen en eski gemi batığının, BBC'nin 2026'nın en önemli 7 bilimsel keşfini derlediği listede ilk…",
-   "link": "https://www.aa.com.tr/tr/kultur/kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-ilk-sirada-yer-aldi/4177951",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T11:10:33+00:00",
-   "url": "/haber/kekova-batigi-bbc-nin-2026-nin-en-onemli-bilimsel-kesifleri-listesinde-f2db08bc/"
-  },
-  {
-   "id": "21c7befc",
-   "title": "Hukukçu Dr. Johnstone, İstanbul'daki Filistin'e destek eyleminin \"umudu temsil ettiğini\" söyledi",
-   "summary": "Anayasa hukuku uzmanı Dr. Shehaam Johnstone, İstanbul'daki eylemin Filistinliler için umudu temsil ettiğini belirterek, \"İsrail’in, Filistin halkına uyguladığı soykırım uygulamalarını inkar eden bir devlet olduğu…",
-   "link": "https://www.aa.com.tr/tr/gundem/hukukcu-dr-johnstone-istanbuldaki-filistine-destek-eyleminin-umudu-temsil-ettigini-soyledi/4177947",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T11:07:04+00:00",
-   "url": "/haber/hukukcu-dr-johnstone-istanbul-daki-filistin-e-destek-eyleminin-umudu-t-21c7befc/"
-  },
-  {
-   "id": "11796640",
-   "title": "Türkiye ve yakın çevresinde 2026'da büyüklükleri 0,5 ile 5,9 arasında değişen 38 bin 156 deprem kaydedildi",
-   "summary": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), 2026'da Türkiye ve yakın çevresinde büyüklükleri 0,5 ile 5,9 arasında değişen 38 bin 156 deprem kaydedildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiye-ve-yakin-cevresinde-2026da-buyuklukleri-0-5-ile-5-9-arasinda-degisen-38-bin-156-deprem-kaydedildi/4177946",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T11:03:02+00:00",
-   "url": "/haber/turkiye-ve-yakin-cevresinde-2026-da-buyuklukleri-0-5-ile-5-9-arasinda-11796640/"
-  },
-  {
    "id": "e495fa13",
    "title": "Ar-Ge amaçlı ithalatta gümrük kolaylığı başladı",
    "summary": "Bilimsel ve teknolojik projelerde kullanılacak küçük gönderiler basitleştirilmiş beyanla, tek bir vergi oranıyla getirilebilecek. Kapsamdaki ürünleri Ticaret Bakanlığı belirleyecek.",
@@ -99,6 +154,17 @@
    "category": "teknoloji",
    "date": "2027-01-01T11:00:00+00:00",
    "url": "/haber/2026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon-36076eee/"
+  },
+  {
+   "id": "c7a06442",
+   "title": "İsrail'in gözaltına aldığı Filistin asıllı ABD vatandaşı Mohtaseb açlık grevine başladı",
+   "summary": "İsrail'in gözaltına aldığı Filistin asıllı ABD vatandaşı Hatem Mohtaseb'in açlık grevine başladığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-gozaltina-aldigi-filistin-asilli-abd-vatandasi-mohtaseb-aclik-grevine-basladi/4177941",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T10:53:08+00:00",
+   "url": "/haber/israil-in-gozaltina-aldigi-filistin-asilli-abd-vatandasi-mohtaseb-acli-c7a06442/"
   },
   {
    "id": "a60fc1bd",
@@ -145,26 +211,48 @@
    "url": "/haber/merakla-bekleniyordu-cubuklu-istinye-hatti-yeniden-aciliyor-010ee97f/"
   },
   {
-   "id": "6804fec7",
-   "title": "Sapanca Gölü'nden Çark Deresi'ne su tahliyesi başladı",
-   "summary": "Marmara Bölgesi'nin önemli içme suyu kaynaklarından Sapanca Gölü'nün maksimum işletme sınırına yaklaşmasının ardından 3 yıl sonra Çark Deresi'ne yeniden su akışı sağlandı.",
-   "link": "https://www.aa.com.tr/tr/gundem/sapanca-golunden-cark-deresine-su-tahliyesi-basladi/4177924",
+   "id": "735aefbf",
+   "title": "Güney Kore'de Seul Ulusal Üniversitesine yönelik siber saldırıda kişisel veriler sızdırıldı",
+   "summary": "Güney Kore'nin önde gelen eğitim kurumlarından Seul Ulusal Üniversitesine yönelik siber saldırıda öğrencilerin, akademisyenlerin ve üniversite çalışanlarının kişisel verileri ele geçirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi/4177915",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-01T10:31:25+00:00",
-   "url": "/haber/sapanca-golu-nden-cark-deresi-ne-su-tahliyesi-basladi-6804fec7/"
+   "date": "2027-01-01T10:22:04+00:00",
+   "url": "/haber/guney-kore-de-seul-ulusal-universitesine-yonelik-siber-saldirida-kisis-735aefbf/"
   },
   {
-   "id": "cd9a9e52",
-   "title": "Kılıçgaga kuşları Iğdır'daki sulak alanda beslenirken görüntülendi",
-   "summary": "Kılıçgaga kuşları, Ağrı Dağı'nın eteklerindeki sulak alanda beslenirken görüntülendi.",
-   "link": "https://www.aa.com.tr/tr/gundem/kilicgaga-kuslari-igdirdaki-sulak-alanda-beslenirken-goruntulendi/4177920",
+   "id": "e30c1291",
+   "title": "Devrim Muhafızları Sözcüsü Muhibbi: ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor",
+   "summary": "İran Devrim Muhafızları Ordusu Sözcüsü Hüseyin Muhibbi, ABD’nin İran'ı kolayca ele geçirip yutabilmek için ülkeyi beş küçük devlete bölmeyi planladığını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/devrim-muhafizlari-sozcusu-muhibbi-abd-irani-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor/4177908",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-01T10:27:20+00:00",
-   "url": "/haber/kilicgaga-kuslari-igdir-daki-sulak-alanda-beslenirken-goruntulendi-cd9a9e52/"
+   "date": "2027-01-01T10:15:12+00:00",
+   "url": "/haber/devrim-muhafizlari-sozcusu-muhibbi-abd-iran-i-5-kucuk-ulkeye-bolerek-e-e30c1291/"
+  },
+  {
+   "id": "e2e2d1ef",
+   "title": "İran medyası: Hanzala hacker grubu, İsrail ordusuna ait gizli askeri merkezlerin görüntülerini yayımladı",
+   "summary": "İran bağlantılı \"Hanzala (Handala)\" adlı hacker grubunun, İsrail ordusuna ait gizli askeri merkezlerin görüntülerini yayımladığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-medyasi-hanzala-hacker-grubu-israil-ordusuna-ait-gizli-askeri-merkezlerin-goruntulerini-yayimladi-/4177907",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T10:15:08+00:00",
+   "url": "/haber/iran-medyasi-hanzala-hacker-grubu-israil-ordusuna-ait-gizli-askeri-mer-e2e2d1ef/"
+  },
+  {
+   "id": "8dea2afd",
+   "title": "Filistin topraklarını gasbeden İsrailliler Batı Şeria'da Filistinlilere ait bir evi yağmaladı, bir aracı yaktı",
+   "summary": "Filistin topraklarını gasbeden İsrailliler, işgal altındaki Batı Şeria'nın El Halil kentinin güneyinde Filistinlilere ait bir evi yağmaladı, bir aracı ateşe verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-ait-bir-evi-yagmaladi-bir-araci-yakti/4177906",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T10:15:04+00:00",
+   "url": "/haber/filistin-topraklarini-gasbeden-israilliler-bati-seria-da-filistinliler-8dea2afd/"
   },
   {
    "id": "accd89a4",
@@ -234,14 +322,14 @@
   },
   {
    "id": "52062a67",
-   "title": "İstanbul'da yılın ilk gününde Gazze'ye destek yürüyüşü düzenlendi",
+   "title": "İstanbul'da Gazze'ye destek yürüyüşü",
    "summary": "İstanbul'da yeni yılın ilk gününde Gazze'ye destek amacıyla Galata Köprüsü'nde yürüyüş düzenlendi. Türkiye Gençlik Vakfı (TÜGVA), Millî İrade Platformu ve İnsanlık İttifakı çatısı altında gerçekleştirilen etkinliğe,…",
    "link": "https://www.bbc.com/turkce/articles/cw4gg70d0x59o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3da2/live/9934f320-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-01T09:36:26+00:00",
-   "url": "/haber/istanbul-da-yilin-ilk-gununde-gazze-ye-destek-yuruyusu-duzenlendi-52062a67/"
+   "url": "/haber/istanbul-da-gazze-ye-destek-yuruyusu-52062a67/"
   },
   {
    "id": "e0e3bdb2",
@@ -255,17 +343,6 @@
    "url": "/haber/2027-nin-zamlari-yeni-arac-muayene-ucretleri-belli-oldu-e0e3bdb2/"
   },
   {
-   "id": "7baac48b",
-   "title": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
-   "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T09:27:18+00:00",
-   "url": "/haber/bakan-bayraktar-turkiye-nin-petrol-ve-dogal-gaz-aramalarinda-kararlili-7baac48b/"
-  },
-  {
    "id": "9d32a027",
    "title": "Dijital abonelik ücretleri Ocak 2027'de kaç TL?",
    "summary": "HBO Max Standart ve Özel paketlerin ücretini artırdı, Amazon Prime'ın 99,90 TL'lik fiyatı mevcut üyelere de yansıyor. Netflix ve Spotify'da değişiklik yok.",
@@ -277,37 +354,26 @@
    "url": "/haber/dijital-abonelik-ucretleri-ocak-2027-de-kac-tl-9d32a027/"
   },
   {
-   "id": "e6635807",
-   "title": "Libya'da 2026'ya birlik çabaları, Türkiye ile deniz yetki anlaşmasının onayı ve Bingazi saldırısı damga vurdu",
-   "summary": "Libya'da 2026'ya Türkiye ile imzalanan deniz yetki anlaşmasının Temsilciler Meclisince onaylanması, birleşme çabaları, petrol tesislerine yönelik saldırılar ve Ukrayna'nın Bingazi Limanı'ndaki Rus savaş gemisini hedef…",
-   "link": "https://www.aa.com.tr/tr/dunya/libyada-2026ya-birlik-cabalari-turkiye-ile-deniz-yetki-anlasmasinin-onayi-ve-bingazi-saldirisi-damga-vurdu/4177845",
+   "id": "e2be5737",
+   "title": "İsrail ordusu, 2026'da 113 askerinin öldüğünü açıkladı",
+   "summary": "İsrail ordusu, 2026'da 50'si çatışamalarda, 26'sı şüpheli intihar vakalarında, 19'u hastalık, diğerleri ise kaza ve çeşitli nedenlerle olmak üzere 113 askerinin öldüğünü açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-2026da-113-askerinin-oldugunu-acikladi-/4177849",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-01T09:14:47+00:00",
-   "url": "/haber/libya-da-2026-ya-birlik-cabalari-turkiye-ile-deniz-yetki-anlasmasinin-e6635807/"
+   "date": "2027-01-01T09:18:03+00:00",
+   "url": "/haber/israil-ordusu-2026-da-113-askerinin-oldugunu-acikladi-e2be5737/"
   },
   {
-   "id": "b336d631",
-   "title": "ABD'de bir hastanenin yabancı hastalara organ nakli için yüksek ücretli anlaşma yaptığı ortaya çıktı",
-   "summary": "ABD'nin New York kentindeki hastanenin, yüksek ücretler karşılığında yabancı hastalara organ nakli için yurt dışında anlaşma yaptığı belirlendi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abdde-bir-hastanenin-yabanci-hastalara-organ-nakli-icin-yuksek-ucretli-anlasma-yaptigi-ortaya-cikti/4177838",
+   "id": "fe440df1",
+   "title": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak",
+   "summary": "Küresel ajandanın 2027'de, planlanan seçimler ile üst düzey siyasi ve ekonomik zirveler ekseninde şekillenmesi bekleniyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-01T09:07:56+00:00",
-   "url": "/haber/abd-de-bir-hastanenin-yabanci-hastalara-organ-nakli-icin-yuksek-ucretl-b336d631/"
-  },
-  {
-   "id": "9a71cd62",
-   "title": "Sudan'ın Ankara Büyükelçisi Eltayeb, HDK saldırılarının arkasında \"İsrail'in\" olduğunu söyledi",
-   "summary": "Sudan'ın Ankara Büyükelçisi Eltayeb, HDK'nin saldırılarının arkasında İsrail'in olduğuna inandığını, Sudan'a yönelik saldırıların \"gerçek mimarı\" olarak nitelediği İsrail'in ülkeyi parçalamayı ve istikrarsızlaştırmayı…",
-   "link": "https://www.aa.com.tr/tr/dunya/sudanin-ankara-buyukelcisi-eltayeb-hdk-saldirilarinin-arkasinda-israilin-oldugunu-soyledi/4177834",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T09:05:25+00:00",
-   "url": "/haber/sudan-in-ankara-buyukelcisi-eltayeb-hdk-saldirilarinin-arkasinda-israi-9a71cd62/"
+   "date": "2027-01-01T09:14:57+00:00",
+   "url": "/haber/dunya-gundeminin-ana-eksenini-2027-de-secimler-ve-uluslararasi-zirvele-fe440df1/"
   },
   {
    "id": "0254f600",
@@ -330,17 +396,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T08:58:32+00:00",
    "url": "/haber/samsung-galaxy-fit4-icin-yeni-detaylar-paylasildi-45903a48/"
-  },
-  {
-   "id": "7a7a4b2c",
-   "title": "Bakan Ersoy'dan geçen yıl yapılan sahne sanatları çalışmalarına ilişkin paylaşım",
-   "summary": "Kültür ve Turizm Bakanı Ersoy, sahne sanatlarını ülke geneline taşıdıklarını, dünya klasiklerinden Türk sanatçıların eserlerine uzanan repertuvar, festival ve projelerle tiyatro, opera ve baleyi toplumun her kesimiyle…",
-   "link": "https://www.aa.com.tr/tr/kultur/bakan-ersoydan-gecen-yil-yapilan-sahne-sanatlari-calismalarina-iliskin-paylasim/4177824",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T08:54:09+00:00",
-   "url": "/haber/bakan-ersoy-dan-gecen-yil-yapilan-sahne-sanatlari-calismalarina-iliski-7a7a4b2c/"
   },
   {
    "id": "842564e4",
@@ -431,39 +486,6 @@
    "url": "/haber/2027-nin-en-iyi-rtx-5070-ekran-kartli-laptoplar-3cde1487/"
   },
   {
-   "id": "5cc70c8d",
-   "title": "Hindistan'da çığ altında kalan köyde arama kurtarma çalışmaları sürüyor",
-   "summary": "Hindistan idaresindeki Cammu Keşmir bölgesinde çığ altında kalan köyde arama kurtarma çalışmaları devam ediyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/hindistanda-cig-altinda-kalan-koyde-arama-kurtarma-calismalari-suruyor/4177776",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T08:23:47+00:00",
-   "url": "/haber/hindistan-da-cig-altinda-kalan-koyde-arama-kurtarma-calismalari-suruyo-5cc70c8d/"
-  },
-  {
-   "id": "2db835ec",
-   "title": "Fransa'da 2026'da talepleri sokağa taşan halk, bu yıl \"kritik\" cumhurbaşkanı seçimleri için sandığa gidecek",
-   "summary": "Fransa'da 2026'da iki seçim arasında en sıcak yazını geçiren ve eğitim, hayat şartları ile maaşa ilişkin talepleri için sokağa inen Fransızlar, bu yıl yaklaşık 40 adayın yarıştığı \"kritik\" cumhurbaşkanı seçimleri için…",
-   "link": "https://www.aa.com.tr/tr/dunya/fransada-2026da-talepleri-sokaga-tasan-halk-bu-yil-kritik-cumhurbaskani-secimleri-icin-sandiga-gidecek/4177771",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T08:22:14+00:00",
-   "url": "/haber/fransa-da-2026-da-talepleri-sokaga-tasan-halk-bu-yil-kritik-cumhurbask-2db835ec/"
-  },
-  {
-   "id": "3b7f0603",
-   "title": "Afrika ülkeleri 2027'de siyasi, ekonomik ve diplomatik önceliklerine odaklanacak",
-   "summary": "Afrika ülkeleri, 2027'ye siyasi istikrarın sağlanması, ekonomik büyümenin sürdürülebilir hale getirilmesi, güvenlik sorunlarının çözümü ve uluslararası ilişkilerin çeşitlendirilmesi hedefleriyle giriyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/afrika-ulkeleri-2027de-siyasi-ekonomik-ve-diplomatik-onceliklerine-odaklanacak/4177770",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T08:22:04+00:00",
-   "url": "/haber/afrika-ulkeleri-2027-de-siyasi-ekonomik-ve-diplomatik-onceliklerine-od-3b7f0603/"
-  },
-  {
    "id": "21a43bc2",
    "title": "CES 2027 ne zaman? Tarihler ve beklenen ürünler",
    "summary": "Samsung ve LG'nin sunumları fuar açılmadan önce yapılacak. Türkiye saatiyle basın toplantıları, açılış konuşmaları ve canlı yayın kanallarını derledik.",
@@ -475,15 +497,15 @@
    "url": "/haber/ces-2027-ne-zaman-tarihler-ve-beklenen-urunler-21a43bc2/"
   },
   {
-   "id": "03b3c6c6",
-   "title": "Pilotların yerdeki gözü \"marshaller\"lar",
-   "summary": "İstanbul Havalimanı'nda uçakların park pozisyonlarına emniyetli şekilde yanaşmasını sağlayan \"marshaller\"lar pilotlara rehberlik ederek apron operasyonlarının kritik görevlerinden birini yerine getiriyor.",
-   "link": "https://www.aa.com.tr/tr/gundem/pilotlarin-yerdeki-gozu-marshallerlar/4177753",
+   "id": "0c6e79d2",
+   "title": "Sahil Güvenlik ekipleri 2026'da denizlerde düzensiz göçle mücadeleyi sürdürdü",
+   "summary": "Türkiye'nin denizlerinde düzensiz göçle mücadele kapsamında devriye ve denetimlerini sürdüren Sahil Güvenlik Komutanlığı ekipleri, 2026'da göçmen kaçakçılığıyla mücadele ederken denizde tehlikeye düşen göçmenlere de…",
+   "link": "https://www.aa.com.tr/tr/gundem/sahil-guvenlik-ekipleri-2026da-denizlerde-duzensiz-gocle-mucadeleyi-surdurdu/4177751",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-01T08:14:02+00:00",
-   "url": "/haber/pilotlarin-yerdeki-gozu-marshaller-lar-03b3c6c6/"
+   "date": "2027-01-01T08:13:49+00:00",
+   "url": "/haber/sahil-guvenlik-ekipleri-2026-da-denizlerde-duzensiz-gocle-mucadeleyi-s-0c6e79d2/"
   },
   {
    "id": "983112a7",
@@ -642,7 +664,7 @@
   {
    "id": "efef2555",
    "title": "Enflasyon, büyüme, faiz ve kur: Türkiye ekonomisini 2027'de neler bekliyor?",
-   "summary": "Türkiye ekonomisi 2027'ye yüksek enflasyon, yavaşlayan büyüme ve sıkı para politikasının yarattığı baskılarla giriyor. Peki yeni yılda enflasyon, faiz ve döviz kurunda nasıl bir seyir bekleniyor, ekonomiyi hangi riskler…",
+   "summary": "Türkiye ekonomisi 2027'ye yüksek enflasyon, yavaşlayan büyüme ve sıkı para politikasının yarattığı baskılarla giriyor. Peki yeni yılda enflasyon, faiz ve döviz kurunda nasıl bir seyir bekleniyor, ekonomiye yönelik…",
    "link": "https://www.bbc.com/turkce/articles/c6899gdk1zx8o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b57/live/e389f9b0-05d5-11f2-8284-810c579fb08b.jpg",
    "source": "BBC Turkish",
@@ -737,17 +759,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T04:32:52+00:00",
    "url": "/haber/android-auto-ya-dolby-atmos-ses-destegi-geliyor-b9da1d4e/"
-  },
-  {
-   "id": "6b841390",
-   "title": "iPhone 20 Pro'nun MagSafe tasarımı değişebilir",
-   "summary": "Sızan parçada tek mıknatıs halkası yerine iç içe iki halka görülüyor. Bu tasarımın telefonu inceltmesi ve aksesuarları daha sıkı tutması bekleniyor.",
-   "link": "https://shiftdelete.net/iphone-20-pro-magsafe-cift-halka-parca-sizdi",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/iphone-magsafe-halka-kapak-3112.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T04:03:41+00:00",
-   "url": "/haber/iphone-20-pro-nun-magsafe-tasarimi-degisebilir-6b841390/"
   },
   {
    "id": "3acbdaa9",
@@ -1166,17 +1177,6 @@
    "category": "gundem",
    "date": "2026-12-31T11:21:42+00:00",
    "url": "/haber/12-yil-sonra-aym-de-gorev-alacak-ilk-kadin-uye-sukran-dogan-kim-9f4a7617/"
-  },
-  {
-   "id": "b9a650ad",
-   "title": "ASELSAN, Çelik Kubbe kapsamında yeni teslimatlar gerçekleştirdi",
-   "summary": "ASELSAN Genel Müdürü Ahmet Akyol, Çelik Kubbe kapsamında muhtelif miktarlarda hava savunma sistemi ve erken ihbar radarının Türk Silahlı Kuvvetlerine (TSK) teslim edildiğini belirtti.",
-   "link": "https://www.trthaber.com/haber/savunma/aselsan-celik-kubbe-kapsaminda-yeni-teslimatlar-gerceklestirdi-968621.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/ceiik-kubbe-aa-2514002.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T11:10:00+00:00",
-   "url": "/haber/aselsan-celik-kubbe-kapsaminda-yeni-teslimatlar-gerceklestirdi-b9a650ad/"
   },
   {
    "id": "db890b2e",
