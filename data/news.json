@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:01:19.118181+00:00",
+ "updated": "2027-01-01T03:31:02.883085+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T03:00:00+00:00",
+   "date": "2027-01-01T03:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "45e2fae2",
+   "title": "Steam'de erişim engelli oyun sayısı 1.408 oldu",
+   "summary": "Son bir ayda 127 oyunun daha Steam sayfası engellendi. Listedeki oyunların neredeyse tamamı yetişkin içerikli olarak sınıflandırılmış.",
+   "link": "https://shiftdelete.net/steam-erisim-engeli-1408-oyun",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/steam-deck-oled-ustten-kapak-3112.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T03:03:18+00:00",
+   "url": "/haber/steam-de-erisim-engelli-oyun-sayisi-1-408-oldu-45e2fae2/"
   },
   {
    "id": "026af816",
@@ -44,6 +55,28 @@
    "category": "gundem",
    "date": "2027-01-01T01:03:29+00:00",
    "url": "/haber/iran-kuba-ya-iha-ve-silah-sevkiyati-iddiasini-yalanladi-80f4d465/"
+  },
+  {
+   "id": "4d3d8990",
+   "title": "Aydın'da hastane acillerinin \"nöbetçi kahramanları\" yeni yılı görevleri başında karşıladı",
+   "summary": "Aydın'da hastanelerin acil servislerinde görev yapan doktor ve hemşireler, yeni yılı hastalarına şifa dağıtarak karşıladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/aydinda-hastane-acillerinin-nobetci-kahramanlari-yeni-yili-gorevleri-basinda-karsiladi/4177608",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T01:03:01+00:00",
+   "url": "/haber/aydin-da-hastane-acillerinin-nobetci-kahramanlari-yeni-yili-gorevleri-4d3d8990/"
+  },
+  {
+   "id": "ad162289",
+   "title": "Burdur'da gençler, yeni yıla otonom eğitim ve AR-GE çiftliğinde çalışarak girdi",
+   "summary": "TÜME Vakfı tarafından Burdur Mehmet Akif Ersoy Üniversitesi'ne (MAKÜ) hibe edilen yapay zeka destekli otonom eğitim ve AR-GE çiftliğinde görev alan 10 genç, yeni yıla üretim sorumluluğunu üstlendikleri tesislerde…",
+   "link": "https://www.aa.com.tr/tr/gundem/burdurda-gencler-yeni-yila-otonom-egitim-ve-ar-ge-ciftliginde-calisarak-girdi/4177606",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T01:00:38+00:00",
+   "url": "/haber/burdur-da-gencler-yeni-yila-otonom-egitim-ve-ar-ge-ciftliginde-calisar-ad162289/"
   },
   {
    "id": "aa72e6ed",
@@ -90,15 +123,15 @@
    "url": "/haber/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35-e-554a1d48/"
   },
   {
-   "id": "89412170",
-   "title": "Yeni yıla çalışarak girdiler",
-   "summary": "İstanbullular kutlamaların adresi olan birçok noktada yılbaşını coşkuyla karşılarken, bazı meslek grubu mensupları yeni yıla mesai başında girdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/yeni-yila-calisarak-girdiler/4177580",
+   "id": "ef153cda",
+   "title": "Dünyadan yeni yıl kutlamaları",
+   "summary": "Dünya ülkeleri yeni yılın gelişini havai fişek gösterileri ve çeşitli etkinliklerle karşıladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/dunyadan-yeni-yil-kutlamalari/4177592",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-31T23:04:21+00:00",
-   "url": "/haber/yeni-yila-calisarak-girdiler-89412170/"
+   "date": "2026-12-31T23:41:02+00:00",
+   "url": "/haber/dunyadan-yeni-yil-kutlamalari-ef153cda/"
   },
   {
    "id": "07052f61",
@@ -121,17 +154,6 @@
    "category": "gundem",
    "date": "2026-12-31T23:04:02+00:00",
    "url": "/haber/yemen-de-husilerin-taiz-e-yonelik-saldirilarinda-5-ayda-224-sivil-haya-7e9b0ce1/"
-  },
-  {
-   "id": "62f07027",
-   "title": "Vali Gül: İstanbul'umuzda çok önemli bir problem olmadan bu saate kadar geldik",
-   "summary": "İstanbul Valisi Davut Gül, İstanbul 112 Acil Çağrı ve Koordinasyon Merkezi Müdürlüğü ile Güvenlik ve Acil Durumlar Koordinasyon Merkezi'ni (GAMER) ziyaret etti.",
-   "link": "https://www.aa.com.tr/tr/gundem/vali-gul-istanbulumuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-geldik/4177575",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T23:03:55+00:00",
-   "url": "/haber/vali-gul-istanbul-umuzda-cok-onemli-bir-problem-olmadan-bu-saate-kadar-62f07027/"
   },
   {
    "id": "7e635510",
@@ -176,17 +198,6 @@
    "category": "gundem",
    "date": "2026-12-31T21:39:49+00:00",
    "url": "/haber/milli-piyango-sonuclari-2027-yilbasi-bilet-sorgulama-ekrani-buyuk-ikra-a9f0cb53/"
-  },
-  {
-   "id": "a6e0c3f9",
-   "title": "İran sınırındaki \"hudut kartalları\" yeni yılı eksi 25 derecede görev başında karşıladı",
-   "summary": "Hakkari'nin Yüksekova ilçesinde eksi 25 dereceye ulaşan soğukta gelişmiş teknolojik sistemler ve devriyelerle Türkiye-İran sınırının güvenliğini sağlayan \"hudut kartalları\", yeni yılı görev başında karşıladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/iran-sinirindaki-hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi/4177533",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T21:21:06+00:00",
-   "url": "/haber/iran-sinirindaki-hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-bas-a6e0c3f9/"
   },
   {
    "id": "e37867b5",
@@ -704,17 +715,6 @@
    "category": "gundem",
    "date": "2026-12-31T15:12:00+00:00",
    "url": "/haber/turkiye-den-israil-in-suriye-nin-guneyindeki-saldirilarina-tepki-ff60f663/"
-  },
-  {
-   "id": "bf3dba16",
-   "title": "Milli Piyango 2027 yılbaşı sonuçları açıklandı",
-   "summary": "Milli Piyango 2027 yılbaşı çekiliş sonuçları açıklandı. 1 milyar TL'lik büyük ikramiye 3647539 numaralı bilete çıktı, amorti son rakamı 4 ve 5 olan biletlere.",
-   "link": "https://shiftdelete.net/milli-piyango-cekilis-sonuclari",
-   "image": "https://ares.shiftdelete.net/static/img/content/26-12/31/mp-2027-yilbasi-cekilisi-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2026-12-31T15:04:20+00:00",
-   "url": "/haber/milli-piyango-2027-yilbasi-sonuclari-aciklandi-bf3dba16/"
   },
   {
    "id": "0ee5334e",
