@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:01:18.930798+00:00",
+ "updated": "2027-01-01T01:31:22.480138+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T01:00:00+00:00",
+   "date": "2027-01-01T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "aa72e6ed",
+   "title": "UKMTO: Umman açıklarında bir tankerin iskele tarafında patlama meydana geldi",
+   "summary": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman'ın Suhar kentinin 9 deniz mili kuzeyinde bir tankerin iskele tarafında, kaynağı bilinmeyen bir mühimmat nedeniyle patlama meydana geldiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-umman-aciklarinda-bir-tankerin-iskele-tarafinda-patlama-meydana-geldi/4177605",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T00:59:36+00:00",
+   "url": "/haber/ukmto-umman-aciklarinda-bir-tankerin-iskele-tarafinda-patlama-meydana-aa72e6ed/"
   },
   {
    "id": "3acbdaa9",
@@ -22,6 +33,17 @@
    "category": "gundem",
    "date": "2026-12-31T23:55:11+00:00",
    "url": "/haber/aksamdan-kalmaligin-cozumu-gercekten-civi-civiyi-soker-olabilir-mi-3acbdaa9/"
+  },
+  {
+   "id": "554a1d48",
+   "title": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkaracak",
+   "summary": "ABD Başkanı Donald Trump, Kanada menşeli binek araçlara yönelik gümrük vergisinin yüzde 25'ten yüzde 35'e çıkarılmasını öngören başkanlık bildirisini imzaladı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35e-cikaracak/4177593",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T23:41:10+00:00",
+   "url": "/haber/abd-kanada-menseli-binek-araclara-yonelik-gumruk-vergisini-yuzde-35-e-554a1d48/"
   },
   {
    "id": "89412170",
@@ -44,6 +66,17 @@
    "category": "gundem",
    "date": "2026-12-31T23:04:13+00:00",
    "url": "/haber/isparta-dan-filistin-e-destek-yuruyusu-icin-istanbul-a-iki-otobus-hare-c9b617d2/"
+  },
+  {
+   "id": "7e9b0ce1",
+   "title": "Yemen'de Husilerin Taiz'e yönelik saldırılarında 5 ayda 224 sivil hayatını kaybetti",
+   "summary": "Yemen'de İran destekli Husilerin, ülkenin güneybatısındaki Taiz ilinde son 5 ayda düzenlediği saldırılarda 224 sivilin hayatını kaybettiği, 869 sivilin yaralandığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/yemende-husilerin-taize-yonelik-saldirilarinda-5-ayda-224-sivil-hayatini-kaybetti/4177576",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T23:04:02+00:00",
+   "url": "/haber/yemen-de-husilerin-taiz-e-yonelik-saldirilarinda-5-ayda-224-sivil-haya-7e9b0ce1/"
   },
   {
    "id": "62f07027",
@@ -77,6 +110,17 @@
    "category": "gundem",
    "date": "2026-12-31T22:35:55+00:00",
    "url": "/haber/iletisim-baskani-duran-cumhurbaskanimiz-sayin-recep-tayyip-erdogan-202-c075dcfb/"
+  },
+  {
+   "id": "7e635510",
+   "title": "İsrail'in kısıtlamaları Gazze'de 5 bin 200 çocuğun tedavi için yurt dışına çıkışını engelliyor",
+   "summary": "İsrail'in Gazze Şeridi'ne uyguladığı abluka ve sınır kapılarındaki kısıtlamalar nedeniyle tedavi için yurt dışına çıkamayan 5 bin 200 çocuk, hastalıklarıyla baş başa yaşam mücadelesi veriyor.",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-kisitlamalari-gazzede-5-bin-200-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor/4177563",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T22:34:28+00:00",
+   "url": "/haber/israil-in-kisitlamalari-gazze-de-5-bin-200-cocugun-tedavi-icin-yurt-di-7e635510/"
   },
   {
    "id": "869719e3",
@@ -123,15 +167,15 @@
    "url": "/haber/iran-sinirindaki-hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-bas-a6e0c3f9/"
   },
   {
-   "id": "138d7244",
-   "title": "Siyasilerden yeni yıl mesajları",
-   "summary": "Siyasiler, yeni yıl dolayısıyla tebrik mesajları yayımladı.",
-   "link": "https://www.aa.com.tr/tr/gundem/siyasilerden-yeni-yil-mesajlari/4177528",
+   "id": "e37867b5",
+   "title": "Trump, Küba'daki Amerikalıların tahliyesi için çalıştıklarını söyledi",
+   "summary": "ABD Başkanı Donald Trump, ABD ordusunun Küba'ya düzenlediği saldırıların ardından, ülkede mahsur kalan Amerikalıların tahliyesi için \"çalışma yürüttüklerini\" belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/trump-kubadaki-amerikalilarin-tahliyesi-icin-calistiklarini-soyledi/4177529",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2026-12-31T21:14:26+00:00",
-   "url": "/haber/siyasilerden-yeni-yil-mesajlari-138d7244/"
+   "date": "2026-12-31T21:14:31+00:00",
+   "url": "/haber/trump-kuba-daki-amerikalilarin-tahliyesi-icin-calistiklarini-soyledi-e37867b5/"
   },
   {
    "id": "5b11f4e8",
@@ -143,6 +187,17 @@
    "category": "gundem",
    "date": "2026-12-31T21:12:32+00:00",
    "url": "/haber/turkiye-de-yeni-yil-kutlamalari-5b11f4e8/"
+  },
+  {
+   "id": "f425085a",
+   "title": "İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
+   "summary": "İsrail'in saldırıları sonucu 2026'da Gazze Şeridi ve işgal altındaki Batı Şeria'da 1563 Filistinlinin hayatını kaybettiği belirtildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu/4177523",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2026-12-31T21:12:24+00:00",
+   "url": "/haber/israil-2026-da-gazze-ve-bati-seria-da-1563-filistinliyi-oldurdu-f425085a/"
   },
   {
    "id": "25785e2a",
@@ -178,17 +233,6 @@
    "url": "/haber/kaan-p1-ikinci-ucusunu-gerceklestirdi-daeca8e8/"
   },
   {
-   "id": "edf10794",
-   "title": "KAAN ilk kez iniş takımları kapalı uçtu",
-   "summary": "Milli Muharip Uçak KAAN, P1 prototipiyle yaptığı yeni uçuşta ilk kez iniş takımlarını topladı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kaan-ilk-kez-inis-takimlari-kapali-uctu/4177506",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T20:53:21+00:00",
-   "url": "/haber/kaan-ilk-kez-inis-takimlari-kapali-uctu-edf10794/"
-  },
-  {
    "id": "dcc27523",
    "title": "AKP: Emekli maaşlarıyla ilgili düzenleme yeni yılda TBMM'ye sunulacak",
    "summary": "AKP Grup Başkanı Abdullah Güler, emekli maaşlarıyla ilgili kanun teklifini gelecek hafta TBMM'ye sunacaklarını söyledi.",
@@ -198,28 +242,6 @@
    "category": "gundem",
    "date": "2026-12-31T20:47:04+00:00",
    "url": "/haber/akp-emekli-maaslariyla-ilgili-duzenleme-yeni-yilda-tbmm-ye-sunulacak-dcc27523/"
-  },
-  {
-   "id": "c9b7040a",
-   "title": "ASELSAN 2026'da ilklere imza attı",
-   "summary": "Türk savunma sanayisinin lider şirketlerinden ASELSAN, 2026 yılında bir dizi ilke imza attı.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-2026da-ilklere-imza-atti/4177497",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T20:44:37+00:00",
-   "url": "/haber/aselsan-2026-da-ilklere-imza-atti-c9b7040a/"
-  },
-  {
-   "id": "d872a6ee",
-   "title": "AK Parti TBMM Grup Başkanı Güler'den emekli maaşları ve kademeli emekliliğe ilişkin açıklama",
-   "summary": "AK Parti TBMM Grup Başkanı Güler, emekli maaşları ve kademeli emekliliğe ilişkin, \"Pazartesi günü itibarıyla enflasyon fark oranları ortaya çıktığında bu rakamlar belli olacaktır. Kademeli emeklilikle ilgili bir çalışma…",
-   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-tbmm-grup-baskani-gulerden-emekli-maaslari-ve-kademeli-emeklilige-iliskin-aciklama/4177492",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T20:41:53+00:00",
-   "url": "/haber/ak-parti-tbmm-grup-baskani-guler-den-emekli-maaslari-ve-kademeli-emekl-d872a6ee/"
   },
   {
    "id": "facb1fd9",
@@ -242,17 +264,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T20:35:00+00:00",
    "url": "/haber/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri-a3ca4eb4/"
-  },
-  {
-   "id": "35685075",
-   "title": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
-   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T20:25:32+00:00",
-   "url": "/haber/bakan-kacir-togg-un-2026-uretim-verilerini-paylasti-35685075/"
   },
   {
    "id": "ae351a88",
@@ -297,17 +308,6 @@
    "category": "gundem",
    "date": "2026-12-31T20:07:00+00:00",
    "url": "/haber/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-9b1d9024/"
-  },
-  {
-   "id": "1c6536d3",
-   "title": "Bakan Kacır'dan Milli Teknoloji Hamlesi ile 2027 hedefi",
-   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin üretim, teknoloji ve inovasyon odaklı kalkınma yolculuğunun kararlılıkla sürdüğünü belirterek, \"2027 Türkiye'nin Milli Teknoloji Hamlesi'nde hızlandığı bir yıl…",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/bakan-kacirdan-milli-teknoloji-hamlesi-ile-2027-hedefi/4177462",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2026-12-31T20:05:51+00:00",
-   "url": "/haber/bakan-kacir-dan-milli-teknoloji-hamlesi-ile-2027-hedefi-1c6536d3/"
   },
   {
    "id": "a55fefcd",
