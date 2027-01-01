@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:31:00.893599+00:00",
+ "updated": "2027-01-01T13:01:11.968907+00:00",
  "items": [
   {
    "id": "1a178188",
@@ -9,8 +9,96 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-01T12:30:00+00:00",
+   "date": "2027-01-01T13:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-1a178188/"
+  },
+  {
+   "id": "b02fee7c",
+   "title": "BYD’nin yurt dışı satışları ilk kez 1,8 milyonu aştı",
+   "summary": "Çinli otomobil devlerinden BYD, geride bıraktığımız 2026’da yurt dışına sevk ettiği araç sayısının ilk kez 1,8 milyonu aştığını açıkladı. Şirketin marka ve halkla ilişkiler genel müdürü Li Yunfei’nin Weibo’da paylaştığı…",
+   "link": "https://www.log.com.tr/bydnin-yurt-disi-satislari-ilk-kez-18-milyonu-asti/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2025/07/otv-dilimi-degisen-byd-seal-u-ev-765-bin-tl-zam-gordu-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2027-01-01T12:56:12+00:00",
+   "url": "/haber/byd-nin-yurt-disi-satislari-ilk-kez-1-8-milyonu-asti-b02fee7c/"
+  },
+  {
+   "id": "7be18846",
+   "title": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli'nin doğum gününü kutladı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mhp-genel-baskani-bahcelinin-dogum-gununu-kutladi/4178039",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T12:53:07+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-mhp-genel-baskani-bahceli-nin-dogum-gununu-kutla-7be18846/"
+  },
+  {
+   "id": "f0791733",
+   "title": "Cumhurbaşkanı Erdoğan, Rize Valiliğine ziyarette bulundu",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Rize Valiliğini ziyaret etti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rize-valiligine-ziyarette-bulundu/4178035",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T12:49:47+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-rize-valiligine-ziyarette-bulundu-f0791733/"
+  },
+  {
+   "id": "595c43de",
+   "title": "Taiz Abluka İşleri Ofisi: Husilerin camiye düzenlediği saldırıda onlarca ölü ve yaralı var",
+   "summary": "Yemen'deki hükümete bağlı Taiz Abluka İşleri Ofisi, \"İran destekli Husilerin, Taiz kentinde cuma namazı sırasında bir camiyi bombalaması sonucu onlarca kişinin öldüğünü veya yaralandığını\" bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/taiz-abluka-isleri-ofisi-husilerin-camiye-duzenledigi-saldirida-onlarca-olu-ve-yarali-var/4178028",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T12:43:45+00:00",
+   "url": "/haber/taiz-abluka-isleri-ofisi-husilerin-camiye-duzenledigi-saldirida-onlarc-595c43de/"
+  },
+  {
+   "id": "b4ac2c32",
+   "title": "BİM 10 Ocak aktüel ürünleri belli oldu",
+   "summary": "BİM'in Pazar kataloğunda Dijitsu ve Axen QLED televizyonlar, Heifer şarjlı süpürge ve Logitech oyuncu mouse seti satışa çıkıyor. Keysmart beyaz eşyalar ise Çarşamba kataloğunda.",
+   "link": "https://shiftdelete.net/bim-10-ocak-aktuel-urunleri",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/bim-10-ocak-aktuel-logitech-g203-kapak.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T12:41:40+00:00",
+   "url": "/haber/bim-10-ocak-aktuel-urunleri-belli-oldu-b4ac2c32/"
+  },
+  {
+   "id": "635533ac",
+   "title": "PewDiePie, Ajax-9B adını verdiği açık ağırlıklı ve sansürsüz yapay zeka modelini yayımladı",
+   "summary": "Ünlü YouTuber PewDiePie (Felix Kjellberg), çok uzun zamandır üzerinde çalıştığı Ajax-9B isimli açık ağırlıklı yapay zeka modelini bugün nihayet Hugging Face üzerinden ücretsiz olarak yayımladı. Model için yaptığı…",
+   "link": "https://www.log.com.tr/pewdiepie-ajax-9b-adini-verdigi-acik-agirlikli-ve-sansursuz-yapay-zeka-modelini-ucretsiz-olarak-yayimladi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-01_15-37-51_9tz5e-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2027-01-01T12:38:03+00:00",
+   "url": "/haber/pewdiepie-ajax-9b-adini-verdigi-acik-agirlikli-ve-sansursuz-yapay-zeka-635533ac/"
+  },
+  {
+   "id": "ffb95f5c",
+   "title": "Cumhurbaşkanı Erdoğan'dan Bahçeli'ye doğum günü için 79 gül",
+   "summary": "MHP Genel Başkanı Devlet Bahçeli, 79 yaşına girdi. Cumhurbaşkanı Recep Tayyip Erdoğan, MHP liderine 79 adet gül göndererek doğum gününü kutladı.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogandan-bahceliye-dogum-gunu-icin-79-gul-1758288",
+   "image": "https://images.ntv.com.tr/images/bahçeli-gül-810677.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-01T12:35:45+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-dan-bahceli-ye-dogum-gunu-icin-79-gul-ffb95f5c/"
+  },
+  {
+   "id": "6a59dcb2",
+   "title": "Ukrayna: Rusya'nın yılbaşı ateşkesini ihlal etmesi sonucu 6 sivil hayatını kaybetti",
+   "summary": "Ukrayna Genelkurmay Başkanlığı, Rus ordusunun yılbaşı ateşkesini 5 bin 726 kez ihlal ettiğini, saldırılarda 6 kişinin yaşamını yitirdiğini duyurdu.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayatini-kaybetti/4178023",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T12:28:27+00:00",
+   "url": "/haber/ukrayna-rusya-nin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayat-6a59dcb2/"
   },
   {
    "id": "f225b9e6",
@@ -145,17 +233,6 @@
    "url": "/haber/google-pixel-11-fiyatlarina-zam-geldi-ab47b39c/"
   },
   {
-   "id": "7b164204",
-   "title": "Kubbetüs Sahra, öğretmen ve öğrencilerin el emeğiyle okul duvarına taşındı",
-   "summary": "Ankara Sincan Şehit Ömer İpek Kız Anadolu İmam Hatip Lisesi'nde, görsel sanatlar öğretmeni Elif Zehra Yüksel ve öğrencileri, Mescid-i Aksa hareminin sembolü olan Kubbetüs Sahra Camisi'ni okul duvarlarına yansıtan rölyef…",
-   "link": "https://www.aa.com.tr/tr/kultur/kubbetus-sahra-ogretmen-ve-ogrencilerin-el-emegiyle-okul-duvarina-tasindi/4177965",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T11:29:19+00:00",
-   "url": "/haber/kubbetus-sahra-ogretmen-ve-ogrencilerin-el-emegiyle-okul-duvarina-tasi-7b164204/"
-  },
-  {
    "id": "3e4ab82c",
    "title": "İngiltere'de 18 yaş altı için ömür boyu sigara yasağı yürürlüğe girdi",
    "summary": "Cuma gününden itibaren 18 yaşına giren herkese yasal olarak sigara veya tütün satılmayacak; hükümet sigara içmeyen bir nesil yaratmayı hedefliyor.",
@@ -176,17 +253,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T11:01:31+00:00",
    "url": "/haber/ar-ge-amacli-ithalatta-gumruk-kolayligi-basladi-e495fa13/"
-  },
-  {
-   "id": "36076eee",
-   "title": "2026'nın en sessiz otomobili belli oldu: Sürpriz şampiyon",
-   "summary": "Otomotiv dünyasındaki sessizlik yarışında ezber bozan bir sonuç ortaya çıktı. 2026 yılı ses izolasyon testlerinde zirvenin sahibi, beklenenin aksine tamamen elektrikli bir model olmadı.",
-   "link": "https://www.donanimhaber.com/2026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon--214919",
-   "image": "https://www.donanimhaber.com/images/images/haber/214919/1200x6752026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-01T11:00:00+00:00",
-   "url": "/haber/2026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon-36076eee/"
   },
   {
    "id": "a60fc1bd",
@@ -277,28 +343,6 @@
    "url": "/haber/iran-medyasi-hanzala-hacker-grubu-israil-ordusuna-ait-gizli-askeri-mer-e2e2d1ef/"
   },
   {
-   "id": "8dea2afd",
-   "title": "Filistin topraklarını gasbeden İsrailliler Batı Şeria'da Filistinlilere ait bir evi yağmaladı, bir aracı yaktı",
-   "summary": "Filistin topraklarını gasbeden İsrailliler, işgal altındaki Batı Şeria'nın El Halil kentinin güneyinde Filistinlilere ait bir evi yağmaladı, bir aracı ateşe verdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/filistin-topraklarini-gasbeden-israilliler-bati-seriada-filistinlilere-ait-bir-evi-yagmaladi-bir-araci-yakti/4177906",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T10:15:04+00:00",
-   "url": "/haber/filistin-topraklarini-gasbeden-israilliler-bati-seria-da-filistinliler-8dea2afd/"
-  },
-  {
-   "id": "accd89a4",
-   "title": "Bakanlık duyurdu: Ar-Ge ve teknoloji ürünlerinin ithalatı kolaylaştırıldı",
-   "summary": "Ticaret Bakanlığı, Ar-Ge ve bilimsel projelerde kullanılacak, 30 kilogram ve 30 avro sınırını aşmayan ürünlerin posta ve hızlı kargoyla ithalatını kolaylaştırdı.",
-   "link": "https://www.donanimhaber.com/ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastirildi--214920",
-   "image": "https://www.donanimhaber.com/images/images/haber/214920/1200x675ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastirildi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-01T10:10:29+00:00",
-   "url": "/haber/bakanlik-duyurdu-ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastiril-accd89a4/"
-  },
-  {
    "id": "ba4a7de0",
    "title": "2027 köprü ve otoyol geçiş ücretleri belli oldu",
    "summary": "Boğaz köprülerinde otomobil geçişi 75 TL, Osmangazi ve 1915 Çanakkale köprülerinde 1.290 TL oldu. Yeni tarife otoyollarda da geçerli.",
@@ -308,17 +352,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T10:06:23+00:00",
    "url": "/haber/2027-kopru-ve-otoyol-gecis-ucretleri-belli-oldu-ba4a7de0/"
-  },
-  {
-   "id": "e7152736",
-   "title": "Samsung, Galaxy S26 serisi için gizemli bir güncelleme yayınladı",
-   "summary": "Samsung, Galaxy S26 serisi için yaklaşık 548 MB boyutunda yeni bir yazılım güncellemesi dağıtmaya başladı. Güncellemenin getirdiği yenilikler açıklanmazken güvenlik yaması da değişmedi.",
-   "link": "https://www.donanimhaber.com/samsung-galaxy-s26-serisi-icin-gizemli-bir-guncelleme-yayinladi--214918",
-   "image": "https://www.donanimhaber.com/images/images/haber/214918/1200x675samsung-galaxy-s26-serisi-icin-gizemli-bir-guncelleme-yayinladi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-01T10:00:00+00:00",
-   "url": "/haber/samsung-galaxy-s26-serisi-icin-gizemli-bir-guncelleme-yayinladi-e7152736/"
   },
   {
    "id": "4c26b808",
@@ -387,28 +420,6 @@
    "url": "/haber/dijital-abonelik-ucretleri-ocak-2027-de-kac-tl-9d32a027/"
   },
   {
-   "id": "e2be5737",
-   "title": "İsrail ordusu, 2026'da 113 askerinin öldüğünü açıkladı",
-   "summary": "İsrail ordusu, 2026'da 50'si çatışamalarda, 26'sı şüpheli intihar vakalarında, 19'u hastalık, diğerleri ise kaza ve çeşitli nedenlerle olmak üzere 113 askerinin öldüğünü açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-2026da-113-askerinin-oldugunu-acikladi-/4177849",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T09:18:03+00:00",
-   "url": "/haber/israil-ordusu-2026-da-113-askerinin-oldugunu-acikladi-e2be5737/"
-  },
-  {
-   "id": "fe440df1",
-   "title": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak",
-   "summary": "Küresel ajandanın 2027'de, planlanan seçimler ile üst düzey siyasi ve ekonomik zirveler ekseninde şekillenmesi bekleniyor.",
-   "link": "https://www.aa.com.tr/tr/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak/4177846",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T09:14:57+00:00",
-   "url": "/haber/dunya-gundeminin-ana-eksenini-2027-de-secimler-ve-uluslararasi-zirvele-fe440df1/"
-  },
-  {
    "id": "7957c34b",
    "title": "Filistin'in Ankara Büyükelçisi Ebu Ceyş: Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek",
    "summary": "Filistin'in Ankara Büyükelçisi Nasri Halil Selim Ebu Ceyş, Türkiye'nin Filistin halkına verdiği desteğin önemini vurgulayarak, \"Tüm dünya sussa bile Türkiye Filistin'in yanında olmayı sürdürecek.\" dedi.",
@@ -443,14 +454,14 @@
   },
   {
    "id": "842564e4",
-   "title": "Trump, Küba'da mahsur kalan Amerikalıları ülkeden çıkarmak için çalıştıklarını söyledi",
+   "title": "Trump, Küba'da 'mahsur' Amerikalıları çıkarmaya çalıştıklarını söyledi",
    "summary": "ABD Başkanı Donald Trump, bu hafta başında Küba'ya düzenledikleri saldırının ardından ülkede mahsur kalan ABD vatandaşlarını tahliye etmek için çalıştıklarını söyledi.",
    "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e432/live/c79a37b0-05bc-11f2-86e8-45d32d4a2c92.png",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-01T08:53:34+00:00",
-   "url": "/haber/trump-kuba-da-mahsur-kalan-amerikalilari-ulkeden-cikarmak-icin-calisti-842564e4/"
+   "url": "/haber/trump-kuba-da-mahsur-amerikalilari-cikarmaya-calistiklarini-soyledi-842564e4/"
   },
   {
    "id": "dc322a80",
@@ -585,17 +596,6 @@
    "url": "/haber/ticaret-bakanligi-duyurdu-genclerin-teknolojik-uretim-heyecanini-deste-bf3b5204/"
   },
   {
-   "id": "454346ec",
-   "title": "SpaceXSI, Grok 5’i beta olarak kullanıma sundu",
-   "summary": "SpaceXSI, bugün Grok 5 adını verdiği yeni üst seviye yapay zeka modelini “beta” olarak kullanıma sundu. Model için yaptığı açıklamada, “Grok 5, SpaceX ve Tesla’nın gerçek mühendislik testlerinde kamuya açık tüm…",
-   "link": "https://www.log.com.tr/spacexsi-grok-5i-beta-olarak-kullanima-sundu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-01_10-39-43_R3dKC-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2027-01-01T07:45:15+00:00",
-   "url": "/haber/spacexsi-grok-5-i-beta-olarak-kullanima-sundu-454346ec/"
-  },
-  {
    "id": "91f43f87",
    "title": "Yurt dışı alışverişte 30 euro kuralı değişti mi?",
    "summary": "Yeni kararla Ar-Ge amaçlı posta ve kargo gönderilerine tek ve maktu vergi geliyor. AliExpress, Temu ve Amazon siparişlerinde ise kural değişmedi.",
@@ -605,17 +605,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T07:38:45+00:00",
    "url": "/haber/yurt-disi-alisveriste-30-euro-kurali-degisti-mi-91f43f87/"
-  },
-  {
-   "id": "ab7bd9a7",
-   "title": "Tesla, insansı robotunun yeni sürümünü top oynarken gösteren bir video paylaştı",
-   "summary": "Tesla, uzun süredir geliştirdiği insansı robotunun “Optimus Gen 3” adı verilen yeni sürümü için ses getiren bir video paylaştı. Bu videoda iki robot karşılıklı olarak top oynuyor ve yakın markaj mücadelesine giriyor.…",
-   "link": "https://www.log.com.tr/tesla-insansi-robotunun-yeni-surumunu-top-oynarken-gosteren-bir-video-paylasti/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-01_10-24-31_jACuO-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2027-01-01T07:30:43+00:00",
-   "url": "/haber/tesla-insansi-robotunun-yeni-surumunu-top-oynarken-gosteren-bir-video-ab7bd9a7/"
   },
   {
    "id": "a901b821",
@@ -739,17 +728,6 @@
    "url": "/haber/katil-israil-yilin-ilk-saatlerinde-gazze-ye-saldirdi-15-filistinli-hay-7f4cd337/"
   },
   {
-   "id": "5b7d4c38",
-   "title": "Steam Kış İndirimi ne zaman bitiyor?",
-   "summary": "İndirimli fiyatlar Pazartesi akşamı normale dönüyor. Steam Ödülleri oylaması ise iki gün önce kapanıyor, Bahar İndirimi tarihleri de belli.",
-   "link": "https://shiftdelete.net/steam-kis-indirimi-ne-zaman-bitiyor-2026",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/steam-kis-indirimi-ne-zaman-bitiyor-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T05:42:05+00:00",
-   "url": "/haber/steam-kis-indirimi-ne-zaman-bitiyor-5b7d4c38/"
-  },
-  {
    "id": "0f8173c8",
    "title": "Milli Piyango bilet sorgulama ekranı 2027: Piyango yılbaşı çekiliş sonuçları MPİ online",
    "summary": "Milli Piyango yılbaşı çekiliş sonuçları 2027 bilet sorgulama ekranı erişime açıldı. Yılbaşı özel çekilişiyle birlikte 1 milyar liralık büyük ikramiyeyi kazanan şanslı numaralar belli oldu.",
@@ -805,17 +783,6 @@
    "url": "/haber/2027-nin-ilk-bebekleri-dunyaya-geldi-a68608b6/"
   },
   {
-   "id": "6ca8763e",
-   "title": "Xiaomi SU7 için sahte çarpışma testi videosu çeken fenomen hapis cezasına çarptırıldı",
-   "summary": "Xiaomi SU7'nin yer aldığı manipüle edilmiş bir çarpışma testi videosu çeken sosyal medya fenomeni, mahkeme kararıyla 1 yıl 8 ay hapis ve 100 bin yuan para cezasına çarptırıldı.",
-   "link": "https://www.donanimhaber.com/xiaomi-su7-hakkinda-sahte-video-hazirlayan-fenomen-hapse-girdi--214912",
-   "image": "https://www.donanimhaber.com/images/images/haber/214912/1200x675xiaomi-su7-hakkinda-sahte-video-hazirlayan-fenomen-hapse-girdi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T20:59:00+00:00",
-   "url": "/haber/xiaomi-su7-icin-sahte-carpisma-testi-videosu-ceken-fenomen-hapis-cezas-6ca8763e/"
-  },
-  {
    "id": "facb1fd9",
    "title": "Yollara çıkan Togg sayısı 150 bini aştı",
    "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
@@ -827,39 +794,6 @@
    "url": "/haber/yollara-cikan-togg-sayisi-150-bini-asti-facb1fd9/"
   },
   {
-   "id": "a3ca4eb4",
-   "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
-   "summary": "İtalya'da ortak bilişim altyapısına düzenlenen siber saldırı, aralarında Deutsche Bank ve Eurizon'un da bulunduğu yaklaşık 30 finans kuruluşunu etkiledi. Müşteri verileri çalındı.",
-   "link": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907",
-   "image": "https://www.donanimhaber.com/images/images/haber/214907/1200x675italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T20:35:00+00:00",
-   "url": "/haber/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri-a3ca4eb4/"
-  },
-  {
-   "id": "0837c5c7",
-   "title": "Gemini Live, Android telefonlarda uygulamaları doğrudan kontrol edebilecek",
-   "summary": "Google uygulamasının yeni sürümünde ortaya çıkan kodlar, Gemini Live'ın kullanıcıyla konuşurken Android uygulamalarını doğrudan kontrol edebileceğini gösteriyor.",
-   "link": "https://www.donanimhaber.com/gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor--214906",
-   "image": "https://www.donanimhaber.com/images/images/haber/214906/1200x675gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T20:11:00+00:00",
-   "url": "/haber/gemini-live-android-telefonlarda-uygulamalari-dogrudan-kontrol-edebile-0837c5c7/"
-  },
-  {
-   "id": "a4d2066f",
-   "title": "Son dakika Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla deprem Kandilli ve AFAD son depremler listesi 31 Aralık 2026",
-   "summary": "Son dakika Muğla deprem haberleri.. Muğla'da deprem mi oldu? Az önce deprem Muğla'da nerede oldu? Muğla Kandilli ve AFAD son depremler.. 31 Aralık 2026 Muğla deprem son dakika haberleri haberin detayında... Artçı deprem…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-muglada-deprem-mi-oldu-az-once-deprem-muglada-nerede-oldu-mugla-deprem-kandilli-ve-afad-son-depremler-listesi-31-aralik-2026-1758188",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2026-12-31T20:10:00+00:00",
-   "url": "/haber/son-dakika-mugla-da-deprem-mi-oldu-az-once-deprem-mugla-da-nerede-oldu-a4d2066f/"
-  },
-  {
    "id": "9b1d9024",
    "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
    "summary": "Savunma Sanayii Başkanı Haluk Görgün, Milli Muharip Uçak KAAN'ın 31 Aralık 2026'da gerçekleştirdiği test uçuşuna ilişkin görüntüleri paylaştı. 15 bin feet irtifaya ulaşan ve 295 knot hıza çıkan KAAN, 34 dakika havada…",
@@ -869,105 +803,6 @@
    "category": "gundem",
    "date": "2026-12-31T20:07:00+00:00",
    "url": "/haber/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-9b1d9024/"
-  },
-  {
-   "id": "a55fefcd",
-   "title": "2027'de gösterime girecek en heyecan verici 30 film",
-   "summary": "Yeni Yüzüklerin Efendisi, Star Wars ve Superman filmleri, Martin Scorsese'den What Happens at Night, Netflix'ten büyük bütçeli yapımlar... 2027'de sinemaseverleri heyecan verici filmler bekliyor!",
-   "link": "https://www.donanimhaber.com/en-heyecanla-beklenen-2027-filmleri--214882",
-   "image": "https://www.donanimhaber.com/images/images/haber/214882/1200x675en-heyecanla-beklenen-2027-filmleri.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T20:00:00+00:00",
-   "url": "/haber/2027-de-gosterime-girecek-en-heyecan-verici-30-film-a55fefcd/"
-  },
-  {
-   "id": "cfcb3566",
-   "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
-   "summary": "Google'ın ardından Anthropic de siber saldırıların hedefi oldu. Şirket, saldırıları engellediğini ve yapay zeka modelleri dahil hassas verilerin çalınmadığını açıkladı.",
-   "link": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
-   "image": "https://www.donanimhaber.com/images/images/haber/214905/1200x675tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T19:49:00+00:00",
-   "url": "/haber/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi-cfcb3566/"
-  },
-  {
-   "id": "f967e6cc",
-   "title": "Microsoft'tan Mac'te Office kullananlara kritik güncelleme uyarısı",
-   "summary": "Microsoft, Mac'te Office programı kullananlara önemli bir uyarıda bulundu. 1 Şubat 2027'ye kadar AutoUpdate 4.87 sürümünü yüklemeyenler güvenlik güncellemelerini alamayacak.",
-   "link": "https://www.donanimhaber.com/mac-te-office-kullananlar-dikkat-guncellemeler-kesilebilir--214909",
-   "image": "https://www.donanimhaber.com/images/images/haber/214909/1200x675mac-te-office-kullananlar-dikkat-guncellemeler-kesilebilir.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T19:27:00+00:00",
-   "url": "/haber/microsoft-tan-mac-te-office-kullananlara-kritik-guncelleme-uyarisi-f967e6cc/"
-  },
-  {
-   "id": "2564c312",
-   "title": "İlginç araştırma: Bellek krizinde donanım hırsızlığı başladı",
-   "summary": "Yapay zekâ yatırımlarının tetiklediği bellek kıtlığı, RAM ve SSD fiyatlarını yükseltirken donanım hırsızlıklarını da artırdı. Güney Kore'de üç ayrı olay yaşandı.",
-   "link": "https://www.donanimhaber.com/ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi--214896",
-   "image": "https://www.donanimhaber.com/images/images/haber/214896/1200x675ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T19:05:00+00:00",
-   "url": "/haber/ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi-2564c312/"
-  },
-  {
-   "id": "40ddd038",
-   "title": "Hisense'ten 320 Hz'lik RGB Mini LED monitör: İşte fiyatı",
-   "summary": "Hisense, televizyonlarında kullandığı arka aydınlatma teknolojisini monitörlere taşıyor. Hisense UX 32 (32UX), şirketin iddiasına göre dünyanın ilk RGB Mini LED monitörü olma özelliğini taşıyor.",
-   "link": "https://www.donanimhaber.com/hisense-ten-320-hz-lik-rgb-mini-led-monitor-iste-fiyati--214873",
-   "image": "https://www.donanimhaber.com/images/images/haber/214873/1200x675hisense-ten-320-hz-lik-rgb-mini-led-monitor-iste-fiyati.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T18:42:00+00:00",
-   "url": "/haber/hisense-ten-320-hz-lik-rgb-mini-led-monitor-iste-fiyati-40ddd038/"
-  },
-  {
-   "id": "cdc31ce7",
-   "title": "Anthropic'in bilimsel keşifler üzerinde hak iddia etmesi tartışma yarattı",
-   "summary": "Anthropic'in son dönemde attığı adımlar, bilim dünyasında sert tepkileri beraberinde getirdi. Şirket, Claude ile yapılan keşifler üzerinde hak iddia ederek patentlerini alıyor.",
-   "link": "https://www.donanimhaber.com/anthropic-in-bilimsel-kesifleri-patentlemesi-tepki-topluyor--214889",
-   "image": "https://www.donanimhaber.com/images/images/haber/214889/1200x675anthropic-in-bilimsel-kesifleri-patentlemesi-tepki-topluyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T18:18:00+00:00",
-   "url": "/haber/anthropic-in-bilimsel-kesifler-uzerinde-hak-iddia-etmesi-tartisma-yara-cdc31ce7/"
-  },
-  {
-   "id": "7b11d6fe",
-   "title": "Çinli otomobil üreticisi: İnsansı robotlar otomobillerden daha kârlı hale gelecek",
-   "summary": "XPeng CEO'su He Xiaopeng, insansı robotların 3-4 yıl içinde şirketin otomobil işinden daha fazla kâr getirebileceğini öngörüyor. Şirket, IRON robotunun seri üretimine Ocak’ta başlayacak.",
-   "link": "https://www.donanimhaber.com/insansi-robotlar-otomobillerden-daha-karli-hale-gelecek--214894",
-   "image": "https://www.donanimhaber.com/images/images/haber/214894/1200x675insansi-robotlar-otomobillerden-daha-karli-hale-gelecek.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T17:54:00+00:00",
-   "url": "/haber/cinli-otomobil-ureticisi-insansi-robotlar-otomobillerden-daha-karli-ha-7b11d6fe/"
-  },
-  {
-   "id": "bb3f02d8",
-   "title": "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
-   "summary": "2027 yılında uygulanacak yeni vergi ve harç tarifesi Resmi Gazete'de yayımlandı. IMEI kayıt ücreti 69 bin TL'yi aşarken MTV, Özel İletişim Vergisi ve pasaport ücretleri de arttı.",
-   "link": "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911",
-   "image": "https://www.donanimhaber.com/images/images/haber/214911/1200x6752027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T17:32:00+00:00",
-   "url": "/haber/resmi-gazete-de-yayimlandi-2027-de-imei-mtv-ve-yurt-disi-cikis-harci-n-bb3f02d8/"
-  },
-  {
-   "id": "855fa9de",
-   "title": "Epic Games CEO'su: \"Yapay zeka oyunlar için teknoloji olmaktan çıktı\"",
-   "summary": "Epic Games CEO'su Tim Sweeney, yapay zekânın oyun geliştirme için gerçek bir alternatife dönüştüğünü ve stüdyoların yeni teknolojilere uyum sağlamak için yalnızca birkaç ayı kaldığını söyledi.",
-   "link": "https://www.donanimhaber.com/epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif--214892",
-   "image": "https://www.donanimhaber.com/images/images/haber/214892/1200x675epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T17:11:00+00:00",
-   "url": "/haber/epic-games-ceo-su-yapay-zeka-oyunlar-icin-teknoloji-olmaktan-cikti-855fa9de/"
   },
   {
    "id": "ff60f663",
