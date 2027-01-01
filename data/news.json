@@ -1,6 +1,61 @@
 {
- "updated": "2027-01-01T18:01:12.479151+00:00",
+ "updated": "2027-01-01T18:31:24.947050+00:00",
  "items": [
+  {
+   "id": "6b0cabb6",
+   "title": "Bellek krizine rağmen yapay zekâ bilgisayarlarının sayısı artıyor",
+   "summary": "Önce Chuwi markası şimdi de Geekom markası yerel olarak büyük dil modeli çalıştırmak isteyenler için 192GB RAM bellekli mini iş istasyonları geliştiriyor.",
+   "link": "https://www.donanimhaber.com/yapay-zek-bilgisayarlarin-artis--214914",
+   "image": "https://www.donanimhaber.com/images/images/haber/214914/1200x675yapay-zek-bilgisayarlarin-artis.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-01T18:30:00+00:00",
+   "url": "/haber/bellek-krizine-ragmen-yapay-zeka-bilgisayarlarinin-sayisi-artiyor-6b0cabb6/"
+  },
+  {
+   "id": "539f1e9d",
+   "title": "Tayvan lideri Lai, kendilerini Çin ile özdeşleştiren Trump'a tepki gösterdi",
+   "summary": "Tayvan lideri Lai Ching-te, ABD Başkanı Donald Trump'ın Tayvan'ı Çin'in parçası olarak ifade ettiği paylaşımına karşılık Çin ve Tayvan'ın \"birbirine bağlı olmadığını\" savundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/tayvan-lideri-lai-kendilerini-cin-ile-ozdeslestiren-trumpa-tepki-gosterdi/4178254",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T18:21:53+00:00",
+   "url": "/haber/tayvan-lideri-lai-kendilerini-cin-ile-ozdeslestiren-trump-a-tepki-gost-539f1e9d/"
+  },
+  {
+   "id": "3a6f80ab",
+   "title": "Bakan Çiftçi, Mucur Belediyesinde memur alımına ilişkin iddiaların incelenmesi için talimat verdi",
+   "summary": "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesinin memur alımına ilişkin iddiaların incelenmesi için talimat verdiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/gundem/bakan-ciftci-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-incelenmesi-icin-talimat-verdi/4178253",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T18:17:35+00:00",
+   "url": "/haber/bakan-ciftci-mucur-belediyesinde-memur-alimina-iliskin-iddialarin-ince-3a6f80ab/"
+  },
+  {
+   "id": "01f111d6",
+   "title": "Bellek krizinde RAM hırsızlığı arttı",
+   "summary": "SK hynix'in Icheon tesisinde çalışan bir taşeron personeli, ayakkabısına sakladığı belleklerle yaklaşık 128 bin dolarlık hırsızlık yaptı. Pil fabrikasından SSD, depodan ekran kartı çalınan vakalar da kayda geçti.",
+   "link": "https://shiftdelete.net/bellek-krizi-ram-hirsizligi-sk-hynix-guney-kore",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/sk-hynix-icheon-m16-bellek-hirsizligi-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-01T18:16:08+00:00",
+   "url": "/haber/bellek-krizinde-ram-hirsizligi-artti-01f111d6/"
+  },
+  {
+   "id": "edd9c435",
+   "title": "Axios: Trump, 2027'nin ilk gününde İsrail Başbakanı Eisenkot ile İran konusunu görüştü",
+   "summary": "ABD Başkanı Donald Trump'ın 2027 yılının ilk gününde İsrail Başbakanı Gadi Eisenkot ile telefonda görüştüğü ve İran konusunu ele aldığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/axios-trump-2027nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-konusunu-gorustu/4178250",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-01T18:03:02+00:00",
+   "url": "/haber/axios-trump-2027-nin-ilk-gununde-israil-basbakani-eisenkot-ile-iran-ko-edd9c435/"
+  },
   {
    "id": "6b209583",
    "title": "Halılı evler için robot süpürge seçimi: Emiş, fırça ve halı algılama neden önemli?",
@@ -299,17 +354,6 @@
    "url": "/haber/avukatlarin-kullandigi-yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-63f91ebe/"
   },
   {
-   "id": "246551c1",
-   "title": "Tarım ve Orman Bakanlığından \"beyaz et üretimi ve arzı\"na ilişkin açıklama",
-   "summary": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin bugünden itibaren üretimi durdurma girişiminin mevcut katılım düzeyi itibarıyla ülkenin beyaz et arzında bir kesintiye yol açmasının…",
-   "link": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T15:27:41+00:00",
-   "url": "/haber/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzi-na-iliskin-acikl-246551c1/"
-  },
-  {
    "id": "c231ff2a",
    "title": "AnTuTu en hızlı telefon listesini yayınladı - Aralık 2026",
    "summary": "Honor WIN 2, üst üste üçüncü ay en güçlü Android telefon oldu. Kasımda beşinci olan iQOO 16 ikinciliğe yükselirken Xiaomi 18 Fold dördüncülüğe geriledi.",
@@ -330,28 +374,6 @@
    "category": "gundem",
    "date": "2027-01-01T15:18:50+00:00",
    "url": "/haber/sinop-ta-2026-da-uyusturucu-operasyonlarinda-62-supheli-tutuklandi-6598c34d/"
-  },
-  {
-   "id": "48cbd07f",
-   "title": "ABD ordusu, İran'a karşı abluka dahil görevlerde 20'den fazla gemisinin olduğunu açıkladı",
-   "summary": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), İran'a karşı uygulanan deniz ablukasını desteklemek dahil çeşitli misyonlarda görevli 20'den fazla gemisi olduğunu bildirdi.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-karsi-abluka-dahil-gorevlerde-20den-fazla-gemisinin-oldugunu-acikladi/4178152",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T15:16:33+00:00",
-   "url": "/haber/abd-ordusu-iran-a-karsi-abluka-dahil-gorevlerde-20-den-fazla-gemisinin-48cbd07f/"
-  },
-  {
-   "id": "2dd99500",
-   "title": "Amasya'da 425 konutluk TOKİ projesinin yüzde 88'i tamamlandı",
-   "summary": "Amasya'nın İpekköy Mahallesi'nde Toplu Konut İdaresi Başkanlığınca (TOKİ) yapımı sürdürülen 425 konutluk projede fiziki gerçekleşme oranı yüzde 88'e ulaştı.",
-   "link": "https://www.aa.com.tr/tr/gundem/amasyada-425-konutluk-toki-projesinin-yuzde-88i-tamamlandi/4178151",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T15:15:11+00:00",
-   "url": "/haber/amasya-da-425-konutluk-toki-projesinin-yuzde-88-i-tamamlandi-2dd99500/"
   },
   {
    "id": "5b94cc96",
@@ -640,17 +662,6 @@
    "url": "/haber/byd-nin-yurt-disi-satislari-ilk-kez-1-8-milyonu-asti-b02fee7c/"
   },
   {
-   "id": "b4ac2c32",
-   "title": "BİM 10 Ocak aktüel ürünleri belli oldu",
-   "summary": "BİM'in Pazar kataloğunda Dijitsu ve Axen QLED televizyonlar, Heifer şarjlı süpürge ve Logitech oyuncu mouse seti satışa çıkıyor. Keysmart beyaz eşyalar ise Çarşamba kataloğunda.",
-   "link": "https://shiftdelete.net/bim-10-ocak-aktuel-urunleri",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/bim-10-ocak-aktuel-logitech-g203-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T12:41:40+00:00",
-   "url": "/haber/bim-10-ocak-aktuel-urunleri-belli-oldu-b4ac2c32/"
-  },
-  {
    "id": "635533ac",
    "title": "PewDiePie, Ajax-9B adını verdiği açık ağırlıklı ve sansürsüz yapay zeka modelini yayımladı",
    "summary": "Ünlü YouTuber PewDiePie (Felix Kjellberg), çok uzun zamandır üzerinde çalıştığı Ajax-9B isimli açık ağırlıklı yapay zeka modelini bugün nihayet Hugging Face üzerinden ücretsiz olarak yayımladı. Model için yaptığı…",
@@ -737,6 +748,17 @@
    "category": "teknoloji",
    "date": "2027-01-01T10:10:29+00:00",
    "url": "/haber/bakanlik-duyurdu-ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastiril-accd89a4/"
+  },
+  {
+   "id": "cbc03e77",
+   "title": "Dünyada çocuklara sosyal medya kısıtlamaları yaygınlaşıyor",
+   "summary": "Dünya genelinde birçok ülke, çocukların sağlığı ve güvenliği konusundaki endişeler nedeniyle 2026'da reşit olmayanların sosyal medya erişimini kısıtladı. En yaygın yaş eşiğinin 16 olduğu bu süreçte, aralarında…",
+   "link": "https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2302000/sosyal-medya-begeni-cocuk-getty-2303048.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-01T10:05:00+00:00",
+   "url": "/haber/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-cbc03e77/"
   },
   {
    "id": "e7152736",
@@ -992,17 +1014,6 @@
    "url": "/haber/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri-a3ca4eb4/"
   },
   {
-   "id": "0837c5c7",
-   "title": "Gemini Live, Android telefonlarda uygulamaları doğrudan kontrol edebilecek",
-   "summary": "Google uygulamasının yeni sürümünde ortaya çıkan kodlar, Gemini Live'ın kullanıcıyla konuşurken Android uygulamalarını doğrudan kontrol edebileceğini gösteriyor.",
-   "link": "https://www.donanimhaber.com/gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor--214906",
-   "image": "https://www.donanimhaber.com/images/images/haber/214906/1200x675gemini-live-a-gercek-zamanli-ekran-kontrolu-ozelligi-geliyor.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2026-12-31T20:11:00+00:00",
-   "url": "/haber/gemini-live-android-telefonlarda-uygulamalari-dogrudan-kontrol-edebile-0837c5c7/"
-  },
-  {
    "id": "9b1d9024",
    "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
    "summary": "Savunma Sanayii Başkanı Haluk Görgün, Milli Muharip Uçak KAAN'ın 31 Aralık 2026'da gerçekleştirdiği test uçuşuna ilişkin görüntüleri paylaştı. 15 bin feet irtifaya ulaşan ve 295 knot hıza çıkan KAAN, 34 dakika havada…",
@@ -1221,17 +1232,6 @@
    "category": "gundem",
    "date": "2026-12-31T07:37:19+00:00",
    "url": "/haber/yediklerimiz-bizi-daha-mutlu-kilabilir-mi-e89967e3/"
-  },
-  {
-   "id": "8d5fd7f4",
-   "title": "Ankara ve İstanbul'un simge noktalarına Filistin kefiyesi asıldı",
-   "summary": "Ankara'da Atakule'ye ve İstanbul'da Galata Köprüsü ile Kız Kulesi'ne Gazze soykırımına dikkati çekmek amacıyla Filistin kefiyesi asıldı.",
-   "link": "https://www.trthaber.com/haber/turkiye/ankara-ve-istanbulun-simge-noktalarina-filistin-kefiyesi-asildi-968569.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/atakule-aa-2513981.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T07:15:00+00:00",
-   "url": "/haber/ankara-ve-istanbul-un-simge-noktalarina-filistin-kefiyesi-asildi-8d5fd7f4/"
   },
   {
    "id": "1bd65b35",
