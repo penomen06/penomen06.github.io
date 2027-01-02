@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:01:10.006483+00:00",
+ "updated": "2027-01-02T00:31:05.573051+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T00:00:00+00:00",
+   "date": "2027-01-02T00:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "be59f5d5",
+   "title": "Suudi Arabistan'ın Harec kentinde erken uyarı sistemi devreye girdi",
+   "summary": "Suudi Arabistan'ın Harec kentinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-harec-kentinde-erken-uyari-sistemi-devreye-girdi/4178663",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T00:21:07+00:00",
+   "url": "/haber/suudi-arabistan-in-harec-kentinde-erken-uyari-sistemi-devreye-girdi-be59f5d5/"
   },
   {
    "id": "2239f0ec",
@@ -33,6 +44,17 @@
    "category": "gundem",
    "date": "2027-01-01T22:57:27+00:00",
    "url": "/haber/israil-basini-abd-orta-dogu-daki-askeri-uslerinden-israil-e-yakit-ikma-3695e826/"
+  },
+  {
+   "id": "147ecbb3",
+   "title": "ABD ve İsrail, İran'a yeni saldırı başlattı",
+   "summary": "Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ve-israil-irana-yeni-saldiri-baslatti-968821.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-01T22:27:00+00:00",
+   "url": "/haber/abd-ve-israil-iran-a-yeni-saldiri-baslatti-147ecbb3/"
   },
   {
    "id": "4412a47d",
@@ -91,14 +113,14 @@
   },
   {
    "id": "0ae201fd",
-   "title": "Trump: 'ABD İran'a saldırı düzenledi'",
-   "summary": "ABD Başkanı Donald Trump, Amerika'nın İran'a füze, hava ve insansız hava saldırısı düzenlediğini açıkladı. İran'ın başkenti Tahran'ın yanı sıra Meşhed, İsfahan ve Tebriz gibi büyük şehirlerinden patlama sesleri…",
+   "title": "ABD ve İsrail İran'a saldırı başlattı",
+   "summary": "ABD Başkanı Donald Trump, Amerika'nın İran'a füze, hava ve insansız hava saldırısı düzenlediğini açıkladı. İsrail ordusu da saldırıya katıldığını doğruladı. İran'ın başkenti Tahran'ın yanı sıra Meşhed, İsfahan ve Tebriz…",
    "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7b00/live/643adb90-063c-11f2-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/393b/live/2d4fe130-0640-11f2-857b-116d6e26972c.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-01T20:29:30+00:00",
-   "url": "/haber/trump-abd-iran-a-saldiri-duzenledi-0ae201fd/"
+   "url": "/haber/abd-ve-israil-iran-a-saldiri-baslatti-0ae201fd/"
   },
   {
    "id": "b4ba820e",
@@ -957,17 +979,6 @@
    "category": "teknoloji",
    "date": "2026-12-31T13:31:32+00:00",
    "url": "/haber/chatgpt-ile-mac-olmadan-iphone-uygulamalari-gelistirip-onizleme-donemi-7e3f5c80/"
-  },
-  {
-   "id": "04504e8d",
-   "title": "TAYFUN füzesinde seri üretimin ikinci dönemi için imzalar atıldı",
-   "summary": "Savunma Sanayii Başkanı Haluk Görgün, milli balistik füze TAYFUN için ROKETSAN ile Seri Üretim Dönem-2 Sözleşmesi'nin imzalandığını belirtti.",
-   "link": "https://www.trthaber.com/haber/savunma/tayfun-fuzesinde-seri-uretimin-ikinci-donemi-icin-imzalar-atildi-968632.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/tayfun-sozlesme-aa-2514158.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T12:59:00+00:00",
-   "url": "/haber/tayfun-fuzesinde-seri-uretimin-ikinci-donemi-icin-imzalar-atildi-04504e8d/"
   },
   {
    "id": "c75cc6f5",
