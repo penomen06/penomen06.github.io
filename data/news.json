@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-02T06:01:07.564808+00:00",
+ "updated": "2027-01-02T06:31:20.170385+00:00",
  "items": [
+  {
+   "id": "0ae2fe97",
+   "title": "GeForce Now'a eklenen yeni oyunlar açıklandı",
+   "summary": "GeForce Now kütüphanesi yılın son gününde 5 yeni oyunla genişledi. Ultimate Hunting, Farmer’s Dynasty 2 ve Permafrost dahil yeni yapımlar bulut üzerinden oynanabilecek.",
+   "link": "https://www.donanimhaber.com/geforce-now-a-eklenen-yeni-oyunlar-aciklandi--214937",
+   "image": "https://www.donanimhaber.com/images/images/haber/214937/1200x675geforce-now-a-eklenen-yeni-oyunlar-aciklandi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-02T06:30:00+00:00",
+   "url": "/haber/geforce-now-a-eklenen-yeni-oyunlar-aciklandi-0ae2fe97/"
+  },
   {
    "id": "e09e5103",
    "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
@@ -9,7 +20,7 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T06:00:00+00:00",
+   "date": "2027-01-02T06:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
   },
   {
@@ -20,8 +31,30 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2027-01-02T05:55:41+00:00",
+   "date": "2027-01-02T06:28:11+00:00",
    "url": "/haber/analiz-trump-iran-savasi-ni-yeniden-baslatti-ve-abd-kongresi-yle-mucad-fa442316/"
+  },
+  {
+   "id": "30b1f2db",
+   "title": "ABD'nin İran'da kullandığı 'bombaların anası' GBU-43/B hakkında neler biliniyor?",
+   "summary": "ABD Merkez Komutanlığı (CENTCOM) ABD'nin İran'a yönelik saldırısında Pentagon'un envanterindeki en güçlü bomba olan GBU-43/B'yi kullandığını açıkladı.",
+   "link": "https://www.bbc.com/turkce/articles/cmpdd4yl5x7jo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0587/live/30ffdaf0-066e-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T06:26:18+00:00",
+   "url": "/haber/abd-nin-iran-da-kullandigi-bombalarin-anasi-gbu-43-b-hakkinda-neler-bi-30b1f2db/"
+  },
+  {
+   "id": "a4dbfcba",
+   "title": "Nvidia RTX 5070 kutusundan sahte kart çıktı",
+   "summary": "Ürünü üçüncü taraf bir satıcı değil, doğrudan Amazon satıyordu. Kutudaki iade etiketi, kartın önceki bir alıcı tarafından değiştirilip yeniden satışa döndüğünü düşündürüyor.",
+   "link": "https://shiftdelete.net/nvidia-rtx-5070-sahte-kart-amazon-rtx-5090-maket",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/nvidia-geforce-rtx-5090-founders-edition-kapak-0201.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T06:07:40+00:00",
+   "url": "/haber/nvidia-rtx-5070-kutusundan-sahte-kart-cikti-a4dbfcba/"
   },
   {
    "id": "c3b380e0",
@@ -81,7 +114,7 @@
   {
    "id": "0ae201fd",
    "title": "ABD ve İsrail'in İran'a yeni saldırıları hakkında neler biliniyor?",
-   "summary": "ABD ve İsrail İran'a ikinci kez hava saldırısı başlattı. İran İHA ve füzelerle misilleme harekat başlattığını, bölgedeki ABD üslerini hedef alacağını duyurdu. Saldırılarda İran Dini Lider Mücteba Hamaney'in…",
+   "summary": "ABD ve İsrail İran'a ikinci kez hava saldırısı başlattı. İran İHA ve füzelerle misilleme harekat başlattığını, bölgedeki ABD üslerini hedef aldığını duyurdu. Saldırılarda İran Dini Lideri Mücteba Hamaney'in…",
    "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/802f/live/8b909650-066c-11f2-83aa-1be806eb3ef7.jpg",
    "source": "BBC Turkish",
@@ -154,17 +187,6 @@
    "category": "gundem",
    "date": "2027-01-02T03:17:00+00:00",
    "url": "/haber/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafinda-3a68d518/"
-  },
-  {
-   "id": "374c1fbe",
-   "title": "ABD ordusu: İran'a yönelik saldırıda bir adaya yaklaşık 10 tonluk \"tüm bombaların anası\" atıldı",
-   "summary": "ABD ordusu, İran'a saldırısında Hürmüz Boğazı'ndaki trafiği tehdit etmek için İran Devrim Muhafızları'nın kullandığını öne sürdüğü bir adaya \"tüm bombaların anası\" olarak bilinen yaklaşık 10 tonluk GBU-43/B (MOAB)…",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-ordusu-irana-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-bombalarin-anasi-atildi/4178917",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T03:15:48+00:00",
-   "url": "/haber/abd-ordusu-iran-a-yonelik-saldirida-bir-adaya-yaklasik-10-tonluk-tum-b-374c1fbe/"
   },
   {
    "id": "4cad1c28",
@@ -508,17 +530,6 @@
    "url": "/haber/iphone-18-in-render-videosu-ortaya-cikti-kamera-tasarimi-degisiyor-0f1e13ec/"
   },
   {
-   "id": "d28a0fa7",
-   "title": "Honor Play 80A özellikleri ve fiyatı belli oldu",
-   "summary": "Honor'ın yeni uygun fiyatlı 5G telefonu büyük ekran, uzun pil ömrü ve darbelere dayanıklı gövdeyi bir araya getiriyor. Telefon dört bellek seçeneğiyle Honor'ın Çin mağazasında listelendi.",
-   "link": "https://shiftdelete.net/honor-play-80a-tanitildi-ozellikleri-fiyati",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/honor-play-80a-kapak-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T16:36:15+00:00",
-   "url": "/haber/honor-play-80a-ozellikleri-ve-fiyati-belli-oldu-d28a0fa7/"
-  },
-  {
    "id": "de999e92",
    "title": "OpenAI, Einstein evrenini sarsabilir: Kara delikler her şeyi gizleyemiyor mu?",
    "summary": "OpenAI, 55 araştırma makalesiyle Einstein'ın genel görelilik kuramına meydan okuyan sonuçlar ortaya koydu. Şirket, kara deliklerin tekillikleri her zaman gizleyemeyeceğini öne sürüyor.",
@@ -759,17 +770,6 @@
    "category": "gundem",
    "date": "2027-01-01T10:49:00+00:00",
    "url": "/haber/cumhurbaskani-erdogan-memleketi-rize-de-a60fc1bd/"
-  },
-  {
-   "id": "accd89a4",
-   "title": "Bakanlık duyurdu: Ar-Ge ve teknoloji ürünlerinin ithalatı kolaylaştırıldı",
-   "summary": "Ticaret Bakanlığı, Ar-Ge ve bilimsel projelerde kullanılacak, 30 kilogram ve 30 avro sınırını aşmayan ürünlerin posta ve hızlı kargoyla ithalatını kolaylaştırdı.",
-   "link": "https://www.donanimhaber.com/ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastirildi--214920",
-   "image": "https://www.donanimhaber.com/images/images/haber/214920/1200x675ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastirildi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-01T10:10:29+00:00",
-   "url": "/haber/bakanlik-duyurdu-ar-ge-ve-teknoloji-urunlerinin-ithalati-kolaylastiril-accd89a4/"
   },
   {
    "id": "cbc03e77",
@@ -1100,17 +1100,6 @@
    "category": "gundem",
    "date": "2026-12-31T10:41:43+00:00",
    "url": "/haber/havai-fisekler-farkli-renklerini-nereden-aliyor-db890b2e/"
-  },
-  {
-   "id": "e89967e3",
-   "title": "Yediklerimiz bizi daha mutlu kılabilir mi?",
-   "summary": "Zihnimiz ile bağırsaklarımız arasında derin bir bağlantı var. Peki doğru besinleri tüketmek ruh sağlığımızı iyileştirebilir mi?",
-   "link": "https://www.bbc.com/turkce/articles/cqz0013dxegko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-31T07:37:19+00:00",
-   "url": "/haber/yediklerimiz-bizi-daha-mutlu-kilabilir-mi-e89967e3/"
   },
   {
    "id": "2119c701",
