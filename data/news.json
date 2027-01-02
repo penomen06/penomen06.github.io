@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-02T15:01:06.412941+00:00",
+ "updated": "2027-01-02T15:31:14.421285+00:00",
  "items": [
+  {
+   "id": "76c51055",
+   "title": "Anthropic, kullanıcı bilgilerini “istemeden” paylaştığını açıkladı",
+   "summary": "Anthropic, Claude kullanıcılarının sohbet, proje ve içerik başlıklarını iki yılı aşkın süre Sift'e gönderdiğini kabul etti. Bazı mobil kullanıcıların konum verilerinin de paylaşıldığı ortaya çıktı.",
+   "link": "https://www.donanimhaber.com/anthropic-kullanici-bilgilerini-istemeden-paylastigini-acikladi--214938",
+   "image": "https://www.donanimhaber.com/images/images/haber/214938/1200x675anthropic-kullanici-bilgilerini-istemeden-paylastigini-acikladi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-02T15:30:00+00:00",
+   "url": "/haber/anthropic-kullanici-bilgilerini-istemeden-paylastigini-acikladi-76c51055/"
+  },
+  {
+   "id": "0ae201fd",
+   "title": "Trump: Tüm askeri hedeflere ulaşılana dek İran'a saldırılar sürecek",
+   "summary": "ABD Başkanı Donald Trump İran'a yönelik gece düzenlenen saldırının, geçen yılki \"Destansı Öfke Operasyonu\" kapsamındaki önceki saldırıları \"gölgede bıraktığını\" söyledi. Trump ayrıca \"Diplomasiyi denedik, sabrımız…",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c708/live/4cd307e0-06c1-11f2-bcdd-2d50b06c43b3.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T15:29:33+00:00",
+   "url": "/haber/trump-tum-askeri-hedeflere-ulasilana-dek-iran-a-saldirilar-surecek-0ae201fd/"
+  },
+  {
+   "id": "53657fde",
+   "title": "Jandarmadan yapay zekayla ses taklidi yoluyla dolandırıcılığa karşı videolu uyarı",
+   "summary": "Jandarma Genel Komutanlığı, vatandaşları yapay zeka teknolojisiyle yakınlarının seslerini taklit ederek para isteyen dolandırıcılara karşı uyardı.",
+   "link": "https://www.aa.com.tr/tr/gundem/jandarmadan-yapay-zekayla-ses-taklidi-yoluyla-dolandiriciliga-karsi-videolu-uyari/4180415",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T15:23:07+00:00",
+   "url": "/haber/jandarmadan-yapay-zekayla-ses-taklidi-yoluyla-dolandiriciliga-karsi-vi-53657fde/"
+  },
+  {
+   "id": "dc5961c6",
+   "title": "Android'de iOS 18 çalıştırmak artık mümkün",
+   "summary": "Açık kaynaklı iDroid, iOS 27'nin yanına iOS 18.6.2'yi ekledi. Pixel 6'da Denetim Merkezi saniyede 89 kareye çıkarken bazı özellikler yalnızca iOS 27'de kalıyor.",
+   "link": "https://shiftdelete.net/android-de-ios-18-calistirma-idroid",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/android-ios-18-idroid-kapak-0201.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T15:21:20+00:00",
+   "url": "/haber/android-de-ios-18-calistirmak-artik-mumkun-dc5961c6/"
+  },
+  {
+   "id": "6531d96a",
+   "title": "BBC Editörü Bowen: Başarılı savaşların net amaçları olur, bunun yok",
+   "summary": "ABD ve İsrail, İran'a karşı yürüttükleri savaşı yeniden başlattı. Peki bu çatışmanın amacı ne?",
+   "link": "https://www.bbc.com/turkce/articles/cmzxx0qgy052o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T15:18:06+00:00",
+   "url": "/haber/bbc-editoru-bowen-basarili-savaslarin-net-amaclari-olur-bunun-yok-6531d96a/"
+  },
+  {
+   "id": "3708cdca",
+   "title": "Togg T6X, Cybercab, FSD V15 ve Made in Europe'u konuştuk",
+   "summary": "Otomobil Gündemi'nin ikinci bölümünde Hakkı Alkan ve Taylan Özgür Dil, Tesla Cybercab'in abonelik modelini, Made in Europe düzenlemesini ve Togg T6X'i konuştu.",
+   "link": "https://shiftdelete.net/otomobil-gundemi-2-bolum-cybercab-fsd-v15-made-in-europe-togg-t6x",
+   "image": "https://shiftdelete.net/static/img/content/27-01/02/whatsapp-image-2026-12-31-at-174032.jpeg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T15:03:39+00:00",
+   "url": "/haber/togg-t6x-cybercab-fsd-v15-ve-made-in-europe-u-konustuk-3708cdca/"
+  },
   {
    "id": "27eda315",
    "title": "Uzayda dev yapay zeka ağı kuruluyor: 88 bin uyduya onay",
@@ -79,15 +145,15 @@
    "url": "/haber/bakan-fidan-r4-ulkelerinin-disisleri-bakanlari-ile-cevrim-ici-acil-top-a396866e/"
   },
   {
-   "id": "f7d97bfd",
-   "title": "ABD Başkanı Donald Trump açıklama yapıyor",
-   "summary": "ABD Başkanı Donald Trump, İran'a düzenlenen saldırının ardından açıklama yapıyor.",
-   "link": "https://www.trthaber.com/haber/dunya/abd-baskani-donald-trump-aciklama-yapiyor-969032.html",
+   "id": "a2e81ce7",
+   "title": "ABD Başkanı Donald Trump açıklama yaptı",
+   "summary": "ABD Başkanı Donald Trump, İran'a düzenlenen saldırının ardından açıklama yaptı.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-baskani-donald-trump-aciklama-yapti-969032.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/trump-2514557.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2027-01-02T14:24:00+00:00",
-   "url": "/haber/abd-baskani-donald-trump-aciklama-yapiyor-f7d97bfd/"
+   "url": "/haber/abd-baskani-donald-trump-aciklama-yapti-a2e81ce7/"
   },
   {
    "id": "04de01ad",
@@ -121,17 +187,6 @@
    "category": "gundem",
    "date": "2027-01-02T14:16:07+00:00",
    "url": "/haber/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimali-91de9ba9/"
-  },
-  {
-   "id": "0ae201fd",
-   "title": "ABD ve İsrail İran'ın ruhani lideri ve nükleer tesisleri hedef aldı, Tahran bölgede misillemede bulunuyor",
-   "summary": "ABD ve İsrail, İran'a kapsamlı hava saldırıları başlattı. İran, İsrail ve bölge ülkelerindeki ABD varlıklarına misillemede bulunurken, saldırılarda İran'da toplam 98 kişinin öldüğü açıklandı. Irak ve Suudi Arabistan'da…",
-   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c352/live/4b639b60-06ab-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T14:15:32+00:00",
-   "url": "/haber/abd-ve-israil-iran-in-ruhani-lideri-ve-nukleer-tesisleri-hedef-aldi-ta-0ae201fd/"
   },
   {
    "id": "6472bab5",
@@ -209,17 +264,6 @@
    "category": "gundem",
    "date": "2027-01-02T13:41:05+00:00",
    "url": "/haber/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddett-0f975ebb/"
-  },
-  {
-   "id": "91e78fc5",
-   "title": "Türkiye'den ABD, İsrail ve İran'a ateşkes çağrısı",
-   "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin \"Türkiye, bölgemizde her türlü savaşa karşıdır. Taraflara süratle ateşkes ilan etmeleri, diyalog ve diplomasiye fırsat tanımaları çağrısında…",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T13:30:04+00:00",
-   "url": "/haber/turkiye-den-abd-israil-ve-iran-a-ateskes-cagrisi-91e78fc5/"
   },
   {
    "id": "38e07b5a",
@@ -330,17 +374,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T12:51:30+00:00",
    "url": "/haber/ocak-2027-de-cikacak-telefonlar-belli-oldu-8a030a17/"
-  },
-  {
-   "id": "4b8e7267",
-   "title": "Marmaris'te sağanak nedeniyle cadde ve sokaklar su altında kaldı",
-   "summary": "Muğla'nın Marmaris ilçesinde etkili olan sağanak nedeniyle cadde ve sokaklarda su birikintileri oluştu, kara yoluna kaya parçaları düştü.",
-   "link": "https://www.aa.com.tr/tr/gundem/marmariste-saganak-nedeniyle-cadde-ve-sokaklar-su-altinda-kaldi/4180040",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T12:49:38+00:00",
-   "url": "/haber/marmaris-te-saganak-nedeniyle-cadde-ve-sokaklar-su-altinda-kaldi-4b8e7267/"
   },
   {
    "id": "272bd2a7",
@@ -662,17 +695,6 @@
    "url": "/haber/dunyanin-sonu-geliyor-mu-neden-bazi-uzmanlar-kaygili-bazilari-degil-df4cbeef/"
   },
   {
-   "id": "de0e7d08",
-   "title": "GTA'ya benzetilen Ananta mobilde de çıkıyor",
-   "summary": "NetEase'in anime tarzı şehir oyunu ücretsiz olacak ve PC ile PS5'in yanı sıra iOS ve Android'e de geliyor. Oyun Şanghay, Hangzhou ve Tokyo'dan esinlenen şehirlerde geçiyor.",
-   "link": "https://shiftdelete.net/ananta-on-kayit-cikis-tarihi-mobil",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/ananta-acik-dunya-oyunu-kapak-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-02T08:43:44+00:00",
-   "url": "/haber/gta-ya-benzetilen-ananta-mobilde-de-cikiyor-de0e7d08/"
-  },
-  {
    "id": "d3ee61d8",
    "title": "Samsung’dan Android tabanlı bir Galaxy Book dizüstü modeli geliyor",
    "summary": "Samsung, sızıntılarla ortaya çıktığı üzere şu anda Android tabanlı bir Galaxy Book dizüstü bilgisayar modeli üzerinde çalışıyor. 14 ve 16 inç boyutlarında geliştirilen dizüstü, Android işletim sisteminin üzerine kurulan…",
@@ -682,17 +704,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T08:38:55+00:00",
    "url": "/haber/samsung-dan-android-tabanli-bir-galaxy-book-dizustu-modeli-geliyor-d3ee61d8/"
-  },
-  {
-   "id": "77373e67",
-   "title": "Engelli ÖTV muafiyeti limiti 2027 belli oldu",
-   "summary": "Vergiler dahil fiyatı yeni sınırın altında kalan otomobiller engelli vatandaşlara ÖTV'siz satılabiliyor. Togg T10X'in tüm versiyonları ile Corolla ve C-HR Hybrid'in birçok versiyonu kapsama giriyor.",
-   "link": "https://shiftdelete.net/engelli-arac-otv-muafiyeti-limiti-2027-otvsiz-otomobiller",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/engelli-otv-muafiyeti-limit-2027-corolla-kapak-0201.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-02T08:36:01+00:00",
-   "url": "/haber/engelli-otv-muafiyeti-limiti-2027-belli-oldu-77373e67/"
   },
   {
    "id": "ead50cbe",
@@ -759,17 +770,6 @@
    "category": "gundem",
    "date": "2027-01-02T07:45:04+00:00",
    "url": "/haber/akinci-dan-morfoz-xr-ile-tam-isabet-aa95627f/"
-  },
-  {
-   "id": "0c875c3c",
-   "title": "AMD, AM4 soketini bırakmıyor: Destek 2027'ye uzatıldı",
-   "summary": "AMD, DDR5 platform maliyetleri yükselirken AM4 soketini 2027'de de destekleyeceğini açıkladı. Şirket ayrıca uygun fiyatlı işlemci ve ekran kartlarına odaklanacak.",
-   "link": "https://www.donanimhaber.com/amd-am4-soketini-birakmiyor-son-tarih-belli-oldu--214935",
-   "image": "https://www.donanimhaber.com/images/images/haber/214935/1200x675amd-am4-soketini-birakmiyor-son-tarih-belli-oldu.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-02T07:30:00+00:00",
-   "url": "/haber/amd-am4-soketini-birakmiyor-destek-2027-ye-uzatildi-0c875c3c/"
   },
   {
    "id": "f96b0f8f",
@@ -1199,17 +1199,6 @@
    "category": "gundem",
    "date": "2026-12-31T10:41:43+00:00",
    "url": "/haber/havai-fisekler-farkli-renklerini-nereden-aliyor-db890b2e/"
-  },
-  {
-   "id": "e89967e3",
-   "title": "Yediklerimiz bizi daha mutlu kılabilir mi?",
-   "summary": "Zihnimiz ile bağırsaklarımız arasında derin bir bağlantı var. Peki doğru besinleri tüketmek ruh sağlığımızı iyileştirebilir mi?",
-   "link": "https://www.bbc.com/turkce/articles/cqz0013dxegko?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-31T07:37:19+00:00",
-   "url": "/haber/yediklerimiz-bizi-daha-mutlu-kilabilir-mi-e89967e3/"
   },
   {
    "id": "2119c701",
