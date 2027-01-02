@@ -1,6 +1,105 @@
 {
- "updated": "2027-01-02T06:31:20.170385+00:00",
+ "updated": "2027-01-02T07:01:28.980791+00:00",
  "items": [
+  {
+   "id": "665092be",
+   "title": "OpenAI, Codex’teki hata nedeniyle analiz kapalıyken bile yerel kod değişikliklerinin sunucularına yüklendiğini doğruladı",
+   "summary": "OpenAI, Codex masaüstü uygulamasındaki bir hata nedeniyle yaklaşık yedi ay boyunca yerel kod değişikliklerinin şirketin sunucularına yüklendiğini doğruladı. Değişikliklerin analiz amaçlı veri toplama devre dışı…",
+   "link": "https://www.log.com.tr/openai-codexteki-hata-nedeniyle-analiz-kapaliyken-bile-yerel-kod-degisikliklerinin-sunucularina-yuklendigini-dogruladi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/03/openai-promptfooyu-satin-aliyor-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2027-01-02T07:00:08+00:00",
+   "url": "/haber/openai-codex-teki-hata-nedeniyle-analiz-kapaliyken-bile-yerel-kod-degi-665092be/"
+  },
+  {
+   "id": "e09e5103",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-02-ocak-2027-1758333",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T07:00:00+00:00",
+   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "0ae201fd",
+   "title": "ABD ve İsrail İran'a yeni saldırılar düzenledi, Tahran misillemede bulunduğunu açıkladı",
+   "summary": "ABD ve İsrail İran'a ikinci kez hava saldırısı başlattı. İran İHA ve füzelerle misilleme harekat başlattığını, bölgedeki ABD üslerini hedef aldığını duyurdu. Saldırılarda İran Dini Lideri Mücteba Hamaney'in…",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/802f/live/8b909650-066c-11f2-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T06:57:50+00:00",
+   "url": "/haber/abd-ve-israil-iran-a-yeni-saldirilar-duzenledi-tahran-misillemede-bulu-0ae201fd/"
+  },
+  {
+   "id": "76298476",
+   "title": "İran Cumhurbaşkanı Pezeşkiyan, ülkesini teslim olmaya zorlama girişimlerinin başarısız olacağını söyledi",
+   "summary": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD ve İsrail'in ülkesine yönelik saldırılarının İran halkını teslim olmaya zorlamayı ve direniş iradesini kırmayı amaçladığını, ancak bu girişimlerin başarısız olacağını belirtti.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-ulkesini-teslim-olmaya-zorlama-girisimlerinin-basarisiz-olacagini-soyledi-/4179183",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T06:49:04+00:00",
+   "url": "/haber/iran-cumhurbaskani-pezeskiyan-ulkesini-teslim-olmaya-zorlama-girisimle-76298476/"
+  },
+  {
+   "id": "2fbc51fc",
+   "title": "Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz",
+   "summary": "AK Parti Sözcüsü Ömer Çelik, İsrail'in Gazze'ye yönelik saldırılarını kınadı.",
+   "link": "https://www.ntv.com.tr/turkiye/celik-gazzede-masumlara-yapilan-saldirilari-lanetliyoruz-1758357",
+   "image": "https://images.ntv.com.tr/images/omer-celik-aa-2127012-618428.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T06:48:39+00:00",
+   "url": "/haber/celik-gazze-de-masumlara-yapilan-saldirilari-lanetliyoruz-2fbc51fc/"
+  },
+  {
+   "id": "e7762e4d",
+   "title": "Garanti BBVA, müşteri verilerinin sızdırıldığı yönündeki iddiaları yalanladı",
+   "summary": "Garanti BBVA, X üzerinden yaptığı açıklama ile müşteri verilerinin sızdırıldığı yönündeki iddiaları net olarak yalanladı. Şirketten gelen paylaşımda, “Sosyal medyada ve bazı internet sitelerinde yer alan, Bankamıza ait…",
+   "link": "https://www.log.com.tr/garanti-bbva-musteri-verilerinin-sizdirildigi-yonundeki-iddialari-yalanladi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-02_09-44-53_PjUxN-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2027-01-02T06:46:16+00:00",
+   "url": "/haber/garanti-bbva-musteri-verilerinin-sizdirildigi-yonundeki-iddialari-yala-e7762e4d/"
+  },
+  {
+   "id": "e7ec6376",
+   "title": "Bingöl'de yüzeyi donan Gayt Barajı dronla görüntülendi",
+   "summary": "Bingöl'ün merkeze bağlı Uzunsavat köyündeki Gayt Barajı'nın yüzeyi buzla kaplandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/bingolde-yuzeyi-donan-gayt-baraji-dronla-goruntulendi/4179177",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T06:45:35+00:00",
+   "url": "/haber/bingol-de-yuzeyi-donan-gayt-baraji-dronla-goruntulendi-e7ec6376/"
+  },
+  {
+   "id": "a0a03495",
+   "title": "Hangi şehirde kaç tane elektrikli araç şarj istasyonu var? İşte liste (Ocak 2027)",
+   "summary": "Türkiye’de elektrikli araç şarj altyapısı büyüyor. EPDK verilerine göre Ocak 2027'de şehirlerdeki halka açık şarj istasyonu sayıları da belli oldu. Peki hangi şehirde kaç tane şarj istasyonu var?",
+   "link": "https://www.donanimhaber.com/sehirlere-gore-elektrikli-arac-sarj-istasyonu-sayisi--196743",
+   "image": "https://www.donanimhaber.com/images/images/haber/196743/1200x675sehirlere-gore-elektrikli-arac-sarj-istasyonu-sayisi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-02T06:45:30+00:00",
+   "url": "/haber/hangi-sehirde-kac-tane-elektrikli-arac-sarj-istasyonu-var-iste-liste-o-a0a03495/"
+  },
+  {
+   "id": "8e6b901f",
+   "title": "Eski ABD'li yetkili Kent'ten ABD Başkanı Trump'ın görevden alınması çağrısı",
+   "summary": "Eski ABD Ulusal Terörle Mücadele Merkezi Direktörü Joe Kent, \"Trump, İsrail'i her şeyin üstünde tutuyor ve bu nedenle görevden alınması gerekiyor.\" dedi.",
+   "link": "https://www.aa.com.tr/tr/dunya/eski-abdli-yetkili-kentten-abd-baskani-trumpin-gorevden-alinmasi-cagrisi/4179163",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T06:37:35+00:00",
+   "url": "/haber/eski-abd-li-yetkili-kent-ten-abd-baskani-trump-in-gorevden-alinmasi-ca-8e6b901f/"
+  },
   {
    "id": "0ae2fe97",
    "title": "GeForce Now'a eklenen yeni oyunlar açıklandı",
@@ -11,17 +110,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T06:30:00+00:00",
    "url": "/haber/geforce-now-a-eklenen-yeni-oyunlar-aciklandi-0ae2fe97/"
-  },
-  {
-   "id": "e09e5103",
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
-   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-02-ocak-2027-1758333",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T06:30:00+00:00",
-   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
   },
   {
    "id": "fa442316",
@@ -112,17 +200,6 @@
    "url": "/haber/istanbul-un-7-ilcesinde-elektrik-kesintisi-saat-09-00-da-baslayacak-17-627967f9/"
   },
   {
-   "id": "0ae201fd",
-   "title": "ABD ve İsrail'in İran'a yeni saldırıları hakkında neler biliniyor?",
-   "summary": "ABD ve İsrail İran'a ikinci kez hava saldırısı başlattı. İran İHA ve füzelerle misilleme harekat başlattığını, bölgedeki ABD üslerini hedef aldığını duyurdu. Saldırılarda İran Dini Lideri Mücteba Hamaney'in…",
-   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/802f/live/8b909650-066c-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T04:59:40+00:00",
-   "url": "/haber/abd-ve-israil-in-iran-a-yeni-saldirilari-hakkinda-neler-biliniyor-0ae201fd/"
-  },
-  {
    "id": "2e2ae2fd",
    "title": "Samsung Galaxy A28 5G ilk kez ortaya çıktı",
    "summary": "SM-A286B/DS model numaralı telefon, Galaxy A38 ve A58'in ardından Samsung'un 2027 orta segment serisindeki üçüncü model oldu. Tanıtımın Haziran ya da Temmuz 2027'de yapılması bekleniyor.",
@@ -143,28 +220,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T04:06:37+00:00",
    "url": "/haber/galaxy-z-fold-9-bellek-secenekleri-sizdi-c09013d4/"
-  },
-  {
-   "id": "b674fdac",
-   "title": "ABD'den Katar'daki vatandaşlarına bulundukları yerlerde kalmaları çağrısı",
-   "summary": "ABD-İsrail'in saldırıları ve İran'ın misillemelerinin ardından ABD'nin Doha Büyükelçiliği, Katar'daki tüm personeline bulundukları yerlerde kalmaları talimatı verirken, ülkedeki vatandaşlarına da aynı yönde çağrıda…",
-   "link": "https://www.aa.com.tr/tr/dunya/abdden-katardaki-vatandaslarina-bulunduklari-yerlerde-kalmalari-cagrisi/4178956",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T03:52:50+00:00",
-   "url": "/haber/abd-den-katar-daki-vatandaslarina-bulunduklari-yerlerde-kalmalari-cagr-b674fdac/"
-  },
-  {
-   "id": "51fdd1b2",
-   "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
-   "summary": "İran Atom Enerjisi Kurumu, ABD ve İsrail’in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T03:42:39+00:00",
-   "url": "/haber/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafinda-51fdd1b2/"
   },
   {
    "id": "2d22492b",
@@ -618,17 +673,6 @@
    "url": "/haber/kuba-saldirisi-ve-2028-abd-baskanlik-secimi-vance-ve-rubio-nun-tutumla-08ae0772/"
   },
   {
-   "id": "a6401025",
-   "title": "İstanbul'da silah kaçakçılarına operasyonu: 103 tabanca ele geçirildi",
-   "summary": "İstanbul'da yeni yılın ilk saatlerinde yasadışı silah imalatı ve ticaretine yönelik operasyonda, Tuzla'da gizli atölye deşifre edildi. 103 tabanca ele geçirildi 2 şüpheli gözaltına alındı.",
-   "link": "https://www.ntv.com.tr/turkiye/istanbulda-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-1758300",
-   "image": "https://images.ntv.com.tr/images/AW867121_01-896151.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-01T14:33:46+00:00",
-   "url": "/haber/istanbul-da-silah-kacakcilarina-operasyonu-103-tabanca-ele-gecirildi-a6401025/"
-  },
-  {
    "id": "af026bec",
    "title": "DH takipçilerine yakıt alışverişlerinde %5 anında iade fırsatı başladı!",
    "summary": "Yakıt alışverişlerinde %5 nakit iade dönemi başladı. DonanımHaber takipçileri, Yakıt Cüzdan'a DHABER koduyla üye olarak anlaşmalı 1.000'in üzerindeki istasyonda bu fırsattan yararlanabiliyor.",
@@ -750,17 +794,6 @@
    "url": "/haber/ingiltere-de-18-yas-alti-icin-omur-boyu-sigara-yasagi-yururluge-girdi-3e4ab82c/"
   },
   {
-   "id": "36076eee",
-   "title": "2026'nın en sessiz otomobili belli oldu: Sürpriz şampiyon",
-   "summary": "Otomotiv dünyasındaki sessizlik yarışında ezber bozan bir sonuç ortaya çıktı. 2026 yılı ses izolasyon testlerinde zirvenin sahibi, beklenenin aksine tamamen elektrikli bir model olmadı.",
-   "link": "https://www.donanimhaber.com/2026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon--214919",
-   "image": "https://www.donanimhaber.com/images/images/haber/214919/1200x6752026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-01T11:00:00+00:00",
-   "url": "/haber/2026-nin-en-sessiz-otomobili-belli-oldu-surpriz-sampiyon-36076eee/"
-  },
-  {
    "id": "a60fc1bd",
    "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize'ye gitti. Cumhurbaşkanı Erdoğan, cuma namazını Sahil Camii’nde kıldı.",
@@ -849,17 +882,6 @@
    "url": "/haber/oyun-laptopunda-16-gb-ram-yeter-mi-16-32-ve-64-gb-i-karsilastirdik-fbe5a27d/"
   },
   {
-   "id": "299e39f2",
-   "title": "Anthropic, “Umber Finch” skandalı nedeniyle dava edildi",
-   "summary": "Anthropic, geçtiğimiz hafta Claude’un masaüstü uygulamasındaki “Umber Finch” isimli cihaz inceleme modülü nedeniyle kullanıcıların büyük tepkisiyle karşılaşmıştı. Daha sonra doğrulanan bu modül hakkında şirketten…",
-   "link": "https://www.log.com.tr/anthropic-umber-finch-skandali-nedeniyle-dava-edildi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/anthropic-cinli-yapay-zeka-sirketleri-icin-sasirtici-bilgiler-paylasti-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2027-01-01T08:31:06+00:00",
-   "url": "/haber/anthropic-umber-finch-skandali-nedeniyle-dava-edildi-299e39f2/"
-  },
-  {
    "id": "3cde1487",
    "title": "2027'nin En İyi RTX 5070 Ekran Kartlı Laptoplar",
    "summary": "RTX 5070'li Casper Excalibur G915 118.106 TL. FPS sonuçları, işlemci farkları, RTX 5060 ve RTX 5070 Ti karşılaştırmasıyla 2027 rehberi.",
@@ -869,17 +891,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T08:30:02+00:00",
    "url": "/haber/2027-nin-en-iyi-rtx-5070-ekran-kartli-laptoplar-3cde1487/"
-  },
-  {
-   "id": "786fc006",
-   "title": "Yeni MAXUS T60 pick-up modeli şubat ayında Türkiye’de satışa sunulacak",
-   "summary": "Yeni MAXUS T60 pick-up modelinin şubat ayında Türkiye’de satışa sunulacağı duyuruldu. Henüz fiyatı paylaşılmayan araç hakkında yapılan resmi açıklamada, “Yeni MAXUS T60, Türkiye’de hem ticari hem de bireysel kullanım…",
-   "link": "https://www.log.com.tr/yeni-maxus-t60-pick-up-modeli-subat-ayinda-turkiyede-satisa-sunulacak/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-01_10-52-58_yHUps-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2027-01-01T07:55:26+00:00",
-   "url": "/haber/yeni-maxus-t60-pick-up-modeli-subat-ayinda-turkiye-de-satisa-sunulacak-786fc006/"
   },
   {
    "id": "7a1642d7",
@@ -924,17 +935,6 @@
    "category": "gundem",
    "date": "2027-01-01T05:12:00+00:00",
    "url": "/haber/galata-koprusu-nden-dunyaya-gazze-mesaji-f3c14cd6/"
-  },
-  {
-   "id": "3acbdaa9",
-   "title": "Akşamdan kalmalığın çözümü gerçekten 'çivi çiviyi söker' olabilir mi?",
-   "summary": "Yılbaşı ve tatil dönemindeki kutlamaların ardından kendinizi kötü hissediyorsanız, halk arasında \"akşamdan kalmalığa iyi geldiği\" düşünülen, yeniden içki içme yöntemini denemek isteyebilirsiniz. Peki bu yöntem gerçekten…",
-   "link": "https://www.bbc.com/turkce/articles/cr3eev0jjq73o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17e4/live/eb9d52d0-052d-11f2-99bc-6bc8f8b395ce.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2026-12-31T23:55:11+00:00",
-   "url": "/haber/aksamdan-kalmaligin-cozumu-gercekten-civi-civiyi-soker-olabilir-mi-3acbdaa9/"
   },
   {
    "id": "90be43ba",
@@ -1102,6 +1102,17 @@
    "url": "/haber/havai-fisekler-farkli-renklerini-nereden-aliyor-db890b2e/"
   },
   {
+   "id": "e89967e3",
+   "title": "Yediklerimiz bizi daha mutlu kılabilir mi?",
+   "summary": "Zihnimiz ile bağırsaklarımız arasında derin bir bağlantı var. Peki doğru besinleri tüketmek ruh sağlığımızı iyileştirebilir mi?",
+   "link": "https://www.bbc.com/turkce/articles/cqz0013dxegko?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/82f0/live/cd032b00-0448-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-12-31T07:37:19+00:00",
+   "url": "/haber/yediklerimiz-bizi-daha-mutlu-kilabilir-mi-e89967e3/"
+  },
+  {
    "id": "2119c701",
    "title": "Ukrayna-Rusya yılbaşı ateşkesi sona erdi: İki taraf da ihlal bildirdi",
    "summary": "Rusya ve Ukrayna arasında ABD arabuluculuğuyla yılbaşı dönemi için ilan edilen ateşkes cuma günü sona erdi. Her iki ülke de iki günlük süre zarfında birbirini ateşkesi binlerce kez ihlal etmekle suçladı.",
@@ -1113,15 +1124,15 @@
    "url": "/haber/ukrayna-rusya-yilbasi-ateskesi-sona-erdi-iki-taraf-da-ihlal-bildirdi-2119c701/"
   },
   {
-   "id": "8e2146f6",
-   "title": "Konya'da çöken binayla ilgili soruşturmada yapı denetim sorumlusu tutuklandı",
-   "summary": "Konya'da üç kişinin hayatını kaybettiği, 11 kişinin yaralandığı altı katlı binadaki çökmeyle ilgili Konya Cumhuriyet Başsavcılığının yürüttüğü soruşturma sürüyor. Soruşturmada müteahhit'in ardından yapı denetim…",
-   "link": "https://www.bbc.com/turkce/articles/cqd00518dprjo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a650/live/05d1a4d0-fdd6-11f1-be90-457fe4aa6050.jpg",
+   "id": "c12ce274",
+   "title": "Abone olmak için tıklayın",
+   "summary": "BBC Türkçe'nin Türkiye ve dünyadaki gelişmelerle ilgili haberleri artık telefonunuzda",
+   "link": "https://www.whatsapp.com/channel/0029Vb5eTSkHFxP3rcjNq41i?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45da/live/56e64420-2264-11ef-80aa-699d54c46324.png",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2026-12-25T07:50:19+00:00",
-   "url": "/haber/konya-da-coken-binayla-ilgili-sorusturmada-yapi-denetim-sorumlusu-tutu-8e2146f6/"
+   "date": "2024-04-15T11:20:59+00:00",
+   "url": "/haber/abone-olmak-icin-tiklayin-c12ce274/"
   }
  ]
 }
