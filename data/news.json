@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-02T18:01:07.642336+00:00",
+ "updated": "2027-01-02T18:31:01.899175+00:00",
  "items": [
+  {
+   "id": "5e0c2623",
+   "title": "İran'da ABDİsrail saldırılarında can kaybı 216'ya yükseldi",
+   "summary": "İran Sağlık Bakanlığı, ABD ve İsrail'in ülkeye yönelik saldırılarında hayatını kaybedenlerin sayısının en az 216'ya, yaralı sayısının ise 1029'a yükseldiğini duyurdu.",
+   "link": "https://www.trthaber.com/haber/dunya/iranda-abd-israil-saldirilarinda-can-kaybi-216ya-yukseldi-969078.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T18:16:00+00:00",
+   "url": "/haber/iran-da-abdisrail-saldirilarinda-can-kaybi-216-ya-yukseldi-5e0c2623/"
+  },
+  {
+   "id": "0ae201fd",
+   "title": "ABD ve İsrail: Mücteba Hamaney öldürüldü",
+   "summary": "ABD Başkanı Donald Trump, İran'ın ruhani lideri Mücteba Hamaney'in öldürüldüğünü duyurdu. Trump sosyal medyadan yaptığı açıklamada \"Ayetullah Mücteba Hamaney, en üst düzey generallerinden çok sayıda isimle birlikte…",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c708/live/4cd307e0-06c1-11f2-bcdd-2d50b06c43b3.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T18:12:22+00:00",
+   "url": "/haber/abd-ve-israil-mucteba-hamaney-olduruldu-0ae201fd/"
+  },
+  {
+   "id": "6a8aa6ba",
+   "title": "Azerbaycan İran'dan hava sahasına giren 5 İHA'yı etkisiz hale getirdi",
+   "summary": "Azerbaycan'da, İran topraklarından ülke hava sahasına giren çeşitli tiplerdeki 5 insansız hava aracının (İHA) etkisiz hale getirildiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/azerbaycan-irandan-hava-sahasina-giren-5-ihayi-etkisiz-hale-getirdi-969076.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/azerbaycan-iran-bayrak-2514577.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T18:03:00+00:00",
+   "url": "/haber/azerbaycan-iran-dan-hava-sahasina-giren-5-iha-yi-etkisiz-hale-getirdi-6a8aa6ba/"
+  },
+  {
+   "id": "3ea5c1b3",
+   "title": "Azerbaycan İran'dan hava sahasına giren 5 İHA'yı etkisiz hale getirdi",
+   "summary": "Azerbaycan'da, İran topraklarından ülke hava sahasına giren çeşitli tiplerdeki 5 insansız hava aracının (İHA) etkisiz hale getirildiği bildirildi.",
+   "link": "https://www.aa.com.tr/tr/dunya/azerbaycan-irandan-hava-sahasina-giren-5-ihayi-etkisiz-hale-getirdi/4180730",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T18:02:34+00:00",
+   "url": "/haber/azerbaycan-iran-dan-hava-sahasina-giren-5-iha-yi-etkisiz-hale-getirdi-3ea5c1b3/"
+  },
   {
    "id": "f02e9f89",
    "title": "2100 dolarlık bu bakır PC kasası, RTX 5060'ı fansız soğutabiliyor",
@@ -24,15 +68,26 @@
    "url": "/haber/fidan-cumhurbaskani-erdogan-trump-la-gorustu-fd1afca3/"
   },
   {
+   "id": "661c7357",
+   "title": "YÖK, İran'da öğrenim gören Türk öğrencilerin Türkiye'de eğitimlerini sürdürebilmeleri için başvuruları açtı",
+   "summary": "Yükseköğretim Kurulu (YÖK), ABD ve İsrail'in İran'a yönelik saldırılarının ardından, İran'da yükseköğrenim gören Türk öğrencilerin, bahar yarıyılında Türkiye'deki üniversitelerde eğitimlerine devam edebilmeleri için…",
+   "link": "https://www.aa.com.tr/tr/gundem/yok-iranda-ogrenim-goren-turk-ogrencilerin-turkiyede-egitimlerini-surdurebilmeleri-icin-basvurulari-acti/4180715",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T17:54:59+00:00",
+   "url": "/haber/yok-iran-da-ogrenim-goren-turk-ogrencilerin-turkiye-de-egitimlerini-su-661c7357/"
+  },
+  {
    "id": "000bfcf8",
-   "title": "Trump'ın öldüğünü açıkladığı İran'ın dini lideri Mücteba Hamaney kimdir?",
+   "title": "Trump'ın öldürüldüğünü açıkladığı İran'ın dini lideri Mücteba Hamaney kimdir?",
    "summary": "ABD Başkanı Donald Trump'ın öldürüldüğünü duyurduğu easki dini lideri Ali Hamaney'in oğlu Mücteba Hamaney kimdir?",
    "link": "https://www.bbc.com/turkce/articles/cgjzzqjx4nwo?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ae4/live/262c84f0-1878-11f1-8f1d-d7bdb1ea156f.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-02T17:52:49+00:00",
-   "url": "/haber/trump-in-oldugunu-acikladigi-iran-in-dini-lideri-mucteba-hamaney-kimdi-000bfcf8/"
+   "url": "/haber/trump-in-olduruldugunu-acikladigi-iran-in-dini-lideri-mucteba-hamaney-000bfcf8/"
   },
   {
    "id": "1cb70242",
@@ -55,17 +110,6 @@
    "category": "gundem",
    "date": "2027-01-02T17:48:12+00:00",
    "url": "/haber/trump-iran-lideri-hamaney-in-olduruldugunu-duyurdu-5b63f3bf/"
-  },
-  {
-   "id": "0ae201fd",
-   "title": "Trump: İran'ın dini lideri Mücteba Hamaney öldürüldü",
-   "summary": "ABD Başkanı Donald Trump, İran'ın ruhani lideri Mücteba Hamaney'in öldürüldüğünü duyurdu. Trump sosyal medyadan yaptığı açıklamada \"Ayetullah Mücteba Hamaney, en üst düzey generallerinden çok sayıda isimle birlikte…",
-   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c708/live/4cd307e0-06c1-11f2-bcdd-2d50b06c43b3.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T17:44:11+00:00",
-   "url": "/haber/trump-iran-in-dini-lideri-mucteba-hamaney-olduruldu-0ae201fd/"
   },
   {
    "id": "cb0f85f3",
@@ -134,15 +178,15 @@
    "url": "/haber/disisleri-bakani-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-tel-30e8cdcc/"
   },
   {
-   "id": "4154f930",
-   "title": "Bakan Fidan: Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü",
+   "id": "fb04e8f8",
+   "title": "Bakan Fidan: Ulusal güvenliğimizin tehdit edildiği en küçük senaryoda bile reaksiyon gösteririz",
    "summary": "Dışişleri Bakanı Hakan Fidan, \"Sebepler ne olursa olsun İran'a yapılan saldırıyı tasvip etmemiz mümkün değil\" açıklamasını yaptı. Bakan Fidan, Cumhurbaşkanı Erdoğan'ın ABD Başkanı Trump ile görüştüğünü duyurdu.",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-969064.html",
+   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-ulusal-guvenligimizin-tehdit-edildigi-en-kucuk-senaryoda-bile-reaksiyon-gosteririz-969064.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2494000/fidan-aa-2494426.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2027-01-02T17:09:00+00:00",
-   "url": "/haber/bakan-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-4154f930/"
+   "url": "/haber/bakan-fidan-ulusal-guvenligimizin-tehdit-edildigi-en-kucuk-senaryoda-b-fb04e8f8/"
   },
   {
    "id": "0d22641b",
@@ -244,28 +288,6 @@
    "url": "/haber/disisleri-bakanligi-yikici-bir-savasa-neden-olma-ihtimalinden-endiseli-91de9ba9/"
   },
   {
-   "id": "8369e176",
-   "title": "Türkiye’nin Körfez ülkelerindeki büyükelçiliklerinden Türk vatandaşlarına güvenlik uyarısı",
-   "summary": "Türkiye’nin Doha, Riyad, Muskat, Kuveyt, Manama ve Abu Dabi büyükelçilikleri, hava ulaşımında yaşanan aksamalar nedeniyle vatandaşlara seyahat öncesinde uçuşlarını teyit etmeleri çağrısında bulundu.",
-   "link": "https://www.aa.com.tr/tr/gundem/turkiye-nin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslarina-guvenlik-uyarisi/4180518",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T16:14:34+00:00",
-   "url": "/haber/turkiye-nin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslar-8369e176/"
-  },
-  {
-   "id": "49cb161f",
-   "title": "Cumhurbaşkanı Yardımcısı Yılmaz'dan ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama",
-   "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, bölgede yükselen endişe verici gerilimin bir an önce düşürülmesini, ateşkes sağlanarak çatışmaların yerini diplomasinin almasını beklediklerini belirtti.",
-   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmazdan-abd-ve-israilin-irana-yonelik-saldirilarina-iliskin-aciklama/4180508",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T16:09:36+00:00",
-   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-dan-abd-ve-israil-in-iran-a-yonelik-sa-49cb161f/"
-  },
-  {
    "id": "0139081c",
    "title": "Vivo, 20.000 mAh powerbank modelini yeni renk seçeneğiyle yeniledi",
    "summary": "Vivo, 20.000 mAh kapasiteli ve 33W hızlı şarj destekli taşınabilir şarj cihazını Açık Gökyüzü Mavisi renk seçeneğiyle satışa sundu. İşte yeni powerbank'in detayları:",
@@ -275,17 +297,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T16:00:00+00:00",
    "url": "/haber/vivo-20-000-mah-powerbank-modelini-yeni-renk-secenegiyle-yeniledi-0139081c/"
-  },
-  {
-   "id": "a3bcbffb",
-   "title": "Tesla'nın araç teslimatları 2026'da rekor seviyeye ulaştı",
-   "summary": "ABD'li elektrikli araç üreticisi Tesla'nın 2026'da gerçekleştirdiği araç teslimatları 1 milyon 835 bin 718'e çıkarak tüm zamanların en yüksek seviyesine ulaştı.",
-   "link": "https://www.aa.com.tr/tr/ekonomi/teslanin-arac-teslimatlari-2026da-rekor-seviyeye-ulasti/4180490",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T15:55:59+00:00",
-   "url": "/haber/tesla-nin-arac-teslimatlari-2026-da-rekor-seviyeye-ulasti-a3bcbffb/"
   },
   {
    "id": "d89ee5ea",
@@ -915,17 +926,6 @@
    "url": "/haber/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-20d65964/"
   },
   {
-   "id": "2d22492b",
-   "title": "Trump'ın vurabiliriz dediği Kazma Dağı neden önemli?",
-   "summary": "ABD Başkanı Donald Trump'ın savaş sona ermeden Kazma Dağı'nın hedef alınabileceğini açıklaması İran'ın yer altı nükleer tesisine ev sahipliği yaptığı iddia edilen Kazma Dağı'nı yeniden gündeme taşıdı.",
-   "link": "https://www.trthaber.com/haber/dunya/trumpin-vurabiliriz-dedigi-kazma-dagi-neden-onemli-968859.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2027-01-02T03:25:00+00:00",
-   "url": "/haber/trump-in-vurabiliriz-dedigi-kazma-dagi-neden-onemli-2d22492b/"
-  },
-  {
    "id": "4cad1c28",
    "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
    "summary": "ABD Başkanı Donald Trump, bu gece İran'a yönelik saldırılarda İran lideri Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin katıldığı bir toplantının hedef alındığını ve söz konusu liderlerin ölmüş…",
@@ -935,17 +935,6 @@
    "category": "gundem",
    "date": "2027-01-02T03:07:00+00:00",
    "url": "/haber/trump-iran-in-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-o-4cad1c28/"
-  },
-  {
-   "id": "df981948",
-   "title": "NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı",
-   "summary": "ABD ve İsrail’in İran’a yönelik saldırılarında İran Cumhurbaşkanı Birinci Yardımcısı Muhammed Rıza Arif, Meclis Başkanı General Muhammed Bakır Galibaf, İran Yargı Erki Başkanı Gulamhüseyin Muhseni Ejei ve İçişleri…",
-   "link": "https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2027-01-02T00:55:00+00:00",
-   "url": "/haber/nyt-iran-a-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-he-df981948/"
   },
   {
    "id": "24322faa",
