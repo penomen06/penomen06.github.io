@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:31:05.573051+00:00",
+ "updated": "2027-01-02T01:01:15.772157+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T00:30:00+00:00",
+   "date": "2027-01-02T01:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "5e13da6f",
+   "title": "Demokrat Senatör Schumer'dan ABD'nin İran'a yönelik yeni saldırılarına tepki",
+   "summary": "ABD'de Demokrat Senatör Chuck Schumer, İran'a düzenlenen saldırılara tepki göstererek, \"Senato'da yeni demokrat çoğunluğun (Trump'ı) onu dizginlemek için tüm anayasal araçları kullanacağını\" bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/demokrat-senator-schumerdan-abdnin-irana-yonelik-yeni-saldirilarina-tepki/4178689",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T00:28:17+00:00",
+   "url": "/haber/demokrat-senator-schumer-dan-abd-nin-iran-a-yonelik-yeni-saldirilarina-5e13da6f/"
   },
   {
    "id": "be59f5d5",
@@ -24,6 +35,17 @@
    "url": "/haber/suudi-arabistan-in-harec-kentinde-erken-uyari-sistemi-devreye-girdi-be59f5d5/"
   },
   {
+   "id": "5af6157f",
+   "title": "Lübnan Başbakanı Selam'dan ülkesinin yeniden savaşa sürüklenmemesi için birlik çağrısı",
+   "summary": "Lübnan Başbakanı Nevvaf Selam, ABD ve İsrail'in İran'a başlattığı saldırıların ardından bölgede tırmanan askeri gerilim karşısında ülkesinin yeniden savaşa sürüklenmemesi için sağduyu ve birlik çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnan-basbakani-selamdan-ulkesinin-yeniden-savasa-suruklenmemesi-icin-birlik-cagrisi/4178645",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T00:16:24+00:00",
+   "url": "/haber/lubnan-basbakani-selam-dan-ulkesinin-yeniden-savasa-suruklenmemesi-ici-5af6157f/"
+  },
+  {
    "id": "2239f0ec",
    "title": "Trump, ABD'nin İran'a \"eşine az rastlanır\" bir füze, hava ve İHA saldırısı düzenlediğini bildirdi",
    "summary": "ABD Başkanı Donald Trump, ABD'nin İran'a karşı \"eşine az rastlanır\" bir füze, hava ve insansız hava aracı (İHA) saldırısı düzenlediğini belirtti.",
@@ -35,26 +57,15 @@
    "url": "/haber/trump-abd-nin-iran-a-esine-az-rastlanir-bir-fuze-hava-ve-iha-saldirisi-2239f0ec/"
   },
   {
-   "id": "3695e826",
-   "title": "İsrail basını: ABD, Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları gönderdi",
-   "summary": "ABD'nin İran'a saldırı düzenleme ihtimaline ilişkin gerginlik sürerken, İsrail basını, ABD'nin Orta Doğu'daki askeri üslerinden İsrail'e yakıt ikmal uçakları sevk ettiğini yazdı.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-basini-abd-orta-dogudaki-askeri-uslerinden-israile-yakit-ikmal-ucaklari-gonderdi/4178403",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T22:57:27+00:00",
-   "url": "/haber/israil-basini-abd-orta-dogu-daki-askeri-uslerinden-israil-e-yakit-ikma-3695e826/"
-  },
-  {
-   "id": "147ecbb3",
-   "title": "ABD ve İsrail, İran'a yeni saldırı başlattı",
-   "summary": "Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu.",
-   "link": "https://www.trthaber.com/haber/dunya/abd-ve-israil-irana-yeni-saldiri-baslatti-968821.html",
+   "id": "de1c02ef",
+   "title": "ABD ve İsrail'den İran'a yeni saldırı",
+   "summary": "ABD ve İsrail, İran'a yeni saldırı başlattı. Başta başkent Tahran, Meşhed, İsfahan olmak üzere İran’ın birçok kentinde patlama sesleri duyuldu. İran da saldırıların ardından İsrail'e misilleme saldırıları düzenledi.",
+   "link": "https://www.trthaber.com/haber/dunya/abd-ve-israilden-irana-yeni-saldiri-968821.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/iran-saldiri-aa-2446883.jpg",
    "source": "TRT Haber Manşet Haberleri",
    "category": "gundem",
    "date": "2027-01-01T22:27:00+00:00",
-   "url": "/haber/abd-ve-israil-iran-a-yeni-saldiri-baslatti-147ecbb3/"
+   "url": "/haber/abd-ve-israil-den-iran-a-yeni-saldiri-de1c02ef/"
   },
   {
    "id": "4412a47d",
