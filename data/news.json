@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-02T14:01:09.976667+00:00",
+ "updated": "2027-01-02T14:30:57.059879+00:00",
  "items": [
+  {
+   "id": "554ddbaf",
+   "title": "İran'ın misillemeleri: Hangi ülkeler hedef alındı?",
+   "summary": "İran, ABD ve İsrail'in 2027'nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB'in Telegram…",
+   "link": "https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d46c/live/a2f3af00-06ab-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T14:29:04+00:00",
+   "url": "/haber/iran-in-misillemeleri-hangi-ulkeler-hedef-alindi-554ddbaf/"
+  },
+  {
+   "id": "04de01ad",
+   "title": "GitHub Actions güvenlik açığı kesintiye yol açtı",
+   "summary": "Bazı iş akışlarının ele geçirilmesine yol açabilecek açık kapatılırken işler saatlerce geç başladı. GitHub, kullanıcıların herhangi bir işlem yapmasına gerek olmadığını söylüyor.",
+   "link": "https://shiftdelete.net/github-actions-guvenlik-acigi-kesinti",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/github-actions-guvenlik-acigi-kapak-0201.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T14:22:45+00:00",
+   "url": "/haber/github-actions-guvenlik-acigi-kesintiye-yol-acti-04de01ad/"
+  },
+  {
+   "id": "91de9ba9",
+   "title": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
+   "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a başlattığı hava saldırıları ve İran'ın bölge ülkelerine yönelik misillemelerinden derin endişe duyulduğunu bildirdi.",
+   "link": "https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436",
+   "image": "https://images.ntv.com.tr/images/DışişleriBakanlığı-120292.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T14:16:07+00:00",
+   "url": "/haber/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimali-91de9ba9/"
+  },
+  {
+   "id": "0ae201fd",
+   "title": "ABD ve İsrail İran'ın ruhani lideri ve nükleer tesisleri hedef aldı, Tahran bölgede misillemede bulunuyor",
+   "summary": "ABD ve İsrail, İran'a kapsamlı hava saldırıları başlattı. İran, İsrail ve bölge ülkelerindeki ABD varlıklarına misillemede bulunurken, saldırılarda İran'da toplam 98 kişinin öldüğü açıklandı. Irak ve Suudi Arabistan'da…",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c352/live/4b639b60-06ab-11f2-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T14:15:32+00:00",
+   "url": "/haber/abd-ve-israil-iran-in-ruhani-lideri-ve-nukleer-tesisleri-hedef-aldi-ta-0ae201fd/"
+  },
   {
    "id": "557238cf",
    "title": "Online alışverişte yeni tehdit: Tek piksellik görselle kredi kartı bilgileri çalınıyor!",
@@ -68,17 +112,6 @@
    "url": "/haber/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddett-0f975ebb/"
   },
   {
-   "id": "91de9ba9",
-   "title": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
-   "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a başlattığı hava saldırıları ve İran'ın bölge ülkelerine yönelik misillemelerinden derin endişe duyulduğunu bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436",
-   "image": "https://images.ntv.com.tr/images/DışişleriBakanlığı-120292.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T13:39:33+00:00",
-   "url": "/haber/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimali-91de9ba9/"
-  },
-  {
    "id": "91e78fc5",
    "title": "Türkiye'den ABD, İsrail ve İran'a ateşkes çağrısı",
    "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin \"Türkiye, bölgemizde her türlü savaşa karşıdır. Taraflara süratle ateşkes ilan etmeleri, diyalog ve diplomasiye fırsat tanımaları çağrısında…",
@@ -103,7 +136,7 @@
   {
    "id": "07f16c3b",
    "title": "ABD ve İsrail'in İran'a yönelik yeni saldırılarında son durum: Dün geceden bu yana neler yaşandı?",
-   "summary": "ABD ve İsrail, 1 Ocak'ta İran'a yönelik saldırılarını yeniden başlatarak başta başkent Tahran, Meşhed ve İsfahan olmak üzere birçok kenti hedef aldı. İran Sağlık Bakanlığı gece saatlerinden bu yana 97 kişinin öldüğünü,…",
+   "summary": "ABD ve İsrail, 1 Ocak'ta İran'a yönelik saldırılarını yeniden başlatarak başta başkent Tahran, Meşhed ve İsfahan olmak üzere birçok kenti hedef aldı. İran Sağlık Bakanlığı gece saatlerinden bu yana 161 kişinin öldüğünü,…",
    "link": "https://www.trthaber.com/haber/dunya/abd-ve-israilin-irana-yonelik-yeni-saldirilarinda-son-durum-dun-geceden-bu-yana-neler-yasandi-969002.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-2514549.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -156,26 +189,15 @@
    "url": "/haber/milli-piyango-yilbasi-bilet-sorgulama-ekrani-2027-piyango-yilbasi-ceki-c3b380e0/"
   },
   {
-   "id": "0ae201fd",
-   "title": "ABD ve İsrail İran'ın ruhani lideri ve nükleer tesisleri hedef aldı, Tahran bölgede misillemede bulunuyor",
-   "summary": "ABD ve İsrail, İran'a kapsamlı hava saldırıları başlattı. İran, İsrail ve bölge ülkelerindeki ABD varlıklarına misillemede bulunurken, saldırılarda İran'da toplam 98 kişinin öldüğü açıklandı. Irak ve Suudi Arabistan'da…",
-   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c352/live/4b639b60-06ab-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
+   "id": "d568cb12",
+   "title": "60 saniyede bugün (02 Ocak 2027)",
+   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
+   "link": "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-02-ocak-2027/4180071",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
-   "date": "2027-01-02T13:14:28+00:00",
-   "url": "/haber/abd-ve-israil-iran-in-ruhani-lideri-ve-nukleer-tesisleri-hedef-aldi-ta-0ae201fd/"
-  },
-  {
-   "id": "554ddbaf",
-   "title": "İran'ın misillemeleri: Hangi ülkeler hedef alındı?",
-   "summary": "İran, ABD ve İsrail'in 2027'nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB'in Telegram…",
-   "link": "https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d46c/live/a2f3af00-06ab-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T13:04:21+00:00",
-   "url": "/haber/iran-in-misillemeleri-hangi-ulkeler-hedef-alindi-554ddbaf/"
+   "date": "2027-01-02T13:04:12+00:00",
+   "url": "/haber/60-saniyede-bugun-02-ocak-2027-d568cb12/"
   },
   {
    "id": "b9cf36cc",
@@ -308,17 +330,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T12:21:37+00:00",
    "url": "/haber/sok-a-airpods-4-geldi-fiyati-ve-stok-sayisi-77dbaddd/"
-  },
-  {
-   "id": "0760c95d",
-   "title": "Rafael Benitez, Ipswich Town'ın yeni teknik direktörü oldu",
-   "summary": "İngiltere Premier Lig ekiplerinden Ipswich Town, teknik direktörlük görevine İspanyol çalıştırıcı Rafael Benitez'in getirildiğini duyurdu.",
-   "link": "https://www.aa.com.tr/tr/spor/rafael-benitez-ipswich-townin-yeni-teknik-direktoru-oldu/4179971",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T12:15:41+00:00",
-   "url": "/haber/rafael-benitez-ipswich-town-in-yeni-teknik-direktoru-oldu-0760c95d/"
   },
   {
    "id": "d9279068",
@@ -770,17 +781,6 @@
    "category": "gundem",
    "date": "2027-01-02T07:12:00+00:00",
    "url": "/haber/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-b845609b/"
-  },
-  {
-   "id": "a8eb4047",
-   "title": "Trafik PoliSİM'e Canlı Nöbet modu geldi",
-   "summary": "Trafik polisi simülasyonunun 3.10 sürümünde ihbarlara gidip olay çözdüğünüz yeni bir mod var. Güncelleme, sokakta yürüyerek denetim yaptığınız Yaya Devriye'yi de getirdi.",
-   "link": "https://shiftdelete.net/trafik-polisim-canli-nobet-modu",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/trafik-polisim-nobet-modu-kapak-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-02T07:07:23+00:00",
-   "url": "/haber/trafik-polisim-e-canli-nobet-modu-geldi-a8eb4047/"
   },
   {
    "id": "665092be",
