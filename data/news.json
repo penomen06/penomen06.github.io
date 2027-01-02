@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:01:15.772157+00:00",
+ "updated": "2027-01-02T01:31:06.303798+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,8 +9,30 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T01:00:00+00:00",
+   "date": "2027-01-02T01:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "df981948",
+   "title": "NYT: İran'a yönelik saldırılarda üst düzey yetkililerin konutları da hedef alındı",
+   "summary": "ABD ve İsrail’in İran’a yönelik saldırılarında İran Cumhurbaşkanı Birinci Yardımcısı Muhammed Rıza Arif, Meclis Başkanı General Muhammed Bakır Galibaf, İran Yargı Erki Başkanı Gulamhüseyin Muhseni Ejei ve İçişleri…",
+   "link": "https://www.trthaber.com/haber/dunya/nyt-irana-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-hedef-alindi-968836.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2454000/abd-iran-2454861.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T00:55:00+00:00",
+   "url": "/haber/nyt-iran-a-yonelik-saldirilarda-ust-duzey-yetkililerin-konutlari-da-he-df981948/"
+  },
+  {
+   "id": "89c54952",
+   "title": "İran basını: ABD ve İsrail'in düzenlediği saldırılarda 1 çocuk hayatını kaybetti",
+   "summary": "ABD ve İsrail'in İran'a düzenlediği saldırılarda 2 yaşındaki çocuğun hayatını kaybettiği bildirildi.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-basini-abd-ve-israilin-duzenledigi-saldirilarda-1-cocuk-hayatini-kaybetti-968833.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-fuze-misilleme-2514414.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T00:53:00+00:00",
+   "url": "/haber/iran-basini-abd-ve-israil-in-duzenledigi-saldirilarda-1-cocuk-hayatini-89c54952/"
   },
   {
    "id": "5e13da6f",
@@ -44,17 +66,6 @@
    "category": "gundem",
    "date": "2027-01-02T00:16:24+00:00",
    "url": "/haber/lubnan-basbakani-selam-dan-ulkesinin-yeniden-savasa-suruklenmemesi-ici-5af6157f/"
-  },
-  {
-   "id": "2239f0ec",
-   "title": "Trump, ABD'nin İran'a \"eşine az rastlanır\" bir füze, hava ve İHA saldırısı düzenlediğini bildirdi",
-   "summary": "ABD Başkanı Donald Trump, ABD'nin İran'a karşı \"eşine az rastlanır\" bir füze, hava ve insansız hava aracı (İHA) saldırısı düzenlediğini belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/trump-abdnin-irana-esine-az-rastlanir-bir-fuze-hava-ve-iha-saldirisi-duzenledigini-bildirdi/4178607",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-01T23:52:40+00:00",
-   "url": "/haber/trump-abd-nin-iran-a-esine-az-rastlanir-bir-fuze-hava-ve-iha-saldirisi-2239f0ec/"
   },
   {
    "id": "de1c02ef",
@@ -913,28 +924,6 @@
    "category": "gundem",
    "date": "2026-12-31T20:07:00+00:00",
    "url": "/haber/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-9b1d9024/"
-  },
-  {
-   "id": "ff60f663",
-   "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-   "summary": "Dışişleri Bakanlığı, katil İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarına ve sivillere yönelik ihlallerine sert tepki göstererek bu saldırılara derhal son verilmesini istedi.",
-   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/1552000/disisleri-bakanligi-1553228.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T15:12:00+00:00",
-   "url": "/haber/turkiye-den-israil-in-suriye-nin-guneyindeki-saldirilarina-tepki-ff60f663/"
-  },
-  {
-   "id": "0ee5334e",
-   "title": "Haluk Görgün: Çelik Kubbe'mizi katman katman güçlendiriyoruz",
-   "summary": "Savunma Sanayii Başkanı Haluk Görgün, Uzun Menzilli Hava ve Füze Savunma Sistemi SİPER 1'in seri üretim kabul atışının yapılarak bir batarya sisteminin daha envantere kazandırıldığını belirterek, \"Çelik Kubbe'mizi milli…",
-   "link": "https://www.trthaber.com/haber/savunma/haluk-gorgun-celik-kubbemizi-katman-katman-guclendiriyoruz-968649.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/siper-hava-savunma-sistemi-2514230.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T14:58:00+00:00",
-   "url": "/haber/haluk-gorgun-celik-kubbe-mizi-katman-katman-guclendiriyoruz-0ee5334e/"
   },
   {
    "id": "90be43ba",
