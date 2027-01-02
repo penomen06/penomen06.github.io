@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:31:24.300833+00:00",
+ "updated": "2027-01-02T04:01:08.041140+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T03:30:00+00:00",
+   "date": "2027-01-02T04:00:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "b674fdac",
+   "title": "ABD'den Katar'daki vatandaşlarına bulundukları yerlerde kalmaları çağrısı",
+   "summary": "ABD-İsrail'in saldırıları ve İran'ın misillemelerinin ardından ABD'nin Doha Büyükelçiliği, Katar'daki tüm personeline bulundukları yerlerde kalmaları talimatı verirken, ülkedeki vatandaşlarına da aynı yönde çağrıda…",
+   "link": "https://www.aa.com.tr/tr/dunya/abdden-katardaki-vatandaslarina-bulunduklari-yerlerde-kalmalari-cagrisi/4178956",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T03:52:50+00:00",
+   "url": "/haber/abd-den-katar-daki-vatandaslarina-bulunduklari-yerlerde-kalmalari-cagr-b674fdac/"
+  },
+  {
+   "id": "51fdd1b2",
+   "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+   "summary": "İran Atom Enerjisi Kurumu, ABD ve İsrail’in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi/4178949",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T03:42:39+00:00",
+   "url": "/haber/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafinda-51fdd1b2/"
+  },
+  {
+   "id": "3a68d518",
+   "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
+   "summary": "İran Atom Enerjisi Kurumu, ABD ve İsrail’in Kum kentindeki Fordo Nükleer Tesisi'ne saldırı düzenlediğini açıkladı.",
+   "link": "https://www.trthaber.com/haber/dunya/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafindan-saldiriya-ugradi-968853.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2372000/fordo-nukleer-tesisi-2373477.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T03:17:00+00:00",
+   "url": "/haber/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafinda-3a68d518/"
   },
   {
    "id": "374c1fbe",
@@ -66,17 +99,6 @@
    "category": "gundem",
    "date": "2027-01-02T02:30:25+00:00",
    "url": "/haber/iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-celili-08826247/"
-  },
-  {
-   "id": "c40d1a40",
-   "title": "İsrail Başbakanı Eisenkot, saldırıların İran'ın nükleer ve askeri kapasitesini hedef alacağını iddia etti",
-   "summary": "İsrail Başbakanı Gadi Eisenkot, İran'a saldırıların \"yoğun olacağını ve zamanla İran rejiminin nükleer ve askeri kapasitelerine ciddi şekilde zarar vermeye odaklanacağını\" ileri sürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-basbakani-eisenkot-saldirilarin-iranin-nukleer-ve-askeri-kapasitesini-hedef-alacagini-iddia-etti/4178805",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T01:50:25+00:00",
-   "url": "/haber/israil-basbakani-eisenkot-saldirilarin-iran-in-nukleer-ve-askeri-kapas-c40d1a40/"
   },
   {
    "id": "0ae201fd",
@@ -662,17 +684,6 @@
    "url": "/haber/ilkokul-ogrencilerinin-kaan-sevinci-3f05f53c/"
   },
   {
-   "id": "842564e4",
-   "title": "Trump, Küba'da 'mahsur' Amerikalıları çıkarmaya çalıştıklarını söyledi",
-   "summary": "ABD Başkanı Donald Trump, bu hafta başında Küba'ya düzenledikleri saldırının ardından ülkede mahsur kalan ABD vatandaşlarını tahliye etmek için çalıştıklarını söyledi.",
-   "link": "https://www.bbc.com/turkce/articles/cjx225y3kzkgo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e432/live/c79a37b0-05bc-11f2-86e8-45d32d4a2c92.png",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-01T13:01:02+00:00",
-   "url": "/haber/trump-kuba-da-mahsur-amerikalilari-cikarmaya-calistiklarini-soyledi-842564e4/"
-  },
-  {
    "id": "665e343c",
    "title": "Tesla Optimus Gen 3 sahaya çıktı: İnsansı robotlar futbol oynadı",
    "summary": "Tesla, Optimus Gen 3 insansı robotlarının futbol oynadığı yeni görüntüleri paylaştı. Robotların tüm hareketleri uzaktan kontrol olmadan, kendi sensörleri ve yapay zeka sistemleriyle gerçekleştirildi.",
@@ -937,17 +948,6 @@
    "url": "/haber/aksamdan-kalmaligin-cozumu-gercekten-civi-civiyi-soker-olabilir-mi-3acbdaa9/"
   },
   {
-   "id": "9b1d9024",
-   "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
-   "summary": "Savunma Sanayii Başkanı Haluk Görgün, Milli Muharip Uçak KAAN'ın 31 Aralık 2026'da gerçekleştirdiği test uçuşuna ilişkin görüntüleri paylaştı. 15 bin feet irtifaya ulaşan ve 295 knot hıza çıkan KAAN, 34 dakika havada…",
-   "link": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kaan-2514235.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2026-12-31T20:07:00+00:00",
-   "url": "/haber/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-9b1d9024/"
-  },
-  {
    "id": "90be43ba",
    "title": "Yüz Felcini Ses Dalgalarıyla Ölçen Akıllı Gözlük Geliştirildi",
    "summary": "Giyilebilir teknolojiler sağlık alanında yeni bir soluk getirmeye devam ediyor. Yapay zekâlı yeni bir akıllı gözlük, yüz felci hastalarının iyileşme sürecini ses dalgalarıyla takip ediyor. İleride felçli kasları yeniden…",
@@ -1155,6 +1155,17 @@
    "category": "gundem",
    "date": "2026-12-25T07:50:19+00:00",
    "url": "/haber/konya-da-coken-binayla-ilgili-sorusturmada-yapi-denetim-sorumlusu-tutu-8e2146f6/"
+  },
+  {
+   "id": "000bfcf8",
+   "title": "İran'ın yeni dini lideri Mücteba Hamaney kimdir?",
+   "summary": "İran'ın dini lideri Ali Hamaney'in ABD ve İsrail'in hava saldırılarında öldürülmesinin ardından, oğlu Mücteba Hamaney ülkenin yeni dini lideri oldu.",
+   "link": "https://www.bbc.com/turkce/articles/cgjzzqjx4nwo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ae4/live/262c84f0-1878-11f1-8f1d-d7bdb1ea156f.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2026-07-02T17:54:11+00:00",
+   "url": "/haber/iran-in-yeni-dini-lideri-mucteba-hamaney-kimdir-000bfcf8/"
   }
  ]
 }
