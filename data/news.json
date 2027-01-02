@@ -1,6 +1,105 @@
 {
- "updated": "2027-01-02T07:01:28.980791+00:00",
+ "updated": "2027-01-02T07:30:56.251164+00:00",
  "items": [
+  {
+   "id": "0c875c3c",
+   "title": "AMD, AM4 soketini bırakmıyor: Destek 2027'ye uzatıldı",
+   "summary": "AMD, DDR5 platform maliyetleri yükselirken AM4 soketini 2027'de de destekleyeceğini açıkladı. Şirket ayrıca uygun fiyatlı işlemci ve ekran kartlarına odaklanacak.",
+   "link": "https://www.donanimhaber.com/amd-am4-soketini-birakmiyor-son-tarih-belli-oldu--214935",
+   "image": "https://www.donanimhaber.com/images/images/haber/214935/1200x675amd-am4-soketini-birakmiyor-son-tarih-belli-oldu.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-02T07:30:00+00:00",
+   "url": "/haber/amd-am4-soketini-birakmiyor-destek-2027-ye-uzatildi-0c875c3c/"
+  },
+  {
+   "id": "e09e5103",
+   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
+   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem…",
+   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-02-ocak-2027-1758333",
+   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T07:30:00+00:00",
+   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "f96b0f8f",
+   "title": "Xbox CEO’su Asha Sharma’dan oyun dünyasının yapay zeka destekli geleceğine yönelik açıklama",
+   "summary": "Xbox CEO’su Asha Sharma, kişisel X hesabından oyun dünyasının yapay zeka destekli geleceğine yönelik olarak uzun bir açıklama paylaştı. “Aralık ayında, 2026 öncesinde geliştirilen tüm oyunlardan daha fazla oyun…",
+   "link": "https://www.log.com.tr/xbox-ceosu-asha-sharmadan-oyun-dunyasinin-yapay-zeka-destekli-gelecegine-yonelik-aciklama/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2027/01/2027-01-02_10-24-15_T7Hai-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2027-01-02T07:29:22+00:00",
+   "url": "/haber/xbox-ceo-su-asha-sharma-dan-oyun-dunyasinin-yapay-zeka-destekli-gelece-f96b0f8f/"
+  },
+  {
+   "id": "0ae201fd",
+   "title": "ABD ve İsrail İran'a yeni saldırılar düzenledi, Tahran misillemede bulunduğunu açıkladı",
+   "summary": "ABD ve İsrail İran'a ikinci kez hava saldırısı başlattı. İran İHA ve füzelerle misilleme harekat başlattığını, bölgedeki ABD üslerini hedef aldığını duyurdu. Saldırılarda İran Dini Lideri Mücteba Hamaney'in…",
+   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/802f/live/8b909650-066c-11f2-83aa-1be806eb3ef7.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T07:26:02+00:00",
+   "url": "/haber/abd-ve-israil-iran-a-yeni-saldirilar-duzenledi-tahran-misillemede-bulu-0ae201fd/"
+  },
+  {
+   "id": "af003c2b",
+   "title": "ABD, Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkardı",
+   "summary": "ABD, İran'a yeniden saldırı başlatmasının ardından Orta Doğu'daki 7 ülkeye yönelik seyahat uyarısını en üst seviyeye çıkararak bölgedeki diplomatlarına güvenli yerlerden ayrılmamaları talimatını verdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-orta-dogudaki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-cikardi/4179283",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T07:25:20+00:00",
+   "url": "/haber/abd-orta-dogu-daki-7-ulkeye-yonelik-seyahat-uyarisini-en-ust-seviyeye-af003c2b/"
+  },
+  {
+   "id": "7f5d814c",
+   "title": "Anthropic, Claude sohbet başlıklarını ve bazı kullanıcıların konum verilerini yanlışlıkla üçüncü parti bir şirketle paylaştığını açıkladı",
+   "summary": "Anthropic, Claude kullanıcılarının sohbet, proje ve Artifact başlıklarını sahte hesap ve dolandırıcılık tespiti için destek aldığı şirket Sift’e yanlışlıkla gönderdiğini açıkladı. Başlıklar, Claude’un web sürümü ve…",
+   "link": "https://www.log.com.tr/anthropic-claude-sohbet-basliklarini-ve-bazi-kullanicilarin-konum-verilerini-yanlislikla-ucuncu-parti-bir-sirketle-paylastigini-acikladi/",
+   "image": "https://www.log.com.tr/wp-content/uploads/2026/09/anthropic-cinli-yapay-zeka-sirketleri-icin-sasirtici-bilgiler-paylasti-660x371.jpg",
+   "source": "LOG Teknoloji Haberleri",
+   "category": "teknoloji",
+   "date": "2027-01-02T07:16:13+00:00",
+   "url": "/haber/anthropic-claude-sohbet-basliklarini-ve-bazi-kullanicilarin-konum-veri-7f5d814c/"
+  },
+  {
+   "id": "c622add8",
+   "title": "Bursa'daki vahşetin ardından gün kavgası çıktı: \"Öl be kadın\"",
+   "summary": "Bursa'da komşusunu öldüren kadın, tartışmanın gün meselesi nedeniyle başladığını anlattı. Katil zanlısının ağırlaştırılmış müebbet hapsi istendi.",
+   "link": "https://www.ntv.com.tr/turkiye/galeri-bursadaki-vahsetin-ardindan-gun-kavgasi-cikti-ol-be-kadin-1758362",
+   "image": "https://images.ntv.com.tr/images/bursa-vahşet-3-225604.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T07:14:04+00:00",
+   "url": "/haber/bursa-daki-vahsetin-ardindan-gun-kavgasi-cikti-ol-be-kadin-c622add8/"
+  },
+  {
+   "id": "ce8f77cf",
+   "title": "AK Parti Sözcüsü Çelik'ten İsrail'in Gazze'ye yönelik saldırılarına tepki",
+   "summary": "AK Parti Genel Başkan Yardımcısı ve Parti Sözcüsü Ömer Çelik, Gazze'de kadınlara, çocuklara ve masum sivillere yapılan saldırıları lanetlediklerini belirtti.",
+   "link": "https://www.aa.com.tr/tr/gundem/ak-parti-sozcusu-celikten-israilin-gazzeye-yonelik-saldirilarina-tepki/4179249",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T07:12:02+00:00",
+   "url": "/haber/ak-parti-sozcusu-celik-ten-israil-in-gazze-ye-yonelik-saldirilarina-te-ce8f77cf/"
+  },
+  {
+   "id": "a8eb4047",
+   "title": "Trafik PoliSİM'e Canlı Nöbet modu geldi",
+   "summary": "Trafik polisi simülasyonunun 3.10 sürümünde ihbarlara gidip olay çözdüğünüz yeni bir mod var. Güncelleme, sokakta yürüyerek denetim yaptığınız Yaya Devriye'yi de getirdi.",
+   "link": "https://shiftdelete.net/trafik-polisim-canli-nobet-modu",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/trafik-polisim-nobet-modu-kapak-0101.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T07:07:23+00:00",
+   "url": "/haber/trafik-polisim-e-canli-nobet-modu-geldi-a8eb4047/"
+  },
   {
    "id": "665092be",
    "title": "OpenAI, Codex’teki hata nedeniyle analiz kapalıyken bile yerel kod değişikliklerinin sunucularına yüklendiğini doğruladı",
@@ -11,28 +110,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T07:00:08+00:00",
    "url": "/haber/openai-codex-teki-hata-nedeniyle-analiz-kapaliyken-bile-yerel-kod-degi-665092be/"
-  },
-  {
-   "id": "e09e5103",
-   "title": "Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler 02 Ocak 2027",
-   "summary": "Son depremler...Son dakika deprem mi oldu? Az önce deprem nerede oldu? İstanbul, Ankara, İzmir ve il il AFAD son depremler.. 02 Ocak 2027 deprem son dakika haberleri haberin detayında...Artçı deprem mi oldu? Son deprem…",
-   "link": "https://www.ntv.com.tr/turkiye/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-izmir-ve-il-il-afad-son-depremler-02-ocak-2027-1758333",
-   "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T07:00:00+00:00",
-   "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
-  },
-  {
-   "id": "0ae201fd",
-   "title": "ABD ve İsrail İran'a yeni saldırılar düzenledi, Tahran misillemede bulunduğunu açıkladı",
-   "summary": "ABD ve İsrail İran'a ikinci kez hava saldırısı başlattı. İran İHA ve füzelerle misilleme harekat başlattığını, bölgedeki ABD üslerini hedef aldığını duyurdu. Saldırılarda İran Dini Lideri Mücteba Hamaney'in…",
-   "link": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/802f/live/8b909650-066c-11f2-83aa-1be806eb3ef7.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T06:57:50+00:00",
-   "url": "/haber/abd-ve-israil-iran-a-yeni-saldirilar-duzenledi-tahran-misillemede-bulu-0ae201fd/"
   },
   {
    "id": "76298476",
@@ -563,17 +640,6 @@
    "url": "/haber/katil-israilin-yeni-yilin-ilk-gununde-gazze-ye-yaptigi-saldirilarda-20-4442096f/"
   },
   {
-   "id": "ba88d3cb",
-   "title": "Xiaomi 19 Ultra da iptal edilmiş olabilir",
-   "summary": "Sızıntı kaynağı Kartikey Singh'e göre Xiaomi, yeni nesil Ultra modelini çok pahalı olacağı gerekçesiyle rafa kaldırdı. Serinin en üstünde yine Pro Max modeli kalabilir.",
-   "link": "https://shiftdelete.net/xiaomi-19-ultra-iptal-edilmis-olabilir",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/xiaomi-17-ultra-yesil-kapak-0101.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T17:01:23+00:00",
-   "url": "/haber/xiaomi-19-ultra-da-iptal-edilmis-olabilir-ba88d3cb/"
-  },
-  {
    "id": "0f1e13ec",
    "title": "iPhone 18'in render videosu ortaya çıktı: Kamera tasarımı değişiyor",
    "summary": "Apple'ın merakla beklenen iPhone 18 modeline ait yeni render görüntüleri ortaya çıktı. Yenilenen kamera tasarımıyla gelecek olan telefon neler sunacak?",
@@ -638,17 +704,6 @@
    "category": "gundem",
    "date": "2027-01-01T15:06:54+00:00",
    "url": "/haber/van-in-muradiye-ilcesinde-depremler-nedeniyle-okullar-bir-hafta-tatil-5b94cc96/"
-  },
-  {
-   "id": "6a5a139c",
-   "title": "Erkek arkadaşını boğarak öldürdü",
-   "summary": "Adana'da birlikte yaşadığı sevgilisini çıkan kavgada boğan kadın gözaltına alındı.",
-   "link": "https://www.ntv.com.tr/turkiye/erkek-arkadasini-bogarak-oldurdu-1758304",
-   "image": "https://images.ntv.com.tr/images/TARTISTIGI-SEVGILISINI-BOGAN-KADIN-GOZA_1688880_502180-193219.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-01T14:58:36+00:00",
-   "url": "/haber/erkek-arkadasini-bogarak-oldurdu-6a5a139c/"
   },
   {
    "id": "c325ecba",
@@ -737,17 +792,6 @@
    "category": "gundem",
    "date": "2027-01-01T13:24:00+00:00",
    "url": "/haber/ilkokul-ogrencilerinin-kaan-sevinci-3f05f53c/"
-  },
-  {
-   "id": "665e343c",
-   "title": "Tesla Optimus Gen 3 sahaya çıktı: İnsansı robotlar futbol oynadı",
-   "summary": "Tesla, Optimus Gen 3 insansı robotlarının futbol oynadığı yeni görüntüleri paylaştı. Robotların tüm hareketleri uzaktan kontrol olmadan, kendi sensörleri ve yapay zeka sistemleriyle gerçekleştirildi.",
-   "link": "https://www.donanimhaber.com/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi--214921",
-   "image": "https://www.donanimhaber.com/images/images/haber/214921/1200x675tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-01T13:00:00+00:00",
-   "url": "/haber/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi-665e343c/"
   },
   {
    "id": "b02fee7c",
@@ -847,28 +891,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T08:58:32+00:00",
    "url": "/haber/samsung-galaxy-fit4-icin-yeni-detaylar-paylasildi-45903a48/"
-  },
-  {
-   "id": "96183ba6",
-   "title": "Engelli vatandaşların ÖTV’siz araç alımında yeni üst limit belli oldu",
-   "summary": "Engelli vatandaşların ÖTV istisnası kapsamında satın alabileceği araçlara yönelik fiyat üst sınırı, 1 Ocak 2027 itibarıyla 2 milyon 873 bin 900 TL’den 3 milyon 673 bin 700 TL’ye çıkarıldı. 799.800 TL artırılan üst…",
-   "link": "https://www.log.com.tr/engelli-vatandaslarin-otvsiz-arac-aliminda-yeni-ust-limit-belli-oldu/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2025/11/engelli-bireylerin-otomobil-alirken-yararlandigi-otv-muafiyeti-icin-getirilen-10-yillik-bekleme-sarti-geriye-donuk-olarak-uygulanmayacak-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2027-01-01T08:44:40+00:00",
-   "url": "/haber/engelli-vatandaslarin-otv-siz-arac-aliminda-yeni-ust-limit-belli-oldu-96183ba6/"
-  },
-  {
-   "id": "c7557be9",
-   "title": "Taşınmaz satışlarına yönelik Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale geldi",
-   "summary": "Taşınmaz satışlarına yönelik Güvenli Ödeme Sistemi, 1 Ocak 2027 itibarıyla zorunlu hale geldi. Bu konuda Ticaret Bakanlığı şunları söyledi: “Taşınmaz satışlarında alıcı ve satıcıların dolandırıcılık ve hırsızlık…",
-   "link": "https://www.log.com.tr/tasinmaz-satislarina-yonelik-guvenli-odeme-sistemi-1-ocak-2027-itibariyla-zorunlu-hale-geldi/",
-   "image": "https://www.log.com.tr/wp-content/uploads/2026/11/ticaret-bakanligindan-ikinci-el-arac-alim-satim-islemlerine-yonelik-dolandiricilik-uyarisi-660x371.jpg",
-   "source": "LOG Teknoloji Haberleri",
-   "category": "teknoloji",
-   "date": "2027-01-01T08:38:54+00:00",
-   "url": "/haber/tasinmaz-satislarina-yonelik-guvenli-odeme-sistemi-1-ocak-2027-itibari-c7557be9/"
   },
   {
    "id": "fbe5a27d",
