@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:01:08.041140+00:00",
+ "updated": "2027-01-02T04:31:00.186409+00:00",
  "items": [
   {
    "id": "e09e5103",
@@ -9,8 +9,19 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T04:00:00+00:00",
+   "date": "2027-01-02T04:30:00+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-e09e5103/"
+  },
+  {
+   "id": "c09013d4",
+   "title": "Galaxy Z Fold 9 bellek seçenekleri sızdı",
+   "summary": "Sızıntıya göre Galaxy Z Flip 9 yine 1 TB seçeneği olmadan gelecek. Sınırlı sayıda satılacak Galaxy Z TriFold 2 ise 16 GB RAM ile ilk modelin depolama seçeneklerini koruyor.",
+   "link": "https://shiftdelete.net/galaxy-z-fold-9-flip-9-trifold-2-bellek-secenekleri",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/galaxy-z-fold8-ultra-fold8-flip8-mor-kapak-0201.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T04:06:37+00:00",
+   "url": "/haber/galaxy-z-fold-9-bellek-secenekleri-sizdi-c09013d4/"
   },
   {
    "id": "b674fdac",
@@ -33,6 +44,17 @@
    "category": "gundem",
    "date": "2027-01-02T03:42:39+00:00",
    "url": "/haber/iran-atom-enerjisi-kurumu-fordo-nukleer-tesisi-abd-ve-israil-tarafinda-51fdd1b2/"
+  },
+  {
+   "id": "2d22492b",
+   "title": "Trump'ın vurabiliriz dediği Kazma Dağı neden önemli?",
+   "summary": "ABD Başkanı Donald Trump'ın savaş sona ermeden Kazma Dağı'nın hedef alınabileceğini açıklaması İran'ın yer altı nükleer tesisine ev sahipliği yaptığı iddia edilen Kazma Dağı'nı yeniden gündeme taşıdı.",
+   "link": "https://www.trthaber.com/haber/dunya/trumpin-vurabiliriz-dedigi-kazma-dagi-neden-onemli-968859.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/kazma-dagi-aa-2514444.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T03:25:00+00:00",
+   "url": "/haber/trump-in-vurabiliriz-dedigi-kazma-dagi-neden-onemli-2d22492b/"
   },
   {
    "id": "3a68d518",
@@ -59,7 +81,7 @@
   {
    "id": "4cad1c28",
    "title": "Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü",
-   "summary": "ABD Başkanı Trump: İran'ın dini lideri Mücteba Hamaney yüzde 50, belki de yüzde 70 öldü.",
+   "summary": "ABD Başkanı Donald Trump, bu gece İran'a yönelik saldırılarda İran lideri Mücteba Hamaney ve Devrim Muhafızları Ordusu Komutanı Ahmed Vahidi'nin katıldığı bir toplantının hedef alındığını ve söz konusu liderlerin ölmüş…",
    "link": "https://www.trthaber.com/haber/dunya/trump-iranin-dini-lideri-mucteba-hamaney-yuzde-50-belki-de-yuzde-70-oldu-968851.html",
    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2446000/mucteba-hamaney-reu-2446067.jpg",
    "source": "TRT Haber Manşet Haberleri",
@@ -519,17 +541,6 @@
    "url": "/haber/avukatlarin-kullandigi-yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-63f91ebe/"
   },
   {
-   "id": "c231ff2a",
-   "title": "AnTuTu en hızlı telefon listesini yayınladı - Aralık 2026",
-   "summary": "Honor WIN 2, üst üste üçüncü ay en güçlü Android telefon oldu. Kasımda beşinci olan iQOO 16 ikinciliğe yükselirken Xiaomi 18 Fold dördüncülüğe geriledi.",
-   "link": "https://shiftdelete.net/antutu-aralik-2026-listesi-yayinlandi",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/01/honor-win-2-antutu-aralik-2026-kapak.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-01T15:22:41+00:00",
-   "url": "/haber/antutu-en-hizli-telefon-listesini-yayinladi-aralik-2026-c231ff2a/"
-  },
-  {
    "id": "5b94cc96",
    "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
    "summary": "Van'ın Muradiye ilçesinde, 20 ve 21 Aralık'ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremler nedeniyle eğitime bir hafta ara verildi.",
@@ -880,17 +891,6 @@
    "category": "teknoloji",
    "date": "2027-01-01T07:55:26+00:00",
    "url": "/haber/yeni-maxus-t60-pick-up-modeli-subat-ayinda-turkiye-de-satisa-sunulacak-786fc006/"
-  },
-  {
-   "id": "c449c7de",
-   "title": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
-   "summary": "Tarım ve Orman Bakanlığı'nca yapılan düzenlemeler kapsamında sanayi işletmelerine, marketlere ve restoranlara tanınan geçiş süresinin tamamlanmasıyla market raflarındaki ürünlerde etiket kuralları değişti.",
-   "link": "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2160000/market-alisveris-enflasyon-depo-photos-2161465.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2027-01-01T07:16:00+00:00",
-   "url": "/haber/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-c449c7de/"
   },
   {
    "id": "7a1642d7",
