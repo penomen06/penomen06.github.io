@@ -1,16 +1,60 @@
 {
- "updated": "2027-01-02T18:31:01.899175+00:00",
+ "updated": "2027-01-02T19:01:06.192215+00:00",
  "items": [
   {
-   "id": "5e0c2623",
-   "title": "İran'da ABDİsrail saldırılarında can kaybı 216'ya yükseldi",
-   "summary": "İran Sağlık Bakanlığı, ABD ve İsrail'in ülkeye yönelik saldırılarında hayatını kaybedenlerin sayısının en az 216'ya, yaralı sayısının ise 1029'a yükseldiğini duyurdu.",
-   "link": "https://www.trthaber.com/haber/dunya/iranda-abd-israil-saldirilarinda-can-kaybi-216ya-yukseldi-969078.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2026000/son-dakika-dakika-son-dakika-2026652.jpg",
-   "source": "TRT Haber Manşet Haberleri",
+   "id": "a63eeb04",
+   "title": "ASUS laptoplarda \"yüksek riskli\" güvenlik açığı: Özel araç yayınlandı",
+   "summary": "ASUS, 239 eski dizüstü bilgisayar modelini etkilediği bildirilen güvenlik açığı için çözüm sundu. Kullanıcılar artık bilgisayarlarını değiştirmeden sorunu giderebilecek.",
+   "link": "https://www.donanimhaber.com/asus-laptoplarda-guvenlik-acigi-krizi-sirket-geri-adim-atti--214954",
+   "image": "https://www.donanimhaber.com/images/images/haber/214954/1200x675asus-laptoplarda-guvenlik-acigi-krizi-sirket-geri-adim-atti.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-02T19:00:00+00:00",
+   "url": "/haber/asus-laptoplarda-yuksek-riskli-guvenlik-acigi-ozel-arac-yayinlandi-a63eeb04/"
+  },
+  {
+   "id": "554ddbaf",
+   "title": "İran'ın misillemeleri: Hangi ülkeler hedef alındı?",
+   "summary": "İran, ABD ve İsrail'in 2027'nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB'in Telegram…",
+   "link": "https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d46c/live/a2f3af00-06ab-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2027-01-02T18:16:00+00:00",
-   "url": "/haber/iran-da-abdisrail-saldirilarinda-can-kaybi-216-ya-yukseldi-5e0c2623/"
+   "date": "2027-01-02T18:58:25+00:00",
+   "url": "/haber/iran-in-misillemeleri-hangi-ulkeler-hedef-alindi-554ddbaf/"
+  },
+  {
+   "id": "75cb78f9",
+   "title": "Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD Başkanı Donald Trump ile bir telefon görüşmesi gerçekleştirdi. Liderler, Türkiye-ABD ikili ilişkileri ile bölgesel ve küresel gelişmeleri ele aldı.",
+   "link": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-1758448",
+   "image": "https://images.ntv.com.tr/images/2026-12-14T165923Z_479926497_RC2S7PA2Y3QZ_RTRMADP_3_G20-SUMMIT-800449.JPG",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T18:57:40+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-75cb78f9/"
+  },
+  {
+   "id": "6269c2cb",
+   "title": "Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Amerika Birleşik Devletleri (ABD) Başkanı Donald Trump ile telefon görüşmesi yaptı.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu/4180841",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T18:44:54+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-6269c2cb/"
+  },
+  {
+   "id": "2f39789c",
+   "title": "Fidan: İran'a yönelik saldırıları tasvip etmemiz mümkün değil",
+   "summary": "Dışişleri Bakanı Hakan Fidan, İran'a yönelik saldırıları kabul edilemez bulduklarını belirterek Cumhurbaşkanı Erdoğan'ın Trump ile görüştüğünü açıkladı.",
+   "link": "https://www.ntv.com.tr/turkiye/fidan-irana-yonelik-saldirilari-tasvip-etmemiz-mumkun-degil-1758446",
+   "image": "https://images.ntv.com.tr/images/fidan1-464447.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T18:43:27+00:00",
+   "url": "/haber/fidan-iran-a-yonelik-saldirilari-tasvip-etmemiz-mumkun-degil-2f39789c/"
   },
   {
    "id": "0ae201fd",
@@ -20,8 +64,30 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c708/live/4cd307e0-06c1-11f2-bcdd-2d50b06c43b3.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
-   "date": "2027-01-02T18:12:22+00:00",
+   "date": "2027-01-02T18:36:23+00:00",
    "url": "/haber/abd-ve-israil-mucteba-hamaney-olduruldu-0ae201fd/"
+  },
+  {
+   "id": "5695b8da",
+   "title": "Cumhurbaşkanı Erdoğan ABD Başkanı Trump ile görüştü",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD Başkanı Donald Trump ile bir telefon görüşmesi gerçekleştirdi. Liderler, Türkiye-ABD ikili ilişkileri ile bölgesel ve küresel gelişmeleri ele aldı.",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-969085.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2428000/erdogan-trump-2429196.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T18:35:00+00:00",
+   "url": "/haber/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-5695b8da/"
+  },
+  {
+   "id": "5e0c2623",
+   "title": "İran'da ABDİsrail saldırılarında can kaybı 216'ya yükseldi",
+   "summary": "İran Sağlık Bakanlığı Sözcüsü Hüseyin Kirmanpur, ABD ve İsrail’in saldırılarında şu ana kadar en az 216 kişinin hayatını kaybettiğini, bin 29 kişinin ise yaralandığını bildirdi.",
+   "link": "https://www.trthaber.com/haber/dunya/iranda-abd-israil-saldirilarinda-can-kaybi-216ya-yukseldi-969078.html",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2514000/iran-saldiri-2514466.jpg",
+   "source": "TRT Haber Manşet Haberleri",
+   "category": "gundem",
+   "date": "2027-01-02T18:16:00+00:00",
+   "url": "/haber/iran-da-abdisrail-saldirilarinda-can-kaybi-216-ya-yukseldi-5e0c2623/"
   },
   {
    "id": "6a8aa6ba",
@@ -55,17 +121,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T18:00:00+00:00",
    "url": "/haber/2100-dolarlik-bu-bakir-pc-kasasi-rtx-5060-i-fansiz-sogutabiliyor-f02e9f89/"
-  },
-  {
-   "id": "fd1afca3",
-   "title": "Fidan: Cumhurbaşkanı Erdoğan, Trump'la görüştü",
-   "summary": "Dışişleri Bakanı Hakan Fidan, İran'a yönelik saldırıları kabul edilemez bulduklarını belirterek Cumhurbaşkanı Erdoğan'ın Trump ile görüştüğünü açıkladı.",
-   "link": "https://www.ntv.com.tr/turkiye/fidan-cumhurbaskani-erdogan-trumpla-gorustu-1758446",
-   "image": "https://images.ntv.com.tr/images/fidan1-464447.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T17:59:35+00:00",
-   "url": "/haber/fidan-cumhurbaskani-erdogan-trump-la-gorustu-fd1afca3/"
   },
   {
    "id": "661c7357",
@@ -167,15 +222,15 @@
    "url": "/haber/turkiye-nin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslar-713e3937/"
   },
   {
-   "id": "30e8cdcc",
-   "title": "Dışişleri Bakanı Fidan: Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile telefonda görüştü",
-   "summary": "Bakan Fidan, Cumhurbaşkanı Erdoğan'ın, ABD Başkanı Trump ile (telefonda) görüştünü bildirdi.",
-   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-telefonda-gorustu/4180595",
+   "id": "339da98a",
+   "title": "Dışişleri Bakanı Fidan: İran'a yapılan saldırıyı tasvip etmemiz mümkün değil",
+   "summary": "Dışişleri Bakanı Fidan, ABD-İsrail'in İran'a saldırıyla yeniden başlayan çatışmaları değerlendirerek, \"Sebepler ne olursa olsun İran'a yapılan saldırıyı tasvip etmemiz mümkün değil.\" ifadesini kullandı.",
+   "link": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidan-irana-yapilan-saldiriyi-tasvip-etmemiz-mumkun-degil/4180595",
    "image": "",
    "source": "Anadolu Ajansı Güncel Haberler",
    "category": "gundem",
    "date": "2027-01-02T17:10:38+00:00",
-   "url": "/haber/disisleri-bakani-fidan-cumhurbaskani-erdogan-abd-baskani-trump-ile-tel-30e8cdcc/"
+   "url": "/haber/disisleri-bakani-fidan-iran-a-yapilan-saldiriyi-tasvip-etmemiz-mumkun-339da98a/"
   },
   {
    "id": "fb04e8f8",
@@ -231,28 +286,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T16:54:39+00:00",
    "url": "/haber/nintendo-switch-2-ye-hiz-asirtma-araci-geldi-f09d82b0/"
-  },
-  {
-   "id": "66808793",
-   "title": "ABD Savunma Bakanı Hegseth: \"İran ile müzakere safhası kapandı\"",
-   "summary": "ABD Savunma Bakanı Pete Hegseth, İran'ın ABD ile müzakere safhasının kapandığını belirterek, İsrail ile birlikte İran'ın askeri kapasitesini ve ekonomik yapısını zayıflatmayı hedeflediklerini ileri sürdü.",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-savunma-bakani-hegseth-iran-ile-muzakere-safhasi-kapandi/4180555",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T16:41:33+00:00",
-   "url": "/haber/abd-savunma-bakani-hegseth-iran-ile-muzakere-safhasi-kapandi-66808793/"
-  },
-  {
-   "id": "e5f53b4b",
-   "title": "MKE 2026'da 100 milyondan fazla fişek teslimatı gerçekleştirdi",
-   "summary": "Makine ve Kimya Endüstrisi (MKE), 2026'da 100'den fazla ağır silah sistemi, 100 bine yakın hafif silah, 100 milyondan fazla fişek ve 1 milyona yakın mühimmat teslimatı gerçekleştirildiğini bildirdi.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/mke-2026da-100-milyondan-fazla-fisek-teslimati-gerceklestirdi/4180536",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T16:31:54+00:00",
-   "url": "/haber/mke-2026-da-100-milyondan-fazla-fisek-teslimati-gerceklestirdi-e5f53b4b/"
   },
   {
    "id": "cbc7f379",
@@ -429,17 +462,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T14:30:00+00:00",
    "url": "/haber/iphone-lara-zam-sinyali-samsung-bellek-fiyatlarini-artirdi-d70fd5f3/"
-  },
-  {
-   "id": "554ddbaf",
-   "title": "İran'ın misillemeleri: Hangi ülkeler hedef alındı?",
-   "summary": "İran, ABD ve İsrail'in 2027'nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB'in Telegram…",
-   "link": "https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d46c/live/a2f3af00-06ab-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T14:29:04+00:00",
-   "url": "/haber/iran-in-misillemeleri-hangi-ulkeler-hedef-alindi-554ddbaf/"
   },
   {
    "id": "04de01ad",
@@ -706,17 +728,6 @@
    "url": "/haber/lg-dunyanin-en-hafif-rtx-5060-li-17-inc-dizustu-bilgisayarini-duyurdu-65263001/"
   },
   {
-   "id": "1d243960",
-   "title": "ŞOK marketlerde Apple Airpods 4 ve Tchibo kahve makinesi var",
-   "summary": "2 Ocak ŞOK Aktüel teknoloji ürünleri arasında Apple Airpods 4 tam kablosuz kulaklık modeli ve Tchibo Esperto 2 Süt tam otomatik kahve makinesi yer alıyor.",
-   "link": "https://www.donanimhaber.com/2-ocak-sok-aktuel-katalogunda-neler-var--214932",
-   "image": "https://www.donanimhaber.com/images/images/haber/214932/1200x6752-ocak-sok-aktuel-katalogunda-neler-var.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-02T10:31:00+00:00",
-   "url": "/haber/sok-marketlerde-apple-airpods-4-ve-tchibo-kahve-makinesi-var-1d243960/"
-  },
-  {
    "id": "6f55dce7",
    "title": "Çelik levha yüklü TIR kontrolden çıktı, yol savaş alanına döndü",
    "summary": "Bursa'da kontrolden çıkan çelik levha yüklü TIR, yedi araca zarar verdi.",
@@ -860,17 +871,6 @@
    "url": "/haber/bursa-daki-vahsetin-ardindan-gun-kavgasi-cikti-ol-be-kadin-c622add8/"
   },
   {
-   "id": "b845609b",
-   "title": "Irak Savunma Bakanlığı: Karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti",
-   "summary": "Irak Savunma Bakanlığı: Rutba bölgesinde orduya ait bir karargaha düzenlenen hava saldırısında 4 asker hayatını kaybetti, 14 asker yaralandı. Irak Sivil Havacılık Kurumu \"Hava sahası 24 saat boyunca tüm uçuşlar için…",
-   "link": "https://www.trthaber.com/haber/dunya/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-hayatini-kaybetti-968882.html",
-   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2450000/irak-2451191.jpg",
-   "source": "TRT Haber Manşet Haberleri",
-   "category": "gundem",
-   "date": "2027-01-02T07:12:00+00:00",
-   "url": "/haber/irak-savunma-bakanligi-karargaha-duzenlenen-hava-saldirisinda-4-asker-b845609b/"
-  },
-  {
    "id": "665092be",
    "title": "OpenAI, Codex’teki hata nedeniyle analiz kapalıyken bile yerel kod değişikliklerinin sunucularına yüklendiğini doğruladı",
    "summary": "OpenAI, Codex masaüstü uygulamasındaki bir hata nedeniyle yaklaşık yedi ay boyunca yerel kod değişikliklerinin şirketin sunucularına yüklendiğini doğruladı. Değişikliklerin analiz amaçlı veri toplama devre dışı…",
@@ -891,17 +891,6 @@
    "category": "gundem",
    "date": "2027-01-02T06:58:00+00:00",
    "url": "/haber/katar-ve-suudi-arabistan-hedef-alindi-300ac32b/"
-  },
-  {
-   "id": "2fbc51fc",
-   "title": "Çelik: Gazze'de masumlara yapılan saldırıları lanetliyoruz",
-   "summary": "AK Parti Sözcüsü Ömer Çelik, İsrail'in Gazze'ye yönelik saldırılarını kınadı.",
-   "link": "https://www.ntv.com.tr/turkiye/celik-gazzede-masumlara-yapilan-saldirilari-lanetliyoruz-1758357",
-   "image": "https://images.ntv.com.tr/images/omer-celik-aa-2127012-618428.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T06:48:39+00:00",
-   "url": "/haber/celik-gazze-de-masumlara-yapilan-saldirilari-lanetliyoruz-2fbc51fc/"
   },
   {
    "id": "e7762e4d",
