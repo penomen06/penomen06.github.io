@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:01:08.092006+00:00",
+ "updated": "2027-01-02T21:30:59.867001+00:00",
  "items": [
   {
    "id": "8339031b",
@@ -9,8 +9,41 @@
    "image": "https://images.ntv.com.tr/images/477a4d82-9d42-44a3-8135-f2a9ec017f8a.jpg",
    "source": "ntv.com.tr",
    "category": "gundem",
-   "date": "2027-01-02T21:00:00+00:00",
+   "date": "2027-01-02T21:30:03+00:00",
    "url": "/haber/son-dakika-deprem-mi-oldu-az-once-deprem-nerede-oldu-istanbul-ankara-i-8339031b/"
+  },
+  {
+   "id": "97c38a95",
+   "title": "İsrail ordusu: İran'dan İsrail'e füzeler fırlatıldı, hava savunma sistemleri devreye girdi",
+   "summary": "İsrail ordusu, kısa süre önce İran'dan ülkeye doğru füzeler fırlatıldığını ve hava savunma sistemlerinin füzeleri önlemek için devreye girdiğini bildirdi.",
+   "link": "https://www.aa.com.tr/tr/live-blog/israil-ordusu-irandan-israile-fuzeler-firlatildi-hava-savunma-sistemleri-devreye-girdi/8219",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T21:23:53+00:00",
+   "url": "/haber/israil-ordusu-iran-dan-israil-e-fuzeler-firlatildi-hava-savunma-sistem-97c38a95/"
+  },
+  {
+   "id": "fbcca66b",
+   "title": "Yasa dışı bahis operasyonu. Eski TFF yöneticisi Tahir Ediz Kıray tahliye edildi",
+   "summary": "Yasa dışı bahis soruşturması kapsamında tutuklanan TFF A Milli Takımdan sorumlu eski yöneticisi Tahir Ediz Kıray ev hapsi tedbiriyle tahliye edildi.",
+   "link": "https://www.ntv.com.tr/turkiye/yasa-disi-bahis-operasyonu-eski-tff-yoneticisi-tahir-ediz-kiray-tahliye-edildi-1758451",
+   "image": "https://images.ntv.com.tr/images/TFF-654431.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T21:19:33+00:00",
+   "url": "/haber/yasa-disi-bahis-operasyonu-eski-tff-yoneticisi-tahir-ediz-kiray-tahliy-fbcca66b/"
+  },
+  {
+   "id": "9b4713f0",
+   "title": "UKMTO: Katar'daki Ras Laffan Limanı açıklarında bir tanker saldırıya uğradı",
+   "summary": "İngiltere Deniz Ticaret Örgütü (UKMTO), Katar'ın Ras Laffan Limanı'nın 20 deniz mili doğusunda seyreden bir tankerin saldırıya uğradığını bildirdi.",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-katardaki-ras-laffan-limani-aciklarinda-bir-tanker-saldiriya-ugradi/4181062",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T21:06:15+00:00",
+   "url": "/haber/ukmto-katar-daki-ras-laffan-limani-aciklarinda-bir-tanker-saldiriya-ug-9b4713f0/"
   },
   {
    "id": "c611e471",
@@ -167,17 +200,6 @@
    "url": "/haber/yunanistan-da-mera25-partisinden-israil-basbakanligina-ait-ucagin-atin-efe7c8d2/"
   },
   {
-   "id": "dd891d80",
-   "title": "Yasa dışı bahis operasyonu. TFF yöneticisi Tahir Ediz Kıray tahliye edildi",
-   "summary": "Yasa dışı bahis soruşturması kapsamında tutuklanan TFF A Milli Takımdan sorumlu eski yöneticisi Tahir Ediz Kıray ev hapsi tedbiriyle tahliye edildi.",
-   "link": "https://www.ntv.com.tr/turkiye/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-tahliye-edildi-1758451",
-   "image": "https://images.ntv.com.tr/images/TFF-654431.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T19:32:42+00:00",
-   "url": "/haber/yasa-disi-bahis-operasyonu-tff-yoneticisi-tahir-ediz-kiray-tahliye-edi-dd891d80/"
-  },
-  {
    "id": "0ae201fd",
    "title": "ABD ve İsrail: Mücteba Hamaney öldürüldü",
    "summary": "ABD Başkanı Donald Trump, İran'ın ruhani lideri Mücteba Hamaney'in öldürüldüğünü duyurdu. Trump sosyal medyadan yaptığı açıklamada \"Ayetullah Mücteba Hamaney, en üst düzey generallerinden çok sayıda isimle birlikte…",
@@ -200,28 +222,6 @@
    "url": "/haber/israil-ordusu-iran-da-natanz-nukleer-tesisi-dahil-300-den-fazla-hedefi-d4333cad/"
   },
   {
-   "id": "d58970bd",
-   "title": "Küba Devlet Başkanı Diaz-Canel ABD ve İsrail'in İran'a yönelik saldırılarını kınadı",
-   "summary": "Küba Devlet Başkanı Miguel Diaz-Canel, ABD'nin İsrail ile birlikte İran'a düzenlediği saldırıları kınadığını belirtti.",
-   "link": "https://www.aa.com.tr/tr/dunya/kuba-devlet-baskani-diaz-canel-abd-ve-israilin-irana-yonelik-saldirilarini-kinadi/4180906",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T19:13:15+00:00",
-   "url": "/haber/kuba-devlet-baskani-diaz-canel-abd-ve-israil-in-iran-a-yonelik-saldiri-d58970bd/"
-  },
-  {
-   "id": "f14b91a5",
-   "title": "Anthropic CEO'su Amodei'den ABD'nin gelişmiş çip ihracatına yönelik kısıtlamalarına destek",
-   "summary": "ABD'li yapay zeka şirketi Anthropic'in Üst Yöneticisi (CEO) Dario Amodei, gelişmiş yapay zeka çiplerinin ihracatına yönelik kısıtlamaların ABD'nin yapay zeka alanındaki liderlik farkını artıracağını belirtti.",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiden-abdnin-gelismis-cip-ihracatina-yonelik-kisitlamalarina-destek/4180886",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T19:02:44+00:00",
-   "url": "/haber/anthropic-ceo-su-amodei-den-abd-nin-gelismis-cip-ihracatina-yonelik-ki-f14b91a5/"
-  },
-  {
    "id": "a63eeb04",
    "title": "ASUS laptoplarda \"yüksek riskli\" güvenlik açığı: Özel araç yayınlandı",
    "summary": "ASUS, 239 eski dizüstü bilgisayar modelini etkilediği bildirilen güvenlik açığı için çözüm sundu. Kullanıcılar artık bilgisayarlarını değiştirmeden sorunu giderebilecek.",
@@ -237,7 +237,7 @@
    "title": "İran'ın misillemeleri: Hangi ülkeler hedef alındı?",
    "summary": "İran, ABD ve İsrail'in 2027'nin ilk gününde düzenlediği hava saldırılarına karşılık, bölgede bir dizi misilleme saldırısı düzenliyor. İran Cumhurbaşkanı Mesud Pezeşkiyan, ülkenin devlet yayıncısı IRIB'in Telegram…",
    "link": "https://www.bbc.com/turkce/articles/cmvggq1nnxrwo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d46c/live/a2f3af00-06ab-11f2-b462-6bbda1ac84cb.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cbe3/live/14a05c60-06f3-11f2-8076-4fcb5adaf2a4.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-02T18:58:25+00:00",
@@ -454,14 +454,14 @@
   },
   {
    "id": "fa442316",
-   "title": "Analiz: Trump İran Savaşı'nı yeniden başlattı ve ABD Kongresi'yle mücadeleye hazırlanıyor",
+   "title": "Analiz: Trump İran Savaşı'nı yeniden başlattı ve Kongre ile mücadeleye hazırlanıyor",
    "summary": "BBC Kuzey Amerika Muhabiri Anthony Zurcher'e göre ABD Başkanı Donald Trump'ın Demokratların resmen Kongre'nin kontrolünü ele geçirmesinden sadece birkaç gün önce Küba ve İran'da büyük askeri operasyonlar başlatması…",
    "link": "https://www.bbc.com/turkce/articles/cqe881nlm3j2o?at_medium=RSS&at_campaign=rss",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-02T15:47:09+00:00",
-   "url": "/haber/analiz-trump-iran-savasi-ni-yeniden-baslatti-ve-abd-kongresi-yle-mucad-fa442316/"
+   "url": "/haber/analiz-trump-iran-savasi-ni-yeniden-baslatti-ve-kongre-ile-mucadeleye-fa442316/"
   },
   {
    "id": "30b1f2db",
@@ -490,7 +490,7 @@
    "title": "BBC Editörü Bowen: Başarılı savaşların net amaçları olur, bunun yok",
    "summary": "ABD ve İsrail, İran'a karşı yürüttükleri savaşı yeniden başlattı. Peki bu çatışmanın amacı ne?",
    "link": "https://www.bbc.com/turkce/articles/cmzxx0qgy052o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cab3/live/28d9ef60-06c2-11f2-bcdd-2d50b06c43b3.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4878/live/5d42b8a0-06f3-11f2-8076-4fcb5adaf2a4.png",
    "source": "BBC Turkish",
    "category": "gundem",
    "date": "2027-01-02T15:35:41+00:00",
