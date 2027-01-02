@@ -1,6 +1,94 @@
 {
- "updated": "2027-01-02T15:31:14.421285+00:00",
+ "updated": "2027-01-02T16:01:09.892046+00:00",
  "items": [
+  {
+   "id": "0139081c",
+   "title": "Vivo, 20.000 mAh powerbank modelini yeni renk seçeneğiyle yeniledi",
+   "summary": "Vivo, 20.000 mAh kapasiteli ve 33W hızlı şarj destekli taşınabilir şarj cihazını Açık Gökyüzü Mavisi renk seçeneğiyle satışa sundu. İşte yeni powerbank'in detayları:",
+   "link": "https://www.donanimhaber.com/vivo-20-000-mah-powerbank-modelini-yeni-rengiyle-yeniledi--214952",
+   "image": "https://www.donanimhaber.com/images/images/haber/214952/1200x675vivo-20-000-mah-powerbank-modelini-yeni-rengiyle-yeniledi.jpg",
+   "source": "DonanımHaber - Türkiye'nin Lider…",
+   "category": "teknoloji",
+   "date": "2027-01-02T16:00:00+00:00",
+   "url": "/haber/vivo-20-000-mah-powerbank-modelini-yeni-renk-secenegiyle-yeniledi-0139081c/"
+  },
+  {
+   "id": "d89ee5ea",
+   "title": "Antigravity .env dosyalarını Google'a gönderiyor",
+   "summary": "Bir geliştiricinin ağ trafiği denetiminde istemler, terminal çıktıları ve dosya içerikleri de analiz verisinde çıktı. Telemetriyi kapatmak içeriği siliyor ama analiz trafiğini durdurmuyor.",
+   "link": "https://shiftdelete.net/antigravity-telemetri-env-kaynak-kod-google",
+   "image": "https://ares.shiftdelete.net/static/img/content/26-12/21/google-antigravity-mobil-kapak-ender.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T15:54:23+00:00",
+   "url": "/haber/antigravity-env-dosyalarini-google-a-gonderiyor-d89ee5ea/"
+  },
+  {
+   "id": "fa442316",
+   "title": "Analiz: Trump İran Savaşı'nı yeniden başlattı ve ABD Kongresi'yle mücadeleye hazırlanıyor",
+   "summary": "BBC Kuzey Amerika Muhabiri Anthony Zurcher'e göre ABD Başkanı Donald Trump'ın Demokratların resmen Kongre'nin kontrolünü ele geçirmesinden sadece birkaç gün önce Küba ve İran'da büyük askeri operasyonlar başlatması…",
+   "link": "https://www.bbc.com/turkce/articles/cqe881nlm3j2o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T15:47:09+00:00",
+   "url": "/haber/analiz-trump-iran-savasi-ni-yeniden-baslatti-ve-abd-kongresi-yle-mucad-fa442316/"
+  },
+  {
+   "id": "30b1f2db",
+   "title": "ABD'nin İran'da kullandığı 'bombaların anası' GBU-43/B hakkında neler biliniyor?",
+   "summary": "ABD Merkez Komutanlığı (CENTCOM) ABD'nin İran'a yönelik saldırısında Pentagon'un envanterindeki en güçlü bomba olan GBU-43/B'yi kullandığını açıkladı.",
+   "link": "https://www.bbc.com/turkce/articles/cmpdd4yl5x7jo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0587/live/30ffdaf0-066e-11f2-b462-6bbda1ac84cb.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T15:45:27+00:00",
+   "url": "/haber/abd-nin-iran-da-kullandigi-bombalarin-anasi-gbu-43-b-hakkinda-neler-bi-30b1f2db/"
+  },
+  {
+   "id": "3174b04b",
+   "title": "Bakan Fidan'dan telefon diplomasisi: Mevkidaşları ile önemli görüşmeler yaptı",
+   "summary": "Dışişleri Bakanı Hakan Fidan, İranlı mevkidaşı Abbas Arakçi ile telefon görüşmesi yaptı. Bakan Fidan, çatışmaların daha geniş bir coğrafyaya yayılmasından duyulan derin endişeyi iletti.",
+   "link": "https://www.ntv.com.tr/turkiye/bakan-fidandan-telefon-diplomasisi-mevkidaslari-ile-onemli-gorusmeler-yapti-1758426",
+   "image": "https://images.ntv.com.tr/images/thumbs_b_c_e10fba1113663575f7540cc40c467b91-396725.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T15:44:14+00:00",
+   "url": "/haber/bakan-fidan-dan-telefon-diplomasisi-mevkidaslari-ile-onemli-gorusmeler-3174b04b/"
+  },
+  {
+   "id": "f45eae18",
+   "title": "Trump: İran'ın nükleer programına, silah depolarına ve askeri endüstrilerine ağır zarar verdik",
+   "summary": "ABD Başkanı Donald Trump, İran'a yönelik saldırılarda İsrail ile yakın temas halinde olduklarını belirterek İran'ın nükleer programına, silah depolarına ve askeri endüstrilerine ağır zarar verdiklerini savundu.",
+   "link": "https://www.aa.com.tr/tr/abd-israil-iran-savasi/trump-iranin-nukleer-programina-silah-depolarina-ve-askeri-endustrilerine-agir-zarar-verdik/4180453",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T15:43:27+00:00",
+   "url": "/haber/trump-iran-in-nukleer-programina-silah-depolarina-ve-askeri-endustrile-f45eae18/"
+  },
+  {
+   "id": "6531d96a",
+   "title": "BBC Editörü Bowen: Başarılı savaşların net amaçları olur, bunun yok",
+   "summary": "ABD ve İsrail, İran'a karşı yürüttükleri savaşı yeniden başlattı. Peki bu çatışmanın amacı ne?",
+   "link": "https://www.bbc.com/turkce/articles/cmzxx0qgy052o?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cab3/live/28d9ef60-06c2-11f2-bcdd-2d50b06c43b3.jpg",
+   "source": "BBC Turkish",
+   "category": "gundem",
+   "date": "2027-01-02T15:35:41+00:00",
+   "url": "/haber/bbc-editoru-bowen-basarili-savaslarin-net-amaclari-olur-bunun-yok-6531d96a/"
+  },
+  {
+   "id": "642396ac",
+   "title": "Kasımpaşa'da teknik direktörlük görevine Nicky Hayen getirildi",
+   "summary": "Kasımpaşa Kulübü, teknik direktörlük görevine Nicky Hayen'in getirildiğini açıkladı.",
+   "link": "https://www.aa.com.tr/tr/spor/kasimpasada-teknik-direktorluk-gorevine-nicky-hayen-getirildi/4180431",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T15:30:11+00:00",
+   "url": "/haber/kasimpasa-da-teknik-direktorluk-gorevine-nicky-hayen-getirildi-642396ac/"
+  },
   {
    "id": "76c51055",
    "title": "Anthropic, kullanıcı bilgilerini “istemeden” paylaştığını açıkladı",
@@ -24,6 +112,17 @@
    "url": "/haber/trump-tum-askeri-hedeflere-ulasilana-dek-iran-a-saldirilar-surecek-0ae201fd/"
   },
   {
+   "id": "172b9381",
+   "title": "Trabzonspor, Richarlison ile sözleşme imzaladı",
+   "summary": "Trabzonspor Kulübü, Brezilyalı futbolcu Richarlison ile sözleşme imzaladı.",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-richarlison-ile-sozlesme-imzaladi/4180428",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T15:29:12+00:00",
+   "url": "/haber/trabzonspor-richarlison-ile-sozlesme-imzaladi-172b9381/"
+  },
+  {
    "id": "53657fde",
    "title": "Jandarmadan yapay zekayla ses taklidi yoluyla dolandırıcılığa karşı videolu uyarı",
    "summary": "Jandarma Genel Komutanlığı, vatandaşları yapay zeka teknolojisiyle yakınlarının seslerini taklit ederek para isteyen dolandırıcılara karşı uyardı.",
@@ -44,17 +143,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T15:21:20+00:00",
    "url": "/haber/android-de-ios-18-calistirmak-artik-mumkun-dc5961c6/"
-  },
-  {
-   "id": "6531d96a",
-   "title": "BBC Editörü Bowen: Başarılı savaşların net amaçları olur, bunun yok",
-   "summary": "ABD ve İsrail, İran'a karşı yürüttükleri savaşı yeniden başlattı. Peki bu çatışmanın amacı ne?",
-   "link": "https://www.bbc.com/turkce/articles/cmzxx0qgy052o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7c5d/live/1125e6d0-069f-11f2-857b-116d6e26972c.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T15:18:06+00:00",
-   "url": "/haber/bbc-editoru-bowen-basarili-savaslarin-net-amaclari-olur-bunun-yok-6531d96a/"
   },
   {
    "id": "3708cdca",
@@ -233,39 +321,6 @@
    "url": "/haber/litvanya-da-2-9-milyon-kisi-ve-sirkete-ait-verilerin-siber-saldirida-e-d9516fb2/"
   },
   {
-   "id": "372350a4",
-   "title": "İsrailli sözcü, Eisenkot ile Trump'ın İran'a saldırı konusunda ABD'de anlaştıklarını söyledi",
-   "summary": "İsrail Ulusal Sözcüsü ve Kamu Diplomasisi Direktörlüğü Başkanı Daniel Hagari, İsrail Başbakanı Gadi Eisenkot ile ABD Başkanı Donald Trump'ın Mar-a-Lago'daki yüz yüze görüşmelerinde İran'a ortak saldırı başlatılması…",
-   "link": "https://www.aa.com.tr/tr/dunya/israilli-sozcu-eisenkot-ile-trumpin-irana-saldiri-konusunda-abdde-anlastiklarini-soyledi/4180199",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T13:46:51+00:00",
-   "url": "/haber/israilli-sozcu-eisenkot-ile-trump-in-iran-a-saldiri-konusunda-abd-de-a-372350a4/"
-  },
-  {
-   "id": "dd4eeb7f",
-   "title": "İsrail ordusu, DMM'nin açıklamasının ardından İran'a saldırılarla ilgili paylaşımını kaldırdı",
-   "summary": "İsrail ordusu, İletişim Başkanlığı Dezenformasyonla Mücadele Merkezinin (DMM) Türkiye'nin İran sınırındaki hudut kapılarına ilişkin açıklamasının ardından, İran'a yönelik hava saldırılarını gösteren çizimin yer aldığı…",
-   "link": "https://www.aa.com.tr/tr/gundem/israil-ordusu-dmmnin-aciklamasinin-ardindan-irana-saldirilarla-ilgili-paylasimini-kaldirdi/4180189",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T13:44:48+00:00",
-   "url": "/haber/israil-ordusu-dmm-nin-aciklamasinin-ardindan-iran-a-saldirilarla-ilgil-dd4eeb7f/"
-  },
-  {
-   "id": "0f975ebb",
-   "title": "İran Dışişleri Bakanı Erakçi, İran liderinin öldüğü iddialarını reddetti",
-   "summary": "İran Dışişleri Bakanı Abbas Erakçi, İran lideri Mücteba Hamaney'in \"iyi\" olduğunu belirtirken kendisiyle ABD-İsrail saldırılarının başlamasının ardından temas kurmadığını söyledi.",
-   "link": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddetti/4180176",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T13:41:05+00:00",
-   "url": "/haber/iran-disisleri-bakani-erakci-iran-liderinin-oldugu-iddialarini-reddett-0f975ebb/"
-  },
-  {
    "id": "38e07b5a",
    "title": "iPhone 20 Pro'nun özel ekran camı ilk kez görüntülendi",
    "summary": "iPhone 20 Pro'nun tasarımına ilişkin iki yeni detay ortaya çıktı. Apple, ekran çerçevelerini gizleyen özel bir cam teknolojisi ve yenilenmiş MagSafe sistemi üzerinde çalışıyor olabilir.",
@@ -398,17 +453,6 @@
    "url": "/haber/devrim-muhafizlari-komutani-vahidi-suikast-iddialarini-yalanladi-9c3346d7/"
   },
   {
-   "id": "136f9df0",
-   "title": "Bakan Fidan'dan telefon diplomasisi: İran Dışişleri Bakanı ile görüştü",
-   "summary": "Dışişleri Bakanı Hakan Fidan, İranlı mevkidaşı Abbas Arakçi ile telefon görüşmesi yaptı. Bakan Fidan, çatışmaların daha geniş bir coğrafyaya yayılmasından duyulan derin endişeyi iletti.",
-   "link": "https://www.ntv.com.tr/turkiye/bakan-fidandan-telefon-diplomasisi-iran-disisleri-bakani-ile-gorustu-1758426",
-   "image": "https://images.ntv.com.tr/images/thumbs_b_c_e10fba1113663575f7540cc40c467b91-396725.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T12:23:30+00:00",
-   "url": "/haber/bakan-fidan-dan-telefon-diplomasisi-iran-disisleri-bakani-ile-gorustu-136f9df0/"
-  },
-  {
    "id": "77dbaddd",
    "title": "ŞOK'a AirPods 4 geldi: Fiyatı ve stok sayısı",
    "summary": "Apple'ın kulaklığı 65 adetlik stokla adrese teslim satılıyor. Aynı katalogda Tchibo kahve makinesi, LG QNED televizyonlar ve Philips süpürge de yer alıyor.",
@@ -517,17 +561,6 @@
    "category": "gundem",
    "date": "2027-01-02T11:26:24+00:00",
    "url": "/haber/abd-ve-israil-iran-i-vurdu-msb-kaynaklarindan-turk-hava-sahasi-iddiasi-6f8eca09/"
-  },
-  {
-   "id": "30b1f2db",
-   "title": "ABD'nin İran'da kullandığı 'bombaların anası' GBU-43/B hakkında neler biliniyor?",
-   "summary": "ABD Merkez Komutanlığı (CENTCOM) ABD'nin İran'a yönelik saldırısında Pentagon'un envanterindeki en güçlü bomba olan GBU-43/B'yi kullandığını açıkladı.",
-   "link": "https://www.bbc.com/turkce/articles/cmpdd4yl5x7jo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0587/live/30ffdaf0-066e-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T11:16:27+00:00",
-   "url": "/haber/abd-nin-iran-da-kullandigi-bombalarin-anasi-gbu-43-b-hakkinda-neler-bi-30b1f2db/"
   },
   {
    "id": "e3ff100e",
@@ -662,17 +695,6 @@
    "url": "/haber/anil-sirin-oldu-mu-anil-sirin-kimdir-hastaligi-nedir-fa934ac5/"
   },
   {
-   "id": "557d5252",
-   "title": "Garanti BBVA veri sızıntısı iddiasını yalanladı",
-   "summary": "Bankanın incelemesine göre sosyal medyada paylaşılan veriler müşteri kayıtlarıyla örtüşmüyor. Garanti BBVA, böyle bir gelişmede müşterilerini doğrudan bilgilendireceğini de vurguladı.",
-   "link": "https://shiftdelete.net/garanti-bbva-veri-sizintisi-iddialarini-yalanladi",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/garanti-bbva-veri-sizintisi-kapak-0201.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-02T09:14:34+00:00",
-   "url": "/haber/garanti-bbva-veri-sizintisi-iddiasini-yalanladi-557d5252/"
-  },
-  {
    "id": "8a6b197d",
    "title": "2027'ye damga vuracak yeni otomobiller! | HABAŞ ve Togg T6X geliyor mu?",
    "summary": "2027’de otomobil sahibi olmak ayda ne kadara mal olacak? Yılın ilk Oto Gündem’inde HABAŞ’ın yerli otomobilini, Togg T6X’i, Türkiye’ye gelecek yeni modelleri ve Toyota RAV4’ün vergi yükünü de konuştuk.",
@@ -737,17 +759,6 @@
    "category": "gundem",
    "date": "2027-01-02T08:20:19+00:00",
    "url": "/haber/turkiye-nin-havana-buyukelciligi-tahliye-edildi-iddiasi-516fa35c/"
-  },
-  {
-   "id": "dccd4db8",
-   "title": "ÖTV'siz araç alımında yeni limit belli oldu: İşte 2027'de alınabilecek otomobiller",
-   "summary": "ÖTV muafiyetli araç alımında üst sınır 3 milyon 673 bin 700 TL'ye yükseldi. Togg'un çift motorlu modelleri de yeni limite dahil oldu. İşte marka ve model bazında güncel fiyatlar.",
-   "link": "https://www.donanimhaber.com/otv-siz-aracta-yeni-limit-iste-2027-de-alinabilecek-otomobiller--214942",
-   "image": "https://www.donanimhaber.com/images/images/haber/214942/1200x675otv-siz-aracta-yeni-limit-iste-2027-de-alinabilecek-otomobiller.jpg",
-   "source": "DonanımHaber - Türkiye'nin Lider…",
-   "category": "teknoloji",
-   "date": "2027-01-02T08:07:14+00:00",
-   "url": "/haber/otv-siz-arac-aliminda-yeni-limit-belli-oldu-iste-2027-de-alinabilecek-dccd4db8/"
   },
   {
    "id": "fbf03a30",
@@ -869,17 +880,6 @@
    "category": "gundem",
    "date": "2027-01-02T06:36:00+00:00",
    "url": "/haber/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-20d65964/"
-  },
-  {
-   "id": "fa442316",
-   "title": "Analiz: Trump İran Savaşı'nı yeniden başlattı ve ABD Kongresi'yle mücadeleye hazırlanıyor",
-   "summary": "BBC Kuzey Amerika Muhabiri Anthony Zurcher'e göre ABD Başkanı Donald Trump'ın Demokratların resmen Kongre'nin kontrolünü ele geçirmesinden sadece birkaç gün önce Küba ve İran'da büyük askeri operasyonlar başlatması…",
-   "link": "https://www.bbc.com/turkce/articles/cqe881nlm3j2o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
-   "source": "BBC Turkish",
-   "category": "gundem",
-   "date": "2027-01-02T06:28:11+00:00",
-   "url": "/haber/analiz-trump-iran-savasi-ni-yeniden-baslatti-ve-abd-kongresi-yle-mucad-fa442316/"
   },
   {
    "id": "000bfcf8",
