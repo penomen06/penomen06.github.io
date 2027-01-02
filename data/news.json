@@ -1,6 +1,50 @@
 {
- "updated": "2027-01-02T16:01:09.892046+00:00",
+ "updated": "2027-01-02T16:31:00.378177+00:00",
  "items": [
+  {
+   "id": "bc60bb1b",
+   "title": "Claude sohbet başlıkları için Anthropic'e dava",
+   "summary": "Davacılara göre Claude, iki buçuk yıl boyunca sohbet başlıklarını hesap ve cihaz bilgileriyle birlikte Sift'e aktardı. Dava, Umber Finch için açılan davalardan ayrı görülecek.",
+   "link": "https://shiftdelete.net/claude-sohbet-basliklari-sift-anthropic-toplu-dava",
+   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/anthropic-claude-gizlilik-dava-kapak-0201.jpg",
+   "source": "ShiftDelete.Net",
+   "category": "teknoloji",
+   "date": "2027-01-02T16:21:24+00:00",
+   "url": "/haber/claude-sohbet-basliklari-icin-anthropic-e-dava-bc60bb1b/"
+  },
+  {
+   "id": "91de9ba9",
+   "title": "Dışişleri Bakanlığı: Yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
+   "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a başlattığı saldırıları ve İran'ın bölge ülkelerine yönelik misillemelerinden derin endişe duyulduğunu bildirdi. Saldırılara siyasilerden de tepki geldi.",
+   "link": "https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436",
+   "image": "https://images.ntv.com.tr/images/DışişleriBakanlığı-120292.jpg",
+   "source": "ntv.com.tr",
+   "category": "gundem",
+   "date": "2027-01-02T16:14:58+00:00",
+   "url": "/haber/disisleri-bakanligi-yikici-bir-savasa-neden-olma-ihtimalinden-endiseli-91de9ba9/"
+  },
+  {
+   "id": "8369e176",
+   "title": "Türkiye’nin Körfez ülkelerindeki büyükelçiliklerinden Türk vatandaşlarına güvenlik uyarısı",
+   "summary": "Türkiye’nin Doha, Riyad, Muskat, Kuveyt, Manama ve Abu Dabi büyükelçilikleri, hava ulaşımında yaşanan aksamalar nedeniyle vatandaşlara seyahat öncesinde uçuşlarını teyit etmeleri çağrısında bulundu.",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiye-nin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslarina-guvenlik-uyarisi/4180518",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T16:14:34+00:00",
+   "url": "/haber/turkiye-nin-korfez-ulkelerindeki-buyukelciliklerinden-turk-vatandaslar-8369e176/"
+  },
+  {
+   "id": "49cb161f",
+   "title": "Cumhurbaşkanı Yardımcısı Yılmaz'dan ABD ve İsrail'in İran'a yönelik saldırılarına ilişkin açıklama",
+   "summary": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, bölgede yükselen endişe verici gerilimin bir an önce düşürülmesini, ateşkes sağlanarak çatışmaların yerini diplomasinin almasını beklediklerini belirtti.",
+   "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-yardimcisi-yilmazdan-abd-ve-israilin-irana-yonelik-saldirilarina-iliskin-aciklama/4180508",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T16:09:36+00:00",
+   "url": "/haber/cumhurbaskani-yardimcisi-yilmaz-dan-abd-ve-israil-in-iran-a-yonelik-sa-49cb161f/"
+  },
   {
    "id": "0139081c",
    "title": "Vivo, 20.000 mAh powerbank modelini yeni renk seçeneğiyle yeniledi",
@@ -11,6 +55,17 @@
    "category": "teknoloji",
    "date": "2027-01-02T16:00:00+00:00",
    "url": "/haber/vivo-20-000-mah-powerbank-modelini-yeni-renk-secenegiyle-yeniledi-0139081c/"
+  },
+  {
+   "id": "a3bcbffb",
+   "title": "Tesla'nın araç teslimatları 2026'da rekor seviyeye ulaştı",
+   "summary": "ABD'li elektrikli araç üreticisi Tesla'nın 2026'da gerçekleştirdiği araç teslimatları 1 milyon 835 bin 718'e çıkarak tüm zamanların en yüksek seviyesine ulaştı.",
+   "link": "https://www.aa.com.tr/tr/ekonomi/teslanin-arac-teslimatlari-2026da-rekor-seviyeye-ulasti/4180490",
+   "image": "",
+   "source": "Anadolu Ajansı Güncel Haberler",
+   "category": "gundem",
+   "date": "2027-01-02T15:55:59+00:00",
+   "url": "/haber/tesla-nin-arac-teslimatlari-2026-da-rekor-seviyeye-ulasti-a3bcbffb/"
   },
   {
    "id": "d89ee5ea",
@@ -266,17 +321,6 @@
    "url": "/haber/iletisim-baskani-duran-dan-abd-ve-israil-in-iran-a-yonelik-saldirilari-e9f765ce/"
   },
   {
-   "id": "91de9ba9",
-   "title": "Dışişleri Bakanlığı: Saldırıların yıkıcı bir savaşa neden olma ihtimalinden endişeliyiz",
-   "summary": "Dışişleri Bakanlığı, ABD ve İsrail'in İran'a başlattığı hava saldırıları ve İran'ın bölge ülkelerine yönelik misillemelerinden derin endişe duyulduğunu bildirdi.",
-   "link": "https://www.ntv.com.tr/turkiye/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimalinden-endiseliyiz-1758436",
-   "image": "https://images.ntv.com.tr/images/DışişleriBakanlığı-120292.jpg",
-   "source": "ntv.com.tr",
-   "category": "gundem",
-   "date": "2027-01-02T14:16:07+00:00",
-   "url": "/haber/disisleri-bakanligi-saldirilarin-yikici-bir-savasa-neden-olma-ihtimali-91de9ba9/"
-  },
-  {
    "id": "6472bab5",
    "title": "Türkiye'nin Bağdat Büyükelçiliğinden Irak'taki Türk vatandaşlarına güvenlik uyarısı",
    "summary": "Türkiye'nin Bağdat Büyükelçiliği, bölgesel gelişmelerin etkisiyle güvenlik şartlarının hızla kötüleştiği Irak'ta Türk vatandaşlarına kalabalık alanlardan, askeri bölgelerden ve kritik altyapı tesislerinden uzak…",
@@ -308,17 +352,6 @@
    "category": "teknoloji",
    "date": "2027-01-02T13:52:54+00:00",
    "url": "/haber/frankenstein-reborn-cut-netflix-te-yayinlandi-0eafa190/"
-  },
-  {
-   "id": "d9516fb2",
-   "title": "Litvanya'da 2,9 milyon kişi ve şirkete ait verilerin siber saldırıda ele geçirildiği belirtildi",
-   "summary": "Litvanya'da \"Elektronik Devlet Portalı\" sistemine yönelik gerçekleşen siber saldırıda yaklaşık 2,9 milyon kişi ve şirkete ait verilerin ele geçirildiği bildirildi.",
-   "link": "https://www.aa.com.tr/tr/dunya/litvanyada-2-9-milyon-kisi-ve-sirkete-ait-verilerin-siber-saldirida-ele-gecirildigi-belirtildi/4180211",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T13:51:22+00:00",
-   "url": "/haber/litvanya-da-2-9-milyon-kisi-ve-sirkete-ait-verilerin-siber-saldirida-e-d9516fb2/"
   },
   {
    "id": "38e07b5a",
@@ -385,17 +418,6 @@
    "category": "gundem",
    "date": "2027-01-02T13:15:13+00:00",
    "url": "/haber/milli-piyango-yilbasi-bilet-sorgulama-ekrani-2027-piyango-yilbasi-ceki-c3b380e0/"
-  },
-  {
-   "id": "d568cb12",
-   "title": "60 saniyede bugün (02 Ocak 2027)",
-   "summary": "Türkiye ve dünya gündeminin 60 saniyelik özeti. AJet'in katkılarıyla...",
-   "link": "https://www.aa.com.tr/tr/gundem/-60-saniyede-bugun-02-ocak-2027/4180071",
-   "image": "",
-   "source": "Anadolu Ajansı Güncel Haberler",
-   "category": "gundem",
-   "date": "2027-01-02T13:04:12+00:00",
-   "url": "/haber/60-saniyede-bugun-02-ocak-2027-d568cb12/"
   },
   {
    "id": "b9cf36cc",
@@ -649,17 +671,6 @@
    "category": "gundem",
    "date": "2027-01-02T09:44:40+00:00",
    "url": "/haber/celik-levha-yuklu-tir-kontrolden-cikti-yol-savas-alanina-dondu-6f55dce7/"
-  },
-  {
-   "id": "29a450cb",
-   "title": "Honor Power 3 için geri sayım başladı",
-   "summary": "Honor, yeni telefonunu bordo rengi ve kamera adasındaki iki büyük flaşla resmen gösterdi. Sızıntılara göre telefonda 7 inç ekran, yaklaşık 14.000 mAh batarya ve 90W şarj olacak.",
-   "link": "https://shiftdelete.net/honor-power-3-on-kayit-tarihi-tasarim",
-   "image": "https://ares.shiftdelete.net/static/img/content/27-01/02/honor-power-3-bordo-kapak-0201.jpg",
-   "source": "ShiftDelete.Net",
-   "category": "teknoloji",
-   "date": "2027-01-02T09:42:30+00:00",
-   "url": "/haber/honor-power-3-icin-geri-sayim-basladi-29a450cb/"
   },
   {
    "id": "f039aee0",
